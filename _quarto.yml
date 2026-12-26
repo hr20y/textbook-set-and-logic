@@ -1,0 +1,49 @@
+project:
+  type: book
+  output-dir: _book
+
+lang: ja
+
+book:
+  title: "{{書籍タイトル}}"
+  subtitle: "{{サブタイトル（任意）}}"
+  author: "{{著者名}}"
+  date: today
+  chapters:
+    - index.md
+    - part: "第1章 {{章タイトル}}"
+      chapters:
+        - chapters/01_chapter_slug/01_01_section_slug.md
+        - chapters/01_chapter_slug/01_02_section_slug.md
+    # 以降は Phase 2（シラバス作成）で Gemini が追記する
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    toc: true
+    toc-depth: 3
+    number-sections: true
+    html-math-method: mathjax
+    code-copy: true
+    code-overflow: wrap
+
+crossref:
+  fig-title: "図"
+  tbl-title: "表"
+  fig-prefix: "図"
+  tbl-prefix: "表"
+  eq-prefix: "式"
+  thm-title: "定理"
+  def-title: "定義"
+  prp-title: "命題"
+  lem-title: "補題"
+  cor-title: "系"
+  exm-title: "例"
+  thm-prefix: "定理"
+  def-prefix: "定義"
+  prp-prefix: "命題"
+  lem-prefix: "補題"
+  cor-prefix: "系"
+  exm-prefix: "例"

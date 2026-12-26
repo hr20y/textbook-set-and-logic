@@ -1,0 +1,17 @@
+# Quarto build outputs and cache
+_book/
+.quarto/
+*_cache/
+*_files/
+
+# Python / figure generation scripts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
