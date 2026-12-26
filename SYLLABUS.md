@@ -63,7 +63,7 @@
 
 | 節 | タイトル | ファイルパス | 学習目標・扱う内容 | ステータス |
 |---|---|---|---|---|
-| 1.1 | 命題と論理結合子 | `chapters/01_logic/01_01_propositions_and_connectives.md` | 命題、真理値、否定・連言・選言・含意・同値、真理値表 | `[ ]` |
+| 1.1 | 命題と論理結合子 | `chapters/01_logic/01_01_propositions_and_connectives.md` | 命題、真理値、否定・連言・選言・含意・同値、真理値表 | `[x]` |
 | 1.2 | 論理的同値と基本法則 | `chapters/01_logic/01_02_logical_equivalence.md` | 恒真命題・矛盾、ド・モルガンの法則、対偶、必要条件と十分条件 | `[ ]` |
 | 1.3 | 述語と量化子 | `chapters/01_logic/01_03_predicates_and_quantifiers.md` | 述語、全称量化子・存在量化子、量化子の順序と否定 | `[ ]` |
 | 1.4 | 数学的証明の基本構造 | `chapters/01_logic/01_04_proof_techniques.md` | 直接証明、対偶証明法、背理法、場合分け、数学的帰納法・累積帰納法 | `[ ]` |
