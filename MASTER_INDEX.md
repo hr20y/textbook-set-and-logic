@@ -9,7 +9,9 @@
 
 | 記号 | 意味 | 初出ファイル・ID |
 |---|---|---|
-| （例）$V$ | 体 $K$ 上のベクトル空間 | `01_01_definition.md` (`#def-01-01-vector-space`) |
+| $\mathbb{N}$ | 自然数全体の集合 $\{1, 2, 3, \dots\}$（既知の数体系として使用） | `SYLLABUS.md` |
+| $\mathbb{N}_0$, $\mathbb{Z}_{\ge 0}$ | $0$ を含む非負整数全体の集合 $\{0, 1, 2, \dots\}$ | `SYLLABUS.md` |
+| $\mathbb{Z}, \mathbb{Q}, \mathbb{R}$ | それぞれ整数・有理数・実数全体の集合（既知の数体系として使用） | `SYLLABUS.md` |
 
 ---
 
@@ -17,7 +19,6 @@
 
 | ID | 名称 | 掲載ファイル |
 |---|---|---|
-| （例）`#def-01-01-vector-space` | ベクトル空間 | `chapters/01_vector_space/01_01_definition.md` |
 
 ---
 
@@ -25,15 +26,15 @@
 
 | ID | 名称（概要） | 依存する主な定義・定理ID | 掲載ファイル |
 |---|---|---|---|
-| （例）`#thm-01-02-unique-zero` | 零ベクトルの唯一性 | `#def-01-01-vector-space` | `chapters/01_vector_space/01_01_definition.md` |
 
 ---
 
-## 4. 専門用語・表記統一一覧（全分野共通・主にIT系）
+## 4. 専門用語・表記統一一覧
 
 | 用語（統一表記） | 簡潔な定義・表記ルール | 初出ファイル |
 |---|---|---|
-| （例）トランザクション分離レベル | 「アイソレーションレベル」ではなくこの表記で統一 | `chapters/01_tx/01_01_overview.md` |
+| 部分集合 / 真部分集合 | 部分集合は $\subseteq$、真部分集合は $\subsetneq$ で統一する | `SYLLABUS.md` |
+| 自然数 | $\mathbb{N} = \{1, 2, 3, \dots\}$ とし、$0$ を含める場合は $\mathbb{N}_0$ または $\mathbb{Z}_{\ge 0}$ を用いる | `SYLLABUS.md` |
 
 ---
 
@@ -41,4 +42,3 @@
 
 | ID | キャプション | 出力パス | 掲載ファイル |
 |---|---|---|---|
-| （例）`#fig-01-02-example` | 単位正方形の線形変換 | `assets/figures/fig-01-02-example.svg` | `chapters/01_vector_space/01_02_subspace.md` |

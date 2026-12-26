@@ -5,17 +5,44 @@ project:
 lang: ja
 
 book:
-  title: "{{書籍タイトル}}"
-  subtitle: "{{サブタイトル（任意）}}"
-  author: "{{著者名}}"
+  title: "集合と論理"
   date: today
   chapters:
     - index.md
-    - part: "第1章 {{章タイトル}}"
+    - part: "第1章 命題論理と述語論理"
       chapters:
-        - chapters/01_chapter_slug/01_01_section_slug.md
-        - chapters/01_chapter_slug/01_02_section_slug.md
-    # 以降は Phase 2（シラバス作成）で Gemini が追記する
+        - chapters/01_logic/01_01_propositions_and_connectives.md
+        - chapters/01_logic/01_02_logical_equivalence.md
+        - chapters/01_logic/01_03_predicates_and_quantifiers.md
+        - chapters/01_logic/01_04_proof_techniques.md
+    - part: "第2章 集合の基礎"
+      chapters:
+        - chapters/02_sets/02_01_sets_and_subsets.md
+        - chapters/02_sets/02_02_set_operations.md
+        - chapters/02_sets/02_03_power_sets_and_cartesian_products.md
+        - chapters/02_sets/02_04_indexed_families.md
+    - part: "第3章 写像"
+      chapters:
+        - chapters/03_maps/03_01_definition_of_maps.md
+        - chapters/03_maps/03_02_images_and_preimages.md
+        - chapters/03_maps/03_03_composition_and_bijections.md
+        - chapters/03_maps/03_04_general_cartesian_products.md
+    - part: "第4章 二項関係"
+      chapters:
+        - chapters/04_relations/04_01_binary_relations.md
+        - chapters/04_relations/04_02_equivalence_relations_and_quotients.md
+        - chapters/04_relations/04_03_universal_property_of_quotients.md
+        - chapters/04_relations/04_04_order_relations.md
+    - part: "第5章 濃度"
+      chapters:
+        - chapters/05_cardinality/05_01_equinumerosity_and_countable_sets.md
+        - chapters/05_cardinality/05_02_uncountable_sets_and_cantor.md
+        - chapters/05_cardinality/05_03_cardinal_comparison_and_bernstein.md
+    - part: "第6章 選択公理とその同値命題"
+      chapters:
+        - chapters/06_axiom_of_choice/06_01_axiom_of_choice.md
+        - chapters/06_axiom_of_choice/06_02_zorns_lemma.md
+        - chapters/06_axiom_of_choice/06_03_well_ordering_theorem.md
 
 format:
   html:
