@@ -20,7 +20,7 @@
 | $P \Leftrightarrow Q$ | 命題 $P$ と $Q$ の同値 | `01_01_propositions_and_connectives.md` (`#def-01-01-biconditional`) |
 | $\top$ | 代表的な恒真命題（つねに真理値が $T$ となる複合命題） | `01_02_logical_equivalence.md` (`#def-01-02-tautology-contradiction`) |
 | $\bot$ | 代表的な矛盾（つねに真理値が $F$ となる複合命題） | `01_02_logical_equivalence.md` (`#def-01-02-tautology-contradiction`) |
-| $A \equiv B$ | 複合命題 $A$ と $B$ が論理的に同値であること（否定は $A \not\equiv B$） | `01_02_logical_equivalence.md` (`#def-01-02-logical-equivalence`) |
+| $A \equiv B$ | 複合命題 $A$ と $B$ が論理的に同値であること（否定は $A \not\equiv B$。1.3 節以降は量化子を含む命題にも拡張） | `01_02_logical_equivalence.md` (`#def-01-02-logical-equivalence`) |
 | $P(x), P(x_1, \dots, x_n)$ | 変域上の1変数述語・$n$ 変数述語 | `01_03_predicates_and_quantifiers.md` (`#def-01-03-predicate`) |
 | $\forall x \in X,\; P(x)$ | 全称命題（$\forall$ は全称量化子、「すべての $x \in X$ に対し $P(x)$」） | `01_03_predicates_and_quantifiers.md` (`#def-01-03-quantifiers`) |
 | $\exists x \in X,\; P(x)$ | 存在命題（$\exists$ は存在量化子、「ある $x \in X$ が存在して $P(x)$」） | `01_03_predicates_and_quantifiers.md` (`#def-01-03-quantifiers`) |
@@ -63,7 +63,7 @@
 | `#cor-01-03-universal-implication-negation` | 含意を含む全称命題の否定 | `#def-01-03-quantifiers`, `#thm-01-02-implication-laws`, `#thm-01-03-quantifier-negation` | `chapters/01_logic/01_03_predicates_and_quantifiers.md` |
 | `#thm-01-03-quantifier-order` | 量化子の交換と順序関係 | `#def-01-01-implication`, `#def-01-03-quantifiers` | `chapters/01_logic/01_03_predicates_and_quantifiers.md` |
 | `#thm-01-03-quantifier-distribution` | 量化子と連言・選言の分配関係 | `#def-01-01-conjunction`, `#def-01-01-disjunction`, `#def-01-03-quantifiers` | `chapters/01_logic/01_03_predicates_and_quantifiers.md` |
-| `#thm-01-04-inference-laws` | 推論の基本法則（肯定前件・推移律・場合分けの原理・背理法の原理） | `#def-01-01-conjunction`, `#def-01-01-implication`, `#def-01-02-tautology-contradiction`, `#prp-01-02-equivalence-properties`, `#thm-01-02-basic-laws`, `#thm-01-02-implication-laws` | `chapters/01_logic/01_04_proof_techniques.md` |
+| `#thm-01-04-inference-laws` | 推論の基本法則（肯定前件・推移律・場合分けの原理・背理法の原理） | `#def-01-01-negation`, `#def-01-01-conjunction`, `#def-01-01-implication`, `#def-01-02-tautology-contradiction`, `#prp-01-02-equivalence-properties`, `#thm-01-02-basic-laws`, `#thm-01-02-implication-laws` | `chapters/01_logic/01_04_proof_techniques.md` |
 | `#prp-01-04-mathematical-induction` | 数学的帰納法の原理 | `#def-01-01-implication`, `#def-01-03-quantifiers`（$\mathbb{N}$ の基本原理） | `chapters/01_logic/01_04_proof_techniques.md` |
 | `#thm-01-04-strong-induction` | 累積帰納法（完全帰納法） | `#def-01-03-quantifiers`, `#thm-01-04-inference-laws`, `#prp-01-04-mathematical-induction` | `chapters/01_logic/01_04_proof_techniques.md` |
 

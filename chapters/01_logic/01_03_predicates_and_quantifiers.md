@@ -70,7 +70,7 @@ $\forall x \in X,\; P(x)$ は「任意の $x \in X$ に対して $P(x)$ が成�
 
 1. $\forall x \in \mathbb{R},\; x^2 \ge 0$：任意の実数の2乗は $0$ 以上であるため、真理値は $T$。
 2. $\forall x \in \mathbb{R},\; x^2 > 0$：$a = 0 \in \mathbb{R}$ に対して $0^2 > 0$ は偽であるため、真理値は $F$。
-3. $\exists x \in \mathbb{Z},\; x^2 = 2$：$x^2 = 2$ を満たす整数 $x$ は存在しない（$1^2 = 1 < 2 < 4 = 2^2$ であり、負の整数についても2乗は同じ値となる）ため、真理値は $F$。
+3. $\exists x \in \mathbb{Z},\; x^2 = 2$：$x^2 = 2$ を満たす整数 $x$ は存在しない（$x = 0, \pm 1$ のとき $x^2 \le 1 < 2$ であり、$|x| \ge 2$ のとき $x^2 \ge 4 > 2$ となる）ため、真理値は $F$。
 4. $\exists x \in \mathbb{R},\; x^2 = 2$：$a = \sqrt{2} \in \mathbb{R}$ に対して $(\sqrt{2})^2 = 2$ が真であるため、真理値は $T$。
 
 (3) と (4) が示すように、まったく同じ述語「$x^2 = 2$」に存在量化子をつけた場合でも、変域が $\mathbb{Z}$ か $\mathbb{R}$ かによって命題の真理値は異なる。したがって、量化子を用いる際は変域を明示することが不可欠である。
@@ -259,9 +259,10 @@ style_notes: "白背景、クリーンな学術図表スタイル。領域 X は
    &\equiv \exists \varepsilon \in \mathbb{R}_{>0},\; \neg\Bigl(\exists N \in \mathbb{N},\; \forall n \in \mathbb{N},\; \bigl(n \ge N \Rightarrow |a_n| < \varepsilon\bigr)\Bigr) \\
    &\equiv \exists \varepsilon \in \mathbb{R}_{>0},\; \forall N \in \mathbb{N},\; \neg\Bigl(\forall n \in \mathbb{N},\; \bigl(n \ge N \Rightarrow |a_n| < \varepsilon\bigr)\Bigr) \\
    &\equiv \exists \varepsilon \in \mathbb{R}_{>0},\; \forall N \in \mathbb{N},\; \exists n \in \mathbb{N},\; \neg\bigl(n \ge N \Rightarrow |a_n| < \varepsilon\bigr) \\
+   &\equiv \exists \varepsilon \in \mathbb{R}_{>0},\; \forall N \in \mathbb{N},\; \exists n \in \mathbb{N},\; \bigl(n \ge N \land \neg(|a_n| < \varepsilon)\bigr) \\
    &\equiv \exists \varepsilon \in \mathbb{R}_{>0},\; \forall N \in \mathbb{N},\; \exists n \in \mathbb{N},\; \bigl(n \ge N \land |a_n| \ge \varepsilon\bigr)
    \end{aligned}$$
-   直感に頼らず法則を順に適用するだけで、複雑な命題の否定も誤りなく導ける。
+   （最後の変形では実数の大小関係の性質より $\neg(|a_n| < \varepsilon)$ を $|a_n| \ge \varepsilon$ に書き換えている。）直感に頼らず法則を順に適用するだけで、複雑な命題の否定も誤りなく導ける。
 :::
 
 ---
@@ -302,7 +303,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。領域 X は
 変域を $X = \mathbb{Z}$ とし、述語 $P(x)$ を「$x$ は偶数である」、$Q(x)$ を「$x$ は奇数である」とする。
 
 1. **$\forall$ と $\lor$:** $\forall x \in \mathbb{Z},\; \bigl(P(x) \lor Q(x)\bigr)$（「すべての整数は偶数または奇数である」）は**真**である。しかし、$\bigl(\forall x \in \mathbb{Z},\; P(x)\bigr) \lor \bigl(\forall x \in \mathbb{Z},\; Q(x)\bigr)$（「すべての整数が偶数であるか、またはすべての整数が奇数である」）は、どちらの選言肢も偽であるため**偽**である。
-2. **$\exists$ と $\land$:** $\bigl(\exists x \in \mathbb{Z},\; P(x)\bigr) \land \bigl(\exists x \in \mathbb{Z},\; Q(x)\bigr)$（「ある偶数 $x$ が存在し、かつある奇数 $y$ が存在する」）は、たとえば $2$（偶数）と $3$（奇数）が存在するため**真**である。しかし、$\exists x \in \mathbb{Z},\; \bigl(P(x) \land Q(x)\bigr)$（「偶数かつ奇数である整数が存在する」）は、同じ1つの整数が両方を同時に満たすことはないため**偽**である。
+2. **$\exists$ と $\land$:** $\bigl(\exists x \in \mathbb{Z},\; P(x)\bigr) \land \bigl(\exists x \in \mathbb{Z},\; Q(x)\bigr)$（後ろの束縛変数を書き換えて $\bigl(\exists x \in \mathbb{Z},\; P(x)\bigr) \land \bigl(\exists y \in \mathbb{Z},\; Q(y)\bigr)$ と見れば明確なように、「ある偶数 $x$ が存在し、かつある奇数 $y$ が存在する」）は、たとえば $2$（偶数）と $3$（奇数）が存在するため**真**である。しかし、$\exists x \in \mathbb{Z},\; \bigl(P(x) \land Q(x)\bigr)$（「偶数かつ奇数である整数が存在する」）は、同じ1つの整数が両方を同時に満たすことはないため**偽**である。
 :::
 
 ---
