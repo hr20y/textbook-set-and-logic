@@ -66,7 +66,7 @@
 | 1.1 | 命題と論理結合子 | `chapters/01_logic/01_01_propositions_and_connectives.md` | 命題、真理値、否定・連言・選言・含意・同値、真理値表 | `[x]` |
 | 1.2 | 論理的同値と基本法則 | `chapters/01_logic/01_02_logical_equivalence.md` | 恒真命題・矛盾、ド・モルガンの法則、対偶、必要条件と十分条件 | `[~]` |
 | 1.3 | 述語と量化子 | `chapters/01_logic/01_03_predicates_and_quantifiers.md` | 述語、全称量化子・存在量化子、量化子の順序と否定 | `[~]` |
-| 1.4 | 数学的証明の基本構造 | `chapters/01_logic/01_04_proof_techniques.md` | 直接証明、対偶証明法、背理法、場合分け、数学的帰納法・累積帰納法 | `[ ]` |
+| 1.4 | 数学的証明の基本構造 | `chapters/01_logic/01_04_proof_techniques.md` | 直接証明、対偶証明法、背理法、場合分け、数学的帰納法・累積帰納法 | `[~]` |
 
 ### 第2章: 集合の基礎（`chapters/02_sets/`）
 
@@ -75,7 +75,7 @@
 | 2.1 | 集合の定義と包含関係 | `chapters/02_sets/02_01_sets_and_subsets.md` | 外延的・内包的記法、帰属、部分集合・真部分集合、外延性、空集合、ラッセルのパラドックス（コラム） | `[ ]` |
 | 2.2 | 集合の演算 | `chapters/02_sets/02_02_set_operations.md` | 和集合、共通部分、差集合、補集合、集合演算の基本法則とド・モルガンの法則 | `[ ]` |
 | 2.3 | べき集合と直積集合 | `chapters/02_sets/02_03_power_sets_and_cartesian_products.md` | べき集合、順序対、直積集合、有限個の直積 | `[ ]` |
-| 2.4 | 添字付き集合族 | `chapters/02_sets/02_04_indexed_families.md` | 添字付き集合族、一般の和集合・共通部分、一般のド・モルガンの法則と分配法則 | `[ ]` |
+| 2.4 | 添字付き集合族 | `chapters/02_sets/02_04_indexed_families.md` | 添字付き集合族、一般の和集合・共通部分、一般のド・モルガンの法則と分配法則、継承的集合（コラム） | `[ ]` |
 
 ### 第3章: 写像（`chapters/03_maps/`）
 
