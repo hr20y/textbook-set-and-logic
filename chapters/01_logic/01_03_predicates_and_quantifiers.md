@@ -15,7 +15,7 @@
 
 ## 述語と変域
 
-変数を含む文は、そのままでは真偽が定まらないため命題ではない（@def-01-01-proposition）。しかし、変数に具体的な値を代入すると命題になる表現を数学では頻繁に扱う。
+「$x > 0$ である」のように、値が定まっていない変数を含む文は、そのままでは真偽が定まらないため命題ではない（@def-01-01-proposition）。しかし、変数に具体的な値を代入すると命題になる表現を数学では頻繁に扱う。
 
 ::: {#def-01-03-predicate}
 ## 述語と変域
@@ -57,7 +57,7 @@ $\forall x \in X,\; P(x)$ は「任意の $x \in X$ に対して $P(x)$ が成�
 
 ::: {#def-01-03-free-bound-variables}
 ## 自由変数と束縛変数
-論理式の中に現れる変数 $x$ が、量化子 $\forall x$ または $\exists x$ の作用域の内側にあるとき、その $x$ を**束縛変数**（bound variable）といい、どの量化子の作用域にも属さないとき、その $x$ を**自由変数**（free variable）という。
+論理式の中に現れる変数 $x$ の各出現について、その出現が $x$ 自身に対する量化子（$\forall x$ や $\exists x$ など）の作用域の内側にあるとき、その $x$ の出現は**束縛されている**といい（その $x$ を**束縛変数**、bound variable という）、$x$ に対するどの量化子の作用域にも属さないとき、その $x$ の出現は**自由である**という（その $x$ を**自由変数**、free variable という）。
 :::
 
 たとえば、2変数述語 $Q(x, y)$：「$x + y = 5$」に対して $\exists y \in \mathbb{Z},\; (x + y = 5)$ を考えると、$y$ は $\exists y$ によって束縛された束縛変数であり、$x$ は自由変数である。この表現は自由変数 $x$ を1つ含むため、まだ $x$ に関する1変数述語である。さらに $x$ も量化して $\forall x \in \mathbb{Z},\; \exists y \in \mathbb{Z},\; (x + y = 5)$ とすると、自由変数が1つもなくなり、真偽の定まる命題となる。
@@ -150,7 +150,7 @@ $$\exists x \in X,\; \neg\bigl(P(x) \Rightarrow Q(x)\bigr) \equiv \exists x \in 
 が成り立つ。以上を合わせて @eq-01-03-neg-universal-implication を得る。
 :::
 
-@cor-01-03-universal-implication-negation は、全称含意 $\forall x \in X,\; \bigl(P(x) \Rightarrow Q(x)\bigr)$ が偽であることを示す（反証する）には、$P(a)$ が真でありながら $Q(a)$ が偽となる対象 $a \in X$（**反例**、counterexample）がただ1つ存在することを示せば十分であることを保証している。
+@cor-01-03-universal-implication-negation は、全称含意 $\forall x \in X,\; \bigl(P(x) \Rightarrow Q(x)\bigr)$ が偽であることを示す（反証する）には、$P(a)$ が真でありながら $Q(a)$ が偽となる対象 $a \in X$（**反例**、counterexample）が少なくとも1つ存在することを示せば十分であることを保証している。
 
 ::: {#exm-01-03-negation-examples}
 ## 量化子を含む命題の否定と反例
