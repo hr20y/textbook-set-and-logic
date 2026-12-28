@@ -21,6 +21,10 @@
 | $\top$ | 代表的な恒真命題（つねに真理値が $T$ となる複合命題） | `01_02_logical_equivalence.md` (`#def-01-02-tautology-contradiction`) |
 | $\bot$ | 代表的な矛盾（つねに真理値が $F$ となる複合命題） | `01_02_logical_equivalence.md` (`#def-01-02-tautology-contradiction`) |
 | $A \equiv B$ | 複合命題 $A$ と $B$ が論理的に同値であること（否定は $A \not\equiv B$） | `01_02_logical_equivalence.md` (`#def-01-02-logical-equivalence`) |
+| $P(x), P(x_1, \dots, x_n)$ | 変域上の1変数述語・$n$ 変数述語 | `01_03_predicates_and_quantifiers.md` (`#def-01-03-predicate`) |
+| $\forall x \in X,\; P(x)$ | 全称命題（$\forall$ は全称量化子、「すべての $x \in X$ に対し $P(x)$」） | `01_03_predicates_and_quantifiers.md` (`#def-01-03-quantifiers`) |
+| $\exists x \in X,\; P(x)$ | 存在命題（$\exists$ は存在量化子、「ある $x \in X$ が存在して $P(x)$」） | `01_03_predicates_and_quantifiers.md` (`#def-01-03-quantifiers`) |
+| $\exists! x \in X,\; P(x)$ | 一意存在命題（$\exists!$ は一意存在量化子、「$P(x)$ を満たす $x \in X$ がただ一つ存在する」） | `01_03_predicates_and_quantifiers.md` (`#def-01-03-unique-existence`) |
 
 ---
 
@@ -38,6 +42,10 @@
 | `#def-01-02-logical-equivalence` | 論理的同値 | `chapters/01_logic/01_02_logical_equivalence.md` |
 | `#def-01-02-converse-inverse-contrapositive` | 逆・裏・対偶 | `chapters/01_logic/01_02_logical_equivalence.md` |
 | `#def-01-02-necessary-sufficient` | 必要条件・十分条件・必要十分条件 | `chapters/01_logic/01_02_logical_equivalence.md` |
+| `#def-01-03-predicate` | 述語と変域 | `chapters/01_logic/01_03_predicates_and_quantifiers.md` |
+| `#def-01-03-quantifiers` | 全称量化子と存在量化子 | `chapters/01_logic/01_03_predicates_and_quantifiers.md` |
+| `#def-01-03-free-bound-variables` | 自由変数と束縛変数 | `chapters/01_logic/01_03_predicates_and_quantifiers.md` |
+| `#def-01-03-unique-existence` | 一意存在量化子 | `chapters/01_logic/01_03_predicates_and_quantifiers.md` |
 
 ---
 
@@ -51,6 +59,10 @@
 | `#thm-01-02-basic-laws` | 命題論理の基本法則（ド・モルガンの法則等） | `#def-01-01-negation`, `#def-01-01-conjunction`, `#def-01-01-disjunction`, `#def-01-02-tautology-contradiction`, `#def-01-02-logical-equivalence`, `#prp-01-02-equivalence-properties` | `chapters/01_logic/01_02_logical_equivalence.md` |
 | `#thm-01-02-implication-laws` | 含意の書き換えと否定 | `#def-01-01-implication`, `#def-01-02-logical-equivalence`, `#prp-01-02-equivalence-properties`, `#thm-01-02-basic-laws` | `chapters/01_logic/01_02_logical_equivalence.md` |
 | `#thm-01-02-contrapositive` | 対偶の同値性 | `#def-01-02-converse-inverse-contrapositive`, `#prp-01-02-equivalence-properties`, `#thm-01-02-basic-laws`, `#thm-01-02-implication-laws` | `chapters/01_logic/01_02_logical_equivalence.md` |
+| `#thm-01-03-quantifier-negation` | 量化子の否定法則（述語論理におけるド・モルガンの法則） | `#def-01-01-negation`, `#def-01-03-quantifiers` | `chapters/01_logic/01_03_predicates_and_quantifiers.md` |
+| `#cor-01-03-universal-implication-negation` | 含意を含む全称命題の否定 | `#def-01-03-quantifiers`, `#thm-01-02-implication-laws`, `#thm-01-03-quantifier-negation` | `chapters/01_logic/01_03_predicates_and_quantifiers.md` |
+| `#thm-01-03-quantifier-order` | 量化子の交換と順序関係 | `#def-01-01-implication`, `#def-01-03-quantifiers` | `chapters/01_logic/01_03_predicates_and_quantifiers.md` |
+| `#thm-01-03-quantifier-distribution` | 量化子と連言・選言の分配関係 | `#def-01-01-conjunction`, `#def-01-01-disjunction`, `#def-01-03-quantifiers` | `chapters/01_logic/01_03_predicates_and_quantifiers.md` |
 
 ---
 
@@ -64,6 +76,8 @@
 | 論理結合子の優先順位 | $\neg$ ＞ $\land, \lor$ ＞ $\Rightarrow$ ＞ $\Leftrightarrow$（混在や連続時は括弧を明示） | `chapters/01_logic/01_01_propositions_and_connectives.md` |
 | 恒真命題 / 矛盾 | 代表的な恒真命題を $\top$、代表的な矛盾を $\bot$ で表記する | `chapters/01_logic/01_02_logical_equivalence.md` |
 | 論理的同値と結合子 $\Leftrightarrow$ | $\Leftrightarrow$ は複合命題を作る結合子、$\equiv$ は真理値表の全行一致を表す関係記号として区別する | `chapters/01_logic/01_02_logical_equivalence.md` |
+| 変域と帰属記号 $x \in X$（第1章での扱い） | 第1章では変域を空でない対象の集まり $X$ とし、帰属記号 $x \in X$ を直感的に先取りする（厳密な集合・$\in$・空集合 $\emptyset$ の定義は 2.1 節） | `chapters/01_logic/01_03_predicates_and_quantifiers.md` |
+| 量化子の表記 | $\forall x \in X,\; P(x)$、$\exists x \in X,\; P(x)$、$\exists! x \in X,\; P(x)$ のようにカンマで区切り、作用域が曖昧な場合は括弧を明示する | `chapters/01_logic/01_03_predicates_and_quantifiers.md` |
 
 ---
 
@@ -72,3 +86,4 @@
 | ID | キャプション | 出力パス | 掲載ファイル |
 |---|---|---|---|
 | `#fig-01-02-converse-inverse-contrapositive` | 元の命題と逆・裏・対偶の関係図 | `assets/figures/fig-01-02-converse-inverse-contrapositive.svg` | `chapters/01_logic/01_02_logical_equivalence.md` |
+| `#fig-01-03-quantifier-order` | 多重量化子の順序による違い（∀x∃y と ∃y∀x の比較） | `assets/figures/fig-01-03-quantifier-order.svg` | `chapters/01_logic/01_03_predicates_and_quantifiers.md` |
