@@ -59,54 +59,54 @@
 
 ステータス凡例: `[ ]` 未執筆 / `[~]` 執筆中 / `[w]` 本文執筆済み（図表待ち） / `[x]` 完了
 
-### 第1章: 命題論理と述語論理（`chapters/01_logic/`）｜章レビュー: `[x]` 完了
+### 第1章: 命題論理と述語論理（`chapters/01_logic/01_logic.md`）｜章レビュー: `[x]` 完了
 
 | 節 | タイトル | ファイルパス | 学習目標・扱う内容 | ステータス |
 |---|---|---|---|---|
-| 1.1 | 命題と論理結合子 | `chapters/01_logic/01_01_propositions_and_connectives.md` | 命題、真理値、否定・連言・選言・含意・同値、真理値表 | `[x]` |
-| 1.2 | 論理的同値と基本法則 | `chapters/01_logic/01_02_logical_equivalence.md` | 恒真命題・矛盾、ド・モルガンの法則、対偶、必要条件と十分条件 | `[w]` |
-| 1.3 | 述語と量化子 | `chapters/01_logic/01_03_predicates_and_quantifiers.md` | 述語、全称量化子・存在量化子、量化子の順序と否定 | `[w]` |
-| 1.4 | 数学的証明の基本構造 | `chapters/01_logic/01_04_proof_techniques.md` | 直接証明、対偶証明法、背理法、場合分け、数学的帰納法・累積帰納法 | `[w]` |
+| 1.1 | 命題と論理結合子 | `chapters/01_logic/_01_01_propositions_and_connectives.md` | 命題、真理値、否定・連言・選言・含意・同値、真理値表 | `[x]` |
+| 1.2 | 論理的同値と基本法則 | `chapters/01_logic/_01_02_logical_equivalence.md` | 恒真命題・矛盾、ド・モルガンの法則、対偶、必要条件と十分条件 | `[x]` |
+| 1.3 | 述語と量化子 | `chapters/01_logic/_01_03_predicates_and_quantifiers.md` | 述語、全称量化子・存在量化子、量化子の順序と否定 | `[x]` |
+| 1.4 | 数学的証明の基本構造 | `chapters/01_logic/_01_04_proof_techniques.md` | 直接証明、対偶証明法、背理法、場合分け、数学的帰納法・累積帰納法 | `[x]` |
 
-### 第2章: 集合の基礎（`chapters/02_sets/`）｜章レビュー: `[ ]` 未実施
-
-| 節 | タイトル | ファイルパス | 学習目標・扱う内容 | ステータス |
-|---|---|---|---|---|
-| 2.1 | 集合の定義と包含関係 | `chapters/02_sets/02_01_sets_and_subsets.md` | 外延的・内包的記法、帰属、部分集合・真部分集合、外延性、空集合、ラッセルのパラドックス（コラム） | `[ ]` |
-| 2.2 | 集合の演算 | `chapters/02_sets/02_02_set_operations.md` | 和集合、共通部分、差集合、補集合、集合演算の基本法則とド・モルガンの法則 | `[ ]` |
-| 2.3 | べき集合と直積集合 | `chapters/02_sets/02_03_power_sets_and_cartesian_products.md` | べき集合、順序対、直積集合、有限個の直積 | `[ ]` |
-| 2.4 | 添字付き集合族 | `chapters/02_sets/02_04_indexed_families.md` | 添字付き集合族、一般の和集合・共通部分、一般のド・モルガンの法則と分配法則、継承的集合（コラム） | `[ ]` |
-
-### 第3章: 写像（`chapters/03_maps/`）｜章レビュー: `[ ]` 未実施
+### 第2章: 集合の基礎（`chapters/02_sets/02_sets.md`）｜章レビュー: `[ ]` 未実施
 
 | 節 | タイトル | ファイルパス | 学習目標・扱う内容 | ステータス |
 |---|---|---|---|---|
-| 3.1 | 写像の定義とグラフ | `chapters/03_maps/03_01_definition_of_maps.md` | 対応とグラフによる写像の定義、定義域・終域、恒等写像、制限と拡張、写像全体の集合 | `[ ]` |
-| 3.2 | 像と逆像 | `chapters/03_maps/03_02_images_and_preimages.md` | 部分集合の像・逆像の定義、和・交・差・補集合との整合性と反例 | `[ ]` |
-| 3.3 | 合成写像と単射・全射・全単射 | `chapters/03_maps/03_03_composition_and_bijections.md` | 合成写像と結合法則、単射・全射・全単射、逆写像の存在と一意性 | `[ ]` |
-| 3.4 | 一般の直積集合と選択関数 | `chapters/03_maps/03_04_general_cartesian_products.md` | 集合族の直積、射影、選択関数の定義 | `[ ]` |
+| 2.1 | 集合の定義と包含関係 | `chapters/02_sets/_02_01_sets_and_subsets.md` | 外延的・内包的記法、帰属、部分集合・真部分集合、外延性、空集合、ラッセルのパラドックス（コラム） | `[ ]` |
+| 2.2 | 集合の演算 | `chapters/02_sets/_02_02_set_operations.md` | 和集合、共通部分、差集合、補集合、集合演算の基本法則とド・モルガンの法則 | `[ ]` |
+| 2.3 | べき集合と直積集合 | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` | べき集合、順序対、直積集合、有限個の直積 | `[ ]` |
+| 2.4 | 添字付き集合族 | `chapters/02_sets/_02_04_indexed_families.md` | 添字付き集合族、一般の和集合・共通部分、一般のド・モルガンの法則と分配法則、継承的集合（コラム） | `[ ]` |
 
-### 第4章: 二項関係（`chapters/04_relations/`）｜章レビュー: `[ ]` 未実施
-
-| 節 | タイトル | ファイルパス | 学習目標・扱う内容 | ステータス |
-|---|---|---|---|---|
-| 4.1 | 二項関係の基本性質 | `chapters/04_relations/04_01_binary_relations.md` | 二項関係の定義、反射律・対称律・反対称律・推移律 | `[ ]` |
-| 4.2 | 同値関係と商集合 | `chapters/04_relations/04_02_equivalence_relations_and_quotients.md` | 同値関係、同値類、商集合、集合の分割との一対一対応 | `[ ]` |
-| 4.3 | 商集合の普遍性と写像の分解 | `chapters/04_relations/04_03_universal_property_of_quotients.md` | 標準射影、well-defined性、商集合からの写像の誘導定理、写像の標準分解 | `[ ]` |
-| 4.4 | 順序関係と順序集合 | `chapters/04_relations/04_04_order_relations.md` | 半順序・全順序、最大/最小・極大/極小、上界/下界・上限/下限、整列集合 | `[ ]` |
-
-### 第5章: 濃度（`chapters/05_cardinality/`）｜章レビュー: `[ ]` 未実施
+### 第3章: 写像（`chapters/03_maps/03_maps.md`）｜章レビュー: `[ ]` 未実施
 
 | 節 | タイトル | ファイルパス | 学習目標・扱う内容 | ステータス |
 |---|---|---|---|---|
-| 5.1 | 対等と可算集合 | `chapters/05_cardinality/05_01_equinumerosity_and_countable_sets.md` | 集合の対等、有限・無限集合、可算集合、$\mathbb{Z}, \mathbb{Q}$ の可算性、可算和の可算性 | `[ ]` |
-| 5.2 | 非可算集合とカントールの定理 | `chapters/05_cardinality/05_02_uncountable_sets_and_cantor.md` | $\mathbb{R}$ の非可算性と対角線論法、カントールの定理 | `[ ]` |
-| 5.3 | 濃度の大小とベルンシュタインの定理 | `chapters/05_cardinality/05_03_cardinal_comparison_and_bernstein.md` | 濃度の比較、シュレーダー＝ベルンシュタインの定理の証明、濃度の基本性質 | `[ ]` |
+| 3.1 | 写像の定義とグラフ | `chapters/03_maps/_03_01_definition_of_maps.md` | 対応とグラフによる写像の定義、定義域・終域、恒等写像、制限と拡張、写像全体の集合 | `[ ]` |
+| 3.2 | 像と逆像 | `chapters/03_maps/_03_02_images_and_preimages.md` | 部分集合の像・逆像の定義、和・交・差・補集合との整合性と反例 | `[ ]` |
+| 3.3 | 合成写像と単射・全射・全単射 | `chapters/03_maps/_03_03_composition_and_bijections.md` | 合成写像と結合法則、単射・全射・全単射、逆写像の存在と一意性 | `[ ]` |
+| 3.4 | 一般の直積集合と選択関数 | `chapters/03_maps/_03_04_general_cartesian_products.md` | 集合族の直積、射影、選択関数の定義 | `[ ]` |
 
-### 第6章: 選択公理とその同値命題（`chapters/06_axiom_of_choice/`）｜章レビュー: `[ ]` 未実施
+### 第4章: 二項関係（`chapters/04_relations/04_relations.md`）｜章レビュー: `[ ]` 未実施
 
 | 節 | タイトル | ファイルパス | 学習目標・扱う内容 | ステータス |
 |---|---|---|---|---|
-| 6.1 | 選択公理の定式化と基本帰結 | `chapters/06_axiom_of_choice/06_01_axiom_of_choice.md` | 選択公理の同値な表現、全射の右逆写像、可算選択公理の役割 | `[ ]` |
-| 6.2 | ツォルンの補題 | `chapters/06_axiom_of_choice/06_02_zorns_lemma.md` | 帰納的順序集合、ツォルンの補題、選択公理からの証明と応用例 | `[ ]` |
-| 6.3 | 整列可能定理と三者の同値性 | `chapters/06_axiom_of_choice/06_03_well_ordering_theorem.md` | 整列可能定理、三命題の同値性の証明、濃度の比較可能性 | `[ ]` |
+| 4.1 | 二項関係の基本性質 | `chapters/04_relations/_04_01_binary_relations.md` | 二項関係の定義、反射律・対称律・反対称律・推移律 | `[ ]` |
+| 4.2 | 同値関係と商集合 | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` | 同値関係、同値類、商集合、集合の分割との一対一対応 | `[ ]` |
+| 4.3 | 商集合の普遍性と写像の分解 | `chapters/04_relations/_04_03_universal_property_of_quotients.md` | 標準射影、well-defined性、商集合からの写像の誘導定理、写像の標準分解 | `[ ]` |
+| 4.4 | 順序関係と順序集合 | `chapters/04_relations/_04_04_order_relations.md` | 半順序・全順序、最大/最小・極大/極小、上界/下界・上限/下限、整列集合 | `[ ]` |
+
+### 第5章: 濃度（`chapters/05_cardinality/05_cardinality.md`）｜章レビュー: `[ ]` 未実施
+
+| 節 | タイトル | ファイルパス | 学習目標・扱う内容 | ステータス |
+|---|---|---|---|---|
+| 5.1 | 対等と可算集合 | `chapters/05_cardinality/_05_01_equinumerosity_and_countable_sets.md` | 集合の対等、有限・無限集合、可算集合、$\mathbb{Z}, \mathbb{Q}$ の可算性、可算和の可算性 | `[ ]` |
+| 5.2 | 非可算集合とカントールの定理 | `chapters/05_cardinality/_05_02_uncountable_sets_and_cantor.md` | $\mathbb{R}$ の非可算性と対角線論法、カントールの定理 | `[ ]` |
+| 5.3 | 濃度の大小とベルンシュタインの定理 | `chapters/05_cardinality/_05_03_cardinal_comparison_and_bernstein.md` | 濃度の比較、シュレーダー＝ベルンシュタインの定理の証明、濃度の基本性質 | `[ ]` |
+
+### 第6章: 選択公理とその同値命題（`chapters/06_axiom_of_choice/06_axiom_of_choice.md`）｜章レビュー: `[ ]` 未実施
+
+| 節 | タイトル | ファイルパス | 学習目標・扱う内容 | ステータス |
+|---|---|---|---|---|
+| 6.1 | 選択公理の定式化と基本帰結 | `chapters/06_axiom_of_choice/_06_01_axiom_of_choice.md` | 選択公理の同値な表現、全射の右逆写像、可算選択公理の役割 | `[ ]` |
+| 6.2 | ツォルンの補題 | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` | 帰納的順序集合、ツォルンの補題、選択公理からの証明と応用例 | `[ ]` |
+| 6.3 | 整列可能定理と三者の同値性 | `chapters/06_axiom_of_choice/_06_03_well_ordering_theorem.md` | 整列可能定理、三命題の同値性の証明、濃度の比較可能性 | `[ ]` |

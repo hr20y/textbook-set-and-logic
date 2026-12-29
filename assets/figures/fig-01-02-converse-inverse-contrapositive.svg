@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="440" viewBox="0 0 760 440" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">元の命題と逆・裏・対偶の関係図</title>
+<desc id="desc">横は逆、縦は裏。対角線で結ばれた元の命題と対偶、逆と裏は、それぞれ論理的に同値である。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<rect x="26" y="22" width="212" height="96" rx="12" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="132" y="58" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="700">元の命題</text>
+<text x="132" y="99" text-anchor="middle" fill="#162c45" font-size="31" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">P</tspan> ⇒ <tspan class="var">Q</tspan></tspan></text>
+<rect x="522" y="22" width="212" height="96" rx="12" fill="#fff2e6" stroke="#ad470f" stroke-width="1.8"/>
+<text x="628" y="58" text-anchor="middle" fill="#ad470f" font-size="19" font-weight="700">逆</text>
+<text x="628" y="99" text-anchor="middle" fill="#162c45" font-size="31" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">Q</tspan> ⇒ <tspan class="var">P</tspan></tspan></text>
+<rect x="26" y="322" width="212" height="96" rx="12" fill="#fff2e6" stroke="#ad470f" stroke-width="1.8"/>
+<text x="132" y="358" text-anchor="middle" fill="#ad470f" font-size="19" font-weight="700">裏</text>
+<text x="132" y="399" text-anchor="middle" fill="#162c45" font-size="31" font-weight="500"><tspan class="math" font-weight="400">¬<tspan class="var">P</tspan> ⇒ ¬<tspan class="var">Q</tspan></tspan></text>
+<rect x="522" y="322" width="212" height="96" rx="12" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="628" y="358" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="700">対偶</text>
+<text x="628" y="399" text-anchor="middle" fill="#162c45" font-size="31" font-weight="500"><tspan class="math" font-weight="400">¬<tspan class="var">Q</tspan> ⇒ ¬<tspan class="var">P</tspan></tspan></text>
+<path d="M260.3 70.0 L499.7 70.0" stroke="#51657a" stroke-width="2"/>
+<path d="M510 70 L498.70 75.20 L498.70 64.80 Z" fill="#51657a"/>
+<path d="M250 70 L261.30 64.80 L261.30 75.20 Z" fill="#51657a"/>
+<rect x="356" y="50" width="48" height="40" rx="12" fill="white" stroke="none" stroke-width="1.8"/>
+<text x="380" y="77" text-anchor="middle" fill="#51657a" font-size="20" font-weight="700">逆</text>
+<path d="M260.3 370.0 L499.7 370.0" stroke="#51657a" stroke-width="2"/>
+<path d="M510 370 L498.70 375.20 L498.70 364.80 Z" fill="#51657a"/>
+<path d="M250 370 L261.30 364.80 L261.30 375.20 Z" fill="#51657a"/>
+<rect x="356" y="350" width="48" height="40" rx="12" fill="white" stroke="none" stroke-width="1.8"/>
+<text x="380" y="377" text-anchor="middle" fill="#51657a" font-size="20" font-weight="700">逆</text>
+<path d="M132.0 140.3 L132.0 299.7" stroke="#51657a" stroke-width="2"/>
+<path d="M132 310 L126.80 298.70 L137.20 298.70 Z" fill="#51657a"/>
+<path d="M132 130 L137.20 141.30 L126.80 141.30 Z" fill="#51657a"/>
+<rect x="110" y="198" width="44" height="44" rx="12" fill="white" stroke="none" stroke-width="1.8"/>
+<text x="132" y="227" text-anchor="middle" fill="#51657a" font-size="20" font-weight="700">裏</text>
+<path d="M628.0 140.3 L628.0 299.7" stroke="#51657a" stroke-width="2"/>
+<path d="M628 310 L622.80 298.70 L633.20 298.70 Z" fill="#51657a"/>
+<path d="M628 130 L633.20 141.30 L622.80 141.30 Z" fill="#51657a"/>
+<rect x="606" y="198" width="44" height="44" rx="12" fill="white" stroke="none" stroke-width="1.8"/>
+<text x="628" y="227" text-anchor="middle" fill="#51657a" font-size="20" font-weight="700">裏</text>
+<path d="M521.72 132.57 L238.28 307.43" stroke="#ad470f" stroke-width="4.5"/>
+<path d="M226 315 L235.40 300.86 L242.85 312.94 Z" fill="#ad470f"/>
+<path d="M534 125 L524.60 139.14 L517.15 127.06 Z" fill="#ad470f"/>
+<path d="M355 204.58 L405 235.42" stroke="white" stroke-width="11"/>
+<path d="M238.28 132.57 L521.72 307.43" stroke="#165ca6" stroke-width="4.5"/>
+<path d="M534 315 L517.15 312.94 L524.60 300.86 Z" fill="#165ca6"/>
+<path d="M226 125 L242.85 127.06 L235.40 139.14 Z" fill="#165ca6"/>
+<text x="270" y="186" text-anchor="middle" fill="#165ca6" font-size="16" font-weight="700" transform="rotate(31.67 270 186)">対偶（論理的同値 <tspan class="math" font-weight="400">≡</tspan>）</text>
+<text x="490" y="186" text-anchor="middle" fill="#ad470f" font-size="16" font-weight="700" transform="rotate(-31.67 490 186)">対偶（論理的同値 <tspan class="math" font-weight="400">≡</tspan>）</text>
+</svg>

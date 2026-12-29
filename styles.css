@@ -1,0 +1,12 @@
+/* Keep wide equations and truth tables scrollable within the text column. */
+main .math.display,
+main figure > div[aria-describedby^="tbl-"] {
+  display: block;
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+main .math.display mjx-container[display="true"] {
+  width: max-content !important;
+  min-width: 100%;
+}
