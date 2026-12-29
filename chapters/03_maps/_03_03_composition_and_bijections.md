@@ -637,7 +637,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 
 **問4**
 
-* (1) @prp-03-03-composition-basic の (4) より $f|_A = f \circ \iota$（$\iota: A \to X$ は包含写像）。包含写像 $\iota$ は単射であり（@exm-03-03-inj-surj-bij-examples の (2)）、$f$ も単射であるから、@thm-03-03-composition-inj-surj の (1) より $f|_A = f \circ \iota$ は単射である（定義から直接示してもよい）。
+* (1) @prp-03-03-composition-basic の (4) より $f|_A = f \circ \iota$（$\iota: A \to X$ は包含写像）。包含写像 $\iota$ は @def-03-01-basic-maps の (2) より任意の $a_1, a_2 \in A$ で $\iota(a_1) = \iota(a_2) \Rightarrow a_1 = a_2$ を満たすため単射であり、$f$ も単射であるから、@thm-03-03-composition-inj-surj の (1) より $f|_A = f \circ \iota$ は単射である（定義から直接示してもよい）。
 * (2) 同様に $f|_A = f \circ \iota$ が全射であるから、@thm-03-03-composition-inj-surj の (5) により $f$ は全射である。
 * (3) まず任意の $(x, y) \in G_f$ に対し $y = f(x) \in \operatorname{Im}(f)$ であるから $G_f \subseteq X \times \operatorname{Im}(f)$ であり、各 $x \in X$ に対し $(x, y) \in G_f$ を満たす $y \in \operatorname{Im}(f)$ は $y = f(x)$ のただ一つである。よって $\tilde{f} = (X, \operatorname{Im}(f), G_f)$ は写像であり、すべての $x \in X$ で $\tilde{f}(x) = f(x)$。値域の定義より任意の $y \in \operatorname{Im}(f)$ に対しある $x \in X$ で $\tilde{f}(x) = f(x) = y$ であるから $\tilde{f}$ は全射である。また任意の $x \in X$ で $(\iota \circ \tilde{f})(x) = \iota(\tilde{f}(x)) = f(x)$ かつ定義域・終域が一致するため $f = \iota \circ \tilde{f}$。さらに $f = \iota \circ \tilde{f}$ が単射ならば @thm-03-03-composition-inj-surj の (4) より $\tilde{f}$ も単射であり、全射性とあわせて $\tilde{f}$ は全単射である。
 

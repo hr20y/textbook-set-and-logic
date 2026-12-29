@@ -116,8 +116,14 @@ style_notes: "白背景、クリーンな学術図表スタイル。写像OKの�
 
 ::: {#prp-03-01-map-equality}
 ## 写像の相等条件
-2つの写像 $f = (X, Y, G_f)$（すなわち $f: X \to Y$）および $g = (X', Y', G_g)$（すなわち $g: X' \to Y'$）に対し、次の同値が成り立つ。
-$$f = g \;\Leftrightarrow\; \bigl(X = X' \;\land\; Y = Y' \;\land\; \forall x \in X,\; f(x) = g(x)\bigr)$$ {#eq-03-01-map-equality}
+2つの写像 $f = (X, Y, G_f)$（すなわち $f: X \to Y$）および $g = (X', Y', G_g)$（すなわち $g: X' \to Y'$）に対し、$f = g$ が成り立つための必要十分条件は、次の3条件がすべて成り立つことである。
+
+1. $X = X'$（定義域が一致する）
+2. $Y = Y'$（終域が一致する）
+3. （条件 (1) のもとで $x \in X = X'$ に対し $g(x)$ が定まり）$\forall x \in X,\; f(x) = g(x)$（すべての元で値が一致する）
+
+特に、同じ定義域 $X$ と同じ終域 $Y$ をもつ2つの写像 $f, g: X \to Y$ に対しては、次が成り立つ。
+$$f = g \;\Leftrightarrow\; \forall x \in X,\; f(x) = g(x)$$ {#eq-03-01-map-equality}
 :::
 
 ::: {.proof}
@@ -165,7 +171,7 @@ $$f = g \;\Leftrightarrow\; \bigl(X = X' \;\land\; Y = Y' \;\land\; \forall x \i
 ## 代表的な写像の具体例と注意点
 1. **包含写像と恒等写像の違い:** $A = \{1, 2\} \subsetneq \{1, 2, 3\} = X$ とする。恒等写像 $\mathrm{id}_A: A \to A$ と包含写像 $\iota: A \to X$ は、グラフがともに $\{(1, 1), (2, 2)\}$ で一致し、任意の $a \in A$ で $\mathrm{id}_A(a) = a = \iota(a)$ である。しかし終域が $A \neq X$ であるため、@prp-03-01-map-equality より **$\iota \neq \mathrm{id}_A$** である。包含写像が恒等写像に一致するのは $A = X$ のときに限られる（$\iota_{X, X} = \mathrm{id}_X$）。
 2. **座標平面からの射影:** $X = Y = \mathbb{R}$ とすると、第1射影 $\pi_1: \mathbb{R}^2 \to \mathbb{R}$ は点 $(x, y)$ の $x$ 座標を、第2射影 $\pi_2: \mathbb{R}^2 \to \mathbb{R}$ は $y$ 座標を取り出す写像であり、幾何学的には座標平面上の点をそれぞれ $x$ 軸・$y$ 軸へ垂直に落とす操作に相当する。なお、$X \neq \emptyset$ かつ $Y = \emptyset$ のときは $X \times \emptyset = \emptyset$（@prp-02-03-cartesian-product-empty-and-subset の (1)）であるため、$\pi_1: \emptyset \to X$ および $\pi_2: \emptyset \to \emptyset$ はいずれも後述の空写像となる。
-3. **特性関数の具体例:** $X = \{1, 2, 3, 4\}$、$A = \{1, 3\} \subseteq X$ とすると、$\chi_A(1) = 1$、$\chi_A(2) = 0$、$\chi_A(3) = 1$、$\chi_A(4) = 0$ である。また任意の集合 $X$ について、空集合の特性関数 $\chi_\emptyset: X \to \{0, 1\}$ は定値写像 $c_0$ に、全体の特性関数 $\chi_X: X \to \{0, 1\}$ は定値写像 $c_1$ に一致する。
+3. **特性関数の具体例:** $X = \{1, 2, 3, 4\}$、$A = \{1, 3\} \subseteq X$ とすると、$\chi_A(1) = 1$、$\chi_A(2) = 0$、$\chi_A(3) = 1$、$\chi_A(4) = 0$ である。また任意の集合 $X$ について、空集合の特性関数 $\chi_\emptyset: X \to \{0, 1\}$ は定値写像 $c_0: X \to \{0, 1\}$ に、全体の特性関数 $\chi_X: X \to \{0, 1\}$ は定値写像 $c_1: X \to \{0, 1\}$ に一致する。
 :::
 
 ---
@@ -459,7 +465,7 @@ $$\forall x \in \emptyset,\; \exists! y \in Y,\; (x, y) \in \emptyset$$
   * **$\chi_{A^c}(x) = 1 - \chi_A(x)$:** $x \in A$ のとき $x \notin A^c$ ゆえ左辺は $0$、右辺は $1 - 1 = 0$。$x \notin A$ のとき $x \in A^c$ ゆえ左辺は $1$、右辺は $1 - 0 = 1$。
   * **$\chi_{A \cup B}(x) = \chi_A(x) + \chi_B(x) - \chi_A(x)\chi_B(x)$:** 4通りを直接計算する（あるいはド・モルガンの法則 $(A \cup B)^c = A^c \cap B^c$ と前2式を用いて $\chi_{A \cup B}(x) = 1 - \chi_{(A \cup B)^c}(x) = 1 - (1 - \chi_A(x))(1 - \chi_B(x)) = \chi_A(x) + \chi_B(x) - \chi_A(x)\chi_B(x)$ としても簡潔に導ける）。
 * (2) **（$\Rightarrow$）:** $A = B$ ならば $\chi_A$ と $\chi_B$ は同じグラフ・同じ定義域 $X$・同じ終域 $\{0, 1\}$ をもつため $\chi_A = \chi_B$。
-  **（$\Leftarrow$）:** $\chi_A = \chi_B$ と仮定する。任意の対象 $x$ に対し、$A, B \subseteq X$ より $x \in A \Leftrightarrow (x \in X \land \chi_A(x) = 1) \Leftrightarrow (x \in X \land \chi_B(x) = 1) \Leftrightarrow x \in B$ であるから、外延性の原理（@def-02-01-set-equality）より $A = B$ を得る。
+  **（$\Leftarrow$）:** $\chi_A = \chi_B$ と仮定する。まず $A, B \subseteq X$ であるから、$x \notin X$ のときは $x \notin A$ かつ $x \notin B$ であり帰属の真偽が一致する。そこで任意の $x \in X$ をとると、@eq-03-01-characteristic-function および仮定 $\chi_A = \chi_B$（@prp-03-01-map-equality）より $x \in A \Leftrightarrow \chi_A(x) = 1 \Leftrightarrow \chi_B(x) = 1 \Leftrightarrow x \in B$ である。したがって任意の対象 $x$ に対し $x \in A \Leftrightarrow x \in B$ となり、外延性の原理（@def-02-01-set-equality）より $A = B$ を得る。
 * (3) **存在:** 任意の $\varphi \in \{0, 1\}^X$ に対し、$A = \{x \in X \mid \varphi(x) = 1\} \in \mathcal{P}(X)$ とおく。任意の $x \in X$ に対し、$\varphi(x) \in \{0, 1\}$ であるから、$x \in A$ のときは $\varphi(x) = 1 = \chi_A(x)$、$x \notin A$ のときは $\varphi(x) \neq 1$ ゆえ $\varphi(x) = 0 = \chi_A(x)$ である。よって @prp-03-01-map-equality より $\varphi = \chi_A$ である。
   **一意性:** $A, B \in \mathcal{P}(X)$ がともに $\chi_A = \varphi$、$\chi_B = \varphi$ を満たすならば $\chi_A = \chi_B$ であり、(2) により $A = B$ を得る。
 
