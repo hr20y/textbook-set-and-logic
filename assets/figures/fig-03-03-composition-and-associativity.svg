@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">合成写像 g ◦ f の構造と結合法則 h ◦ (g ◦ f) = (h ◦ g) ◦ f の可換図式</title>
+<desc id="desc">まず f、次に g を適用すると g(f(x)) に移る。さらに h を適用する場合、最初の二つを合成しても最後の二つを合成しても、同じ X から W への写像になる。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M480 12 L480 406" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="240" y="32" text-anchor="middle" fill="#162c45" font-size="21" font-weight="700">(a) 合成写像　<tspan class="math" font-weight="400"><tspan class="var">g</tspan> ∘ <tspan class="var">f</tspan> : <tspan class="var">X</tspan> → <tspan class="var">Z</tspan></tspan></text>
+<text x="720" y="32" text-anchor="middle" fill="#162c45" font-size="21" font-weight="700">(b) 結合法則の可換図式</text>
+<ellipse cx="73" cy="164" rx="56" ry="76" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="73" y="80" text-anchor="middle" fill="#165ca6" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan></tspan></text>
+<ellipse cx="73" cy="178" rx="6" ry="6" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<text x="73" y="157" text-anchor="middle" fill="#165ca6" font-size="23" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan></tspan></text>
+<ellipse cx="240" cy="164" rx="56" ry="76" fill="#e6f7f1" stroke="#096d58" stroke-width="1.8"/>
+<text x="240" y="80" text-anchor="middle" fill="#096d58" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">Y</tspan></tspan></text>
+<ellipse cx="240" cy="178" rx="6" ry="6" fill="#096d58" stroke="white" stroke-width="1.2"/>
+<text x="240" y="157" text-anchor="middle" fill="#096d58" font-size="23" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">x</tspan>)</tspan></text>
+<ellipse cx="407" cy="164" rx="56" ry="76" fill="#f1eaff" stroke="#67409d" stroke-width="1.8"/>
+<text x="407" y="80" text-anchor="middle" fill="#67409d" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">Z</tspan></tspan></text>
+<ellipse cx="407" cy="178" rx="6" ry="6" fill="#67409d" stroke="white" stroke-width="1.2"/>
+<text x="407" y="157" text-anchor="middle" fill="#67409d" font-size="23" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">g</tspan>(<tspan class="var">f</tspan>(<tspan class="var">x</tspan>))</tspan></text>
+<path d="M84.0 178.0 L217.38 178.0" stroke="#165ca6" stroke-width="2.8"/>
+<path d="M229 178 L216.38 183.81 L216.38 172.19 Z" fill="#165ca6"/>
+<text x="157" y="167" text-anchor="middle" fill="#165ca6" font-size="25" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan></tspan></text>
+<path d="M251.0 178.0 L384.38 178.0" stroke="#096d58" stroke-width="2.8"/>
+<path d="M396 178 L383.38 183.81 L383.38 172.19 Z" fill="#096d58"/>
+<text x="324" y="167" text-anchor="middle" fill="#096d58" font-size="25" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">g</tspan></tspan></text>
+<defs><marker id="tip67409d" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#67409d"/></marker></defs>
+<path d="M73 190 C73 322 407 322 407 190" stroke="#67409d" stroke-width="3" stroke-linecap="round" fill="none" marker-end="url(#tip67409d)"/>
+<text x="240" y="273" text-anchor="middle" fill="#67409d" font-size="23" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">g</tspan> ∘ <tspan class="var">f</tspan></tspan></text>
+<text x="240" y="332" text-anchor="middle" fill="#162c45" font-size="23" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan> ↦ <tspan class="var">f</tspan>(<tspan class="var">x</tspan>) ↦ <tspan class="var">g</tspan>(<tspan class="var">f</tspan>(<tspan class="var">x</tspan>))</tspan></text>
+<rect x="12" y="355" width="456" height="52" rx="8" fill="#f1eaff" stroke="none" stroke-width="1.8"/>
+<text x="240.0" y="387.27" text-anchor="middle" fill="#67409d" font-size="19" font-weight="600"><tspan class="math" font-weight="400">(<tspan class="var">g</tspan> ∘ <tspan class="var">f</tspan>)(<tspan class="var">x</tspan>) = <tspan class="var">g</tspan>(<tspan class="var">f</tspan>(<tspan class="var">x</tspan>))</tspan>　右の <tspan class="math" font-weight="400"><tspan class="var">f</tspan></tspan> を先に適用</text>
+<text x="537" y="205" text-anchor="middle" fill="#162c45" font-size="27" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan></tspan></text>
+<text x="659" y="205" text-anchor="middle" fill="#162c45" font-size="27" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">Y</tspan></tspan></text>
+<text x="781" y="205" text-anchor="middle" fill="#162c45" font-size="27" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">Z</tspan></tspan></text>
+<text x="903" y="205" text-anchor="middle" fill="#162c45" font-size="27" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">W</tspan></tspan></text>
+<path d="M558.0 197.0 L627.37 197.0" stroke="#51657a" stroke-width="2.2"/>
+<path d="M638 197 L626.37 202.35 L626.37 191.65 Z" fill="#51657a"/>
+<text x="598" y="186" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan></tspan></text>
+<path d="M680.0 197.0 L749.37 197.0" stroke="#51657a" stroke-width="2.2"/>
+<path d="M760 197 L748.37 202.35 L748.37 191.65 Z" fill="#51657a"/>
+<text x="720" y="186" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">g</tspan></tspan></text>
+<path d="M802.0 197.0 L871.37 197.0" stroke="#51657a" stroke-width="2.2"/>
+<path d="M882 197 L870.37 202.35 L870.37 191.65 Z" fill="#51657a"/>
+<text x="842" y="186" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">h</tspan></tspan></text>
+<defs><marker id="tip165ca6" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#165ca6"/></marker></defs>
+<path d="M528 178 C520 50 920 50 912 178" stroke="#165ca6" stroke-width="2.6" stroke-linecap="round" fill="none" marker-end="url(#tip165ca6)"/>
+<text x="720" y="67" text-anchor="middle" fill="#165ca6" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">h</tspan> ∘ (<tspan class="var">g</tspan> ∘ <tspan class="var">f</tspan>)</tspan></text>
+<path d="M547 176 C582 114 736 114 771 176" stroke="#165ca6" stroke-width="2.6" stroke-linecap="round" fill="none" marker-end="url(#tip165ca6)"/>
+<text x="659" y="117" text-anchor="middle" fill="#165ca6" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">g</tspan> ∘ <tspan class="var">f</tspan></tspan></text>
+<defs><marker id="tipad470f" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#ad470f"/></marker></defs>
+<path d="M669 216 C704 278 858 278 893 216" stroke="#ad470f" stroke-width="2.6" stroke-linecap="round" fill="none" marker-end="url(#tipad470f)"/>
+<text x="781" y="285" text-anchor="middle" fill="#ad470f" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">h</tspan> ∘ <tspan class="var">g</tspan></tspan></text>
+<path d="M528 216 C520 344 920 344 912 216" stroke="#ad470f" stroke-width="2.6" stroke-linecap="round" fill="none" marker-end="url(#tipad470f)"/>
+<text x="720" y="337" text-anchor="middle" fill="#ad470f" font-size="21" font-weight="500"><tspan class="math" font-weight="400">(<tspan class="var">h</tspan> ∘ <tspan class="var">g</tspan>) ∘ <tspan class="var">f</tspan></tspan></text>
+<rect x="492" y="355" width="456" height="52" rx="8" fill="#f4f7fb" stroke="none" stroke-width="1.8"/>
+<text x="720.0" y="388.92" text-anchor="middle" fill="#162c45" font-size="24" font-weight="600"><tspan class="math" font-weight="400"><tspan class="var">h</tspan> ∘ (<tspan class="var">g</tspan> ∘ <tspan class="var">f</tspan>) = (<tspan class="var">h</tspan> ∘ <tspan class="var">g</tspan>) ∘ <tspan class="var">f</tspan></tspan></text>
+</svg>

@@ -269,7 +269,7 @@ $$f|_A = g \qquad \text{かつ} \qquad f|_B = h$$
    * また @def-03-01-basic-maps の (5) で定義した特性関数 $\chi_A: X \to \{0, 1\}$ は、互いに素な分割 $X = A \cup (X \setminus A)$ 上の2つの定値写像 $c_1: A \to \{0, 1\}$ と $c_0: X \setminus A \to \{0, 1\}$ を @prp-03-01-gluing-maps で貼り合わせたものにほかならない。
 :::
 
-![写像の制限 f|_A、拡張の非一意性、および2つの写像の貼り合わせ](../../assets/figures/fig-03-01-restriction-and-extension.svg){#fig-03-01-restriction-and-extension}
+![写像の制限、拡張の非一意性、および2つの写像の貼り合わせ](../../assets/figures/fig-03-01-restriction-and-extension.svg){#fig-03-01-restriction-and-extension}
 
 <!-- FIGURE_SPEC
 id: fig-03-01-restriction-and-extension

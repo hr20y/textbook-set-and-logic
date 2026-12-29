@@ -241,8 +241,8 @@
 | `#fig-02-04-indexed-family-overview` | 添字付き集合族の構造と一般の和集合・共通部分・補集合の対応 | `assets/figures/fig-02-04-indexed-family-overview.svg` | `chapters/02_sets/_02_04_indexed_families.md` |
 | `#fig-02-04-infinite-intervals` | 無限個の実数区間列における和集合・共通部分の挙動 | `assets/figures/fig-02-04-infinite-intervals.svg` | `chapters/02_sets/_02_04_indexed_families.md` |
 | `#fig-03-01-correspondence-and-map` | 対応と写像の違い（矢印図とグラフ表示の対応） | `assets/figures/fig-03-01-correspondence-and-map.svg` | `chapters/03_maps/_03_01_definition_of_maps.md` |
-| `#fig-03-01-restriction-and-extension` | 写像の制限 f\|_A、拡張の非一意性、および2つの写像の貼り合わせ | `assets/figures/fig-03-01-restriction-and-extension.svg` | `chapters/03_maps/_03_01_definition_of_maps.md` |
-| `#fig-03-02-image-and-preimage` | 部分集合の像 f(A)・逆像 f^{-1}(B)・ファイバーおよび往復関係の視覚的イメージ | `assets/figures/fig-03-02-image-and-preimage.svg` | `chapters/03_maps/_03_02_images_and_preimages.md` |
+| `#fig-03-01-restriction-and-extension` | 写像の制限、拡張の非一意性、および2つの写像の貼り合わせ | `assets/figures/fig-03-01-restriction-and-extension.svg` | `chapters/03_maps/_03_01_definition_of_maps.md` |
+| `#fig-03-02-image-and-preimage` | 部分集合の像・逆像・ファイバーおよび往復関係の視覚的イメージ | `assets/figures/fig-03-02-image-and-preimage.svg` | `chapters/03_maps/_03_02_images_and_preimages.md` |
 | `#fig-03-02-image-vs-preimage-ops` | 像の共通部分・差集合で等号が破れる仕組み（元の合流による衝突） | `assets/figures/fig-03-02-image-vs-preimage-ops.svg` | `chapters/03_maps/_03_02_images_and_preimages.md` |
 | `#fig-03-03-composition-and-associativity` | 合成写像 g ◦ f の構造と結合法則 h ◦ (g ◦ f) = (h ◦ g) ◦ f の可換図式 | `assets/figures/fig-03-03-composition-and-associativity.svg` | `chapters/03_maps/_03_03_composition_and_bijections.md` |
 | `#fig-03-03-injective-surjective-bijective` | 単射・全射・全単射の4分類と各ファイバーの条件 | `assets/figures/fig-03-03-injective-surjective-bijective.svg` | `chapters/03_maps/_03_03_composition_and_bijections.md` |

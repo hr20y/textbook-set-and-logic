@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">選択関数の働きと、全射のファイバー分解・右逆写像との対応</title>
+<desc id="desc">左の赤い点は各集合から一つずつ選ばれた元。右の緑の点は各 y のファイバーから選んだ h(y) であり、f で y に戻る。この選び方が右逆写像を定める。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M480 12 L480 446" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="240" y="32" text-anchor="middle" fill="#162c45" font-size="20" font-weight="700">(a) 集合族の選択関数　<tspan class="math" font-weight="400"><tspan class="var">c</tspan> : ℱ → ⋃ ℱ</tspan></text>
+<text x="720" y="32" text-anchor="middle" fill="#162c45" font-size="20" font-weight="700">(b) 全射のファイバー族と右逆写像 <tspan class="math" font-weight="400"><tspan class="var">h</tspan></tspan>（切断）</text>
+<ellipse cx="67" cy="203" rx="46" ry="112" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="67" y="83" text-anchor="middle" fill="#165ca6" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan>₁</tspan></text>
+<ellipse cx="57" cy="130" rx="5" ry="5" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<ellipse cx="86" cy="238" rx="5" ry="5" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<ellipse cx="62" cy="283" rx="5" ry="5" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<text x="67" y="348" text-anchor="middle" fill="#b3283e" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">c</tspan>(<tspan class="var">A</tspan>₁)</tspan></text>
+<ellipse cx="176" cy="203" rx="46" ry="112" fill="#e6f7f1" stroke="#096d58" stroke-width="1.8"/>
+<text x="176" y="83" text-anchor="middle" fill="#096d58" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan>₂</tspan></text>
+<ellipse cx="166" cy="130" rx="5" ry="5" fill="#096d58" stroke="white" stroke-width="1.2"/>
+<ellipse cx="194" cy="158" rx="5" ry="5" fill="#096d58" stroke="white" stroke-width="1.2"/>
+<ellipse cx="158" cy="202" rx="5" ry="5" fill="#096d58" stroke="white" stroke-width="1.2"/>
+<ellipse cx="171" cy="283" rx="5" ry="5" fill="#096d58" stroke="white" stroke-width="1.2"/>
+<text x="176" y="348" text-anchor="middle" fill="#b3283e" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">c</tspan>(<tspan class="var">A</tspan>₂)</tspan></text>
+<ellipse cx="285" cy="203" rx="46" ry="112" fill="#fff2e6" stroke="#ad470f" stroke-width="1.8"/>
+<text x="285" y="83" text-anchor="middle" fill="#ad470f" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan>₃</tspan></text>
+<ellipse cx="267" cy="202" rx="5" ry="5" fill="#ad470f" stroke="white" stroke-width="1.2"/>
+<ellipse cx="304" cy="238" rx="5" ry="5" fill="#ad470f" stroke="white" stroke-width="1.2"/>
+<ellipse cx="280" cy="283" rx="5" ry="5" fill="#ad470f" stroke="white" stroke-width="1.2"/>
+<text x="285" y="348" text-anchor="middle" fill="#b3283e" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">c</tspan>(<tspan class="var">A</tspan>₃)</tspan></text>
+<ellipse cx="394" cy="203" rx="46" ry="112" fill="#f1eaff" stroke="#67409d" stroke-width="1.8"/>
+<text x="394" y="83" text-anchor="middle" fill="#67409d" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan>₄</tspan></text>
+<ellipse cx="384" cy="130" rx="5" ry="5" fill="#67409d" stroke="white" stroke-width="1.2"/>
+<ellipse cx="412" cy="158" rx="5" ry="5" fill="#67409d" stroke="white" stroke-width="1.2"/>
+<ellipse cx="413" cy="238" rx="5" ry="5" fill="#67409d" stroke="white" stroke-width="1.2"/>
+<ellipse cx="389" cy="283" rx="5" ry="5" fill="#67409d" stroke="white" stroke-width="1.2"/>
+<text x="394" y="348" text-anchor="middle" fill="#b3283e" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">c</tspan>(<tspan class="var">A</tspan>₄)</tspan></text>
+<text x="464" y="213" text-anchor="middle" fill="#51657a" font-size="21" font-weight="500"><tspan class="math" font-weight="400">⋯</tspan></text>
+<path d="M67 178 C104 178 132 243 176 243 S241 142 285 142 S358 203 394 203" stroke="#b3283e" stroke-width="2.6" stroke-linecap="round" fill="none" stroke-dasharray="6 6"/>
+<ellipse cx="67" cy="178" rx="8" ry="8" fill="#b3283e" stroke="white" stroke-width="1.2"/>
+<ellipse cx="176" cy="243" rx="8" ry="8" fill="#b3283e" stroke="white" stroke-width="1.2"/>
+<ellipse cx="285" cy="142" rx="8" ry="8" fill="#b3283e" stroke="white" stroke-width="1.2"/>
+<ellipse cx="394" cy="203" rx="8" ry="8" fill="#b3283e" stroke="white" stroke-width="1.2"/>
+<text x="241" y="382" text-anchor="middle" fill="#51657a" font-size="18" font-weight="500">各集合から元を1つずつ選ぶ</text>
+<rect x="10" y="397" width="460" height="50" rx="8" fill="#f4f7fb" stroke="none" stroke-width="1.8"/>
+<text x="240.0" y="428.27" text-anchor="middle" fill="#b3283e" font-size="19" font-weight="600"><tspan class="math" font-weight="400">∀<tspan class="var">A</tspan> ∈ ℱ,　<tspan class="var">c</tspan>(<tspan class="var">A</tspan>) ∈ <tspan class="var">A</tspan></tspan>　（<tspan class="math" font-weight="400"><tspan class="var">c</tspan> ∈ ∏<tspan font-size="74%" baseline-shift="sub"><tspan class="var">A</tspan>∈ℱ</tspan> <tspan class="var">A</tspan></tspan>）</text>
+<text x="507" y="158" text-anchor="middle" fill="#162c45" font-size="23" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan></tspan></text>
+<text x="507" y="358" text-anchor="middle" fill="#162c45" font-size="23" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">Y</tspan></tspan></text>
+<rect x="527" y="64" width="419" height="179" rx="8" fill="#f4f7fb" stroke="#51657a" stroke-width="1.8"/>
+<rect x="527" y="320" width="419" height="63" rx="8" fill="#f4f7fb" stroke="#51657a" stroke-width="1.8"/>
+<rect x="533" y="70" width="114" height="167" rx="5" fill="#edf5ff" stroke="none" stroke-width="1.8"/>
+<text x="590" y="95" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="super">−1</tspan>({<tspan class="var">y</tspan>₁})</tspan></text>
+<ellipse cx="564" cy="124" rx="5" ry="5" fill="#a4b4c6" stroke="white" stroke-width="1.2"/>
+<ellipse cx="618" cy="143" rx="5" ry="5" fill="#a4b4c6" stroke="white" stroke-width="1.2"/>
+<ellipse cx="564" cy="210" rx="5" ry="5" fill="#a4b4c6" stroke="white" stroke-width="1.2"/>
+<ellipse cx="621" cy="223" rx="5" ry="5" fill="#a4b4c6" stroke="white" stroke-width="1.2"/>
+<path d="M566.0 244.0 L581.75 320.11" stroke="#51657a" stroke-width="2.5"/>
+<path d="M584 331 L576.08 320.26 L587.01 318.00 Z" fill="#51657a"/>
+<text x="555" y="289" text-anchor="middle" fill="#51657a" font-size="23" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan></tspan></text>
+<path d="M594.0 330.0 L603.22 193.59" stroke="#096d58" stroke-width="2.8"/>
+<path d="M604 182 L608.94 194.98 L597.36 194.20 Z" fill="#096d58"/>
+<text x="619" y="289" text-anchor="middle" fill="#096d58" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">h</tspan></tspan></text>
+<ellipse cx="590" cy="340" rx="5" ry="5" fill="#162c45" stroke="white" stroke-width="1.2"/>
+<text x="590" y="372" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan>₁</tspan></text>
+<text x="566" y="177" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">h</tspan>(<tspan class="var">y</tspan>₁)</tspan></text>
+<rect x="657" y="70" width="114" height="167" rx="5" fill="#f1eaff" stroke="none" stroke-width="1.8"/>
+<text x="714" y="95" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="super">−1</tspan>({<tspan class="var">y</tspan>₂})</tspan></text>
+<ellipse cx="688" cy="210" rx="5" ry="5" fill="#a4b4c6" stroke="white" stroke-width="1.2"/>
+<ellipse cx="745" cy="223" rx="5" ry="5" fill="#a4b4c6" stroke="white" stroke-width="1.2"/>
+<path d="M690.0 244.0 L705.75 320.11" stroke="#51657a" stroke-width="2.5"/>
+<path d="M708 331 L700.08 320.26 L711.01 318.00 Z" fill="#51657a"/>
+<text x="679" y="289" text-anchor="middle" fill="#51657a" font-size="23" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan></tspan></text>
+<path d="M718.0 330.0 L727.4 147.6" stroke="#096d58" stroke-width="2.8"/>
+<path d="M728 136 L733.15 148.90 L721.55 148.30 Z" fill="#096d58"/>
+<text x="743" y="289" text-anchor="middle" fill="#096d58" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">h</tspan></tspan></text>
+<ellipse cx="714" cy="340" rx="5" ry="5" fill="#162c45" stroke="white" stroke-width="1.2"/>
+<text x="714" y="372" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan>₂</tspan></text>
+<text x="690" y="160" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">h</tspan>(<tspan class="var">y</tspan>₂)</tspan></text>
+<rect x="781" y="70" width="114" height="167" rx="5" fill="#fff2e6" stroke="none" stroke-width="1.8"/>
+<text x="838" y="95" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="super">−1</tspan>({<tspan class="var">y</tspan>₃})</tspan></text>
+<ellipse cx="812" cy="124" rx="5" ry="5" fill="#a4b4c6" stroke="white" stroke-width="1.2"/>
+<ellipse cx="866" cy="143" rx="5" ry="5" fill="#a4b4c6" stroke="white" stroke-width="1.2"/>
+<ellipse cx="824" cy="165" rx="5" ry="5" fill="#a4b4c6" stroke="white" stroke-width="1.2"/>
+<ellipse cx="869" cy="223" rx="5" ry="5" fill="#a4b4c6" stroke="white" stroke-width="1.2"/>
+<path d="M814.0 244.0 L829.75 320.11" stroke="#51657a" stroke-width="2.5"/>
+<path d="M832 331 L824.08 320.26 L835.01 318.00 Z" fill="#51657a"/>
+<text x="803" y="289" text-anchor="middle" fill="#51657a" font-size="23" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan></tspan></text>
+<path d="M842.0 330.0 L851.09 214.58" stroke="#096d58" stroke-width="2.8"/>
+<path d="M852 203 L856.80 216.04 L845.22 215.13 Z" fill="#096d58"/>
+<text x="867" y="289" text-anchor="middle" fill="#096d58" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">h</tspan></tspan></text>
+<ellipse cx="838" cy="340" rx="5" ry="5" fill="#162c45" stroke="white" stroke-width="1.2"/>
+<text x="838" y="372" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan>₃</tspan></text>
+<text x="814" y="198" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">h</tspan>(<tspan class="var">y</tspan>₃)</tspan></text>
+<path d="M604 171 C651 171 687 125 728 125 S806 192 852 192" stroke="#096d58" stroke-width="3" stroke-linecap="round" fill="none"/>
+<ellipse cx="604" cy="171" rx="7" ry="7" fill="#096d58" stroke="white" stroke-width="1.2"/>
+<ellipse cx="728" cy="125" rx="7" ry="7" fill="#096d58" stroke="white" stroke-width="1.2"/>
+<ellipse cx="852" cy="192" rx="7" ry="7" fill="#096d58" stroke="white" stroke-width="1.2"/>
+<text x="922" y="166" text-anchor="middle" fill="#51657a" font-size="22" font-weight="500"><tspan class="math" font-weight="400">⋯</tspan></text>
+<text x="922" y="356" text-anchor="middle" fill="#51657a" font-size="22" font-weight="500"><tspan class="math" font-weight="400">⋯</tspan></text>
+<rect x="490" y="397" width="460" height="50" rx="8" fill="#e6f7f1" stroke="none" stroke-width="1.8"/>
+<text x="720.0" y="428.6" text-anchor="middle" fill="#096d58" font-size="20" font-weight="600"><tspan class="math" font-weight="400">∏<tspan font-size="74%" baseline-shift="sub"><tspan class="var">y</tspan>∈<tspan class="var">Y</tspan></tspan> <tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="super">−1</tspan>({<tspan class="var">y</tspan>}) = {<tspan class="var">h</tspan> ∈ <tspan class="var">X</tspan><tspan font-size="74%" baseline-shift="super"><tspan class="var">Y</tspan></tspan> ∣ <tspan class="var">f</tspan> ∘ <tspan class="var">h</tspan> = </tspan>id<tspan class="math" font-weight="400"><tspan font-size="74%" baseline-shift="sub"><tspan class="var">Y</tspan></tspan>}</tspan></text>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">部分集合の像・逆像・ファイバーおよび往復関係の視覚的イメージ</title>
+<desc id="desc">左では x₁ と x₂ が同じ y に移るため、逆像をとると A の外の x₂ が加わる。右では y₀ が値域に属さないため、像をとり直すと y₀ は含まれない。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M480 12 L480 467" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="240" y="32" text-anchor="middle" fill="#162c45" font-size="18" font-weight="700">(a) 像 <tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">A</tspan>)</tspan> と往復　<tspan class="math" font-weight="400"><tspan class="var">A</tspan> ⊆ <tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="super">−1</tspan>(<tspan class="var">f</tspan>(<tspan class="var">A</tspan>))</tspan></text>
+<text x="720" y="32" text-anchor="middle" fill="#162c45" font-size="18" font-weight="700">(b) 逆像 <tspan class="math" font-weight="400"><tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="super">−1</tspan>(<tspan class="var">B</tspan>)</tspan>・ファイバーと往復　<tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="super">−1</tspan>(<tspan class="var">B</tspan>)) ⊆ <tspan class="var">B</tspan></tspan></text>
+<ellipse cx="115" cy="215" rx="98" ry="145" fill="#f4f7fb" stroke="#51657a" stroke-width="1.8"/>
+<text x="115" y="62" text-anchor="middle" fill="#51657a" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan></tspan></text>
+<ellipse cx="365" cy="215" rx="98" ry="145" fill="#f4f7fb" stroke="#51657a" stroke-width="1.8"/>
+<text x="365" y="62" text-anchor="middle" fill="#51657a" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">Y</tspan></tspan></text>
+<ellipse cx="595" cy="215" rx="98" ry="145" fill="#f4f7fb" stroke="#51657a" stroke-width="1.8"/>
+<text x="595" y="62" text-anchor="middle" fill="#51657a" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan></tspan></text>
+<ellipse cx="845" cy="215" rx="98" ry="145" fill="#f4f7fb" stroke="#51657a" stroke-width="1.8"/>
+<text x="845" y="62" text-anchor="middle" fill="#51657a" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">Y</tspan></tspan></text>
+<g stroke-dasharray="6 4">
+<ellipse cx="115" cy="195" rx="80" ry="111" fill="#f1eaff" stroke="#67409d" stroke-width="2"/>
+</g>
+<text x="115" y="116" text-anchor="middle" fill="#67409d" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="super">−1</tspan>(<tspan class="var">f</tspan>(<tspan class="var">A</tspan>))</tspan></text>
+<ellipse cx="115" cy="181" rx="61" ry="52" fill="#edf5ff" stroke="#165ca6" stroke-width="2"/>
+<text x="115" y="172" text-anchor="middle" fill="#165ca6" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan></tspan></text>
+<ellipse cx="365" cy="181" rx="61" ry="52" fill="#edf5ff" stroke="#165ca6" stroke-width="2"/>
+<text x="365" y="172" text-anchor="middle" fill="#165ca6" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">A</tspan>)</tspan></text>
+<ellipse cx="142" cy="153" rx="5" ry="5" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<ellipse cx="346" cy="153" rx="5" ry="5" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<path d="M150.0 153.0 L327.37 153.0" stroke="#165ca6" stroke-width="2.2"/>
+<path d="M338 153 L326.37 158.35 L326.37 147.65 Z" fill="#165ca6"/>
+<ellipse cx="142" cy="210" rx="5" ry="5" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<ellipse cx="346" cy="210" rx="5" ry="5" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<path d="M150.0 210.0 L327.37 205.28" stroke="#165ca6" stroke-width="2.2"/>
+<path d="M338 205 L326.52 210.66 L326.23 199.96 Z" fill="#165ca6"/>
+<ellipse cx="142" cy="270" rx="5" ry="5" fill="#67409d" stroke="white" stroke-width="1.2"/>
+<path d="M150.0 270.0 L327.78 218.93" stroke="#67409d" stroke-width="2.2"/>
+<path d="M338 216 L328.30 224.35 L325.35 214.07 Z" fill="#67409d"/>
+<ellipse cx="142" cy="329" rx="5" ry="5" fill="#51657a" stroke="white" stroke-width="1.2"/>
+<ellipse cx="346" cy="329" rx="5" ry="5" fill="#51657a" stroke="white" stroke-width="1.2"/>
+<path d="M150.0 329.0 L327.37 329.0" stroke="#51657a" stroke-width="2.2"/>
+<path d="M338 329 L326.37 334.35 L326.37 323.65 Z" fill="#51657a"/>
+<text x="112" y="216" text-anchor="middle" fill="#165ca6" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan>₁</tspan></text>
+<text x="112" y="276" text-anchor="middle" fill="#67409d" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan>₂</tspan></text>
+<text x="372" y="216" text-anchor="middle" fill="#165ca6" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan></tspan></text>
+<text x="240" y="386" text-anchor="middle" fill="#67409d" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan> = <tspan class="var">f</tspan>(<tspan class="var">x</tspan>₁) = <tspan class="var">f</tspan>(<tspan class="var">x</tspan>₂)</tspan></text>
+<rect x="10" y="399" width="460" height="69" rx="8" fill="#f1eaff" stroke="none" stroke-width="1.8"/>
+<text x="240.0" y="439.11" text-anchor="middle" fill="#67409d" font-size="17" font-weight="600">同じ値に移る <tspan class="math" font-weight="400"><tspan class="var">x</tspan>₂ ∈ <tspan class="var">X</tspan> ∖ <tspan class="var">A</tspan></tspan> も戻るため　<tspan class="math" font-weight="400"><tspan class="var">A</tspan> ⊊ <tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="super">−1</tspan>(<tspan class="var">f</tspan>(<tspan class="var">A</tspan>))</tspan></text>
+<ellipse cx="845" cy="173" rx="76" ry="92" fill="#dfece7" stroke="#61877d" stroke-width="1.6"/>
+<ellipse cx="845" cy="258" rx="76" ry="90" fill="#e6f7f1" stroke="#096d58" stroke-width="2"/>
+<defs><clipPath id="B"><ellipse cx="845" cy="258" rx="76" ry="90"/></clipPath></defs><g clip-path="url(#B)">
+<ellipse cx="845" cy="173" rx="76" ry="92" fill="#92d8b8" stroke="#096d58" stroke-width="1.6"/>
+</g>
+<text x="846" y="119" text-anchor="middle" fill="#096d58" font-size="18" font-weight="500">Im<tspan class="math" font-weight="400">(<tspan class="var">f</tspan>)</tspan></text>
+<text x="881" y="291" text-anchor="middle" fill="#096d58" font-size="23" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">B</tspan></tspan></text>
+<ellipse cx="595" cy="233" rx="83" ry="107" fill="#e6f7f1" stroke="#096d58" stroke-width="2"/>
+<text x="595" y="160" text-anchor="middle" fill="#096d58" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="super">−1</tspan>(<tspan class="var">B</tspan>)</tspan></text>
+<ellipse cx="595" cy="229" rx="68" ry="55" fill="white" stroke="#096d58" stroke-width="1.6"/>
+<text x="579" y="220" text-anchor="middle" fill="#096d58" font-size="15" font-weight="600">ファイバー</text>
+<text x="579" y="246" text-anchor="middle" fill="#096d58" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="super">−1</tspan>({<tspan class="var">y</tspan>₁})</tspan></text>
+<ellipse cx="634" cy="105" rx="5" ry="5" fill="#51657a" stroke="white" stroke-width="1.2"/>
+<path d="M642.0 105.0 L804.54 134.13" stroke="#51657a" stroke-width="2.2"/>
+<path d="M815 136 L802.61 139.21 L804.50 128.68 Z" fill="#51657a"/>
+<ellipse cx="824" cy="136" rx="5" ry="5" fill="#51657a" stroke="white" stroke-width="1.2"/>
+<ellipse cx="634" cy="201" rx="5" ry="5" fill="#096d58" stroke="white" stroke-width="1.2"/>
+<path d="M642.0 201.0 L804.37 203.82" stroke="#096d58" stroke-width="2.2"/>
+<path d="M815 204 L803.28 209.15 L803.46 198.45 Z" fill="#096d58"/>
+<ellipse cx="824" cy="210" rx="5" ry="5" fill="#096d58" stroke="white" stroke-width="1.2"/>
+<ellipse cx="634" cy="257" rx="5" ry="5" fill="#096d58" stroke="white" stroke-width="1.2"/>
+<path d="M642.0 257.0 L804.66 218.45" stroke="#096d58" stroke-width="2.2"/>
+<path d="M815 216 L804.92 223.89 L802.45 213.48 Z" fill="#096d58"/>
+<ellipse cx="824" cy="210" rx="5" ry="5" fill="#096d58" stroke="white" stroke-width="1.2"/>
+<ellipse cx="634" cy="305" rx="5" ry="5" fill="#096d58" stroke="white" stroke-width="1.2"/>
+<path d="M642.0 305.0 L805.05 243.74" stroke="#096d58" stroke-width="2.2"/>
+<path d="M815 240 L805.99 249.10 L802.23 239.08 Z" fill="#096d58"/>
+<ellipse cx="824" cy="240" rx="5" ry="5" fill="#096d58" stroke="white" stroke-width="1.2"/>
+<text x="855" y="216" text-anchor="middle" fill="#096d58" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan>₁</tspan></text>
+<text x="822" y="317" text-anchor="middle" fill="#b3283e" font-size="25" font-weight="700">×</text>
+<text x="852" y="317" text-anchor="middle" fill="#b3283e" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan>₀</tspan></text>
+<text x="720" y="386" text-anchor="middle" fill="#b3283e" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan>₀ ∈ <tspan class="var">B</tspan> ∖ </tspan>Im<tspan class="math" font-weight="400">(<tspan class="var">f</tspan>)</tspan>　<tspan class="math" font-weight="400">⇒</tspan>　<tspan class="math" font-weight="400"><tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="super">−1</tspan>({<tspan class="var">y</tspan>₀}) = ∅</tspan></text>
+<rect x="490" y="399" width="460" height="69" rx="8" fill="#e6f7f1" stroke="none" stroke-width="1.8"/>
+<text x="720.0" y="440.43" text-anchor="middle" fill="#096d58" font-size="21" font-weight="600"><tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="super">−1</tspan>(<tspan class="var">B</tspan>)) = <tspan class="var">B</tspan> ∩ </tspan>Im<tspan class="math" font-weight="400">(<tspan class="var">f</tspan>) ⊆ <tspan class="var">B</tspan></tspan></text>
+</svg>

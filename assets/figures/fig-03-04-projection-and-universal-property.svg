@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">一般の直積集合の射影と普遍性の可換図式</title>
+<desc id="desc">射影 πμ は x の μ 成分を返す。各 fλ が与えられると、すべての λ に対しπλ と f の合成が fλ になるような写像 f がただ一つ存在する。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M480 12 L480 424" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="240" y="32" text-anchor="middle" fill="#162c45" font-size="21" font-weight="700">(a) 第 <tspan class="math" font-weight="400">μ</tspan> 射影　<tspan class="math" font-weight="400">π<tspan font-size="74%" baseline-shift="sub">μ</tspan> : ∏<tspan font-size="74%" baseline-shift="sub">λ∈Λ</tspan> <tspan class="var">A</tspan><tspan font-size="74%" baseline-shift="sub">λ</tspan> → <tspan class="var">A</tspan><tspan font-size="74%" baseline-shift="sub">μ</tspan></tspan></text>
+<text x="720" y="32" text-anchor="middle" fill="#162c45" font-size="21" font-weight="700">(b) 一般の直積集合の普遍性</text>
+<text x="240" y="78" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">P</tspan> = ∏<tspan font-size="74%" baseline-shift="sub">λ∈Λ</tspan> <tspan class="var">A</tspan><tspan font-size="74%" baseline-shift="sub">λ</tspan></tspan>　　 <tspan class="math" font-weight="400"><tspan class="var">x</tspan> = (<tspan class="var">x</tspan><tspan font-size="74%" baseline-shift="sub">λ</tspan>)<tspan font-size="74%" baseline-shift="sub">λ∈Λ</tspan> ∈ <tspan class="var">P</tspan></tspan></text>
+<rect x="23" y="104" width="190" height="211" rx="12" fill="white" stroke="#cfdae6" stroke-width="1.8"/>
+<rect x="25" y="184" width="186" height="49" rx="5" fill="#edf5ff" stroke="none" stroke-width="1.8"/>
+<text x="118" y="139" text-anchor="middle" fill="#51657a" font-size="23" font-weight="500"><tspan class="math" font-weight="400">λ₁ ↦ <tspan class="var">x</tspan>(λ₁)</tspan></text>
+<text x="118" y="171" text-anchor="middle" fill="#51657a" font-size="23" font-weight="500"><tspan class="math" font-weight="400">⋮</tspan></text>
+<text x="118" y="216" text-anchor="middle" fill="#165ca6" font-size="23" font-weight="500"><tspan class="math" font-weight="400">μ ↦ <tspan class="var">x</tspan>(μ)</tspan></text>
+<text x="118" y="262" text-anchor="middle" fill="#51657a" font-size="23" font-weight="500"><tspan class="math" font-weight="400">⋮</tspan></text>
+<text x="118" y="295" text-anchor="middle" fill="#51657a" font-size="23" font-weight="500"><tspan class="math" font-weight="400">λ ↦ <tspan class="var">x</tspan>(λ)</tspan></text>
+<path d="M180.0 209.0 L332.4 209.0" stroke="#165ca6" stroke-width="4"/>
+<path d="M346 209 L331.40 215.72 L331.40 202.28 Z" fill="#165ca6"/>
+<text x="273" y="191" text-anchor="middle" fill="#165ca6" font-size="26" font-weight="500"><tspan class="math" font-weight="400">π<tspan font-size="74%" baseline-shift="sub">μ</tspan></tspan></text>
+<ellipse cx="391" cy="209" rx="62" ry="74" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="391" y="117" text-anchor="middle" fill="#165ca6" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan><tspan font-size="74%" baseline-shift="sub">μ</tspan></tspan></text>
+<ellipse cx="357" cy="209" rx="5" ry="5" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<text x="404" y="217" text-anchor="middle" fill="#165ca6" font-size="23" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan>(μ)</tspan></text>
+<text x="240" y="354" text-anchor="middle" fill="#165ca6" font-size="20" font-weight="500"><tspan class="math" font-weight="400">π<tspan font-size="74%" baseline-shift="sub">μ</tspan>(<tspan class="var">x</tspan>) = <tspan class="var">x</tspan>(μ)</tspan>　第 <tspan class="math" font-weight="400">μ</tspan> 成分を取り出す</text>
+<rect x="12" y="377" width="456" height="49" rx="8" fill="#edf5ff" stroke="none" stroke-width="1.8"/>
+<text x="240.0" y="407.44" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="600"><tspan class="math" font-weight="400"><tspan class="var">P</tspan> ≠ ∅</tspan> ならばすべての <tspan class="math" font-weight="400">μ ∈ Λ</tspan> で <tspan class="math" font-weight="400">π<tspan font-size="74%" baseline-shift="sub">μ</tspan></tspan> は全射</text>
+<text x="720" y="79" text-anchor="middle" fill="#162c45" font-size="28" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">W</tspan></tspan></text>
+<defs><marker id="tip67409d" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#67409d"/></marker></defs>
+<path d="M720 90 L720 149" stroke="#67409d" stroke-width="3" stroke-linecap="round" fill="none" stroke-dasharray="7 6" marker-end="url(#tip67409d)"/>
+<text x="757" y="124" text-anchor="middle" fill="#67409d" font-size="23" font-weight="500"><tspan class="math" font-weight="400">∃! <tspan class="var">f</tspan></tspan></text>
+<rect x="645" y="158" width="150" height="53" rx="10" fill="#f1eaff" stroke="#67409d" stroke-width="1.8"/>
+<text x="720" y="190" text-anchor="middle" fill="#67409d" font-size="22" font-weight="500"><tspan class="math" font-weight="400">∏<tspan font-size="74%" baseline-shift="sub">λ∈Λ</tspan> <tspan class="var">A</tspan><tspan font-size="74%" baseline-shift="sub">λ</tspan></tspan></text>
+<defs><marker id="tip096d58" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#096d58"/></marker></defs>
+<path d="M699 70 Q557 77 557 271" stroke="#096d58" stroke-width="2.5" stroke-linecap="round" fill="none" marker-end="url(#tip096d58)"/>
+<path d="M741 77 Q880 111 880 271" stroke="#096d58" stroke-width="2.5" stroke-linecap="round" fill="none" marker-end="url(#tip096d58)"/>
+<path d="M745 64 C963 64 969 342 853 342 H754 Q720 342 720 316" stroke="#096d58" stroke-width="2.5" stroke-linecap="round" fill="none" marker-end="url(#tip096d58)"/>
+<text x="565" y="120" text-anchor="middle" fill="#096d58" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="sub">λ₁</tspan></tspan></text>
+<text x="871" y="135" text-anchor="middle" fill="#096d58" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="sub">λ</tspan></tspan></text>
+<text x="805" y="363" text-anchor="middle" fill="#096d58" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="sub">λ₂</tspan></tspan></text>
+<path d="M653.0 216.0 L583.69 264.87" stroke="#165ca6" stroke-width="2.2"/>
+<path d="M575 271 L581.42 259.93 L587.59 268.67 Z" fill="#165ca6"/>
+<text x="588" y="229" text-anchor="middle" fill="#165ca6" font-size="21" font-weight="500"><tspan class="math" font-weight="400">π<tspan font-size="74%" baseline-shift="sub">λ₁</tspan></tspan></text>
+<text x="557" y="302" text-anchor="middle" fill="#162c45" font-size="25" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan><tspan font-size="74%" baseline-shift="sub">λ₁</tspan></tspan></text>
+<path d="M720.0 216.0 L720.0 260.37" stroke="#165ca6" stroke-width="2.2"/>
+<path d="M720 271 L714.65 259.37 L725.35 259.37 Z" fill="#165ca6"/>
+<text x="748" y="229" text-anchor="middle" fill="#165ca6" font-size="21" font-weight="500"><tspan class="math" font-weight="400">π<tspan font-size="74%" baseline-shift="sub">λ₂</tspan></tspan></text>
+<text x="720" y="302" text-anchor="middle" fill="#162c45" font-size="25" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan><tspan font-size="74%" baseline-shift="sub">λ₂</tspan></tspan></text>
+<path d="M787.0 216.0 L853.43 264.71" stroke="#165ca6" stroke-width="2.2"/>
+<path d="M862 271 L849.46 268.44 L855.79 259.81 Z" fill="#165ca6"/>
+<text x="844" y="229" text-anchor="middle" fill="#165ca6" font-size="21" font-weight="500"><tspan class="math" font-weight="400">π<tspan font-size="74%" baseline-shift="sub">λ</tspan></tspan></text>
+<text x="880" y="302" text-anchor="middle" fill="#162c45" font-size="25" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan><tspan font-size="74%" baseline-shift="sub">λ</tspan></tspan></text>
+<text x="639" y="302" text-anchor="middle" fill="#51657a" font-size="20" font-weight="500"><tspan class="math" font-weight="400">⋯</tspan></text>
+<text x="801" y="302" text-anchor="middle" fill="#51657a" font-size="20" font-weight="500"><tspan class="math" font-weight="400">⋯</tspan></text>
+<text x="937" y="302" text-anchor="middle" fill="#51657a" font-size="20" font-weight="500"><tspan class="math" font-weight="400">⋯</tspan></text>
+<rect x="492" y="375" width="456" height="58" rx="8" fill="#e6f7f1" stroke="none" stroke-width="1.8"/>
+<text x="720" y="394" text-anchor="middle" fill="#096d58" font-size="20" font-weight="500"><tspan class="math" font-weight="400">∀λ ∈ Λ,　π<tspan font-size="74%" baseline-shift="sub">λ</tspan> ∘ <tspan class="var">f</tspan> = <tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="sub">λ</tspan></tspan></text>
+<text x="720" y="425" text-anchor="middle" fill="#162c45" font-size="18" font-weight="500">すなわち　<tspan class="math" font-weight="400">(<tspan class="var">f</tspan>(<tspan class="var">w</tspan>))(λ) = <tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="sub">λ</tspan>(<tspan class="var">w</tspan>)</tspan></text>
+</svg>

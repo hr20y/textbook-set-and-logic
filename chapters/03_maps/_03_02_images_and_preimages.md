@@ -67,7 +67,7 @@
 
 像 $f(A)$・逆像 $f^{-1}(B)$・ファイバー $f^{-1}(\{y\})$ の概念と、後述する往復関係（$A \subseteq f^{-1}(f(A))$、$f(f^{-1}(B)) \subseteq B$）において等号がずれる仕組みを @fig-03-02-image-and-preimage に示す。
 
-![部分集合の像 f(A)・逆像 f^{-1}(B)・ファイバーおよび往復関係の視覚的イメージ](../../assets/figures/fig-03-02-image-and-preimage.svg){#fig-03-02-image-and-preimage}
+![部分集合の像・逆像・ファイバーおよび往復関係の視覚的イメージ](../../assets/figures/fig-03-02-image-and-preimage.svg){#fig-03-02-image-and-preimage}
 
 <!-- FIGURE_SPEC
 id: fig-03-02-image-and-preimage

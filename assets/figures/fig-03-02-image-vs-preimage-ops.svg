@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">像の共通部分・差集合で等号が破れる仕組み（元の合流による衝突）</title>
+<desc id="desc">二乗すると −1 と 1 はともに 1 に移る。左では交わらない二集合の像が重なり、右では 1 を取り除いても −1 の像が残る。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M480 12 L480 381" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="240" y="32" text-anchor="middle" fill="#162c45" font-size="20" font-weight="700">(a) 共通部分　<tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">A</tspan>₁ ∩ <tspan class="var">A</tspan>₂) ⊊ <tspan class="var">f</tspan>(<tspan class="var">A</tspan>₁) ∩ <tspan class="var">f</tspan>(<tspan class="var">A</tspan>₂)</tspan></text>
+<text x="720" y="32" text-anchor="middle" fill="#162c45" font-size="20" font-weight="700">(b) 差集合　<tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">A</tspan>₁) ∖ <tspan class="var">f</tspan>(<tspan class="var">A</tspan>₂) ⊊ <tspan class="var">f</tspan>(<tspan class="var">A</tspan>₁ ∖ <tspan class="var">A</tspan>₂)</tspan></text>
+<text x="240" y="65" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan>₁ = {−1},　<tspan class="var">A</tspan>₂ = {1}</tspan></text>
+<ellipse cx="110" cy="180" rx="89" ry="99" fill="#f6f8fb" stroke="#51657a" stroke-width="1.6"/>
+<text x="110" y="103" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan> = ℝ</tspan></text>
+<ellipse cx="370" cy="180" rx="89" ry="99" fill="#f6f8fb" stroke="#51657a" stroke-width="1.6"/>
+<text x="370" y="103" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">Y</tspan> = ℝ</tspan></text>
+<ellipse cx="110" cy="147" rx="53" ry="30" fill="#c6e1ff" stroke="#165ca6" stroke-width="1.6"/>
+<text x="91" y="153" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan>₁</tspan></text>
+<text x="141" y="153" text-anchor="middle" fill="#165ca6" font-size="20" font-weight="500"><tspan class="math" font-weight="400">−1</tspan></text>
+<path d="M159.0 147.0 L336.86 176.17" stroke="#165ca6" stroke-width="2.6"/>
+<path d="M348 178 L334.96 181.59 L336.79 170.43 Z" fill="#165ca6"/>
+<ellipse cx="110" cy="220" rx="53" ry="30" fill="#fff2e6" stroke="#ad470f" stroke-width="1.6"/>
+<text x="91" y="226" text-anchor="middle" fill="#ad470f" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan>₂</tspan></text>
+<text x="141" y="226" text-anchor="middle" fill="#ad470f" font-size="20" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<path d="M159.0 220.0 L336.85 191.77" stroke="#ad470f" stroke-width="2.6"/>
+<path d="M348 190 L336.75 197.51 L334.98 186.34 Z" fill="#ad470f"/>
+<text x="240" y="130" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">x</tspan>) = <tspan class="var">x</tspan>²</tspan></text>
+<ellipse cx="356" cy="184" rx="7" ry="7" fill="#952565" stroke="white" stroke-width="1.2"/>
+<text x="394" y="191" text-anchor="middle" fill="#952565" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan> = 1</tspan></text>
+<text x="240" y="305" text-anchor="middle" fill="#51657a" font-size="18" font-weight="500">異なる <tspan class="math" font-weight="400">−1</tspan> と <tspan class="math" font-weight="400">1</tspan> が同じ値に移る</text>
+<text x="240" y="338" text-anchor="middle" fill="#165ca6" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan>₁ ∩ <tspan class="var">A</tspan>₂ = ∅　⇒　<tspan class="var">f</tspan>(<tspan class="var">A</tspan>₁ ∩ <tspan class="var">A</tspan>₂) = <tspan class="var">f</tspan>(∅) = ∅</tspan></text>
+<text x="240" y="371" text-anchor="middle" fill="#952565" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">A</tspan>₁) ∩ <tspan class="var">f</tspan>(<tspan class="var">A</tspan>₂) = {1}</tspan></text>
+<text x="720" y="65" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan>₁ = {−1, 1},　<tspan class="var">A</tspan>₂ = {1}</tspan></text>
+<ellipse cx="590" cy="180" rx="89" ry="99" fill="#f6f8fb" stroke="#51657a" stroke-width="1.6"/>
+<text x="590" y="103" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan> = ℝ</tspan></text>
+<ellipse cx="850" cy="180" rx="89" ry="99" fill="#f6f8fb" stroke="#51657a" stroke-width="1.6"/>
+<text x="850" y="103" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">Y</tspan> = ℝ</tspan></text>
+<rect x="530" y="111" width="120" height="145" rx="36" fill="#edf5ff" stroke="#165ca6" stroke-width="2"/>
+<ellipse cx="590" cy="147" rx="53" ry="30" fill="#c6e1ff" stroke="#165ca6" stroke-width="1.6"/>
+<text x="571" y="153" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan>₁ ∖ <tspan class="var">A</tspan>₂</tspan></text>
+<text x="621" y="153" text-anchor="middle" fill="#165ca6" font-size="20" font-weight="500"><tspan class="math" font-weight="400">−1</tspan></text>
+<path d="M639.0 147.0 L816.86 176.17" stroke="#165ca6" stroke-width="2.6"/>
+<path d="M828 178 L814.96 181.59 L816.79 170.43 Z" fill="#165ca6"/>
+<ellipse cx="590" cy="220" rx="53" ry="30" fill="#fff2e6" stroke="#ad470f" stroke-width="1.6"/>
+<text x="571" y="226" text-anchor="middle" fill="#ad470f" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan>₂</tspan></text>
+<text x="621" y="226" text-anchor="middle" fill="#ad470f" font-size="20" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<path d="M639.0 220.0 L816.85 191.77" stroke="#ad470f" stroke-width="2.6"/>
+<path d="M828 190 L816.75 197.51 L814.98 186.34 Z" fill="#ad470f"/>
+<text x="720" y="130" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">x</tspan>) = <tspan class="var">x</tspan>²</tspan></text>
+<ellipse cx="836" cy="184" rx="7" ry="7" fill="#952565" stroke="white" stroke-width="1.2"/>
+<text x="874" y="191" text-anchor="middle" fill="#952565" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan> = 1</tspan></text>
+<text x="720" y="305" text-anchor="middle" fill="#51657a" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">A</tspan>₁) = <tspan class="var">f</tspan>(<tspan class="var">A</tspan>₂) = {1}</tspan></text>
+<text x="720" y="338" text-anchor="middle" fill="#165ca6" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">A</tspan>₁) ∖ <tspan class="var">f</tspan>(<tspan class="var">A</tspan>₂) = ∅</tspan></text>
+<text x="720" y="371" text-anchor="middle" fill="#952565" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan>₁ ∖ <tspan class="var">A</tspan>₂ = {−1}　⇒　<tspan class="var">f</tspan>(<tspan class="var">A</tspan>₁ ∖ <tspan class="var">A</tspan>₂) = {1}</tspan></text>
+<rect x="10" y="392" width="940" height="42" rx="8" fill="#f1eaff" stroke="none" stroke-width="1.8"/>
+<text x="480.0" y="418.28" text-anchor="middle" fill="#162c45" font-size="16" font-weight="600">異なる元が同じ値に移ると、像では <tspan class="math" font-weight="400">∩</tspan> や <tspan class="math" font-weight="400">∖</tspan> で等号が崩れうる。逆像では各 <tspan class="math" font-weight="400"><tspan class="var">x</tspan></tspan> の値 <tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">x</tspan>)</tspan> が一意なので等号が成り立つ。</text>
+</svg>

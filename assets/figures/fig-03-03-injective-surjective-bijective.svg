@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">単射・全射・全単射の4分類と各ファイバーの条件</title>
+<desc id="desc">各 y に入る矢印が高々1本なら単射、少なくとも1本なら全射、ちょうど1本なら全単射。右下の例では a に2本、b に0本。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M480 12 L480 528" stroke="#cfdae6" stroke-width="1.5"/>
+<path d="M12 270 L948 270" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="240" y="30" text-anchor="middle" fill="#162c45" font-size="20" font-weight="700">(a) 単射だが非全射</text>
+<ellipse cx="65" cy="145" rx="39" ry="76" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="65" y="61" text-anchor="middle" fill="#165ca6" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan></tspan></text>
+<text x="65" y="130.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="65" y="174.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<ellipse cx="215" cy="145" rx="39" ry="76" fill="#e6f7f1" stroke="#096d58" stroke-width="1.8"/>
+<text x="215" y="61" text-anchor="middle" fill="#096d58" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">Y</tspan></tspan></text>
+<text x="215" y="108.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">a</tspan></tspan></text>
+<ellipse cx="215" cy="145.0" rx="15" ry="15" fill="#ffedf0" stroke="#b3283e" stroke-width="1.8"/>
+<text x="215" y="152.0" text-anchor="middle" fill="#b3283e" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">b</tspan></tspan></text>
+<text x="215" y="196.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">c</tspan></tspan></text>
+<path d="M84.0 118.5 L184.79 106.8" stroke="#165ca6" stroke-width="2.6"/>
+<path d="M196 105.5 L184.44 112.53 L183.14 101.30 Z" fill="#165ca6"/>
+<path d="M84.0 171.5 L184.79 183.2" stroke="#165ca6" stroke-width="2.6"/>
+<path d="M196 184.5 L183.14 188.70 L184.44 177.47 Z" fill="#165ca6"/>
+<rect x="278" y="88" width="83" height="38" rx="8" fill="#e6f7f1" stroke="none" stroke-width="1.8"/>
+<text x="319.5" y="112.61" text-anchor="middle" fill="#096d58" font-size="17" font-weight="600">単射 ○</text>
+<rect x="373" y="88" width="83" height="38" rx="8" fill="#ffedf0" stroke="none" stroke-width="1.8"/>
+<text x="414.5" y="112.61" text-anchor="middle" fill="#b3283e" font-size="17" font-weight="600">全射 ×</text>
+<text x="367" y="173" text-anchor="middle" fill="#b3283e" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="super">−1</tspan>({<tspan class="var">b</tspan>}) = ∅</tspan></text>
+<text x="240" y="252" text-anchor="middle" fill="#51657a" font-size="18" font-weight="600">各 <tspan class="math" font-weight="400"><tspan class="var">y</tspan></tspan> に入る矢印は高々1本</text>
+<text x="720" y="30" text-anchor="middle" fill="#162c45" font-size="20" font-weight="700">(b) 全射だが非単射</text>
+<ellipse cx="545" cy="145" rx="39" ry="76" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="545" y="61" text-anchor="middle" fill="#165ca6" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan></tspan></text>
+<text x="545" y="108.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="545" y="152.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<text x="545" y="196.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400">3</tspan></text>
+<ellipse cx="695" cy="145" rx="39" ry="76" fill="#e6f7f1" stroke="#096d58" stroke-width="1.8"/>
+<text x="695" y="61" text-anchor="middle" fill="#096d58" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">Y</tspan></tspan></text>
+<text x="695" y="130.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">a</tspan></tspan></text>
+<text x="695" y="174.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">b</tspan></tspan></text>
+<path d="M564.0 105.5 L664.79 117.2" stroke="#ad470f" stroke-width="2.6"/>
+<path d="M676 118.5 L663.14 122.70 L664.44 111.47 Z" fill="#ad470f"/>
+<path d="M564.0 140.5 L664.79 128.8" stroke="#ad470f" stroke-width="2.6"/>
+<path d="M676 127.5 L664.44 134.53 L663.14 123.30 Z" fill="#ad470f"/>
+<path d="M564.0 184.5 L664.79 172.8" stroke="#165ca6" stroke-width="2.6"/>
+<path d="M676 171.5 L664.44 178.53 L663.14 167.30 Z" fill="#165ca6"/>
+<rect x="758" y="88" width="83" height="38" rx="8" fill="#ffedf0" stroke="none" stroke-width="1.8"/>
+<text x="799.5" y="112.61" text-anchor="middle" fill="#b3283e" font-size="17" font-weight="600">単射 ×</text>
+<rect x="853" y="88" width="83" height="38" rx="8" fill="#e6f7f1" stroke="none" stroke-width="1.8"/>
+<text x="894.5" y="112.61" text-anchor="middle" fill="#096d58" font-size="17" font-weight="600">全射 ○</text>
+<text x="847" y="173" text-anchor="middle" fill="#ad470f" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="super">−1</tspan>({<tspan class="var">a</tspan>}) = {1, 2}</tspan></text>
+<text x="720" y="252" text-anchor="middle" fill="#51657a" font-size="18" font-weight="600">各 <tspan class="math" font-weight="400"><tspan class="var">y</tspan></tspan> に入る矢印は少なくとも1本</text>
+<text x="240" y="300" text-anchor="middle" fill="#162c45" font-size="20" font-weight="700">(c) 全単射（単射かつ全射）</text>
+<ellipse cx="65" cy="415" rx="39" ry="76" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="65" y="331" text-anchor="middle" fill="#165ca6" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan></tspan></text>
+<text x="65" y="378.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="65" y="422.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<text x="65" y="466.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400">3</tspan></text>
+<ellipse cx="215" cy="415" rx="39" ry="76" fill="#e6f7f1" stroke="#096d58" stroke-width="1.8"/>
+<text x="215" y="331" text-anchor="middle" fill="#096d58" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">Y</tspan></tspan></text>
+<text x="215" y="378.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">a</tspan></tspan></text>
+<text x="215" y="422.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">b</tspan></tspan></text>
+<text x="215" y="466.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">c</tspan></tspan></text>
+<path d="M84.0 371.0 L184.71 371.0" stroke="#096d58" stroke-width="2.6"/>
+<path d="M196 371.0 L183.71 376.65 L183.71 365.35 Z" fill="#096d58"/>
+<path d="M84.0 424.0 L185.0 447.45" stroke="#096d58" stroke-width="2.6"/>
+<path d="M196 450.0 L182.75 452.73 L185.31 441.71 Z" fill="#096d58"/>
+<path d="M84.0 450.0 L185.0 426.55" stroke="#096d58" stroke-width="2.6"/>
+<path d="M196 424.0 L185.31 432.29 L182.75 421.27 Z" fill="#096d58"/>
+<rect x="278" y="358" width="83" height="38" rx="8" fill="#e6f7f1" stroke="none" stroke-width="1.8"/>
+<text x="319.5" y="382.61" text-anchor="middle" fill="#096d58" font-size="17" font-weight="600">単射 ○</text>
+<rect x="373" y="358" width="83" height="38" rx="8" fill="#e6f7f1" stroke="none" stroke-width="1.8"/>
+<text x="414.5" y="382.61" text-anchor="middle" fill="#096d58" font-size="17" font-weight="600">全射 ○</text>
+<text x="367" y="443" text-anchor="middle" fill="#096d58" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="super">−1</tspan>({<tspan class="var">y</tspan>})</tspan> は単元集合</text>
+<text x="240" y="522" text-anchor="middle" fill="#51657a" font-size="18" font-weight="600">各 <tspan class="math" font-weight="400"><tspan class="var">y</tspan></tspan> に入る矢印はちょうど1本</text>
+<text x="720" y="300" text-anchor="middle" fill="#162c45" font-size="20" font-weight="700">(d) 単射でも全射でもない</text>
+<ellipse cx="545" cy="415" rx="39" ry="76" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="545" y="331" text-anchor="middle" fill="#165ca6" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan></tspan></text>
+<text x="545" y="378.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="545" y="422.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<text x="545" y="466.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400">3</tspan></text>
+<ellipse cx="695" cy="415" rx="39" ry="76" fill="#e6f7f1" stroke="#096d58" stroke-width="1.8"/>
+<text x="695" y="331" text-anchor="middle" fill="#096d58" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">Y</tspan></tspan></text>
+<text x="695" y="378.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">a</tspan></tspan></text>
+<ellipse cx="695" cy="415.0" rx="15" ry="15" fill="#ffedf0" stroke="#b3283e" stroke-width="1.8"/>
+<text x="695" y="422.0" text-anchor="middle" fill="#b3283e" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">b</tspan></tspan></text>
+<text x="695" y="466.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">c</tspan></tspan></text>
+<path d="M564.0 371.0 L664.71 371.0" stroke="#ad470f" stroke-width="2.6"/>
+<path d="M676 371.0 L663.71 376.65 L663.71 365.35 Z" fill="#ad470f"/>
+<path d="M564.0 406.0 L665.0 382.55" stroke="#ad470f" stroke-width="2.6"/>
+<path d="M676 380.0 L665.31 388.29 L662.75 377.27 Z" fill="#ad470f"/>
+<path d="M564.0 459.0 L664.71 459.0" stroke="#165ca6" stroke-width="2.6"/>
+<path d="M676 459.0 L663.71 464.65 L663.71 453.35 Z" fill="#165ca6"/>
+<rect x="758" y="358" width="83" height="38" rx="8" fill="#ffedf0" stroke="none" stroke-width="1.8"/>
+<text x="799.5" y="382.61" text-anchor="middle" fill="#b3283e" font-size="17" font-weight="600">単射 ×</text>
+<rect x="853" y="358" width="83" height="38" rx="8" fill="#ffedf0" stroke="none" stroke-width="1.8"/>
+<text x="894.5" y="382.61" text-anchor="middle" fill="#b3283e" font-size="17" font-weight="600">全射 ×</text>
+<text x="847" y="443" text-anchor="middle" fill="#b3283e" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">a</tspan></tspan> に2本、<tspan class="math" font-weight="400"><tspan class="var">b</tspan></tspan> に0本</text>
+<text x="720" y="522" text-anchor="middle" fill="#51657a" font-size="18" font-weight="600">合流と未到達の両方がある</text>
+</svg>

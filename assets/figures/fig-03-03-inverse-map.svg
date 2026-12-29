@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">全単射の逆写像と、非単射・非全射で逆写像が存在しない理由</title>
+<desc id="desc">全単射の矢印を逆向きにすると逆写像になる。合流を反転すると行き先が二つになり、到達しない元があると反転後に行き先がなくなる。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M480 12 L480 425" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="240" y="32" text-anchor="middle" fill="#162c45" font-size="21" font-weight="700">(a) 全単射 <tspan class="math" font-weight="400"><tspan class="var">f</tspan></tspan> と逆写像 <tspan class="math" font-weight="400"><tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="super">−1</tspan></tspan></text>
+<text x="720" y="32" text-anchor="middle" fill="#162c45" font-size="21" font-weight="700">(b) 矢印の反転が写像にならない理由</text>
+<ellipse cx="93" cy="195" rx="64" ry="112" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="93" y="75" text-anchor="middle" fill="#165ca6" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan></tspan></text>
+<text x="93" y="133" text-anchor="middle" fill="#162c45" font-size="24" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="93" y="203" text-anchor="middle" fill="#162c45" font-size="24" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<text x="93" y="273" text-anchor="middle" fill="#162c45" font-size="24" font-weight="500"><tspan class="math" font-weight="400">3</tspan></text>
+<ellipse cx="387" cy="195" rx="64" ry="112" fill="#e6f7f1" stroke="#096d58" stroke-width="1.8"/>
+<text x="387" y="75" text-anchor="middle" fill="#096d58" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">Y</tspan></tspan></text>
+<text x="387" y="133" text-anchor="middle" fill="#162c45" font-size="24" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">a</tspan></tspan></text>
+<text x="387" y="203" text-anchor="middle" fill="#162c45" font-size="24" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">b</tspan></tspan></text>
+<text x="387" y="273" text-anchor="middle" fill="#162c45" font-size="24" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">c</tspan></tspan></text>
+<path d="M113.0 117.0 L355.71 117.0" stroke="#165ca6" stroke-width="2.6"/>
+<path d="M367 117 L354.71 122.65 L354.71 111.35 Z" fill="#165ca6"/>
+<defs><marker id="tip096d58" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#096d58"/></marker></defs>
+<path d="M367 133 L113 133" stroke="#096d58" stroke-width="2.4" stroke-linecap="round" fill="none" stroke-dasharray="7 6" marker-end="url(#tip096d58)"/>
+<path d="M113.0 187.0 L356.12 254.0" stroke="#165ca6" stroke-width="2.6"/>
+<path d="M367 257 L353.65 259.18 L356.65 248.28 Z" fill="#165ca6"/>
+<path d="M367 273 L113 203" stroke="#096d58" stroke-width="2.4" stroke-linecap="round" fill="none" stroke-dasharray="7 6" marker-end="url(#tip096d58)"/>
+<path d="M113.0 257.0 L356.12 190.0" stroke="#165ca6" stroke-width="2.6"/>
+<path d="M367 187 L356.65 195.72 L353.65 184.82 Z" fill="#165ca6"/>
+<path d="M367 203 L113 273" stroke="#096d58" stroke-width="2.4" stroke-linecap="round" fill="none" stroke-dasharray="7 6" marker-end="url(#tip096d58)"/>
+<text x="240" y="101" text-anchor="middle" fill="#165ca6" font-size="25" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan></tspan></text>
+<text x="240" y="169" text-anchor="middle" fill="#096d58" font-size="23" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="super">−1</tspan></tspan></text>
+<text x="240" y="349" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="super">−1</tspan> ∘ <tspan class="var">f</tspan> = </tspan>id<tspan class="math" font-weight="400"><tspan font-size="74%" baseline-shift="sub"><tspan class="var">X</tspan></tspan></tspan>　　 <tspan class="math" font-weight="400"><tspan class="var">f</tspan> ∘ <tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="super">−1</tspan> = </tspan>id<tspan class="math" font-weight="400"><tspan font-size="74%" baseline-shift="sub"><tspan class="var">Y</tspan></tspan></tspan></text>
+<rect x="12" y="376" width="456" height="52" rx="8" fill="#e6f7f1" stroke="none" stroke-width="1.8"/>
+<text x="240.0" y="409.59" text-anchor="middle" fill="#096d58" font-size="23" font-weight="600"><tspan class="math" font-weight="400"><tspan class="var">y</tspan> = <tspan class="var">f</tspan>(<tspan class="var">x</tspan>)　⇔　<tspan class="var">x</tspan> = <tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="super">−1</tspan>(<tspan class="var">y</tspan>)</tspan></text>
+<path d="M500 237 L940 237" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="720" y="76" text-anchor="middle" fill="#b3283e" font-size="18" font-weight="700">非単射の反転 → 一価性違反</text>
+<ellipse cx="565" cy="157" rx="46" ry="61" fill="#f4f7fb" stroke="#51657a" stroke-width="1.6"/>
+<text x="504" y="164" text-anchor="middle" fill="#162c45" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan></tspan></text>
+<text x="565" y="139.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="565" y="189.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<ellipse cx="875" cy="157" rx="46" ry="61" fill="#f4f7fb" stroke="#51657a" stroke-width="1.6"/>
+<text x="936" y="164" text-anchor="middle" fill="#162c45" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">Y</tspan></tspan></text>
+<text x="875" y="164.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">a</tspan></tspan></text>
+<path d="M585.0 123.0 L844.71 136.47" stroke="#a4b4c6" stroke-width="2"/>
+<path d="M855 137 L843.45 141.61 L843.98 131.22 Z" fill="#a4b4c6"/>
+<path d="M855.0 150.0 L596.29 142.33" stroke="#b3283e" stroke-width="2.6"/>
+<path d="M585 142 L597.45 136.71 L597.12 148.01 Z" fill="#b3283e"/>
+<path d="M585.0 191.0 L844.71 177.53" stroke="#a4b4c6" stroke-width="2"/>
+<path d="M855 177 L843.98 182.78 L843.45 172.39 Z" fill="#a4b4c6"/>
+<path d="M855.0 164.0 L596.29 171.67" stroke="#b3283e" stroke-width="2.6"/>
+<path d="M585 172 L597.12 165.99 L597.45 177.29 Z" fill="#b3283e"/>
+<text x="720" y="217" text-anchor="middle" fill="#b3283e" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">a</tspan></tspan> の行き先が2つ</text>
+<text x="720" y="269" text-anchor="middle" fill="#b3283e" font-size="18" font-weight="700">非全射の反転 → 全域性違反</text>
+<ellipse cx="565" cy="350" rx="46" ry="61" fill="#f4f7fb" stroke="#51657a" stroke-width="1.6"/>
+<text x="504" y="357" text-anchor="middle" fill="#162c45" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan></tspan></text>
+<text x="565" y="357.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<ellipse cx="875" cy="350" rx="46" ry="61" fill="#f4f7fb" stroke="#51657a" stroke-width="1.6"/>
+<text x="936" y="357" text-anchor="middle" fill="#162c45" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">Y</tspan></tspan></text>
+<text x="875" y="332.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">a</tspan></tspan></text>
+<text x="875" y="382.0" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">b</tspan></tspan></text>
+<path d="M585.0 342.0 L844.74 317.95" stroke="#a4b4c6" stroke-width="2"/>
+<path d="M855 317 L844.23 323.22 L843.27 312.87 Z" fill="#a4b4c6"/>
+<path d="M855.0 334.0 L595.59 357.06" stroke="#096d58" stroke-width="2.2"/>
+<path d="M585 358 L596.11 351.64 L597.06 362.30 Z" fill="#096d58"/>
+<ellipse cx="842" cy="375" rx="13" ry="13" fill="#ffedf0" stroke="none" stroke-width="1.6"/>
+<text x="842" y="382" text-anchor="middle" fill="#b3283e" font-size="20" font-weight="700">×</text>
+<text x="720" y="407" text-anchor="middle" fill="#b3283e" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">b</tspan></tspan> の行き先がない</text>
+</svg>
