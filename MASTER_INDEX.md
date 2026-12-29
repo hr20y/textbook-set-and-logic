@@ -72,6 +72,17 @@
 | $R\vert_A$ | 二項関係 $R \subseteq X \times X$ の部分集合 $A \subseteq X$ への制限（$R \cap (A \times A)$） | `_04_01_binary_relations.md` (`#def-04-01-relation-operations`) |
 | $a \mid b$, $a \nmid b$ | 整除関係（$a$ が $b$ を割り切る：$\exists k,\; b = ak$）／割り切らない（$\mathbb{N}$ 上・$\mathbb{Z}$ 上で台集合を明示して使用） | `_04_01_binary_relations.md` (`#exm-04-01-basic-relations`) |
 | $\equiv_m$, $a \equiv b \pmod{m}$ | 固定した $m \in \mathbb{N}$ に対する $\mathbb{Z}$ 上の法 $m$ の合同関係（$\exists k \in \mathbb{Z},\; a - b = mk$；1.2 節の論理的同値 $\equiv$ とは区別する） | `_04_01_binary_relations.md` (`#exm-04-01-basic-relations`) |
+| $f^*(S)$ | 写像 $f: X \to Y$ による二項関係 $S \subseteq Y \times Y$ の引き戻し（$\{(x_1, x_2) \in X \times X \mid f(x_1) \mathrel{S} f(x_2)\}$） | `_04_01_binary_relations.md`（演習問題 6；同値関係での本文定義は `_04_02_equivalence_relations_and_quotients.md` `#prp-04-02-equivalence-basic-constructions`） |
+| $R_f$ | 写像 $f: X \to Y$ の定める二項関係・核同値関係（$f^*(\Delta_Y) = \{(x_1, x_2) \in X \times X \mid f(x_1) = f(x_2)\}$） | `_04_01_binary_relations.md`（演習問題 6；本文での正式定義は `_04_02_equivalence_relations_and_quotients.md` `#prp-04-02-equivalence-basic-constructions`） |
+| $\sim$, $\not\sim$ | 同値関係の中置記号（同値である）／否定（同値でない） | `_04_02_equivalence_relations_and_quotients.md` (`#def-04-02-equivalence-relation`) |
+| $\operatorname{Eq}(X)$ | 集合 $X$ 上の同値関係全体の集合（$\subseteq \mathcal{P}(X \times X)$） | `_04_02_equivalence_relations_and_quotients.md` (`#def-04-02-equivalence-relation`) |
+| $\sim_f$ | 写像 $f: X \to Y$ の核同値関係 $R_f$ の中置記号（$x_1 \sim_f x_2 \Leftrightarrow f(x_1) = f(x_2)$） | `_04_02_equivalence_relations_and_quotients.md` (`#prp-04-02-equivalence-basic-constructions`) |
+| $\overline{R}$ | 二項関係 $R \subseteq X \times X$ の同値閉包（$R$ を含む最小の同値関係） | `_04_02_equivalence_relations_and_quotients.md` (`#prp-04-02-equivalence-basic-constructions`) |
+| $[x]_R$, $[x]_\sim$, $[x]$, $[a]_m$ | 同値関係 $R$（$\sim$, $\equiv_m$）に関する元 $x$ の同値類（$\{y \in X \mid x \mathrel{R} y\}$） | `_04_02_equivalence_relations_and_quotients.md` (`#def-04-02-equivalence-class`) |
+| $X / R$, $X / {\sim}$ | 集合 $X$ の同値関係 $R$（$\sim$）による商集合（$\{[x]_R \mid x \in X\} \subseteq \mathcal{P}(X)$） | `_04_02_equivalence_relations_and_quotients.md` (`#def-04-02-quotient-set`) |
+| $\mathbb{Z} / m\mathbb{Z}$ | 固定した $m \in \mathbb{N}$ に対する法 $m$ の剰余類集合（商集合 $\mathbb{Z} / {\equiv_m}$） | `_04_02_equivalence_relations_and_quotients.md` (`#exm-04-02-quotient-examples`) |
+| $\mathcal{D}$, $\operatorname{Part}(X)$ | 集合 $X$ の分割（$\mathcal{D} \subseteq \mathcal{P}(X)$）および分割全体の集合（$\subseteq \mathcal{P}(\mathcal{P}(X))$） | `_04_02_equivalence_relations_and_quotients.md` (`#def-04-02-partition`) |
+| $R_{\mathcal{D}}$ | 分割 $\mathcal{D} \in \operatorname{Part}(X)$ から誘導される同値関係（$\{(x, y) \in X \times X \mid \exists B \in \mathcal{D},\; (x \in B \land y \in B)\}$） | `_04_02_equivalence_relations_and_quotients.md` (`#prp-04-02-relation-from-partition`) |
 
 ---
 
@@ -123,6 +134,10 @@
 | `#def-04-01-special-relations` | 代表的な二項関係（対角集合・空関係・全関係・補関係） | `chapters/04_relations/_04_01_binary_relations.md` |
 | `#def-04-01-relation-operations` | 逆関係・関係の合成・部分集合への制限 | `chapters/04_relations/_04_01_binary_relations.md` |
 | `#def-04-01-fundamental-properties` | 反射律・対称律・反対称律・推移律（および非反射律・非対称律） | `chapters/04_relations/_04_01_binary_relations.md` |
+| `#def-04-02-equivalence-relation` | 同値関係および同値関係全体の集合 $\operatorname{Eq}(X)$ | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
+| `#def-04-02-equivalence-class` | 同値類と代表元 | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
+| `#def-04-02-quotient-set` | 商集合と完全代表系 | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
+| `#def-04-02-partition` | 集合の分割（ブロック）および分割全体の集合 $\operatorname{Part}(X)$ | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
 
 ---
 
@@ -193,6 +208,12 @@
 | `#thm-04-01-set-theoretic-characterization` | 二項関係の基本性質の集合論的特徴づけ（$\Delta_X \subseteq R$, $R^{-1} = R$, $R \cap R^{-1} \subseteq \Delta_X$, $R \circ R \subseteq R$, 非反射律・非対称律） | `#thm-01-02-implication-laws`, `#thm-01-03-quantifier-negation`, `#thm-01-04-inference-laws`, `#def-02-01-set-equality`, `#def-02-01-subset`, `#prp-02-01-inclusion-properties`, `#def-02-01-empty-set`, `#prp-02-01-empty-set-properties`, `#def-02-02-union-intersection`, `#thm-02-02-basic-laws`, `#prp-02-02-subset-equivalences`, `#def-04-01-special-relations`, `#def-04-01-relation-operations`, `#prp-04-01-relation-operation-properties`, `#def-04-01-fundamental-properties` | `chapters/04_relations/_04_01_binary_relations.md` |
 | `#cor-04-01-symmetric-and-antisymmetric` | 対称律と反対称律が両立する関係（対称かつ反対称 $\Leftrightarrow R \subseteq \Delta_X \Rightarrow$ 推移的；反射かつ対称かつ反対称 $\Leftrightarrow R = \Delta_X$） | `#prp-02-01-inclusion-properties`, `#thm-02-02-basic-laws`, `#prp-02-02-inclusion-and-operations`, `#prp-04-01-relation-operation-properties`, `#thm-04-01-set-theoretic-characterization` | `chapters/04_relations/_04_01_binary_relations.md` |
 | `#prp-04-01-preservation-of-properties` | 基本性質の保存則（逆関係 $R^{-1}$・部分集合への制限 $R\vert_A$・空でない族の共通部分 $\bigcap_{\lambda \in \Lambda} R_\lambda$） | `#def-02-01-empty-set`, `#prp-02-02-inclusion-and-operations`, `#def-02-04-general-union-intersection`, `#prp-02-04-basic-properties`, `#def-04-01-relation-operations`, `#prp-04-01-relation-operation-properties`, `#def-04-01-fundamental-properties`, `#thm-04-01-set-theoretic-characterization` | `chapters/04_relations/_04_01_binary_relations.md` |
+| `#prp-04-02-equivalence-basic-constructions` | 同値関係の基本構成と保存則（最小・最大、制限、共通部分、写像による引き戻し・核同値関係 $R_f$、同値閉包 $\overline{R}$ の存在と一意性） | `#prp-02-01-inclusion-properties`, `#prp-02-04-basic-properties`, `#def-04-01-binary-relation`, `#def-04-01-special-relations`, `#def-04-01-relation-operations`, `#prp-04-01-relation-operation-properties`, `#thm-04-01-set-theoretic-characterization`, `#prp-04-01-preservation-of-properties`, `#def-04-02-equivalence-relation` | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
+| `#thm-04-02-equivalence-class-properties` | 同値類の基本定理（非空性、相等と関係の同値性、交わりの有無による二者択一、全体の被覆） | `#thm-01-02-contrapositive`, `#prp-02-01-inclusion-properties`, `#def-02-01-empty-set`, `#def-02-02-union-intersection`, `#def-02-04-general-union-intersection`, `#prp-02-04-empty-index`, `#prp-02-04-basic-properties`, `#def-04-02-equivalence-relation`, `#def-04-02-equivalence-class` | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
+| `#cor-04-02-quotient-is-partition` | 商集合の分割性（$X / R \in \operatorname{Part}(X)$）および写像の核同値関係によるファイバー分解（$[x]_{R_f} = f^{-1}(\{f(x)\})$） | `#def-02-01-set-equality`, `#def-03-01-map`, `#def-03-02-image-and-preimage`, `#prp-04-02-equivalence-basic-constructions`, `#def-04-02-equivalence-class`, `#thm-04-02-equivalence-class-properties`, `#def-04-02-quotient-set`, `#def-04-02-partition` | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
+| `#prp-04-02-relation-from-partition` | 分割から誘導される同値関係 $R_{\mathcal{D}}$（同値性・$[x]_{R_{\mathcal{D}}} = B$・$X / R_{\mathcal{D}} = \mathcal{D}$） | `#thm-01-02-basic-laws`, `#def-04-02-equivalence-relation`, `#def-04-02-equivalence-class`, `#def-04-02-quotient-set`, `#def-04-02-partition` | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
+| `#thm-04-02-equivalence-partition-bijection` | 同値関係と分割の基本定理（$\Phi: \operatorname{Eq}(X) \to \operatorname{Part}(X)$ と $\Psi: \operatorname{Part}(X) \to \operatorname{Eq}(X)$ が互いに逆写像をなす全単射であること） | `#prp-03-01-map-equality`, `#thm-03-03-inverse-existence-uniqueness`, `#def-04-02-equivalence-relation`, `#def-04-02-equivalence-class`, `#thm-04-02-equivalence-class-properties`, `#def-04-02-partition`, `#cor-04-02-quotient-is-partition`, `#prp-04-02-relation-from-partition` | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
+| `#prp-04-02-refinement` | 同値関係の包含と分割の細分（$R_1 \subseteq R_2 \Leftrightarrow \forall x,\; [x]_{R_1} \subseteq [x]_{R_2} \Leftrightarrow$ 細分、およびブロックの和集合分解） | `#prp-02-04-basic-properties`, `#def-04-02-equivalence-relation`, `#def-04-02-equivalence-class`, `#thm-04-02-equivalence-class-properties`, `#def-04-02-quotient-set`, `#def-04-02-partition` | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
 
 ---
 
@@ -242,6 +263,11 @@
 | 関係の合成の向き | 合成写像 $g \circ f$ と整合させ、$S \circ R$ は右側 $R$ を先にたどり左側 $S$ を次にたどる向き（$G_{g \circ f} = G_g \circ G_f$）で統一する | `chapters/04_relations/_04_01_binary_relations.md` |
 | 反対称律・非対称律・非反射律の区別 | 反対称律は $x \neq y$ の双方向矢印のみ禁止（自己ループ可）、非対称律は $x = y$ を含むすべての逆向き矢印を禁止（非反射的かつ反対称的と同値）として厳密に区別する | `chapters/04_relations/_04_01_binary_relations.md` |
 | 論理的同値 $\equiv$ と整数の合同 $\equiv_m$ の区別 | 1.2 節の論理的同値 $A \equiv B$ と、$\mathbb{Z}$ 上の法 $m$ の合同関係 $a \equiv_m b$（慣用表記 $a \equiv b \pmod{m}$）は同じ $\equiv$ 記号を用いるため、法 $m$ の明示（下付き添字 $\equiv_m$ または $\pmod{m}$）によって明確に区別する | `chapters/04_relations/_04_01_binary_relations.md` |
+| 同値類と商集合の記法 | 同値類は $[x]_R$・$[x]_\sim$（文脈明白時は $[x]$、法 $m$ では $[a]_m$）、商集合は $X / R$・$X / {\sim}$（法 $m$ の剰余類集合は $\mathbb{Z} / m\mathbb{Z}$）で統一する | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
+| 分割の記号とブロック | べき集合 $\mathcal{P}(X)$ との衝突を避けるため、集合の分割には $\mathcal{D} \subseteq \mathcal{P}(X)$、分割全体の集合には $\operatorname{Part}(X)$、同値関係全体の集合には $\operatorname{Eq}(X)$ を用いる。分割の各元を「ブロック」と呼ぶ | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
+| 核同値関係とファイバー分解 | 写像 $f: X \to Y$ に対し $x_1 \sim_f x_2 \Leftrightarrow f(x_1) = f(x_2)$ で定まる同値関係 $R_f$ を「核同値関係」と呼び、$[x]_{R_f} = f^{-1}(\{f(x)\})$ により $X / R_f$ が空でないファイバーからなる定義域 $X$ の分割を与える（4.3 節の標準分解へ接続） | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
+| 完全代表系と選択公理 | 各同値類からちょうど1元ずつ含む部分集合 $S \subseteq X$ を「完全代表系」と呼ぶ。一般の商集合に対する存在は第6章の選択公理に譲る | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
+| 分割の細分 | 分割 $X / R_1$ の各ブロックが $X / R_2$ のあるブロックに含まれるとき（$R_1 \subseteq R_2$ と同値）、$X / R_1$ を $X / R_2$ の「細分（refinement）」と呼ぶ | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
 
 ---
 
@@ -273,3 +299,6 @@
 | `#fig-04-01-relation-representations` | 有限集合上の二項関係の3つの表現と代表的な二項関係 | `assets/figures/fig-04-01-relation-representations.svg` | `chapters/04_relations/_04_01_binary_relations.md` |
 | `#fig-04-01-four-properties` | 二項関係の4つの基本性質（反射律・対称律・反対称律・推移律）の視覚的特徴 | `assets/figures/fig-04-01-four-properties.svg` | `chapters/04_relations/_04_01_binary_relations.md` |
 | `#fig-04-01-pitfalls-and-map` | 対称律と反対称律の独立性・孤立点による誤証明の反例・次節以降への展開マップ | `assets/figures/fig-04-01-pitfalls-and-map.svg` | `chapters/04_relations/_04_01_binary_relations.md` |
+| `#fig-04-02-equivalence-classes-and-quotient` | 同値関係から同値類によるグループ分けを経て商集合を構成する手順と代表元の非一意性 | `assets/figures/fig-04-02-equivalence-classes-and-quotient.svg` | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
+| `#fig-04-02-concrete-quotients` | 代表的な3つの商集合の視覚化（Z/3Z の剰余類・R/Z の完全代表系・整数対の比の同値類） | `assets/figures/fig-04-02-concrete-quotients.svg` | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
+| `#fig-04-02-eq-partition-bijection` | 同値関係と分割の全単射対応および3元集合上の全5通りの細分階層 | `assets/figures/fig-04-02-eq-partition-bijection.svg` | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
