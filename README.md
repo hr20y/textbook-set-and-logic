@@ -13,9 +13,10 @@ Antigravity（Gemini）（構成・執筆）、ユーザー（レビュー・Git
 | ステップ | 担当 | やること |
 |---|---|---|
 | **1. スコープ・シラバス確定** | Antigravity + ユーザー | Antigravity が `SYLLABUS.md`・`_quarto.yml`・`MASTER_INDEX.md`・`index.md` を作成。ユーザーが確認し `git commit`。 |
-| **2. 節の執筆（Phase 3）** | Antigravity + ユーザー | 前提確認のうえ、Antigravity が章親ファイル＋`_NN_MM_*.md`（`{{< include >}}`）構成で本文を作成し `MASTER_INDEX.md`・`SYLLABUS.md`（新章時は `_quarto.yml`）を更新。ユーザーが差分確認し `git commit`。 |
-| **3. 図表生成・検証・ビルド** | Codex | 同じローカルフォルダで `AGENTS.md` に従って図表生成・機械的整合性チェック（`scripts/validate.py`）・`quarto render`・自己完結型配布用 HTML 生成を実行。 |
-| **4. 確認・配布・コミット** | ユーザー | `_book/index.html` や `scripts/preview.cmd`・`scripts/standalone.cmd` で仕上がりを確認し、生成された図表・スクリプトを `git commit` / `git push`（あわせて `SYLLABUS.md` の図表待ち節を `[x]` に更新）。 |
+| **2. 節の執筆（Phase 3・反復）** | Antigravity + ユーザー | 前提確認のうえ、Antigravity が章親ファイル＋`_NN_MM_*.md`（`{{< include >}}`）構成で本文を作成し `MASTER_INDEX.md`・`SYLLABUS.md`（図表待ち節は `[w]`、新章時は `_quarto.yml`）を更新。ユーザーが本文差分を確認し `git commit`（この段階では図表生成・ビルドは行わない）。 |
+| **3. 章単位の論理レビュー** | Antigravity + ユーザー | 1章分の全節の本文執筆が完了したタイミングで章全体を横断レビューし、必要な修正と `SYLLABUS.md` の `章レビュー` 更新を行ったうえで `git commit`。 |
+| **4. 図表生成・検証・ビルド（章末まとめ実行）** | Codex | 章レビュー完了後、明示的な指示を受けて `AGENTS.md` に従い章内の図表生成・機械的整合性チェック（`scripts/validate.py`）・`quarto render`・自己完結型配布用 HTML 生成をまとめて実行（※節途中の `commit` / `push` のみの依頼では実行しない）。 |
+| **5. 確認・配布・コミット** | ユーザー | `_book/index.html` や `scripts/preview.cmd`・`scripts/standalone.cmd` で仕上がりを確認し、生成された図表・スクリプトを `git commit` / `git push`（あわせて `SYLLABUS.md` の図表待ち節 `[w]` を `[x]` に一括更新）。 |
 
 ## プレビューと配布用 HTML の生成
 
