@@ -45,6 +45,16 @@
 | $(A_\lambda)_{\lambda \in \Lambda}$, $(A_i)_{i=1}^{n}$, $(A_n)_{n=1}^{\infty}$ | 添字集合 $\Lambda$ 上の添字付き集合族（有限族・集合列） | `_02_04_indexed_families.md` (`#def-02-04-set-family`) |
 | $\bigcup_{\lambda \in \Lambda} A_\lambda$, $\bigcup \mathcal{F}$, $\bigcup_{n=1}^{\infty} A_n$ | 添字付き集合族・集合族の一般の和集合（$\exists \lambda \in \Lambda,\; x \in A_\lambda$） | `_02_04_indexed_families.md` (`#def-02-04-general-union-intersection`) |
 | $\bigcap_{\lambda \in \Lambda} A_\lambda$, $\bigcap \mathcal{F}$, $\bigcap_{n=1}^{\infty} A_n$ | 添字付き集合族・集合族の一般の共通部分（$\forall \lambda \in \Lambda,\; x \in A_\lambda$；$\Lambda \neq \emptyset$ または全体集合 $U$ 固定） | `_02_04_indexed_families.md` (`#def-02-04-general-union-intersection`) |
+| $f: X \to Y$, $X \xrightarrow{f} Y$ | 集合 $X$ から $Y$ への写像（三つ組 $(X, Y, G_f)$） | `_03_01_definition_of_maps.md` (`#def-03-01-map`) |
+| $f(x)$, $x \mapsto f(x)$ | 元 $x \in X$ における写像 $f$ の値および元の対応規則 | `_03_01_definition_of_maps.md` (`#def-03-01-map`) |
+| $\operatorname{dom}(f)$, $\operatorname{cod}(f)$, $G_f$, $\operatorname{Im}(f)$ | 写像 $f$ の定義域・終域・グラフ・値域（像） | `_03_01_definition_of_maps.md` (`#def-03-01-map`) |
+| $\mathrm{id}_X$ | 集合 $X$ 上の恒等写像（$x \mapsto x$） | `_03_01_definition_of_maps.md` (`#def-03-01-basic-maps`) |
+| $\iota: A \to X$, $A \hookrightarrow X$, $\iota_{A, X}$ | 部分集合 $A \subseteq X$ からの包含写像（$a \mapsto a$） | `_03_01_definition_of_maps.md` (`#def-03-01-basic-maps`) |
+| $c_b$ | 固定元 $b \in Y$ への定値写像（$x \mapsto b$） | `_03_01_definition_of_maps.md` (`#def-03-01-basic-maps`) |
+| $\pi_1$, $\pi_2$ | 直積集合 $X \times Y$ からの第1射影・第2射影 | `_03_01_definition_of_maps.md` (`#def-03-01-basic-maps`) |
+| $\chi_A$ | 部分集合 $A \subseteq X$ の特性関数（定義関数）$X \to \{0, 1\}$ | `_03_01_definition_of_maps.md` (`#def-03-01-basic-maps`) |
+| $f\vert_A$ | 写像 $f: X \to Y$ の部分集合 $A \subseteq X$ への制限 | `_03_01_definition_of_maps.md` (`#def-03-01-restriction-and-extension`) |
+| $Y^X$, $\operatorname{Map}(X, Y)$ | $X$ から $Y$ への写像全体の集合（配置集合） | `_03_01_definition_of_maps.md` (`#def-03-01-set-of-maps`) |
 
 ---
 
@@ -80,6 +90,11 @@
 | `#def-02-04-set-family` | 集合族と添字付き集合族 | `chapters/02_sets/_02_04_indexed_families.md` |
 | `#def-02-04-general-union-intersection` | 一般の和集合と共通部分 | `chapters/02_sets/_02_04_indexed_families.md` |
 | `#def-02-04-pairwise-disjoint` | 対ごとに互いに素な集合族 | `chapters/02_sets/_02_04_indexed_families.md` |
+| `#def-03-01-correspondence` | 対応とグラフ | `chapters/03_maps/_03_01_definition_of_maps.md` |
+| `#def-03-01-map` | 写像・定義域・終域・値・値域 | `chapters/03_maps/_03_01_definition_of_maps.md` |
+| `#def-03-01-basic-maps` | 代表的な写像（恒等写像・包含写像・定値写像・射影・特性関数） | `chapters/03_maps/_03_01_definition_of_maps.md` |
+| `#def-03-01-restriction-and-extension` | 写像の制限と拡張 | `chapters/03_maps/_03_01_definition_of_maps.md` |
+| `#def-03-01-set-of-maps` | 写像全体の集合（配置集合） | `chapters/03_maps/_03_01_definition_of_maps.md` |
 
 ---
 
@@ -123,6 +138,11 @@
 | `#cor-02-04-double-distributive` | 2つの添字集合にわたる分配法則（$\Lambda \times M$ 上の展開） | `#def-02-01-set-equality`, `#thm-02-02-basic-laws`, `#thm-02-03-ordered-pair-equality`, `#def-02-03-cartesian-product`, `#prp-02-03-cartesian-product-empty-and-subset`, `#def-02-04-general-union-intersection`, `#thm-02-04-general-distributive` | `chapters/02_sets/_02_04_indexed_families.md` |
 | `#thm-02-04-general-demorgan` | 一般のド・モルガンの法則（差集合形・補集合形） | `#thm-01-03-quantifier-negation`, `#prp-02-01-inclusion-properties`, `#def-02-02-difference`, `#def-02-02-universal-and-complement`, `#thm-02-02-basic-laws`, `#def-02-04-general-union-intersection`, `#prp-02-04-empty-index`, `#prp-02-04-basic-properties` | `chapters/02_sets/_02_04_indexed_families.md` |
 | `#prp-02-04-same-index-operations` | 同一添字集合上の2つの集合族の演算（和と和・交と交の等式、混在時の一方向包含） | `#thm-01-03-quantifier-distribution`, `#thm-01-04-inference-laws`, `#def-02-01-set-equality`, `#prp-02-01-vacuous-quantifiers`, `#def-02-02-union-intersection`, `#thm-02-02-basic-laws`, `#def-02-04-general-union-intersection`, `#prp-02-04-empty-index` | `chapters/02_sets/_02_04_indexed_families.md` |
+| `#prp-03-01-map-equality` | 写像の相等条件（定義域・終域・各点での値の一致） | `#prp-01-01-biconditional-decomposition`, `#prp-02-01-inclusion-properties`, `#def-02-03-cartesian-product`, `#prp-02-03-n-tuple-equality`, `#def-03-01-map` | `chapters/03_maps/_03_01_definition_of_maps.md` |
+| `#prp-03-01-restriction-properties` | 写像の制限の正当性・一意性と基本性質（$f\vert_X = f$, $(f\vert_A)\vert_B = f\vert_B$） | `#thm-01-04-inference-laws`, `#prp-02-02-inclusion-and-operations`, `#prp-02-02-subset-equivalences`, `#def-02-03-cartesian-product`, `#def-03-01-map`, `#prp-03-01-map-equality`, `#def-03-01-restriction-and-extension` | `chapters/03_maps/_03_01_definition_of_maps.md` |
+| `#prp-03-01-gluing-maps` | 写像の貼り合わせ（$X = A \cup B$ 上で共通部分一致時の共通拡張の一意存在） | `#thm-01-04-inference-laws`, `#prp-02-01-inclusion-properties`, `#prp-02-01-vacuous-quantifiers`, `#def-02-02-union-intersection`, `#def-02-03-cartesian-product`, `#prp-02-03-cartesian-product-empty-and-subset`, `#def-03-01-map`, `#prp-03-01-map-equality`, `#def-03-01-restriction-and-extension`, `#prp-03-01-restriction-properties` | `chapters/03_maps/_03_01_definition_of_maps.md` |
+| `#lem-03-01-map-in-ambient-set` | 写像の所在（$f \in \{X\} \times \{Y\} \times \mathcal{P}(X \times Y)$） | `#def-02-03-power-set`, `#def-02-03-cartesian-product`, `#def-02-03-finite-cartesian-product`, `#def-03-01-map` | `chapters/03_maps/_03_01_definition_of_maps.md` |
+| `#prp-03-01-boundary-maps` | 空集合・単元集合に関する写像全体の集合（空写像の一意存在、$\emptyset^X = \emptyset$、$\{b\}^X = \{c_b\}$） | `#thm-01-04-inference-laws`, `#def-02-01-set-equality`, `#prp-02-01-inclusion-properties`, `#def-02-01-empty-set`, `#prp-02-01-empty-set-properties`, `#prp-02-01-vacuous-quantifiers`, `#prp-02-03-cartesian-product-empty-and-subset`, `#def-03-01-map`, `#prp-03-01-map-equality`, `#def-03-01-basic-maps`, `#def-03-01-set-of-maps` | `chapters/03_maps/_03_01_definition_of_maps.md` |
 
 ---
 
@@ -147,11 +167,17 @@
 | べき集合の表記 | べき集合は $\mathcal{P}(A)$ で統一する（$\mathfrak{P}(A)$ や $2^A$ は補足紹介にとどめる） | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
 | 順序対の定義と運用 | クラトフスキーの定義 $(a, b) = \{\{a\}, \{a, b\}\}$ で導入し、相等条件証明後は抽象的性質 $(a, b) = (c, d) \Leftrightarrow a = c \land b = d$ を基本として用いる | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
 | 有限個の直積と非結合性 | 帰納的定義 $A_1 \times \dots \times A_n = (A_1 \times \dots \times A_{n-1}) \times A_n$（$\prod_{i=1}^n A_i$、$n$ 重直積は $A^n$）を採用し、集合の相等としての結合法則 $(A \times B) \times C = A \times (B \times C)$ は一般には成り立たないことを明記する | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
-| 添字付き集合族の表記 | 単なる集合 $\{A_\lambda \mid \lambda \in \Lambda\}$ との混同を避けるため $(A_\lambda)_{\lambda \in \Lambda}$ で統一する（写像としての厳密位置づけは 3.1 節で回収） | `chapters/02_sets/_02_04_indexed_families.md` |
+| 添字付き集合族の表記 | 単なる集合 $\{A_\lambda \mid \lambda \in \Lambda\}$ との混同を避けるため $(A_\lambda)_{\lambda \in \Lambda}$ で統一する（写像としての厳密位置づけは 3.1 節で回収済み） | `chapters/02_sets/_02_04_indexed_families.md` |
 | 空な添字集合の共通部分 | 全体集合を固定しない場合は $\Lambda \neq \emptyset$ を課し、全体集合 $U$ を固定した場合は $\bigcap_{\lambda \in \emptyset} A_\lambda = U$ とする | `chapters/02_sets/_02_04_indexed_families.md` |
 | 対ごとに互いに素 | 相異なる任意の添字 $\lambda \neq \mu$ で $A_\lambda \cap A_\mu = \emptyset$ となることを「対ごとに互いに素（pairwise disjoint）」で統一し、$\bigcap_{\lambda \in \Lambda} A_\lambda = \emptyset$ と区別する（0・1添字では前者は空虚な真、ちょうど2添字では同値、3添字以上では前者が真に強い） | `chapters/02_sets/_02_04_indexed_families.md` |
 | 開区間と順序対の記法 | 実数の開区間 $(a, b)$ と順序対 $(a, b)$ は同一の丸括弧記法を用いるため文脈で区別する | `chapters/02_sets/_02_04_indexed_families.md` |
 | 継承的集合 | $1 \in H$ かつ $\forall x \in \mathbb{R},\; (x \in H \Rightarrow x + 1 \in H)$ を満たす部分集合 $H \subseteq \mathbb{R}$ を「継承的集合（帰納的集合）」と呼ぶ（2.4 節コラム。最小の継承的集合は $\mathbb{N}_0$ との混同を避け $H_0$ と表記） | `chapters/02_sets/_02_04_indexed_families.md` |
+| 写像の三つ組定義 | 終域の区別を厳密に保つため、写像は順序 $3$ 組 $f = (X, Y, G_f)$（$G_f \subseteq X \times Y$）として定義する | `chapters/03_maps/_03_01_definition_of_maps.md` |
+| 矢印 $\to$ と $\mapsto$ の使い分け | 集合間の写像には $f: X \to Y$、元から値への対応には $x \mapsto f(x)$ を用いる | `chapters/03_maps/_03_01_definition_of_maps.md` |
+| 終域と値域の区別 | 終域 $\operatorname{cod}(f) = Y$ と値域 $\operatorname{Im}(f) = \{f(x) \mid x \in X\} \subseteq Y$ を厳密に区別する（一般の部分集合の像 $f(A)$ は 3.2 節） | `chapters/03_maps/_03_01_definition_of_maps.md` |
+| well-defined 性 | 規則による定義が全域性（終域への所属）と一価性（表示非依存性）を満たし矛盾なく写像を定めること（商集合上の本格的扱いは 4.3 節） | `chapters/03_maps/_03_01_definition_of_maps.md` |
+| 写像全体の集合の表記 | 指数記法 $Y^X$ を基本表記とし、定義域・終域の向きを明示したい場面では $\operatorname{Map}(X, Y)$ も併用する | `chapters/03_maps/_03_01_definition_of_maps.md` |
+| 空写像 | 空集合 $\emptyset$ から任意の集合 $Y$ への唯一の写像 $(\emptyset, Y, \emptyset) \in Y^\emptyset$ を「空写像（empty map）」と呼ぶ | `chapters/03_maps/_03_01_definition_of_maps.md` |
 
 ---
 
@@ -170,3 +196,5 @@
 | `#fig-02-03-cartesian-product-geometry` | 直積集合の格子点表示（非可換性）と和集合に関する包含関係の幾何学的イメージ | `assets/figures/fig-02-03-cartesian-product-geometry.svg` | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
 | `#fig-02-04-indexed-family-overview` | 添字付き集合族の構造と一般の和集合・共通部分・補集合の対応 | `assets/figures/fig-02-04-indexed-family-overview.svg` | `chapters/02_sets/_02_04_indexed_families.md` |
 | `#fig-02-04-infinite-intervals` | 無限個の実数区間列における和集合・共通部分の挙動 | `assets/figures/fig-02-04-infinite-intervals.svg` | `chapters/02_sets/_02_04_indexed_families.md` |
+| `#fig-03-01-correspondence-and-map` | 対応と写像の違い（矢印図とグラフ表示の対応） | `assets/figures/fig-03-01-correspondence-and-map.svg` | `chapters/03_maps/_03_01_definition_of_maps.md` |
+| `#fig-03-01-restriction-and-extension` | 写像の制限 f\|_A、拡張の非一意性、および2つの写像の貼り合わせ | `assets/figures/fig-03-01-restriction-and-extension.svg` | `chapters/03_maps/_03_01_definition_of_maps.md` |

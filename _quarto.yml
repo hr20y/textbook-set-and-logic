@@ -11,6 +11,7 @@ book:
     - index.md
     - chapters/01_logic/01_logic.md
     - chapters/02_sets/02_sets.md
+    - chapters/03_maps/03_maps.md
 
 format:
   html:
