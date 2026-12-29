@@ -36,6 +36,11 @@
 | $A \cap B$ | 共通部分（$x \in A \land x \in B$ を満たす元全体）。$A \cap B = \emptyset$ のとき互いに素 | `_02_02_set_operations.md` (`#def-02-02-union-intersection`) |
 | $A \setminus B$ | 差集合（$A$ に属し $B$ に属さない元全体、$\{x \in A \mid x \notin B\}$） | `_02_02_set_operations.md` (`#def-02-02-difference`) |
 | $U$, $A^c$ | 全体集合 $U$ および $U$ に関する $A \subseteq U$ の補集合（$A^c = U \setminus A$） | `_02_02_set_operations.md` (`#def-02-02-universal-and-complement`) |
+| $\mathcal{P}(A)$ | 集合 $A$ のべき集合（$X \in \mathcal{P}(A) \Leftrightarrow X \subseteq A$） | `_02_03_power_sets_and_cartesian_products.md` (`#def-02-03-power-set`) |
+| $(a, b)$ | 対象 $a, b$ の順序対（クラトフスキーの定義 $\{\{a\}, \{a, b\}\}$） | `_02_03_power_sets_and_cartesian_products.md` (`#def-02-03-ordered-pair`) |
+| $A \times B$ | 集合 $A, B$ の直積集合（$\{(a, b) \mid a \in A \land b \in B\}$） | `_02_03_power_sets_and_cartesian_products.md` (`#def-02-03-cartesian-product`) |
+| $(a_1, \dots, a_n)$ | 対象 $a_1, \dots, a_n$ の順序 $n$ 組（$n \in \mathbb{N}$ に関する帰納的定義） | `_02_03_power_sets_and_cartesian_products.md` (`#def-02-03-finite-cartesian-product`) |
+| $A_1 \times \dots \times A_n$, $\prod_{i=1}^{n} A_i$, $A^n$ | 有限個の集合の直積集合および $A$ の $n$ 重直積 | `_02_03_power_sets_and_cartesian_products.md` (`#def-02-03-finite-cartesian-product`) |
 
 ---
 
@@ -64,6 +69,10 @@
 | `#def-02-02-union-intersection` | 和集合・共通部分・互いに素 | `chapters/02_sets/_02_02_set_operations.md` |
 | `#def-02-02-difference` | 差集合 | `chapters/02_sets/_02_02_set_operations.md` |
 | `#def-02-02-universal-and-complement` | 全体集合と補集合 | `chapters/02_sets/_02_02_set_operations.md` |
+| `#def-02-03-power-set` | べき集合 | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
+| `#def-02-03-ordered-pair` | 順序対（クラトフスキーの定義） | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
+| `#def-02-03-cartesian-product` | 直積集合 | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
+| `#def-02-03-finite-cartesian-product` | 順序 $n$ 組と有限個の直積集合 | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
 
 ---
 
@@ -92,6 +101,14 @@
 | `#prp-02-02-inclusion-and-operations` | 集合演算と包含関係・差集合の基本性質（単調性・$A \setminus B = A \cap B^c$ 等） | `#def-01-01-conjunction`, `#def-01-01-disjunction`, `#thm-01-02-basic-laws`, `#thm-01-02-contrapositive`, `#thm-01-04-inference-laws`, `#def-02-01-set-equality`, `#def-02-01-subset`, `#def-02-02-union-intersection`, `#def-02-02-difference`, `#def-02-02-universal-and-complement`, `#thm-02-02-basic-laws` | `chapters/02_sets/_02_02_set_operations.md` |
 | `#prp-02-02-subset-equivalences` | 包含関係の同値な特徴づけ（$A \subseteq B \Leftrightarrow A \cap B = A \Leftrightarrow A \cup B = B \Leftrightarrow A \setminus B = \emptyset \Leftrightarrow B^c \subseteq A^c$） | `#prp-01-02-equivalence-properties`, `#thm-01-02-basic-laws`, `#thm-01-02-implication-laws`, `#thm-01-02-contrapositive`, `#thm-01-04-inference-laws`, `#def-02-01-subset`, `#prp-02-01-inclusion-properties`, `#def-02-01-empty-set`, `#prp-02-01-empty-set-properties`, `#def-02-02-difference`, `#def-02-02-universal-and-complement`, `#thm-02-02-basic-laws`, `#prp-02-02-inclusion-and-operations` | `chapters/02_sets/_02_02_set_operations.md` |
 | `#thm-02-02-demorgan` | 集合におけるド・モルガンの法則（差集合形・補集合形） | `#thm-01-02-basic-laws`, `#thm-01-04-inference-laws`, `#def-02-01-set-equality`, `#def-02-01-subset`, `#prp-02-01-inclusion-properties`, `#def-02-02-union-intersection`, `#def-02-02-difference`, `#def-02-02-universal-and-complement`, `#prp-02-02-inclusion-and-operations` | `chapters/02_sets/_02_02_set_operations.md` |
+| `#prp-02-03-power-set-basic` | べき集合の基本性質（$\emptyset, A \in \mathcal{P}(A)$・単調性・相等） | `#prp-01-01-biconditional-decomposition`, `#thm-01-04-inference-laws`, `#def-02-01-set-equality`, `#def-02-01-subset`, `#prp-02-01-inclusion-properties`, `#def-02-01-empty-set`, `#prp-02-01-empty-set-properties`, `#def-02-03-power-set` | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
+| `#prp-02-03-power-set-operations` | べき集合と集合演算の関係（$\mathcal{P}(A \cap B) = \mathcal{P}(A) \cap \mathcal{P}(B)$ 等） | `#thm-01-04-inference-laws`, `#prp-02-01-inclusion-properties`, `#def-02-02-union-intersection`, `#prp-02-02-inclusion-and-operations`, `#def-02-03-power-set`, `#prp-02-03-power-set-basic` | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
+| `#thm-02-03-ordered-pair-equality` | 順序対の相等条件（$(a, b) = (c, d) \Leftrightarrow a = c \land b = d$） | `#prp-01-01-biconditional-decomposition`, `#thm-01-02-basic-laws`, `#thm-01-04-inference-laws`, `#def-02-01-set-equality`, `#def-02-03-ordered-pair` | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
+| `#lem-02-03-ordered-pair-in-double-power-set` | 順序対の所在（$a \in A, b \in B \Rightarrow (a, b) \in \mathcal{P}(\mathcal{P}(A \cup B))$） | `#prp-02-02-inclusion-and-operations`, `#def-02-03-power-set`, `#def-02-03-ordered-pair` | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
+| `#prp-02-03-cartesian-product-empty-and-subset` | 直積集合と空集合・包含関係（空集合条件・非空仮定下の包含/相等） | `#thm-01-02-basic-laws`, `#thm-01-02-contrapositive`, `#thm-01-04-inference-laws`, `#prp-02-01-inclusion-properties`, `#def-02-01-empty-set`, `#thm-02-03-ordered-pair-equality`, `#lem-02-03-ordered-pair-in-double-power-set`, `#def-02-03-cartesian-product` | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
+| `#thm-02-03-cartesian-product-operations` | 直積集合と集合演算の分配法則（$\cup, \cap, \setminus$ および $(A \times B) \cap (C \times D)$） | `#def-01-01-disjunction`, `#thm-01-02-basic-laws`, `#thm-01-04-inference-laws`, `#def-02-01-set-equality`, `#prp-02-01-inclusion-properties`, `#def-02-02-union-intersection`, `#def-02-02-difference`, `#thm-02-02-basic-laws`, `#thm-02-03-ordered-pair-equality`, `#def-02-03-cartesian-product` | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
+| `#prp-02-03-n-tuple-equality` | 順序 $n$ 組の相等条件 | `#prp-01-04-mathematical-induction`, `#thm-02-03-ordered-pair-equality`, `#def-02-03-finite-cartesian-product` | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
+| `#cor-02-03-finite-product-empty` | 有限個の直積の空集合条件（$A_1 \times \dots \times A_n = \emptyset \Leftrightarrow \exists i,\; A_i = \emptyset$） | `#thm-01-02-contrapositive`, `#thm-01-03-quantifier-negation`, `#prp-01-04-mathematical-induction`, `#prp-02-03-cartesian-product-empty-and-subset`, `#def-02-03-finite-cartesian-product` | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
 
 ---
 
@@ -113,6 +130,9 @@
 | 差集合の表記 | 差集合は $A \setminus B$ で統一する（$B \subseteq A$ は仮定しない） | `chapters/02_sets/_02_02_set_operations.md` |
 | 補集合の表記と全体集合 | 全体集合 $U$ を固定したうえで $A \subseteq U$ の補集合を $A^c$（全体集合を明示するときは $U \setminus A$）で統一する | `chapters/02_sets/_02_02_set_operations.md` |
 | 互いに素 | 2つの集合 $A, B$ が $A \cap B = \emptyset$ を満たすことを「互いに素（disjoint）」で統一する | `chapters/02_sets/_02_02_set_operations.md` |
+| べき集合の表記 | べき集合は $\mathcal{P}(A)$ で統一する（$\mathfrak{P}(A)$ や $2^A$ は補足紹介にとどめる） | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
+| 順序対の定義と運用 | クラトフスキーの定義 $(a, b) = \{\{a\}, \{a, b\}\}$ で導入し、相等条件証明後は抽象的性質 $(a, b) = (c, d) \Leftrightarrow a = c \land b = d$ を基本として用いる | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
+| 有限個の直積と非結合性 | 帰納的定義 $A_1 \times \dots \times A_n = (A_1 \times \dots \times A_{n-1}) \times A_n$（$\prod_{i=1}^n A_i$、$n$ 重直積は $A^n$）を採用し、集合の相等としての結合法則 $(A \times B) \times C = A \times (B \times C)$ は一般には成り立たないことを明記する | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
 
 ---
 
@@ -127,3 +147,5 @@
 | `#fig-02-01-subset-and-membership` | 包含関係（⊆・⊊）と帰属関係（∈）の違いおよび集合の階層構造 | `assets/figures/fig-02-01-subset-and-membership.svg` | `chapters/02_sets/_02_01_sets_and_subsets.md` |
 | `#fig-02-02-basic-operations` | 4つの基本集合演算のベン図と対応する論理条件 | `assets/figures/fig-02-02-basic-operations.svg` | `chapters/02_sets/_02_02_set_operations.md` |
 | `#fig-02-02-demorgan-venn` | 集合におけるド・モルガンの法則のベン図による視覚的確認 | `assets/figures/fig-02-02-demorgan-venn.svg` | `chapters/02_sets/_02_02_set_operations.md` |
+| `#fig-02-03-power-set-lattice` | べき集合 P({1, 2, 3}) の包含関係による階層構造 | `assets/figures/fig-02-03-power-set-lattice.svg` | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
+| `#fig-02-03-cartesian-product-geometry` | 直積集合の格子点表示（非可換性）と和集合に関する包含関係の幾何学的イメージ | `assets/figures/fig-02-03-cartesian-product-geometry.svg` | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
