@@ -41,6 +41,10 @@
 | $A \times B$ | 集合 $A, B$ の直積集合（$\{(a, b) \mid a \in A \land b \in B\}$） | `_02_03_power_sets_and_cartesian_products.md` (`#def-02-03-cartesian-product`) |
 | $(a_1, \dots, a_n)$ | 対象 $a_1, \dots, a_n$ の順序 $n$ 組（$n \in \mathbb{N}$ に関する帰納的定義） | `_02_03_power_sets_and_cartesian_products.md` (`#def-02-03-finite-cartesian-product`) |
 | $A_1 \times \dots \times A_n$, $\prod_{i=1}^{n} A_i$, $A^n$ | 有限個の集合の直積集合および $A$ の $n$ 重直積 | `_02_03_power_sets_and_cartesian_products.md` (`#def-02-03-finite-cartesian-product`) |
+| $\mathcal{F}$ | 集合族（元がすべて集合であるような集合） | `_02_04_indexed_families.md` (`#def-02-04-set-family`) |
+| $(A_\lambda)_{\lambda \in \Lambda}$, $(A_i)_{i=1}^{n}$, $(A_n)_{n=1}^{\infty}$ | 添字集合 $\Lambda$ 上の添字付き集合族（有限族・集合列） | `_02_04_indexed_families.md` (`#def-02-04-set-family`) |
+| $\bigcup_{\lambda \in \Lambda} A_\lambda$, $\bigcup \mathcal{F}$, $\bigcup_{n=1}^{\infty} A_n$ | 添字付き集合族・集合族の一般の和集合（$\exists \lambda \in \Lambda,\; x \in A_\lambda$） | `_02_04_indexed_families.md` (`#def-02-04-general-union-intersection`) |
+| $\bigcap_{\lambda \in \Lambda} A_\lambda$, $\bigcap \mathcal{F}$, $\bigcap_{n=1}^{\infty} A_n$ | 添字付き集合族・集合族の一般の共通部分（$\forall \lambda \in \Lambda,\; x \in A_\lambda$；$\Lambda \neq \emptyset$ または全体集合 $U$ 固定） | `_02_04_indexed_families.md` (`#def-02-04-general-union-intersection`) |
 
 ---
 
@@ -73,6 +77,9 @@
 | `#def-02-03-ordered-pair` | 順序対（クラトフスキーの定義） | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
 | `#def-02-03-cartesian-product` | 直積集合 | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
 | `#def-02-03-finite-cartesian-product` | 順序 $n$ 組と有限個の直積集合 | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
+| `#def-02-04-set-family` | 集合族と添字付き集合族 | `chapters/02_sets/_02_04_indexed_families.md` |
+| `#def-02-04-general-union-intersection` | 一般の和集合と共通部分 | `chapters/02_sets/_02_04_indexed_families.md` |
+| `#def-02-04-pairwise-disjoint` | 対ごとに互いに素な集合族 | `chapters/02_sets/_02_04_indexed_families.md` |
 
 ---
 
@@ -109,6 +116,12 @@
 | `#thm-02-03-cartesian-product-operations` | 直積集合と集合演算の分配法則（$\cup, \cap, \setminus$ および $(A \times B) \cap (C \times D)$） | `#def-01-01-disjunction`, `#thm-01-02-basic-laws`, `#thm-01-04-inference-laws`, `#def-02-01-set-equality`, `#prp-02-01-inclusion-properties`, `#def-02-02-union-intersection`, `#def-02-02-difference`, `#thm-02-02-basic-laws`, `#thm-02-03-ordered-pair-equality`, `#def-02-03-cartesian-product` | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
 | `#prp-02-03-n-tuple-equality` | 順序 $n$ 組の相等条件 | `#prp-01-04-mathematical-induction`, `#thm-02-03-ordered-pair-equality`, `#def-02-03-finite-cartesian-product` | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
 | `#cor-02-03-finite-product-empty` | 有限個の直積の空集合条件（$A_1 \times \dots \times A_n = \emptyset \Leftrightarrow \exists i,\; A_i = \emptyset$） | `#thm-01-02-contrapositive`, `#thm-01-03-quantifier-negation`, `#prp-01-04-mathematical-induction`, `#prp-02-03-cartesian-product-empty-and-subset`, `#def-02-03-finite-cartesian-product` | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
+| `#prp-02-04-empty-index` | 空な添字集合に対する和集合と共通部分（$\bigcup_{\lambda \in \emptyset} A_\lambda = \emptyset$、$U$ 固定時の $\bigcap_{\lambda \in \emptyset} A_\lambda = U$） | `#thm-01-02-basic-laws`, `#def-02-01-set-equality`, `#def-02-01-empty-set`, `#prp-02-01-empty-set-properties`, `#prp-02-01-vacuous-quantifiers`, `#def-02-04-general-union-intersection` | `chapters/02_sets/_02_04_indexed_families.md` |
+| `#prp-02-04-basic-properties` | 一般の和集合・共通部分の基本性質（包含・和集合の最小性・共通部分の最大性・単調性） | `#prp-01-01-biconditional-decomposition`, `#thm-01-04-inference-laws`, `#prp-02-01-inclusion-properties`, `#prp-02-01-vacuous-quantifiers`, `#def-02-04-general-union-intersection`, `#prp-02-04-empty-index` | `chapters/02_sets/_02_04_indexed_families.md` |
+| `#thm-02-04-general-distributive` | 一般の分配法則（$B \cap \bigcup A_\lambda$、$B \cup \bigcap A_\lambda$） | `#def-01-01-disjunction`, `#thm-01-02-basic-laws`, `#thm-01-04-inference-laws`, `#prp-02-01-inclusion-properties`, `#def-02-02-union-intersection`, `#thm-02-02-basic-laws`, `#def-02-04-general-union-intersection`, `#prp-02-04-empty-index` | `chapters/02_sets/_02_04_indexed_families.md` |
+| `#cor-02-04-double-distributive` | 2つの添字集合にわたる分配法則（$\Lambda \times M$ 上の展開） | `#def-02-01-set-equality`, `#thm-02-02-basic-laws`, `#def-02-03-cartesian-product`, `#prp-02-03-cartesian-product-empty-and-subset`, `#def-02-04-general-union-intersection`, `#thm-02-04-general-distributive` | `chapters/02_sets/_02_04_indexed_families.md` |
+| `#thm-02-04-general-demorgan` | 一般のド・モルガンの法則（差集合形・補集合形） | `#thm-01-03-quantifier-negation`, `#prp-02-01-inclusion-properties`, `#def-02-02-difference`, `#def-02-02-universal-and-complement`, `#thm-02-02-basic-laws`, `#def-02-04-general-union-intersection`, `#prp-02-04-empty-index`, `#prp-02-04-basic-properties` | `chapters/02_sets/_02_04_indexed_families.md` |
+| `#prp-02-04-same-index-operations` | 同一添字集合上の2つの集合族の演算（和と和・交と交の等式、混在時の一方向包含） | `#thm-01-03-quantifier-distribution`, `#thm-01-04-inference-laws`, `#def-02-01-set-equality`, `#prp-02-01-vacuous-quantifiers`, `#def-02-02-union-intersection`, `#def-02-04-general-union-intersection` | `chapters/02_sets/_02_04_indexed_families.md` |
 
 ---
 
@@ -133,6 +146,10 @@
 | べき集合の表記 | べき集合は $\mathcal{P}(A)$ で統一する（$\mathfrak{P}(A)$ や $2^A$ は補足紹介にとどめる） | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
 | 順序対の定義と運用 | クラトフスキーの定義 $(a, b) = \{\{a\}, \{a, b\}\}$ で導入し、相等条件証明後は抽象的性質 $(a, b) = (c, d) \Leftrightarrow a = c \land b = d$ を基本として用いる | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
 | 有限個の直積と非結合性 | 帰納的定義 $A_1 \times \dots \times A_n = (A_1 \times \dots \times A_{n-1}) \times A_n$（$\prod_{i=1}^n A_i$、$n$ 重直積は $A^n$）を採用し、集合の相等としての結合法則 $(A \times B) \times C = A \times (B \times C)$ は一般には成り立たないことを明記する | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
+| 添字付き集合族の表記 | 単なる集合 $\{A_\lambda \mid \lambda \in \Lambda\}$ との混同を避けるため $(A_\lambda)_{\lambda \in \Lambda}$ で統一する（写像としての厳密位置づけは 3.1 節で回収） | `chapters/02_sets/_02_04_indexed_families.md` |
+| 空な添字集合の共通部分 | 全体集合を固定しない場合は $\Lambda \neq \emptyset$ を課し、全体集合 $U$ を固定した場合は $\bigcap_{\lambda \in \emptyset} A_\lambda = U$ とする | `chapters/02_sets/_02_04_indexed_families.md` |
+| 対ごとに互いに素 | 相異なる任意の添字 $\lambda \neq \mu$ で $A_\lambda \cap A_\mu = \emptyset$ となることを「対ごとに互いに素（pairwise disjoint）」で統一し、$\bigcap_{\lambda \in \Lambda} A_\lambda = \emptyset$ と区別する | `chapters/02_sets/_02_04_indexed_families.md` |
+| 継承的集合 | $1 \in H$ かつ $\forall x \in \mathbb{R},\; (x \in H \Rightarrow x + 1 \in H)$ を満たす部分集合 $H \subseteq \mathbb{R}$ を「継承的集合（帰納的集合）」と呼ぶ（2.4 節コラム） | `chapters/02_sets/_02_04_indexed_families.md` |
 
 ---
 
@@ -149,3 +166,5 @@
 | `#fig-02-02-demorgan-venn` | 集合におけるド・モルガンの法則のベン図による視覚的確認 | `assets/figures/fig-02-02-demorgan-venn.svg` | `chapters/02_sets/_02_02_set_operations.md` |
 | `#fig-02-03-power-set-lattice` | べき集合 P({1, 2, 3}) の包含関係による階層構造 | `assets/figures/fig-02-03-power-set-lattice.svg` | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
 | `#fig-02-03-cartesian-product-geometry` | 直積集合の格子点表示（非可換性）と和集合に関する包含関係の幾何学的イメージ | `assets/figures/fig-02-03-cartesian-product-geometry.svg` | `chapters/02_sets/_02_03_power_sets_and_cartesian_products.md` |
+| `#fig-02-04-indexed-family-overview` | 添字付き集合族の構造と一般の和集合・共通部分・補集合の対応 | `assets/figures/fig-02-04-indexed-family-overview.svg` | `chapters/02_sets/_02_04_indexed_families.md` |
+| `#fig-02-04-infinite-intervals` | 無限個の実数区間列における和集合・共通部分の挙動 | `assets/figures/fig-02-04-infinite-intervals.svg` | `chapters/02_sets/_02_04_indexed_families.md` |
