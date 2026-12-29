@@ -32,6 +32,10 @@
 | $A \subseteq B$, $A \nsubseteq B$ | 部分集合（$A$ は $B$ に含まれる）／非包含 | `_02_01_sets_and_subsets.md` (`#def-02-01-subset`) |
 | $A \subsetneq B$ | 真部分集合（$A \subseteq B$ かつ $A \neq B$） | `_02_01_sets_and_subsets.md` (`#def-02-01-subset`) |
 | $\emptyset$ | 空集合（元を1つももたない唯一の集合、$\{\}$ とも表記） | `_02_01_sets_and_subsets.md` (`#def-02-01-empty-set`) |
+| $A \cup B$ | 和集合（$x \in A \lor x \in B$ を満たす元全体） | `_02_02_set_operations.md` (`#def-02-02-union-intersection`) |
+| $A \cap B$ | 共通部分（$x \in A \land x \in B$ を満たす元全体）。$A \cap B = \emptyset$ のとき互いに素 | `_02_02_set_operations.md` (`#def-02-02-union-intersection`) |
+| $A \setminus B$ | 差集合（$A$ に属し $B$ に属さない元全体、$\{x \in A \mid x \notin B\}$） | `_02_02_set_operations.md` (`#def-02-02-difference`) |
+| $U$, $A^c$ | 全体集合 $U$ および $U$ に関する $A \subseteq U$ の補集合（$A^c = U \setminus A$） | `_02_02_set_operations.md` (`#def-02-02-universal-and-complement`) |
 
 ---
 
@@ -57,6 +61,9 @@
 | `#def-02-01-set-equality` | 集合の相等（外延性の原理） | `chapters/02_sets/_02_01_sets_and_subsets.md` |
 | `#def-02-01-subset` | 部分集合と真部分集合 | `chapters/02_sets/_02_01_sets_and_subsets.md` |
 | `#def-02-01-empty-set` | 空集合 | `chapters/02_sets/_02_01_sets_and_subsets.md` |
+| `#def-02-02-union-intersection` | 和集合・共通部分・互いに素 | `chapters/02_sets/_02_02_set_operations.md` |
+| `#def-02-02-difference` | 差集合 | `chapters/02_sets/_02_02_set_operations.md` |
+| `#def-02-02-universal-and-complement` | 全体集合と補集合 | `chapters/02_sets/_02_02_set_operations.md` |
 
 ---
 
@@ -81,6 +88,10 @@
 | `#prp-02-01-predicate-and-subset` | 述語と部分集合の対応 | `#prp-01-01-biconditional-decomposition`, `#thm-01-03-quantifier-distribution`, `#thm-01-04-inference-laws`, `#def-02-01-subset`, `#prp-02-01-inclusion-properties` | `chapters/02_sets/_02_01_sets_and_subsets.md` |
 | `#prp-02-01-empty-set-properties` | 空集合の基本性質（$\emptyset \subseteq A$）と一意性 | `#def-01-01-implication`, `#def-02-01-subset`, `#prp-02-01-inclusion-properties`, `#def-02-01-empty-set` | `chapters/02_sets/_02_01_sets_and_subsets.md` |
 | `#prp-02-01-vacuous-quantifiers` | 空集合上の量化子（空虚な真・偽） | `#def-01-01-conjunction`, `#def-01-01-implication`, `#def-02-01-empty-set` | `chapters/02_sets/_02_01_sets_and_subsets.md` |
+| `#thm-02-02-basic-laws` | 集合演算の基本法則（べき等・交換・結合・分配・吸収・同一・支配・補元・二重補集合） | `#def-01-01-disjunction`, `#prp-01-02-equivalence-properties`, `#thm-01-02-basic-laws`, `#thm-01-04-inference-laws`, `#def-02-01-set-equality`, `#def-02-01-subset`, `#prp-02-01-inclusion-properties`, `#def-02-01-empty-set`, `#prp-02-01-empty-set-properties`, `#def-02-02-union-intersection`, `#def-02-02-universal-and-complement` | `chapters/02_sets/_02_02_set_operations.md` |
+| `#prp-02-02-inclusion-and-operations` | 集合演算と包含関係・差集合の基本性質（単調性・$A \setminus B = A \cap B^c$ 等） | `#def-01-01-conjunction`, `#def-01-01-disjunction`, `#thm-01-02-basic-laws`, `#thm-01-02-contrapositive`, `#thm-01-04-inference-laws`, `#def-02-01-set-equality`, `#def-02-01-subset`, `#def-02-02-union-intersection`, `#def-02-02-difference`, `#def-02-02-universal-and-complement`, `#thm-02-02-basic-laws` | `chapters/02_sets/_02_02_set_operations.md` |
+| `#prp-02-02-subset-equivalences` | 包含関係の同値な特徴づけ（$A \subseteq B \Leftrightarrow A \cap B = A \Leftrightarrow A \cup B = B \Leftrightarrow A \setminus B = \emptyset \Leftrightarrow B^c \subseteq A^c$） | `#prp-01-02-equivalence-properties`, `#thm-01-02-basic-laws`, `#thm-01-02-implication-laws`, `#thm-01-02-contrapositive`, `#thm-01-04-inference-laws`, `#def-02-01-subset`, `#prp-02-01-inclusion-properties`, `#def-02-01-empty-set`, `#prp-02-01-empty-set-properties`, `#def-02-02-difference`, `#def-02-02-universal-and-complement`, `#thm-02-02-basic-laws`, `#prp-02-02-inclusion-and-operations` | `chapters/02_sets/_02_02_set_operations.md` |
+| `#thm-02-02-demorgan` | 集合におけるド・モルガンの法則（差集合形・補集合形） | `#thm-01-02-basic-laws`, `#thm-01-04-inference-laws`, `#def-02-01-set-equality`, `#def-02-01-subset`, `#prp-02-01-inclusion-properties`, `#def-02-02-union-intersection`, `#def-02-02-difference`, `#def-02-02-universal-and-complement`, `#prp-02-02-inclusion-and-operations` | `chapters/02_sets/_02_02_set_operations.md` |
 
 ---
 
@@ -99,6 +110,9 @@
 | 基本証明技法の呼称 | 直接証明、対偶証明法、背理法、場合分け、数学的帰納法、累積帰納法（完全帰納法）で統一する | `chapters/01_logic/_01_04_proof_techniques.md` |
 | 内包的記法の表記 | 既知の集合 $U$ から述語で切り出す $\{x \in U \mid P(x)\}$ を基本とし、区切り記号は縦棒 $\mid$ で統一する | `chapters/02_sets/_02_01_sets_and_subsets.md` |
 | 空集合と空虚な真 | 空集合は $\emptyset$ で統一し、任意の集合 $X$（$\emptyset$ を含む）上で $\forall x \in X,\; P(x)$ を $\forall x,\; (x \in X \Rightarrow P(x))$、$\exists x \in X,\; P(x)$ を $\exists x,\; (x \in X \land P(x))$ として扱う（1.3 節の先取りを回収） | `chapters/02_sets/_02_01_sets_and_subsets.md` |
+| 差集合の表記 | 差集合は $A \setminus B$ で統一する（$B \subseteq A$ は仮定しない） | `chapters/02_sets/_02_02_set_operations.md` |
+| 補集合の表記と全体集合 | 全体集合 $U$ を固定したうえで $A \subseteq U$ の補集合を $A^c$（全体集合を明示するときは $U \setminus A$）で統一する | `chapters/02_sets/_02_02_set_operations.md` |
+| 互いに素 | 2つの集合 $A, B$ が $A \cap B = \emptyset$ を満たすことを「互いに素（disjoint）」で統一する | `chapters/02_sets/_02_02_set_operations.md` |
 
 ---
 
@@ -111,3 +125,5 @@
 | `#fig-01-04-proof-strategies` | 含意 P ⇒ Q に対する3つの証明構造（直接証明・対偶証明法・背理法）の比較 | `assets/figures/fig-01-04-proof-strategies.svg` | `chapters/01_logic/_01_04_proof_techniques.md` |
 | `#fig-01-04-induction-comparison` | 通常の数学的帰納法と累積帰納法における依存構造の比較 | `assets/figures/fig-01-04-induction-comparison.svg` | `chapters/01_logic/_01_04_proof_techniques.md` |
 | `#fig-02-01-subset-and-membership` | 包含関係（⊆・⊊）と帰属関係（∈）の違いおよび集合の階層構造 | `assets/figures/fig-02-01-subset-and-membership.svg` | `chapters/02_sets/_02_01_sets_and_subsets.md` |
+| `#fig-02-02-basic-operations` | 4つの基本集合演算のベン図と対応する論理条件 | `assets/figures/fig-02-02-basic-operations.svg` | `chapters/02_sets/_02_02_set_operations.md` |
+| `#fig-02-02-demorgan-venn` | 集合におけるド・モルガンの法則のベン図による視覚的確認 | `assets/figures/fig-02-02-demorgan-venn.svg` | `chapters/02_sets/_02_02_set_operations.md` |
