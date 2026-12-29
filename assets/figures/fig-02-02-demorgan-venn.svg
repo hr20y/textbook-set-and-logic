@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">集合におけるド・モルガンの法則のベン図による視覚的確認</title>
+<desc id="desc">青の斜線は A の補集合、橙の斜線は B の補集合。上段では両方が交差する領域が和集合の補集合に、下段では少なくとも一方がある領域が共通部分の補集合に等しい。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<defs><pattern id="outside-a" patternUnits="userSpaceOnUse" width="12" height="12" patternTransform="rotate(45)"><path d="M6.0 0 v12" stroke="#6795c8" stroke-width="1.5"/></pattern></defs>
+<defs><pattern id="outside-b" patternUnits="userSpaceOnUse" width="12" height="12" patternTransform="rotate(-45)"><path d="M6.0 0 v12" stroke="#dd9260" stroke-width="1.5"/></pattern></defs>
+<text x="450" y="127" text-anchor="middle" fill="#165ca6" font-size="38" font-weight="700">=</text>
+<text x="221" y="28" text-anchor="middle" fill="#165ca6" font-size="25" font-weight="500"><tspan class="math" font-weight="400">(<tspan class="var">A</tspan> ∪ <tspan class="var">B</tspan>)<tspan font-size="74%" baseline-shift="super"><tspan class="var">c</tspan></tspan></tspan></text>
+<rect x="37" y="41" width="368" height="150" rx="0" fill="#cde6ff" stroke="none" stroke-width="1.8"/>
+<ellipse cx="178" cy="116" rx="63" ry="63" fill="white" stroke="none" stroke-width="1.6"/>
+<ellipse cx="264" cy="116" rx="63" ry="63" fill="white" stroke="none" stroke-width="1.6"/>
+<rect x="37" y="41" width="368" height="150" rx="0" fill="none" stroke="#51657a" stroke-width="1.8"/>
+<ellipse cx="178" cy="116" rx="63" ry="63" fill="none" stroke="#162c45" stroke-width="2"/>
+<ellipse cx="264" cy="116" rx="63" ry="63" fill="none" stroke="#162c45" stroke-width="2"/>
+<text x="158" y="123" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan></tspan></text>
+<text x="284" y="123" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">B</tspan></tspan></text>
+<text x="382" y="70" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">U</tspan></tspan></text>
+<text x="679" y="28" text-anchor="middle" fill="#165ca6" font-size="25" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan><tspan font-size="74%" baseline-shift="super"><tspan class="var">c</tspan></tspan> ∩ <tspan class="var">B</tspan><tspan font-size="74%" baseline-shift="super"><tspan class="var">c</tspan></tspan></tspan></text>
+<rect x="495" y="41" width="368" height="150" rx="0" fill="#cde6ff" stroke="none" stroke-width="1.8"/>
+<ellipse cx="636" cy="116" rx="63" ry="63" fill="white" stroke="none" stroke-width="1.6"/>
+<ellipse cx="722" cy="116" rx="63" ry="63" fill="white" stroke="none" stroke-width="1.6"/>
+<path d="M495 41 h368 v150 h-368 Z M573 116 a63 63 0 1 0 126 0 a63 63 0 1 0 -126 0 Z" fill="url(#outside-a)" fill-rule="evenodd"/>
+<path d="M495 41 h368 v150 h-368 Z M659 116 a63 63 0 1 0 126 0 a63 63 0 1 0 -126 0 Z" fill="url(#outside-b)" fill-rule="evenodd"/>
+<rect x="495" y="41" width="368" height="150" rx="0" fill="none" stroke="#51657a" stroke-width="1.8"/>
+<ellipse cx="636" cy="116" rx="63" ry="63" fill="none" stroke="#162c45" stroke-width="2"/>
+<ellipse cx="722" cy="116" rx="63" ry="63" fill="none" stroke="#162c45" stroke-width="2"/>
+<rect x="601" y="102" width="30" height="28" rx="6" fill="white" stroke="none" stroke-width="1.8"/>
+<text x="616" y="123" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan></tspan></text>
+<rect x="727" y="102" width="30" height="28" rx="6" fill="white" stroke="none" stroke-width="1.8"/>
+<text x="742" y="123" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">B</tspan></tspan></text>
+<rect x="825" y="49" width="30" height="28" rx="6" fill="white" stroke="none" stroke-width="1.8"/>
+<text x="840" y="70" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">U</tspan></tspan></text>
+<text x="450" y="331" text-anchor="middle" fill="#096d58" font-size="38" font-weight="700">=</text>
+<text x="221" y="232" text-anchor="middle" fill="#096d58" font-size="25" font-weight="500"><tspan class="math" font-weight="400">(<tspan class="var">A</tspan> ∩ <tspan class="var">B</tspan>)<tspan font-size="74%" baseline-shift="super"><tspan class="var">c</tspan></tspan></tspan></text>
+<rect x="37" y="245" width="368" height="150" rx="0" fill="#c8f1df" stroke="none" stroke-width="1.8"/>
+<defs><clipPath id="a221"><circle cx="178" cy="320" r="63"/></clipPath></defs><g clip-path="url(#a221)">
+<ellipse cx="264" cy="320" rx="63" ry="63" fill="white" stroke="none" stroke-width="1.6"/>
+</g>
+<rect x="37" y="245" width="368" height="150" rx="0" fill="none" stroke="#51657a" stroke-width="1.8"/>
+<ellipse cx="178" cy="320" rx="63" ry="63" fill="none" stroke="#162c45" stroke-width="2"/>
+<ellipse cx="264" cy="320" rx="63" ry="63" fill="none" stroke="#162c45" stroke-width="2"/>
+<text x="158" y="327" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan></tspan></text>
+<text x="284" y="327" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">B</tspan></tspan></text>
+<text x="382" y="274" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">U</tspan></tspan></text>
+<text x="679" y="232" text-anchor="middle" fill="#096d58" font-size="25" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan><tspan font-size="74%" baseline-shift="super"><tspan class="var">c</tspan></tspan> ∪ <tspan class="var">B</tspan><tspan font-size="74%" baseline-shift="super"><tspan class="var">c</tspan></tspan></tspan></text>
+<rect x="495" y="245" width="368" height="150" rx="0" fill="#c8f1df" stroke="none" stroke-width="1.8"/>
+<defs><clipPath id="a679"><circle cx="636" cy="320" r="63"/></clipPath></defs><g clip-path="url(#a679)">
+<ellipse cx="722" cy="320" rx="63" ry="63" fill="white" stroke="none" stroke-width="1.6"/>
+</g>
+<path d="M495 245 h368 v150 h-368 Z M573 320 a63 63 0 1 0 126 0 a63 63 0 1 0 -126 0 Z" fill="url(#outside-a)" fill-rule="evenodd"/>
+<path d="M495 245 h368 v150 h-368 Z M659 320 a63 63 0 1 0 126 0 a63 63 0 1 0 -126 0 Z" fill="url(#outside-b)" fill-rule="evenodd"/>
+<rect x="495" y="245" width="368" height="150" rx="0" fill="none" stroke="#51657a" stroke-width="1.8"/>
+<ellipse cx="636" cy="320" rx="63" ry="63" fill="none" stroke="#162c45" stroke-width="2"/>
+<ellipse cx="722" cy="320" rx="63" ry="63" fill="none" stroke="#162c45" stroke-width="2"/>
+<rect x="601" y="306" width="30" height="28" rx="6" fill="white" stroke="none" stroke-width="1.8"/>
+<text x="616" y="327" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan></tspan></text>
+<rect x="727" y="306" width="30" height="28" rx="6" fill="white" stroke="none" stroke-width="1.8"/>
+<text x="742" y="327" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">B</tspan></tspan></text>
+<rect x="825" y="253" width="30" height="28" rx="6" fill="white" stroke="none" stroke-width="1.8"/>
+<text x="840" y="274" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">U</tspan></tspan></text>
+<path d="M25 205 L875 205" stroke="#cfdae6" stroke-width="1.5"/>
+<rect x="174" y="411" width="38" height="21" rx="2" fill="url(#outside-a)" stroke="#165ca6" stroke-width="1"/>
+<text x="225" y="428" text-anchor="start" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan><tspan font-size="74%" baseline-shift="super"><tspan class="var">c</tspan></tspan></tspan>（<tspan class="math" font-weight="400"><tspan class="var">A</tspan></tspan> の外側）</text>
+<rect x="480" y="411" width="38" height="21" rx="2" fill="url(#outside-b)" stroke="#ad470f" stroke-width="1"/>
+<text x="531" y="428" text-anchor="start" fill="#ad470f" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">B</tspan><tspan font-size="74%" baseline-shift="super"><tspan class="var">c</tspan></tspan></tspan>（<tspan class="math" font-weight="400"><tspan class="var">B</tspan></tspan> の外側）</text>
+<text x="450" y="464" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500">※ ベン図は直感的な確認のための図であり、証明は定理の論理変形による。</text>
+</svg>

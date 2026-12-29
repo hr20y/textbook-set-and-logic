@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="440" viewBox="0 0 920 440" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">直積集合の格子点表示（非可換性）と和集合に関する包含関係の幾何学的イメージ</title>
+<desc id="desc">有限集合の直積では (1, a) と (a, 1) は異なる。右は実数の閉区間の例で、和集合の直積には実線の二領域に加えて A × D と C × B が含まれる。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M446 12 L446 428" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="223" y="30" text-anchor="middle" fill="#162c45" font-size="21" font-weight="700">有限集合の直積と非可換性</text>
+<text x="223" y="59" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan> = {1, 2, 3},　<tspan class="var">B</tspan> = {<tspan class="var">a</tspan>, <tspan class="var">b</tspan>}</tspan></text>
+<text x="223" y="83" text-anchor="middle" fill="#51657a" font-size="15" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">a</tspan>, <tspan class="var">b</tspan></tspan> は互いに異なり、いずれも <tspan class="math" font-weight="400">1, 2, 3</tspan> と異なる</text>
+<text x="52" y="138" text-anchor="middle" fill="#165ca6" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan> × <tspan class="var">B</tspan></tspan></text>
+<text x="52" y="163" text-anchor="middle" fill="#165ca6" font-size="16" font-weight="500">（6 個）</text>
+<text x="186.0" y="110" text-anchor="middle" fill="#51657a" font-size="18" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="282.0" y="110" text-anchor="middle" fill="#51657a" font-size="18" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<text x="378.0" y="110" text-anchor="middle" fill="#51657a" font-size="18" font-weight="500"><tspan class="math" font-weight="400">3</tspan></text>
+<text x="113" y="139" text-anchor="middle" fill="#51657a" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">b</tspan></tspan></text>
+<rect x="138.0" y="116.5" width="96" height="33" rx="0" fill="white" stroke="#cfdae6" stroke-width="1"/>
+<text x="186.0" y="139" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400">(1, <tspan class="var">b</tspan>)</tspan></text>
+<rect x="234.0" y="116.5" width="96" height="33" rx="0" fill="white" stroke="#cfdae6" stroke-width="1"/>
+<text x="282.0" y="139" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400">(2, <tspan class="var">b</tspan>)</tspan></text>
+<rect x="330.0" y="116.5" width="96" height="33" rx="0" fill="white" stroke="#cfdae6" stroke-width="1"/>
+<text x="378.0" y="139" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400">(3, <tspan class="var">b</tspan>)</tspan></text>
+<text x="113" y="172" text-anchor="middle" fill="#51657a" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">a</tspan></tspan></text>
+<rect x="138.0" y="149.5" width="96" height="33" rx="0" fill="#edf5ff" stroke="#cfdae6" stroke-width="1"/>
+<ellipse cx="154.0" cy="166" rx="5" ry="5" fill="#165ca6" stroke="none" stroke-width="1.6"/>
+<text x="186.0" y="172" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">(1, <tspan class="var">a</tspan>)</tspan></text>
+<rect x="234.0" y="149.5" width="96" height="33" rx="0" fill="white" stroke="#cfdae6" stroke-width="1"/>
+<text x="282.0" y="172" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400">(2, <tspan class="var">a</tspan>)</tspan></text>
+<rect x="330.0" y="149.5" width="96" height="33" rx="0" fill="white" stroke="#cfdae6" stroke-width="1"/>
+<text x="378.0" y="172" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400">(3, <tspan class="var">a</tspan>)</tspan></text>
+<text x="52" y="242" text-anchor="middle" fill="#ad470f" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">B</tspan> × <tspan class="var">A</tspan></tspan></text>
+<text x="52" y="267" text-anchor="middle" fill="#ad470f" font-size="16" font-weight="500">（6 個）</text>
+<text x="210.0" y="214" text-anchor="middle" fill="#51657a" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">a</tspan></tspan></text>
+<text x="354.0" y="214" text-anchor="middle" fill="#51657a" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">b</tspan></tspan></text>
+<text x="113" y="243" text-anchor="middle" fill="#51657a" font-size="18" font-weight="500"><tspan class="math" font-weight="400">3</tspan></text>
+<rect x="138.0" y="220.5" width="144" height="33" rx="0" fill="white" stroke="#cfdae6" stroke-width="1"/>
+<text x="210.0" y="243" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400">(<tspan class="var">a</tspan>, 3)</tspan></text>
+<rect x="282.0" y="220.5" width="144" height="33" rx="0" fill="white" stroke="#cfdae6" stroke-width="1"/>
+<text x="354.0" y="243" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400">(<tspan class="var">b</tspan>, 3)</tspan></text>
+<text x="113" y="276" text-anchor="middle" fill="#51657a" font-size="18" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<rect x="138.0" y="253.5" width="144" height="33" rx="0" fill="white" stroke="#cfdae6" stroke-width="1"/>
+<text x="210.0" y="276" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400">(<tspan class="var">a</tspan>, 2)</tspan></text>
+<rect x="282.0" y="253.5" width="144" height="33" rx="0" fill="white" stroke="#cfdae6" stroke-width="1"/>
+<text x="354.0" y="276" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400">(<tspan class="var">b</tspan>, 2)</tspan></text>
+<text x="113" y="309" text-anchor="middle" fill="#51657a" font-size="18" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<rect x="138.0" y="286.5" width="144" height="33" rx="0" fill="#fff2e6" stroke="#cfdae6" stroke-width="1"/>
+<ellipse cx="178.0" cy="303" rx="5" ry="5" fill="#ad470f" stroke="none" stroke-width="1.6"/>
+<text x="210.0" y="309" text-anchor="middle" fill="#ad470f" font-size="19" font-weight="500"><tspan class="math" font-weight="400">(<tspan class="var">a</tspan>, 1)</tspan></text>
+<rect x="282.0" y="286.5" width="144" height="33" rx="0" fill="white" stroke="#cfdae6" stroke-width="1"/>
+<text x="354.0" y="309" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400">(<tspan class="var">b</tspan>, 1)</tspan></text>
+<rect x="12" y="343" width="422" height="85" rx="8" fill="#f1f5fa" stroke="none" stroke-width="1.8"/>
+<text x="223" y="377" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400">(1, <tspan class="var">a</tspan>) ∈ <tspan class="var">A</tspan> × <tspan class="var">B</tspan></tspan> かつ <tspan class="math" font-weight="400">(1, <tspan class="var">a</tspan>) ∉ <tspan class="var">B</tspan> × <tspan class="var">A</tspan></tspan></text>
+<text x="223" y="410" text-anchor="middle" fill="#165ca6" font-size="22" font-weight="500"><tspan class="math" font-weight="400">⇒　<tspan class="var">A</tspan> × <tspan class="var">B</tspan> ≠ <tspan class="var">B</tspan> × <tspan class="var">A</tspan></tspan></text>
+<text x="683" y="30" text-anchor="middle" fill="#162c45" font-size="21" font-weight="700">和集合と直積の比較</text>
+<text x="683" y="58" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500">横軸・縦軸にそれぞれ交わらない 2 つの閉区間</text>
+<path d="M530.0 295.0 L882.2 295.0" stroke="#162c45" stroke-width="1.7"/>
+<path d="M892 295 L881.20 299.97 L881.20 290.03 Z" fill="#162c45"/>
+<path d="M530.0 295.0 L530.0 81.81" stroke="#162c45" stroke-width="1.7"/>
+<path d="M530 72 L534.97 82.81 L525.03 82.81 Z" fill="#162c45"/>
+<text x="901" y="301" text-anchor="middle" fill="#162c45" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan></tspan></text>
+<text x="512" y="83" text-anchor="middle" fill="#162c45" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan></tspan></text>
+<defs><pattern id="extra" patternUnits="userSpaceOnUse" width="10" height="10" patternTransform="rotate(45)"><path d="M5.0 0 v10" stroke="#efba95" stroke-width="1.5"/></pattern></defs>
+<path d="M555 295 L688 295" stroke="#165ca6" stroke-width="3"/>
+<path d="M555 288 L555 302" stroke="#165ca6" stroke-width="2.5"/>
+<path d="M688 288 L688 302" stroke="#165ca6" stroke-width="2.5"/>
+<text x="621.5" y="323" text-anchor="middle" fill="#165ca6" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan></tspan></text>
+<path d="M530 204 L530 278" stroke="#096d58" stroke-width="3"/>
+<path d="M523 204 L537 204" stroke="#096d58" stroke-width="2.5"/>
+<path d="M523 278 L537 278" stroke="#096d58" stroke-width="2.5"/>
+<text x="504" y="248" text-anchor="middle" fill="#096d58" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">B</tspan></tspan></text>
+<rect x="555" y="204" width="133" height="74" rx="0" fill="#cce5ff" stroke="#165ca6" stroke-width="2"/>
+<text x="621.5" y="248" text-anchor="middle" fill="#165ca6" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan> × <tspan class="var">B</tspan></tspan></text>
+<path d="M530 94 L530 168" stroke="#096d58" stroke-width="3"/>
+<path d="M523 94 L537 94" stroke="#096d58" stroke-width="2.5"/>
+<path d="M523 168 L537 168" stroke="#096d58" stroke-width="2.5"/>
+<text x="504" y="138" text-anchor="middle" fill="#096d58" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">D</tspan></tspan></text>
+<rect x="555" y="94" width="133" height="74" rx="0" fill="#fff2e6" stroke="none" stroke-width="1.8"/>
+<rect x="555" y="94" width="133" height="74" rx="0" fill="url(#extra)" stroke="#ad470f" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="579" y="115" width="85" height="32" rx="5" fill="#fff2e6" stroke="none" stroke-width="1.8"/>
+<text x="621.5" y="138" text-anchor="middle" fill="#ad470f" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan> × <tspan class="var">D</tspan></tspan></text>
+<path d="M725 295 L858 295" stroke="#165ca6" stroke-width="3"/>
+<path d="M725 288 L725 302" stroke="#165ca6" stroke-width="2.5"/>
+<path d="M858 288 L858 302" stroke="#165ca6" stroke-width="2.5"/>
+<text x="791.5" y="323" text-anchor="middle" fill="#165ca6" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">C</tspan></tspan></text>
+<rect x="725" y="204" width="133" height="74" rx="0" fill="#fff2e6" stroke="none" stroke-width="1.8"/>
+<rect x="725" y="204" width="133" height="74" rx="0" fill="url(#extra)" stroke="#ad470f" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="749" y="225" width="85" height="32" rx="5" fill="#fff2e6" stroke="none" stroke-width="1.8"/>
+<text x="791.5" y="248" text-anchor="middle" fill="#ad470f" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">C</tspan> × <tspan class="var">B</tspan></tspan></text>
+<rect x="725" y="94" width="133" height="74" rx="0" fill="#bdebd9" stroke="#096d58" stroke-width="2"/>
+<text x="791.5" y="138" text-anchor="middle" fill="#096d58" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">C</tspan> × <tspan class="var">D</tspan></tspan></text>
+<rect x="458" y="343" width="450" height="85" rx="8" fill="#f1f5fa" stroke="none" stroke-width="1.8"/>
+<text x="683" y="376" text-anchor="middle" fill="#162c45" font-size="20" font-weight="500"><tspan class="math" font-weight="400">(<tspan class="var">A</tspan> × <tspan class="var">B</tspan>) ∪ (<tspan class="var">C</tspan> × <tspan class="var">D</tspan>) ⊊ (<tspan class="var">A</tspan> ∪ <tspan class="var">C</tspan>) × (<tspan class="var">B</tspan> ∪ <tspan class="var">D</tspan>)</tspan></text>
+<text x="683" y="409" text-anchor="middle" fill="#162c45" font-size="16" font-weight="500">左辺は実線の 2 領域、右辺は斜線を含む全 4 領域</text>
+</svg>

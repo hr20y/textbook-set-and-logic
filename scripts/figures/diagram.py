@@ -57,11 +57,14 @@ text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans
         ]
 
     def text(self, x, y, value, size, color=INK, weight=500, anchor="middle", angle=0):
-        """Use $...$ for Unicode math with italic Latin variables. y is the baseline."""
+        """Use $...$ for Unicode math, e.g. $A_{λ₁}$ or $A^{c}$. y is the baseline."""
         spans = []
         for i, part in enumerate(escape(value).split("$")):
             if i % 2:
                 part = re.sub(r"[a-zA-Z]", r'<tspan class="var">\g<0></tspan>', part)
+                for marker, shift in [("_", "sub"), (r"\^", "super")]:
+                    part = re.sub(marker + r"\{([^{}]+)\}",
+                                  rf'<tspan font-size="74%" baseline-shift="{shift}">\1</tspan>', part)
                 part = f'<tspan class="math" font-weight="400">{part}</tspan>'
             spans.append(part)
         transform = f' transform="rotate({angle} {x} {y})"' if angle else ""
@@ -97,6 +100,14 @@ text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans
         head(u, v, 1)
         if both:
             head(x, y, -1)
+
+    def hatch(self, name, color, rising=True, step=12):
+        """Define a seamless diagonal fill, referenced as url(#name)."""
+        self.items.append(
+            f'<defs><pattern id="{name}" patternUnits="userSpaceOnUse" '
+            f'width="{step}" height="{step}" patternTransform="rotate({45 if rising else -45})">'
+            f'<path d="M{step/2} 0 v{step}" stroke="{color}" stroke-width="1.5"/>'
+            '</pattern></defs>')
 
     def save(self):
         svg = "\n".join(self.items + ["</svg>", ""]).encode("utf-8")

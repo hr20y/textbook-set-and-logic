@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="560" viewBox="0 0 880 560" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">4つの基本集合演算のベン図と対応する論理条件</title>
+<desc id="desc">和集合は両円の内部全体、共通部分は両円の重なり、差集合は A のうち B の外側、補集合は全体集合 U のうち A の外側を表す。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<rect x="8" y="8" width="424" height="264" rx="12" fill="white" stroke="#cfdae6" stroke-width="1.8"/>
+<text x="220" y="39" text-anchor="middle" fill="#165ca6" font-size="22" font-weight="700">和集合　<tspan class="math" font-weight="400"><tspan class="var">A</tspan> ∪ <tspan class="var">B</tspan></tspan></text>
+<rect x="40" y="54" width="360" height="156" rx="0" fill="white" stroke="#51657a" stroke-width="1.8"/>
+<text x="379" y="81" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">U</tspan></tspan></text>
+<ellipse cx="175" cy="132" rx="66" ry="66" fill="#b7d9ff" stroke="none" stroke-width="1.6"/>
+<ellipse cx="265" cy="132" rx="66" ry="66" fill="#b7d9ff" stroke="none" stroke-width="1.6"/>
+<ellipse cx="175" cy="132" rx="66" ry="66" fill="none" stroke="#162c45" stroke-width="2"/>
+<text x="154" y="140" text-anchor="middle" fill="#162c45" font-size="26" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan></tspan></text>
+<ellipse cx="265" cy="132" rx="66" ry="66" fill="none" stroke="#162c45" stroke-width="2"/>
+<text x="286" y="140" text-anchor="middle" fill="#162c45" font-size="26" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">B</tspan></tspan></text>
+<text x="220" y="251" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan> ∈ <tspan class="var">A</tspan> ∪ <tspan class="var">B</tspan> ⇔ <tspan class="var">x</tspan> ∈ <tspan class="var">A</tspan> ∨ <tspan class="var">x</tspan> ∈ <tspan class="var">B</tspan></tspan></text>
+<rect x="448" y="8" width="424" height="264" rx="12" fill="white" stroke="#cfdae6" stroke-width="1.8"/>
+<text x="660" y="39" text-anchor="middle" fill="#096d58" font-size="22" font-weight="700">共通部分　<tspan class="math" font-weight="400"><tspan class="var">A</tspan> ∩ <tspan class="var">B</tspan></tspan></text>
+<rect x="480" y="54" width="360" height="156" rx="0" fill="white" stroke="#51657a" stroke-width="1.8"/>
+<text x="819" y="81" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">U</tspan></tspan></text>
+<defs><clipPath id="A"><circle cx="615" cy="132" r="66"/></clipPath></defs><g clip-path="url(#A)">
+<ellipse cx="705" cy="132" rx="66" ry="66" fill="#9ce4cb" stroke="none" stroke-width="1.6"/>
+</g>
+<ellipse cx="615" cy="132" rx="66" ry="66" fill="none" stroke="#162c45" stroke-width="2"/>
+<text x="594" y="140" text-anchor="middle" fill="#162c45" font-size="26" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan></tspan></text>
+<ellipse cx="705" cy="132" rx="66" ry="66" fill="none" stroke="#162c45" stroke-width="2"/>
+<text x="726" y="140" text-anchor="middle" fill="#162c45" font-size="26" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">B</tspan></tspan></text>
+<text x="660" y="251" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan> ∈ <tspan class="var">A</tspan> ∩ <tspan class="var">B</tspan> ⇔ <tspan class="var">x</tspan> ∈ <tspan class="var">A</tspan> ∧ <tspan class="var">x</tspan> ∈ <tspan class="var">B</tspan></tspan></text>
+<rect x="8" y="288" width="424" height="264" rx="12" fill="white" stroke="#cfdae6" stroke-width="1.8"/>
+<text x="220" y="319" text-anchor="middle" fill="#ad470f" font-size="22" font-weight="700">差集合　<tspan class="math" font-weight="400"><tspan class="var">A</tspan> ∖ <tspan class="var">B</tspan></tspan></text>
+<rect x="40" y="334" width="360" height="156" rx="0" fill="white" stroke="#51657a" stroke-width="1.8"/>
+<text x="379" y="361" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">U</tspan></tspan></text>
+<ellipse cx="175" cy="412" rx="66" ry="66" fill="#ffcf99" stroke="none" stroke-width="1.6"/>
+<ellipse cx="265" cy="412" rx="66" ry="66" fill="white" stroke="none" stroke-width="1.6"/>
+<ellipse cx="175" cy="412" rx="66" ry="66" fill="none" stroke="#162c45" stroke-width="2"/>
+<text x="154" y="420" text-anchor="middle" fill="#162c45" font-size="26" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan></tspan></text>
+<ellipse cx="265" cy="412" rx="66" ry="66" fill="none" stroke="#162c45" stroke-width="2"/>
+<text x="286" y="420" text-anchor="middle" fill="#162c45" font-size="26" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">B</tspan></tspan></text>
+<text x="220" y="531" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan> ∈ <tspan class="var">A</tspan> ∖ <tspan class="var">B</tspan> ⇔ <tspan class="var">x</tspan> ∈ <tspan class="var">A</tspan> ∧ <tspan class="var">x</tspan> ∉ <tspan class="var">B</tspan></tspan></text>
+<rect x="448" y="288" width="424" height="264" rx="12" fill="white" stroke="#cfdae6" stroke-width="1.8"/>
+<text x="660" y="319" text-anchor="middle" fill="#67409d" font-size="22" font-weight="700">補集合　<tspan class="math" font-weight="400"><tspan class="var">A</tspan><tspan font-size="74%" baseline-shift="super"><tspan class="var">c</tspan></tspan> = <tspan class="var">U</tspan> ∖ <tspan class="var">A</tspan></tspan></text>
+<rect x="480" y="334" width="360" height="156" rx="0" fill="#dfccfa" stroke="#51657a" stroke-width="1.8"/>
+<text x="819" y="361" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">U</tspan></tspan></text>
+<ellipse cx="660" cy="412" rx="66" ry="66" fill="white" stroke="#162c45" stroke-width="2"/>
+<text x="660" y="420" text-anchor="middle" fill="#162c45" font-size="26" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan></tspan></text>
+<text x="660" y="531" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan> ∈ <tspan class="var">A</tspan><tspan font-size="74%" baseline-shift="super"><tspan class="var">c</tspan></tspan> ⇔ <tspan class="var">x</tspan> ∈ <tspan class="var">U</tspan> ∧ <tspan class="var">x</tspan> ∉ <tspan class="var">A</tspan></tspan>（<tspan class="math" font-weight="400"><tspan class="var">U</tspan></tspan> に依存）</text>
+</svg>
