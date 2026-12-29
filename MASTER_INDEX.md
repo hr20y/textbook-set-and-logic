@@ -60,6 +60,10 @@
 | $f^{-1}(\{y\})$ | 1点 $y \in Y$ の逆像（$y$ 上のファイバー、$\{x \in X \mid f(x) = y\}$） | `_03_02_images_and_preimages.md` (`#def-03-02-image-and-preimage`) |
 | $g \circ f$ | 写像 $f: X \to Y$ と $g: Y \to Z$ の合成写像（$(g \circ f)(x) = g(f(x))$） | `_03_03_composition_and_bijections.md` (`#def-03-03-composition`) |
 | $f^{-1}$ | 全単射 $f: X \to Y$ の唯一の逆写像 $f^{-1}: Y \to X$（$f^{-1} \circ f = \mathrm{id}_X,\; f \circ f^{-1} = \mathrm{id}_Y$） | `_03_03_composition_and_bijections.md` (`#thm-03-03-inverse-existence-uniqueness`) |
+| $\prod_{\lambda \in \Lambda} A_\lambda$ | 添字付き集合族 $(A_\lambda)_{\lambda \in \Lambda}$ の一般の直積集合（$\{x \in (\bigcup_{\lambda \in \Lambda} A_\lambda)^\Lambda \mid \forall \lambda \in \Lambda,\; x(\lambda) \in A_\lambda\}$） | `_03_04_general_cartesian_products.md` (`#def-03-04-general-cartesian-product`) |
+| $(x_\lambda)_{\lambda \in \Lambda}$ | 一般の直積集合の元 $x \in \prod_{\lambda \in \Lambda} A_\lambda$ の成分記法（$x_\lambda = x(\lambda) \in A_\lambda$） | `_03_04_general_cartesian_products.md` (`#def-03-04-general-cartesian-product`) |
+| $\pi_\mu$ | 一般の直積集合 $\prod_{\lambda \in \Lambda} A_\lambda$ からの第 $\mu$ 射影（$x \mapsto x(\mu)$） | `_03_04_general_cartesian_products.md` (`#def-03-04-projection`) |
+| $\prod_{\lambda \in \Lambda} g_\lambda$ | 写像の族 $(g_\lambda: A_\lambda \to B_\lambda)_{\lambda \in \Lambda}$ から誘導される直積間の写像（$\bigl((\prod_{\lambda \in \Lambda} g_\lambda)(x)\bigr)(\lambda) = g_\lambda(x(\lambda))$） | `_03_04_general_cartesian_products.md` (`#cor-03-04-product-maps-and-decomposition`) |
 
 ---
 
@@ -104,6 +108,9 @@
 | `#def-03-03-composition` | 合成写像 | `chapters/03_maps/_03_03_composition_and_bijections.md` |
 | `#def-03-03-injective-surjective-bijective` | 単射・全射・全単射 | `chapters/03_maps/_03_03_composition_and_bijections.md` |
 | `#def-03-03-inverses` | 左逆写像・右逆写像・逆写像 | `chapters/03_maps/_03_03_composition_and_bijections.md` |
+| `#def-03-04-general-cartesian-product` | 一般の直積集合 | `chapters/03_maps/_03_04_general_cartesian_products.md` |
+| `#def-03-04-projection` | 一般の直積集合の射影 | `chapters/03_maps/_03_04_general_cartesian_products.md` |
+| `#def-03-04-choice-function` | 選択関数（集合族・添字付き集合族） | `chapters/03_maps/_03_04_general_cartesian_products.md` |
 
 ---
 
@@ -165,6 +172,11 @@
 | `#prp-03-03-one-sided-inverses` | 片側逆写像と単射・全射、左右逆写像の一致と一意性 | `#def-02-01-empty-set`, `#thm-02-02-basic-laws`, `#def-03-01-map`, `#prp-03-01-map-equality`, `#def-03-01-basic-maps`, `#prp-03-01-restriction-properties`, `#prp-03-01-gluing-maps`, `#prp-03-03-composition-basic`, `#thm-03-03-composition-inj-surj`, `#def-03-03-inverses` | `chapters/03_maps/_03_03_composition_and_bijections.md` |
 | `#thm-03-03-inverse-existence-uniqueness` | 逆写像の存在と一意性（可逆 $\Leftrightarrow$ 全単射、グラフ反転、$y = f(x) \Leftrightarrow x = f^{-1}(y)$） | `#def-03-01-map`, `#prp-03-01-map-equality`, `#prp-03-03-composition-basic`, `#prp-03-03-fiber-characterization`, `#def-03-03-inverses`, `#prp-03-03-one-sided-inverses` | `chapters/03_maps/_03_03_composition_and_bijections.md` |
 | `#prp-03-03-inverse-properties` | 逆写像の基本性質（$(\mathrm{id}_X)^{-1} = \mathrm{id}_X$, $(f^{-1})^{-1} = f$, $(g \circ f)^{-1} = f^{-1} \circ g^{-1}$）および逆像記法との整合性 | `#def-02-01-set-equality`, `#def-03-02-image-and-preimage`, `#prp-03-02-basic-properties`, `#prp-03-03-composition-basic`, `#def-03-03-inverses`, `#thm-03-03-inverse-existence-uniqueness` | `chapters/03_maps/_03_03_composition_and_bijections.md` |
+| `#prp-03-04-basic-properties` | 一般の直積集合の基本性質（相等条件・空積・空因子・定数族と $Y^\Lambda$・2.3節有限直積との全単射） | `#thm-01-02-contrapositive`, `#thm-01-03-quantifier-negation`, `#thm-01-04-inference-laws`, `#def-02-01-set-equality`, `#def-02-01-empty-set`, `#prp-02-01-vacuous-quantifiers`, `#def-02-03-finite-cartesian-product`, `#prp-02-03-n-tuple-equality`, `#cor-02-03-finite-product-empty`, `#def-02-04-general-union-intersection`, `#prp-02-04-empty-index`, `#prp-02-04-basic-properties`, `#def-03-01-map`, `#prp-03-01-map-equality`, `#prp-03-01-boundary-maps`, `#thm-03-03-inverse-existence-uniqueness`, `#def-03-04-general-cartesian-product` | `chapters/03_maps/_03_04_general_cartesian_products.md` |
+| `#prp-03-04-projection-surjectivity` | 射影の全射性と直積の非空性（$P \neq \emptyset \Rightarrow \forall \mu \in \Lambda,\; \pi_\mu$ は全射；$\exists \mu_0 \in \Lambda,\; (A_{\mu_0} \neq \emptyset \land \pi_{\mu_0} \text{ は全射}) \Rightarrow P \neq \emptyset$） | `#thm-01-02-basic-laws`, `#thm-01-04-inference-laws`, `#def-02-01-empty-set`, `#prp-02-01-vacuous-quantifiers`, `#thm-02-02-basic-laws`, `#prp-02-04-basic-properties`, `#def-03-01-basic-maps`, `#def-03-01-restriction-and-extension`, `#prp-03-01-restriction-properties`, `#prp-03-01-gluing-maps`, `#def-03-03-injective-surjective-bijective`, `#def-03-04-general-cartesian-product`, `#def-03-04-projection` | `chapters/03_maps/_03_04_general_cartesian_products.md` |
+| `#thm-03-04-universal-property` | 一般の直積集合の普遍性（$\forall \lambda,\; \pi_\lambda \circ f = f_\lambda$ を満たす写像 $f: W \to \prod A_\lambda$ の一意存在） | `#prp-02-01-vacuous-quantifiers`, `#prp-02-04-basic-properties`, `#def-03-01-map`, `#prp-03-01-map-equality`, `#prp-03-03-composition-basic`, `#def-03-04-general-cartesian-product`, `#prp-03-04-basic-properties`, `#def-03-04-projection` | `chapters/03_maps/_03_04_general_cartesian_products.md` |
+| `#cor-03-04-product-maps-and-decomposition` | 写像空間の分解（$(\prod A_\lambda)^W \to \prod A_\lambda^W$ の全単射）および写像族の直積 $\prod g_\lambda$（単射・全単射の保存と単調性） | `#def-03-01-basic-maps`, `#prp-03-03-composition-basic`, `#def-03-03-injective-surjective-bijective`, `#prp-03-03-fiber-characterization`, `#thm-03-03-inverse-existence-uniqueness`, `#prp-03-04-basic-properties`, `#def-03-04-projection`, `#thm-03-04-universal-property` | `chapters/03_maps/_03_04_general_cartesian_products.md` |
+| `#prp-03-04-choice-function-and-sections` | 選択関数・一般の直積・全射の右逆写像の対応（$\prod_{y \in Y} f^{-1}(\{y\}) = \{h \in X^Y \mid f \circ h = \mathrm{id}_Y\}$ 等） | `#thm-01-04-inference-laws`, `#def-02-01-set-equality`, `#prp-02-01-inclusion-properties`, `#prp-02-01-empty-set-properties`, `#cor-02-03-finite-product-empty`, `#def-02-04-general-union-intersection`, `#prp-02-04-empty-index`, `#prp-02-04-basic-properties`, `#prp-03-01-map-equality`, `#def-03-01-basic-maps`, `#def-03-02-image-and-preimage`, `#prp-03-03-composition-basic`, `#prp-03-03-fiber-characterization`, `#def-03-03-inverses`, `#def-03-04-general-cartesian-product`, `#prp-03-04-basic-properties`, `#def-03-04-choice-function` | `chapters/03_maps/_03_04_general_cartesian_products.md` |
 
 ---
 
@@ -206,6 +218,10 @@
 | 可換図式 | 同じ始点から同じ終点へ至る複数経路の合成写像が一致することを視覚化する補助図式として用いる（圏論の厳密定義には立ち入らない） | `chapters/03_maps/_03_03_composition_and_bijections.md` |
 | 単射・全射・全単射の用語統一 | 「一対一」の曖昧さを避けるため、本書では「単射」「全射」「全単射」で統一する | `chapters/03_maps/_03_03_composition_and_bijections.md` |
 | 逆写像と逆像の記法整合性 | 全単射 $f$ に対し、逆写像 $f^{-1}: Y \to X$ による像は 3.2 節の逆像 $f^{-1}(B)$ と一致し、$f^{-1}(\{y\}) = \{f^{-1}(y)\}$ が成り立つ（3.2 節の記法との整合性を回収済み） | `chapters/03_maps/_03_03_composition_and_bijections.md` |
+| 一般の直積集合と終域の固定 | $\prod_{\lambda \in \Lambda} A_\lambda$ は配置集合 $(\bigcup_{\lambda \in \Lambda} A_\lambda)^\Lambda$ の部分集合として定義し、外的な全体集合に依存させない。三つ組定義のもと、定数族では $\Lambda \neq \emptyset$ で厳密に $Y^\Lambda$ に一致し、2.3 節の有限直積とは自然な全単射で対応する | `chapters/03_maps/_03_04_general_cartesian_products.md` |
+| 空積 | $\Lambda = \emptyset$ の一般の直積 $\prod_{\lambda \in \emptyset} A_\lambda = \{(\emptyset, \emptyset, \emptyset)\}$ は空写像ただ1つからなる単元集合となる | `chapters/03_maps/_03_04_general_cartesian_products.md` |
+| 一般の射影 | $\prod_{\lambda \in \Lambda} A_\lambda$ から第 $\mu$ 成分を取り出す写像 $\pi_\mu: \prod_{\lambda \in \Lambda} A_\lambda \to A_\mu$（$x \mapsto x(\mu)$）。$\Lambda = \{1, 2\}$ では 3.1 節の $\pi_1, \pi_2$ と全単射を介して可換に一致する | `chapters/03_maps/_03_04_general_cartesian_products.md` |
+| 選択関数の2定式化 | 集合族 $\mathcal{F}$（$\emptyset \notin \mathcal{F}$）上の写像 $c: \mathcal{F} \to \bigcup \mathcal{F}$（$\forall A \in \mathcal{F},\; c(A) \in A$）および添字付き集合族 $(A_\lambda)_{\lambda \in \Lambda}$ 上の写像 $x \in \prod_{\lambda \in \Lambda} A_\lambda$ の両者を定義し、前者は $\prod_{A \in \mathcal{F}} A$ と一致することを明記する | `chapters/03_maps/_03_04_general_cartesian_products.md` |
 
 ---
 
@@ -231,3 +247,6 @@
 | `#fig-03-03-composition-and-associativity` | 合成写像 g ◦ f の構造と結合法則 h ◦ (g ◦ f) = (h ◦ g) ◦ f の可換図式 | `assets/figures/fig-03-03-composition-and-associativity.svg` | `chapters/03_maps/_03_03_composition_and_bijections.md` |
 | `#fig-03-03-injective-surjective-bijective` | 単射・全射・全単射の4分類と各ファイバーの条件 | `assets/figures/fig-03-03-injective-surjective-bijective.svg` | `chapters/03_maps/_03_03_composition_and_bijections.md` |
 | `#fig-03-03-inverse-map` | 全単射の逆写像と、非単射・非全射で逆写像が存在しない理由 | `assets/figures/fig-03-03-inverse-map.svg` | `chapters/03_maps/_03_03_composition_and_bijections.md` |
+| `#fig-03-04-general-cartesian-product` | 有限直積の順序組から一般の直積の写像表示への発想の転換 | `assets/figures/fig-03-04-general-cartesian-product.svg` | `chapters/03_maps/_03_04_general_cartesian_products.md` |
+| `#fig-03-04-projection-and-universal-property` | 一般の直積集合の射影と普遍性の可換図式 | `assets/figures/fig-03-04-projection-and-universal-property.svg` | `chapters/03_maps/_03_04_general_cartesian_products.md` |
+| `#fig-03-04-choice-function-and-right-inverse` | 選択関数の働きと、全射のファイバー分解・右逆写像との対応 | `assets/figures/fig-03-04-choice-function-and-right-inverse.svg` | `chapters/03_maps/_03_04_general_cartesian_products.md` |
