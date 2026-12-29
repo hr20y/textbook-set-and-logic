@@ -25,6 +25,13 @@
 | $\forall x \in X,\; P(x)$ | 全称命題（$\forall$ は全称量化子、「すべての $x \in X$ に対し $P(x)$」） | `_01_03_predicates_and_quantifiers.md` (`#def-01-03-quantifiers`) |
 | $\exists x \in X,\; P(x)$ | 存在命題（$\exists$ は存在量化子、「ある $x \in X$ が存在して $P(x)$」） | `_01_03_predicates_and_quantifiers.md` (`#def-01-03-quantifiers`) |
 | $\exists! x \in X,\; P(x)$ | 一意存在命題（$\exists!$ は一意存在量化子、「$P(x)$ を満たす $x \in X$ がただ一つ存在する」） | `_01_03_predicates_and_quantifiers.md` (`#def-01-03-unique-existence`) |
+| $x \in A$, $x \notin A$ | 対象 $x$ が集合 $A$ に属すること（帰属）／属さないこと（$\neg(x \in A)$） | `_02_01_sets_and_subsets.md` (`#def-02-01-set-and-membership`) |
+| $\{a_1, \dots, a_n\}$, $\{a\}$ | 外延的記法による集合、特に元が1つの単元集合 $\{a\}$ | `_02_01_sets_and_subsets.md` |
+| $\{x \in U \mid P(x)\}$ | 内包的記法による集合（既知の集合 $U$ から述語 $P(x)$ を満たす元を切り出した集合） | `_02_01_sets_and_subsets.md` (`#eq-02-01-set-builder`) |
+| $A = B$, $A \neq B$ | 集合の相等（外延性の原理）／相違 | `_02_01_sets_and_subsets.md` (`#def-02-01-set-equality`) |
+| $A \subseteq B$, $A \nsubseteq B$ | 部分集合（$A$ は $B$ に含まれる）／非包含 | `_02_01_sets_and_subsets.md` (`#def-02-01-subset`) |
+| $A \subsetneq B$ | 真部分集合（$A \subseteq B$ かつ $A \neq B$） | `_02_01_sets_and_subsets.md` (`#def-02-01-subset`) |
+| $\emptyset$ | 空集合（元を1つももたない唯一の集合、$\{\}$ とも表記） | `_02_01_sets_and_subsets.md` (`#def-02-01-empty-set`) |
 
 ---
 
@@ -46,6 +53,10 @@
 | `#def-01-03-quantifiers` | 全称量化子と存在量化子 | `chapters/01_logic/_01_03_predicates_and_quantifiers.md` |
 | `#def-01-03-free-bound-variables` | 自由変数と束縛変数 | `chapters/01_logic/_01_03_predicates_and_quantifiers.md` |
 | `#def-01-03-unique-existence` | 一意存在量化子 | `chapters/01_logic/_01_03_predicates_and_quantifiers.md` |
+| `#def-02-01-set-and-membership` | 集合・元・帰属関係 | `chapters/02_sets/_02_01_sets_and_subsets.md` |
+| `#def-02-01-set-equality` | 集合の相等（外延性の原理） | `chapters/02_sets/_02_01_sets_and_subsets.md` |
+| `#def-02-01-subset` | 部分集合と真部分集合 | `chapters/02_sets/_02_01_sets_and_subsets.md` |
+| `#def-02-01-empty-set` | 空集合 | `chapters/02_sets/_02_01_sets_and_subsets.md` |
 
 ---
 
@@ -66,6 +77,10 @@
 | `#thm-01-04-inference-laws` | 推論の基本法則（肯定前件・推移律・場合分けの原理・背理法の原理） | `#def-01-01-negation`, `#def-01-01-conjunction`, `#def-01-01-implication`, `#def-01-02-tautology-contradiction`, `#prp-01-02-equivalence-properties`, `#thm-01-02-basic-laws`, `#thm-01-02-implication-laws` | `chapters/01_logic/_01_04_proof_techniques.md` |
 | `#prp-01-04-mathematical-induction` | 数学的帰納法の原理 | `#def-01-01-implication`, `#def-01-03-quantifiers`（$\mathbb{N}$ の基本原理） | `chapters/01_logic/_01_04_proof_techniques.md` |
 | `#thm-01-04-strong-induction` | 累積帰納法（完全帰納法） | `#def-01-03-quantifiers`, `#thm-01-04-inference-laws`, `#prp-01-04-mathematical-induction` | `chapters/01_logic/_01_04_proof_techniques.md` |
+| `#prp-02-01-inclusion-properties` | 包含関係の基本性質（反射律・反対称律・推移律） | `#def-01-01-implication`, `#prp-01-01-biconditional-decomposition`, `#thm-01-03-quantifier-distribution`, `#thm-01-04-inference-laws`, `#def-02-01-set-equality`, `#def-02-01-subset` | `chapters/02_sets/_02_01_sets_and_subsets.md` |
+| `#prp-02-01-predicate-and-subset` | 述語と部分集合の対応 | `#prp-01-01-biconditional-decomposition`, `#thm-01-03-quantifier-distribution`, `#thm-01-04-inference-laws`, `#def-02-01-subset`, `#prp-02-01-inclusion-properties` | `chapters/02_sets/_02_01_sets_and_subsets.md` |
+| `#prp-02-01-empty-set-properties` | 空集合の基本性質（$\emptyset \subseteq A$）と一意性 | `#def-01-01-implication`, `#def-02-01-subset`, `#prp-02-01-inclusion-properties`, `#def-02-01-empty-set` | `chapters/02_sets/_02_01_sets_and_subsets.md` |
+| `#prp-02-01-vacuous-quantifiers` | 空集合上の量化子（空虚な真・偽） | `#def-01-01-conjunction`, `#def-01-01-implication`, `#def-02-01-empty-set` | `chapters/02_sets/_02_01_sets_and_subsets.md` |
 
 ---
 
@@ -82,6 +97,8 @@
 | 変域と帰属記号 $x \in X$（第1章での扱い） | 第1章では変域を空でない対象の集まり $X$ とし、帰属記号 $x \in X$ を直感的に先取りする（厳密な集合・$\in$・空集合 $\emptyset$ の定義は 2.1 節） | `chapters/01_logic/_01_03_predicates_and_quantifiers.md` |
 | 量化子の表記 | $\forall x \in X,\; P(x)$、$\exists x \in X,\; P(x)$、$\exists! x \in X,\; P(x)$ のようにカンマで区切り、作用域が曖昧な場合は括弧を明示する | `chapters/01_logic/_01_03_predicates_and_quantifiers.md` |
 | 基本証明技法の呼称 | 直接証明、対偶証明法、背理法、場合分け、数学的帰納法、累積帰納法（完全帰納法）で統一する | `chapters/01_logic/_01_04_proof_techniques.md` |
+| 内包的記法の表記 | 既知の集合 $U$ から述語で切り出す $\{x \in U \mid P(x)\}$ を基本とし、区切り記号は縦棒 $\mid$ で統一する | `chapters/02_sets/_02_01_sets_and_subsets.md` |
+| 空集合と空虚な真 | 空集合は $\emptyset$ で統一し、任意の集合 $X$（$\emptyset$ を含む）上で $\forall x \in X,\; P(x)$ を $\forall x,\; (x \in X \Rightarrow P(x))$、$\exists x \in X,\; P(x)$ を $\exists x,\; (x \in X \land P(x))$ として扱う（1.3 節の先取りを回収） | `chapters/02_sets/_02_01_sets_and_subsets.md` |
 
 ---
 
@@ -93,3 +110,4 @@
 | `#fig-01-03-quantifier-order` | 多重量化子の順序による違い（∀x∃y と ∃y∀x の比較） | `assets/figures/fig-01-03-quantifier-order.svg` | `chapters/01_logic/_01_03_predicates_and_quantifiers.md` |
 | `#fig-01-04-proof-strategies` | 含意 P ⇒ Q に対する3つの証明構造（直接証明・対偶証明法・背理法）の比較 | `assets/figures/fig-01-04-proof-strategies.svg` | `chapters/01_logic/_01_04_proof_techniques.md` |
 | `#fig-01-04-induction-comparison` | 通常の数学的帰納法と累積帰納法における依存構造の比較 | `assets/figures/fig-01-04-induction-comparison.svg` | `chapters/01_logic/_01_04_proof_techniques.md` |
+| `#fig-02-01-subset-and-membership` | 包含関係（⊆・⊊）と帰属関係（∈）の違いおよび集合の階層構造 | `assets/figures/fig-02-01-subset-and-membership.svg` | `chapters/02_sets/_02_01_sets_and_subsets.md` |
