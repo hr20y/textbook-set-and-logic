@@ -12,19 +12,21 @@
 
 ### 編集を許可するパス
 * `assets/figures/**`（図表アセットの生成・更新）
-* `scripts/**`（図表生成スクリプト・検証スクリプトの作成および保守）
-* `_book/**`（`quarto render` によるビルド成果物・Git管理外）
+* `scripts/**`（図表生成スクリプト、および `scripts/preview.cmd`, `scripts/standalone.cmd`, `scripts/standalone.py`, `scripts/standalone_reader.html`, `scripts/validate.py` の実装・保守）
+* `_book/**`（`quarto render` による通常のビルド成果物・Git管理外）
+* `scripts/standalone_files/**`（配布用の自己完結型HTML出力先・Git管理外）
+* `scripts/standalone_cache/**`（MathJax 等の依存ファイルおよび直前配布版のキャッシュ・Git管理外）
 
 ### 編集を禁止するパス（読み取り専用）
 * `chapters/**/*.md`
-* `index.md`, `SYLLABUS.md`, `MASTER_INDEX.md`, `GUIDELINE.md`, `profiles/*.md`, `_quarto.yml`
+* `index.md`, `SYLLABUS.md`, `MASTER_INDEX.md`, `GUIDELINE.md`, `profiles/*.md`, `_quarto.yml`, `styles.css`
 
-> **原則:** 本文 `.md` や設定ファイルに誤り（タイポ、リンク切れ、記法エラー、相互参照の不整合等）を発見した場合でも、**直接書き換えてはならない**。該当ファイル・行番号・原因・修正案を最終レポートに記載して報告すること。
+> **原則:** 本文 `.md` や設定ファイルに誤り（タイポ、リンク切れ、記法エラー、相互参照の不整合等）を発見した場合でも、**直接書き換えてはならない**。該当ファイル・行番号・原因・修正案を最終レポートに記載して報告すること。また、`scripts/` 配下の共通ツールは、テンプレートリポジトリと既存の教科書リポジトリで共通利用できる構成を維持すること。
 
 ### Git 操作ルール
 * 作業開始時に `git status` を確認する（ローカルに未コミットの執筆中ファイルがあっても、そのまま作業を進めてよい。リモートからの `git pull` はユーザーから明示的に指示された場合のみ実行する）。
 * ユーザーから明示的な指示がない限り、自動的な `git commit` や `git push` は行わない。
-* `_book/` やキャッシュファイルは `.gitignore` 対象のため、絶対にステージングしない。
+* `_book/`、配布用 HTML（`scripts/standalone_files/**`）、およびキャッシュ（`scripts/standalone_cache/**`）は Git 管理対象外のため、絶対にステージングしない。`.gitignore` の `_book/`・`*_files/`・`*_cache/` の除外設定を維持する。
 
 ---
 
@@ -35,7 +37,7 @@
 ### Step 0: 環境確認
 以下のツールが利用可能か確認する。不足している場合は処理を進めず、不足ツール名とインストール方法を報告する。
 * `quarto --version`（必須）
-* `python3 --version` および `matplotlib` / `numpy`（`type: matplotlib` の図表がある場合）
+* Python 3.10 以上（`python --version` または `python3 --version`。整合性チェック・自己完結型HTML生成に必須）および `matplotlib` / `numpy`（`type: matplotlib` の図表がある場合）
 * `mmdc --version`（`type: mermaid` を静的SVG化する場合）
 * `dot -V`（`type: graphviz` の図表がある場合）
 
@@ -69,18 +71,20 @@
 4. **Markdown / 数式 / Quarto Div 構文チェック**
    * ディスプレイ数式 `$$` の開閉ペアが崩れていないこと。
    * Quarto Div（`:::`）の開始と終了の個数が一致していること。
-5. **`_quarto.yml` とのファイル整合性**
-   * `_quarto.yml` の `book.chapters` に列挙された `.md` ファイルがすべて実在すること。
-   * `chapters/**/*.md` に存在するファイルのうち、`_quarto.yml` に未登録のものがあれば警告（Warning）として報告すること。
+5. **`_quarto.yml` および `{{< include >}}` とのファイル整合性**
+   * `_quarto.yml` の `book.chapters` に列挙された `.md` ファイル（`index.md` および各章の親ファイル `chapters/NN_slug/NN_slug.md`）がすべて実在すること。
+   * 各章の親ファイル内に記述された `{{< include ... >}}` の対象ファイル（`_NN_MM_slug.md`）がすべて実在すること。
+   * `chapters/**/*.md` に存在するファイルのうち、`_quarto.yml` に直接登録されておらず、かついずれの章親ファイルからも `{{< include ... >}}` されていない孤立ファイルがあれば警告（Warning）として報告すること。
 6. **コードブロック検証（`<!-- CODE_CHECK ... -->` がある場合のみ）**
    * `profiles/it.md` の仕様に従い、直後のコードブロックに対して指定された `mode`（`syntax` / `compile` / `run`）の検証を実行する。必要なコンパイラ・ランタイムが環境にない場合はスキップした旨を警告として報告する。
 
 ---
 
-### Step 3: Quarto HTML ビルド
+### Step 3: Quarto HTML ビルド（および配布用自己完結型 HTML 生成）
 1. リポジトリルートで `quarto render` を実行する。
 2. 終了コードが `0` であり、`_book/index.html` が生成されていることを確認する。
 3. エラーが発生した場合は、Quarto の標準エラー出力から原因ファイルとエラー内容を特定する。
+4. 配布用の自己完結型 HTML 生成が依頼された場合（またはユーザーによる配布版生成時）は、セクション3の仕様に従い `scripts/standalone.py`（Windows からの一括実行は `scripts/standalone.cmd`）で全章の生成および検証を行う。
 
 ---
 
@@ -101,8 +105,41 @@
 - Warnings (確認推奨):
   - `[ファイルパス]` （例: `_quarto.yml` に未登録のファイル）
 
-### 3. Quarto ビルド（Step 3）
-- Status: SUCCESS / FAILED
-- Output: `_book/index.html`
+### 3. Quarto ビルド / 配布用 HTML 生成（Step 3）
+- Quarto Build: SUCCESS / FAILED（Output: `_book/index.html`）
+- Standalone HTML（実行時のみ）: SUCCESS / FAILED（Output: `scripts/standalone_files/配布用/`、生成章数: X 章）
 - （失敗時のみエラー要約を記載）
 ```
+
+---
+
+## 3. 執筆中プレビューおよび自己完結型 HTML 配布の運用仕様
+
+### 執筆中のプレビュー
+* `scripts/preview.cmd` をダブルクリックすることで Quarto Preview を起動できる。
+
+### 配布用 HTML の一括生成
+* `scripts/standalone.cmd` をダブルクリックすることで、以下の処理を一括実行できる。
+  1. 実行環境の確認（Python 3.10 以上・Quarto CLI）
+  2. 機械的整合性チェック（`scripts/validate.py`）
+  3. 通常の `quarto render`（`_book/` 出力）
+  4. `_quarto.yml` に登録済みの全章の自己完結型 HTML 生成（`scripts/standalone.py` / `scripts/standalone_reader.html`）
+  5. 生成結果の検証
+  6. エクスプローラーで配布先（`scripts/standalone_files/配布用/`）を開く
+
+### 生成対象・ファイル名・章の追加
+* `_quarto.yml` の `book.chapters` に登録された章親ファイルを配布版の生成対象とし、`index.md` は配布対象から除外する。
+* 章親ファイルの H1 見出しと Quarto の章番号を利用するため、現在の「章親ファイル＋`include` 構成」と自動採番設定を維持する。章を追加した際に `scripts/standalone.py` 等を編集する必要はない。
+* 出力ファイル名は原則として **`書籍名_第N章_章タイトル.html`** の形式とする。
+
+### 配布用ファイルとキャッシュの管理
+* `_book/` は通常の Quarto ビルド成果物とする。
+* `scripts/standalone_files/配布用/` を正式な配布先とし、**自動生成した HTML 以外のファイルを置かない**。
+* `scripts/standalone_cache/` は依存ファイル（MathJax 等）や直前の配布版などを保存するキャッシュとする。
+* 配布版の入れ替えは、全章の生成および検証がすべて成功した後にのみ行う。
+* 数式を含む章の初回生成時には MathJax 3.2.2 を取得し、以降は `scripts/standalone_cache/` のキャッシュを再利用する。閲覧者には Python や Quarto のインストールは不要である。
+
+### 自己完結型 HTML の制約
+* 自己完結型 HTML は **1章1ファイル** とし、検索対象は章内に限定する。
+* 章をまたぐ相互参照については、参照先の章番号・章名や取得可能な見出し等を表示する。別章の本文を参照するには該当章の HTML も必要になる。
+* 外部サービスに依存するコンテンツや特殊なウィジェットを追加する場合は、単体配布への対応可否を事前に確認する。

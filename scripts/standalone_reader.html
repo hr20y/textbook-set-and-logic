@@ -1,0 +1,178 @@
+<!-- Chapter-only reader controls. Document text is indexed locally before MathJax runs. -->
+<style>
+body { font-family: "Noto Sans JP","Yu Gothic Medium","Hiragino Sans",Meiryo,system-ui,sans-serif; }
+main pre, main .sourceCode { max-width: 100%; overflow-x: auto; }
+main table:not(figure table) { display:block; max-width:100%; overflow-x:auto; }
+main .offline-notes { margin-top: 3rem; border-top: 1px solid var(--bs-border-color); padding-top: 1rem; }
+main .offline-notes p { scroll-margin-top: 5rem; overflow-wrap: anywhere; }
+main .offline-notes p:target { border-left: .25rem solid var(--bs-link-color); padding-left: .6rem; }
+main p, main li { line-height: 1.8; }
+button.quarto-search-button { display: inline-flex !important; align-items: center; justify-content: center; }
+#chapter-menu { margin: 1.4rem 0; padding: 0; }
+#chapter-menu a, #chapter-open {
+  display: flex; align-items: baseline; gap: .55rem; color: var(--bs-body-color);
+  border-radius: .4rem; padding: .65rem .55rem; text-decoration: none;
+  line-height: 1.5; font-size: .9rem;
+}
+#chapter-menu b { flex: none; color: var(--bs-secondary-color); font-variant-numeric: tabular-nums; }
+#chapter-menu a[aria-current], #chapter-menu a:hover, #chapter-open:hover {
+  background: rgba(var(--bs-primary-rgb), .10); color: var(--bs-link-color);
+}
+#chapter-menu a[aria-current] b { color: inherit; }
+#chapter-open { width:100%; border:1px solid var(--bs-border-color); background:none; align-items:center; padding-block:.47rem; }
+#chapter-open kbd { margin-left:auto; color:inherit; background:transparent; border:1px solid currentColor; padding:0 .4em; opacity:.68; }
+#chapter-find {
+  color: var(--bs-body-color); background: var(--bs-body-bg); width: min(40rem,94vw);
+  border: 1px solid var(--bs-border-color); border-radius: .8rem; padding: 1.1rem;
+  margin: 10vh auto auto; box-shadow: 0 16px 60px #0003; max-height: 78vh;
+}
+#chapter-find::backdrop { background: #0d192a66; }
+#chapter-find form { display:flex; align-items:center; gap:.6rem; }
+#chapter-find button { background: transparent; color: inherit; border: none; text-align:left; }
+#chapter-find input { border-radius: .4rem; min-width: 0; flex: 1; font-size: 1rem; }
+#chapter-find button:focus-visible, #chapter-menu a:focus-visible { outline: 2px solid var(--bs-link-color); }
+#chapter-count { font-size: .85rem; color:var(--bs-secondary-color); margin: .8rem 0 .4rem; }
+#chapter-hits { max-height: min(54vh,32rem); overflow-y:auto; overscroll-behavior: contain; }
+#chapter-hits button { width:100%; padding:.75rem .55rem; border-top:1px solid rgba(128,128,128,.35);
+  font-size:.92rem; line-height:1.6; overflow-wrap:anywhere; }
+#chapter-hits button:hover, #chapter-hits button:focus-visible { background:rgba(var(--bs-primary-rgb),.1); }
+#chapter-hits small { display:block; color:var(--bs-link-color); margin-bottom:.2rem; }
+#chapter-hits mark, main mark.chapter-match { padding:0; background:#ffe18d; color:#372604; }
+main .chapter-match-target { box-shadow: -3px 0 var(--bs-link-color); padding-left:.5rem; }
+main .math.display mjx-container[jax="SVG"] { min-width:100%; width:max-content; }
+main .math.display mjx-container[jax="SVG"] > svg { max-width:none; }
+main .math.inline.long-equation, main .math.inline:has(> math) {
+  display:inline-block; max-width:100%; overflow-x:auto; overflow-y:hidden;
+  vertical-align:middle; line-height:1.35; padding-block:.15em;
+}
+main .math.inline.long-equation svg { max-width:none; }
+main .math.display:has(> math) { display:flex; gap:1rem; align-items:center; padding-block:.6rem; }
+main math { flex:none; min-width:max-content; margin:auto; }
+@media(max-width:991px) {
+  #chapter-menu a { font-size:1rem; padding:.75rem .4rem; }
+  #chapter-open kbd { display:none; }
+  #chapter-find { margin-top:4vh; }
+}
+</style>
+<noscript>
+  <style>
+    #quarto-header, .sidebar-tools-main, .sidebar-search, .callout-toggle { display:none !important; }
+    main .callout-collapse.collapse, #TOC .collapse { display:block !important; }
+  </style>
+</noscript>
+<dialog id="chapter-find" aria-label="章内検索">
+  <form method="dialog">
+    <input id="chapter-query" type="search" class="form-control" placeholder="この章を検索" aria-label="検索語" autocomplete="off">
+    <button aria-label="閉じる"><i class="bi bi-x-lg"></i></button>
+  </form>
+  <p id="chapter-count" role="status"></p>
+  <div id="chapter-hits"></div>
+</dialog>
+<script>
+(() => {
+  const $ = selector => document.querySelector(selector);
+  const menu = [...document.querySelectorAll('#chapter-menu a')];
+  function closeMenu() {
+    if ($('#quarto-sidebar')?.classList.contains('show')) $('button.quarto-btn-toggle').click();
+  }
+  function track() {
+    const active = $('#TOC a.active');
+    const section = active?.closest('#TOC > ul > li')?.querySelector('a');
+    for (const link of menu) {
+      if (link.hash === section?.hash) link.setAttribute('aria-current','location');
+      else link.removeAttribute('aria-current');
+    }
+  }
+  if ($('#TOC')) new MutationObserver(track).observe($('#TOC'), {subtree:true, attributes:true, attributeFilter:['class']});
+  track();
+  for (const link of menu) link.addEventListener('click', closeMenu);
+
+  const dialog = $('#chapter-find'), query = $('#chapter-query'), hits = $('#chapter-hits');
+  const index = [];
+  let section = '', heading = '';
+  for (const el of document.querySelectorAll('main h2,main h3,main h4,main p,main li,main figcaption,main .callout-title,main pre,main td,main th')) {
+    if (el.matches('li') && el.querySelector('p,li')) continue;
+    const text = el.textContent.replace(/\s+/g,' ').trim();
+    if (el.matches('h2')) { section = text; heading = ''; }
+    if (el.matches('h3')) heading = text;
+    if (text) index.push({el, text, path: [section,heading].filter(Boolean).join('　›　')});
+  }
+  // Build search snippets from readable MathML text before typesetting the exact TeX.
+  for (const math of document.querySelectorAll('span.math[data-tex]')) {
+    math.textContent = math.dataset.tex;
+    math.removeAttribute('data-tex');
+  }
+  window.addEventListener('load', async () => {
+    await window.MathJax?.startup?.promise;
+    for (const svg of document.querySelectorAll('main .math.inline mjx-container > svg')) {
+      if (parseFloat(svg.getAttribute('width')) >= 15) svg.closest('.math').classList.add('long-equation');
+    }
+  });
+  function clearMatch() {
+    for (const m of document.querySelectorAll('mark.chapter-match')) {
+      const p = m.parentNode; m.replaceWith(m.textContent); p.normalize();
+    }
+    $('main .chapter-match-target')?.classList.remove('chapter-match-target');
+  }
+  function jump(el, term) {
+    dialog.close();
+    clearMatch();
+    const fold = el.closest('.collapse:not(.show)');
+    if (fold) bootstrap.Collapse.getOrCreateInstance(fold,{toggle:false}).show();
+    const walker = document.createTreeWalker(el,NodeFilter.SHOW_TEXT);
+    for (let t = walker.nextNode(); t; t = walker.nextNode()) {
+      if (t.parentElement.closest('.math,script,style,svg')) continue;
+      const at = t.data.toLowerCase().indexOf(term.toLowerCase());
+      if (at < 0) continue;
+      const mark = document.createElement('mark');
+      mark.className='chapter-match';
+      const range = new Range();
+      range.setStart(t,at); range.setEnd(t,at+term.length);
+      range.surroundContents(mark);
+      break;
+    }
+    el.classList.add('chapter-match-target');
+    const reveal = () => el.scrollIntoView({block:'center',behavior:'instant'});
+    reveal();
+    if (el.closest('.collapsing')) setTimeout(reveal,420);
+  }
+  function search() {
+    const word = query.value.trim();
+    hits.replaceChildren(); hits.scrollTop=0;
+    let count=0;
+    if (word) for (const {el,text,path} of index) {
+      const at = text.toLowerCase().indexOf(word.toLowerCase());
+      if (at<0) continue;
+      const row = document.createElement('button'), label=document.createElement('small');
+      label.textContent = path;
+      const mark = document.createElement('mark'); mark.textContent=text.slice(at,at+word.length);
+      row.append(label, (at>32?'…':'')+text.slice(Math.max(0,at-32),at), mark,
+                 text.slice(at+word.length,at+word.length+60)+(text.length>at+word.length+60?'…':''));
+      row.onclick = () => jump(el,word);
+      hits.append(row); count++;
+    }
+    $('#chapter-count').textContent = word ? count+' 件の検索結果' : '用語や文章の一部を入力してください。';
+  }
+  const searchBox = $('#quarto-search') || document.createElement('div');
+  if (!searchBox.isConnected) $('main').prepend(searchBox);
+  searchBox.innerHTML = '<button id="chapter-open"><i class="bi bi-search"></i>章内を検索<kbd>/</kbd></button>';
+  window.quartoOpenSearch = () => {
+    closeMenu(); dialog.showModal(); search(); query.focus(); query.select();
+  };
+  $('#chapter-open').onclick = window.quartoOpenSearch;
+  query.oninput = search;
+  query.onkeydown = event => {
+    if (event.key==='Enter' && !event.isComposing) { event.preventDefault(); hits.firstChild?.click(); }
+  };
+  dialog.addEventListener('click', e => {
+    if (e.target===dialog && !dialog.matches(':hover')) dialog.close();
+  });
+  document.addEventListener('keydown', e => {
+    if (dialog.open || e.altKey || e.ctrlKey || e.metaKey || e.isComposing) return;
+    if (e.key==='Escape') clearMatch();
+    if (['/','f','s'].includes(e.key) && !e.target.closest('input,textarea,[contenteditable]')) {
+      e.preventDefault(); window.quartoOpenSearch();
+    }
+  });
+})();
+</script>
