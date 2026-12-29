@@ -58,6 +58,8 @@
 | $f(A)$ | 写像 $f: X \to Y$ による部分集合 $A \subseteq X$ の像（$\{y \in Y \mid \exists x \in A,\; y = f(x)\}$） | `_03_02_images_and_preimages.md` (`#def-03-02-image-and-preimage`) |
 | $f^{-1}(B)$ | 写像 $f: X \to Y$ による部分集合 $B \subseteq Y$ の逆像（$\{x \in X \mid f(x) \in B\}$） | `_03_02_images_and_preimages.md` (`#def-03-02-image-and-preimage`) |
 | $f^{-1}(\{y\})$ | 1点 $y \in Y$ の逆像（$y$ 上のファイバー、$\{x \in X \mid f(x) = y\}$） | `_03_02_images_and_preimages.md` (`#def-03-02-image-and-preimage`) |
+| $g \circ f$ | 写像 $f: X \to Y$ と $g: Y \to Z$ の合成写像（$(g \circ f)(x) = g(f(x))$） | `_03_03_composition_and_bijections.md` (`#def-03-03-composition`) |
+| $f^{-1}$ | 全単射 $f: X \to Y$ の唯一の逆写像 $f^{-1}: Y \to X$（$f^{-1} \circ f = \mathrm{id}_X,\; f \circ f^{-1} = \mathrm{id}_Y$） | `_03_03_composition_and_bijections.md` (`#thm-03-03-inverse-existence-uniqueness`) |
 
 ---
 
@@ -99,6 +101,9 @@
 | `#def-03-01-restriction-and-extension` | 写像の制限と拡張 | `chapters/03_maps/_03_01_definition_of_maps.md` |
 | `#def-03-01-set-of-maps` | 写像全体の集合（配置集合） | `chapters/03_maps/_03_01_definition_of_maps.md` |
 | `#def-03-02-image-and-preimage` | 部分集合の像・逆像・ファイバー | `chapters/03_maps/_03_02_images_and_preimages.md` |
+| `#def-03-03-composition` | 合成写像 | `chapters/03_maps/_03_03_composition_and_bijections.md` |
+| `#def-03-03-injective-surjective-bijective` | 単射・全射・全単射 | `chapters/03_maps/_03_03_composition_and_bijections.md` |
+| `#def-03-03-inverses` | 左逆写像・右逆写像・逆写像 | `chapters/03_maps/_03_03_composition_and_bijections.md` |
 
 ---
 
@@ -152,6 +157,14 @@
 | `#thm-03-02-image-operations` | 像と集合演算の関係（一般の和集合の等式、一般の共通部分・差集合の一方向包含） | `#thm-01-04-inference-laws`, `#prp-02-01-inclusion-properties`, `#def-02-02-difference`, `#def-02-04-general-union-intersection`, `#prp-02-04-empty-index`, `#prp-02-04-basic-properties`, `#def-03-02-image-and-preimage`, `#prp-03-02-basic-properties` | `chapters/03_maps/_03_02_images_and_preimages.md` |
 | `#prp-03-02-round-trip` | 像と逆像の往復関係（$A \subseteq f^{-1}(f(A))$、$f(f^{-1}(B)) = B \cap \operatorname{Im}(f) \subseteq B$）と随伴的特徴づけ（$f(A) \subseteq B \Leftrightarrow A \subseteq f^{-1}(B)$） | `#prp-01-01-biconditional-decomposition`, `#prp-02-01-inclusion-properties`, `#def-02-02-union-intersection`, `#prp-02-02-inclusion-and-operations`, `#def-03-01-map`, `#def-03-02-image-and-preimage`, `#prp-03-02-basic-properties` | `chapters/03_maps/_03_02_images_and_preimages.md` |
 | `#cor-03-02-iterated-and-projection` | 像と逆像の交互適用（3回目と1回目の結果の一致）および集合の射影公式（$f(A \cap f^{-1}(B)) = f(A) \cap B$） | `#prp-02-01-inclusion-properties`, `#def-02-02-union-intersection`, `#prp-02-02-inclusion-and-operations`, `#def-03-02-image-and-preimage`, `#prp-03-02-basic-properties`, `#thm-03-02-image-operations`, `#prp-03-02-round-trip` | `chapters/03_maps/_03_02_images_and_preimages.md` |
+| `#prp-03-03-composition-basic` | 合成写像の正当性・結合法則・恒等写像との単位律・包含写像による制限の表示（$f\vert_A = f \circ \iota$） | `#prp-02-01-vacuous-quantifiers`, `#def-03-01-correspondence`, `#def-03-01-map`, `#prp-03-01-map-equality`, `#def-03-01-basic-maps`, `#prp-03-01-restriction-properties`, `#def-03-03-composition` | `chapters/03_maps/_03_03_composition_and_bijections.md` |
+| `#prp-03-03-composition-image-preimage` | 合成写像による像と逆像（$(g \circ f)(A) = g(f(A))$、$(g \circ f)^{-1}(C) = f^{-1}(g^{-1}(C))$） | `#def-02-01-set-equality`, `#prp-02-01-inclusion-properties`, `#def-03-02-image-and-preimage`, `#prp-03-02-basic-properties`, `#prp-03-03-composition-basic` | `chapters/03_maps/_03_03_composition_and_bijections.md` |
+| `#prp-03-03-fiber-characterization` | 値域・ファイバー・一意存在による単射・全射・全単射の特徴づけ | `#prp-01-01-biconditional-decomposition`, `#def-01-03-unique-existence`, `#def-02-01-set-equality`, `#prp-02-01-inclusion-properties`, `#def-02-01-empty-set`, `#def-03-01-map`, `#def-03-02-image-and-preimage`, `#def-03-03-injective-surjective-bijective` | `chapters/03_maps/_03_03_composition_and_bijections.md` |
+| `#thm-03-03-composition-inj-surj` | 合成写像と単射・全射・全単射の関係（保存則および $g \circ f$ からの判定） | `#def-03-01-map`, `#prp-03-03-composition-basic`, `#def-03-03-injective-surjective-bijective` | `chapters/03_maps/_03_03_composition_and_bijections.md` |
+| `#prp-03-03-image-preimage-characterization` | 像・逆像・補集合による単射・全射・全単射の特徴づけ | `#thm-01-04-inference-laws`, `#prp-02-01-inclusion-properties`, `#def-02-01-empty-set`, `#def-02-02-difference`, `#def-02-02-universal-and-complement`, `#thm-02-02-basic-laws`, `#def-02-04-general-union-intersection`, `#def-03-02-image-and-preimage`, `#prp-03-02-basic-properties`, `#thm-03-02-image-operations`, `#prp-03-02-round-trip`, `#def-03-03-injective-surjective-bijective`, `#prp-03-03-fiber-characterization` | `chapters/03_maps/_03_03_composition_and_bijections.md` |
+| `#prp-03-03-one-sided-inverses` | 片側逆写像と単射・全射、左右逆写像の一致と一意性 | `#def-02-01-empty-set`, `#thm-02-02-basic-laws`, `#def-03-01-map`, `#prp-03-01-map-equality`, `#def-03-01-basic-maps`, `#prp-03-01-restriction-properties`, `#prp-03-01-gluing-maps`, `#prp-03-03-composition-basic`, `#thm-03-03-composition-inj-surj`, `#def-03-03-inverses` | `chapters/03_maps/_03_03_composition_and_bijections.md` |
+| `#thm-03-03-inverse-existence-uniqueness` | 逆写像の存在と一意性（可逆 $\Leftrightarrow$ 全単射、グラフ反転、$y = f(x) \Leftrightarrow x = f^{-1}(y)$） | `#def-03-01-map`, `#prp-03-01-map-equality`, `#prp-03-03-composition-basic`, `#prp-03-03-fiber-characterization`, `#def-03-03-inverses`, `#prp-03-03-one-sided-inverses` | `chapters/03_maps/_03_03_composition_and_bijections.md` |
+| `#prp-03-03-inverse-properties` | 逆写像の基本性質（$(\mathrm{id}_X)^{-1} = \mathrm{id}_X$, $(f^{-1})^{-1} = f$, $(g \circ f)^{-1} = f^{-1} \circ g^{-1}$）および逆像記法との整合性 | `#def-02-01-set-equality`, `#def-03-02-image-and-preimage`, `#prp-03-02-basic-properties`, `#prp-03-03-composition-basic`, `#def-03-03-inverses`, `#thm-03-03-inverse-existence-uniqueness` | `chapters/03_maps/_03_03_composition_and_bijections.md` |
 
 ---
 
@@ -189,6 +202,10 @@
 | 空写像 | 空集合 $\emptyset$ から任意の集合 $Y$ への唯一の写像 $(\emptyset, Y, \emptyset) \in Y^\emptyset$ を「空写像（empty map）」と呼ぶ | `chapters/03_maps/_03_01_definition_of_maps.md` |
 | 部分集合の像と逆像の表記 | 像は $f(A)$、逆像は $f^{-1}(B)$ で統一する。逆像は逆写像の存在を仮定せず任意の写像に対し定義される（元と部分集合の記法衝突時は文脈を明示する） | `chapters/03_maps/_03_02_images_and_preimages.md` |
 | 1点の逆像（ファイバー） | 逆写像の値との混同を避けるため、1点 $y \in Y$ の逆像は原則として波括弧を明示した $f^{-1}(\{y\})$ を用いる | `chapters/03_maps/_03_02_images_and_preimages.md` |
+| 合成写像の適用順序と定義条件 | $g \circ f$ は右側の $f$ を先に適用する（$(g \circ f)(x) = g(f(x))$）。三つ組定義に基づき $\operatorname{cod}(f) = \operatorname{dom}(g)$ を合成の原則条件とする | `chapters/03_maps/_03_03_composition_and_bijections.md` |
+| 可換図式 | 同じ始点から同じ終点へ至る複数経路の合成写像が一致することを視覚化する補助図式として用いる（圏論の厳密定義には立ち入らない） | `chapters/03_maps/_03_03_composition_and_bijections.md` |
+| 単射・全射・全単射の用語統一 | 「一対一」の曖昧さを避けるため、本書では「単射」「全射」「全単射」で統一する | `chapters/03_maps/_03_03_composition_and_bijections.md` |
+| 逆写像と逆像の記法整合性 | 全単射 $f$ に対し、逆写像 $f^{-1}: Y \to X$ による像は 3.2 節の逆像 $f^{-1}(B)$ と一致し、$f^{-1}(\{y\}) = \{f^{-1}(y)\}$ が成り立つ（3.2 節の記法との整合性を回収済み） | `chapters/03_maps/_03_03_composition_and_bijections.md` |
 
 ---
 
@@ -211,3 +228,6 @@
 | `#fig-03-01-restriction-and-extension` | 写像の制限 f\|_A、拡張の非一意性、および2つの写像の貼り合わせ | `assets/figures/fig-03-01-restriction-and-extension.svg` | `chapters/03_maps/_03_01_definition_of_maps.md` |
 | `#fig-03-02-image-and-preimage` | 部分集合の像 f(A)・逆像 f^{-1}(B)・ファイバーおよび往復関係の視覚的イメージ | `assets/figures/fig-03-02-image-and-preimage.svg` | `chapters/03_maps/_03_02_images_and_preimages.md` |
 | `#fig-03-02-image-vs-preimage-ops` | 像の共通部分・差集合で等号が破れる仕組み（元の合流による衝突） | `assets/figures/fig-03-02-image-vs-preimage-ops.svg` | `chapters/03_maps/_03_02_images_and_preimages.md` |
+| `#fig-03-03-composition-and-associativity` | 合成写像 g ◦ f の構造と結合法則 h ◦ (g ◦ f) = (h ◦ g) ◦ f の可換図式 | `assets/figures/fig-03-03-composition-and-associativity.svg` | `chapters/03_maps/_03_03_composition_and_bijections.md` |
+| `#fig-03-03-injective-surjective-bijective` | 単射・全射・全単射の4分類と各ファイバーの条件 | `assets/figures/fig-03-03-injective-surjective-bijective.svg` | `chapters/03_maps/_03_03_composition_and_bijections.md` |
+| `#fig-03-03-inverse-map` | 全単射の逆写像と、非単射・非全射で逆写像が存在しない理由 | `assets/figures/fig-03-03-inverse-map.svg` | `chapters/03_maps/_03_03_composition_and_bijections.md` |
