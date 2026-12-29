@@ -38,6 +38,11 @@
 4. **異なる添字に同じ集合が対応する例:** $\Lambda = \mathbb{Z}$ とし、各 $n \in \mathbb{Z}$ に対し $A_n = \{-n^2, n^2\}$ とおくと、任意の $n \in \mathbb{N}$ について $n \neq -n$ であるにもかかわらず $A_n = A_{-n}$ である。
 :::
 
+::: {.callout-note}
+## 開区間 $(a, b)$ と順序対 $(a, b)$ の記法の区別
+@exm-02-04-indexed-families の (2) に現れた実数の開区間 $(a, b) = \{x \in \mathbb{R} \mid a < x < b\}$（同様に閉区間 $[a, b]$、半開区間 $[a, b)$）と、2.3 節の @def-02-03-ordered-pair で定義した順序対 $(a, b)$（(3) の $(x, y) \in \mathbb{R}^2$ など）は、数学の標準慣習として同じ丸括弧の記号を用いる。両者はまったく異なる対象（実数の部分集合と2つの対象の組）であり、文脈によって明確に区別する。
+:::
+
 ---
 
 ### 一般の和集合と共通部分
@@ -58,8 +63,8 @@
    $$\bigcup_{\lambda \in \Lambda} A_\lambda = \{x \in U \mid \exists \lambda \in \Lambda,\; x \in A_\lambda\}, \qquad \bigcap_{\lambda \in \Lambda} A_\lambda = \{x \in U \mid \forall \lambda \in \Lambda,\; x \in A_\lambda\}$$ {#eq-02-04-general-ops-in-u}
    と定義する（$\Lambda \neq \emptyset$ のとき、これは (1)・(2) と一致する）。
 4. **添字なしの集合族の和集合・共通部分:** 集合族 $\mathcal{F}$ に対しては、$\mathcal{F}$ 自身を添字集合とみなして
-   $$\bigcup \mathcal{F} = \bigcup_{A \in \mathcal{F}} A \quad \bigl(x \in \bigcup \mathcal{F} \Leftrightarrow \exists A \in \mathcal{F},\; x \in A\bigr), \qquad \bigcap \mathcal{F} = \bigcap_{A \in \mathcal{F}} A \quad \bigl(x \in \bigcap \mathcal{F} \Leftrightarrow \forall A \in \mathcal{F},\; x \in A\bigr)$$
-   と書く（$\bigcap \mathcal{F}$ についても $\mathcal{F} \neq \emptyset$、または全体集合 $U$ を固定し $\mathcal{F} \subseteq \mathcal{P}(U)$ とする）。
+   $$\bigcup \mathcal{F} = \bigcup_{A \in \mathcal{F}} A \quad \bigl(x \in \bigcup \mathcal{F} \Leftrightarrow \exists A \in \mathcal{F},\; x \in A\bigr), \qquad \bigcap \mathcal{F} = \bigcap_{A \in \mathcal{F}} A$$
+   と書く。ここで共通部分 $\bigcap \mathcal{F}$ については、$\mathcal{F} \neq \emptyset$ のときに $x \in \bigcap \mathcal{F} \Leftrightarrow \forall A \in \mathcal{F},\; x \in A$ と定め、全体集合 $U$ を固定し $\mathcal{F} \subseteq \mathcal{P}(U)$ とするときは (3) と同様に $\mathcal{F} = \emptyset$ の場合も含めて $\bigcap \mathcal{F} = \{x \in U \mid \forall A \in \mathcal{F},\; x \in A\}$ と定める。
 :::
 
 添字集合が $\Lambda = \{1, 2, \dots, n\}$ のときは $\displaystyle \bigcup_{i=1}^{n} A_i, \bigcap_{i=1}^{n} A_i$、$\Lambda = \mathbb{N}$ のときは $\displaystyle \bigcup_{n=1}^{\infty} A_n, \bigcap_{n=1}^{\infty} A_n$ と略記する。特に $\Lambda = \{1, 2\}$ のときは $\bigcup_{i=1}^{2} A_i = A_1 \cup A_2$ および $\bigcap_{i=1}^{2} A_i = A_1 \cap A_2$ となり、2.2 節の定義（@def-02-02-union-intersection）をそのまま含んでいる。また $\Lambda = \{\lambda_0\}$（単元集合）のときは $\bigcup_{\lambda \in \{\lambda_0\}} A_\lambda = \bigcap_{\lambda \in \{\lambda_0\}} A_\lambda = A_{\lambda_0}$ である。
@@ -98,6 +103,40 @@ $$\lambda \neq \mu \;\Rightarrow\; A_\lambda \cap A_\mu = \emptyset$$ {#eq-02-04
 を満たすとき、$(A_\lambda)_{\lambda \in \Lambda}$ は**対ごとに互いに素**（pairwise disjoint、または単に**互いに素**）であるという。
 :::
 
+「対ごとに互いに素であること」と「全体の共通部分が空であること（$\bigcap_{\lambda \in \Lambda} A_\lambda = \emptyset$）」の関係は、添字集合 $\Lambda$ の元の個数によって正確に異なる。次の命題と表でその違いを厳密に整理しておこう。
+
+::: {#prp-02-04-pairwise-disjoint-and-intersection}
+## 対ごとに互いに素であることと全体の共通部分
+添字付き集合族 $(A_\lambda)_{\lambda \in \Lambda}$ に対し、次の2条件を考える。
+
+* **（P）** $(A_\lambda)_{\lambda \in \Lambda}$ は対ごとに互いに素である（@eq-02-04-pairwise-disjoint）。
+* **（Q）** $\displaystyle \bigcap_{\lambda \in \Lambda} A_\lambda = \emptyset$ である（$\Lambda = \emptyset$ の場合は全体集合 $U$ を固定した @eq-02-04-general-ops-in-u による）。
+
+このとき、以下が成り立つ。
+
+1. $\Lambda$ が相異なる2つ以上の元をもつ（すなわち $\exists \lambda_1, \lambda_2 \in \Lambda,\; \lambda_1 \neq \lambda_2$）ならば、（P）$\Rightarrow$（Q）が成り立つ。
+2. $\Lambda$ がちょうど2つの元からなる（すなわち $\Lambda = \{\lambda_1, \lambda_2\}$ かつ $\lambda_1 \neq \lambda_2$）とき、（P）$\Leftrightarrow$（Q）が成り立つ。
+:::
+
+::: {.proof}
+**(1)** $\Lambda$ に属する相異なる2つの元 $\lambda_1, \lambda_2 \in \Lambda$（$\lambda_1 \neq \lambda_2$）を1組選ぶ（特に $\Lambda \neq \emptyset$ であるため $\bigcap_{\lambda \in \Lambda} A_\lambda$ が定義される）。条件（P）を仮定すると、$\lambda_1 \neq \lambda_2$ と @eq-02-04-pairwise-disjoint より $A_{\lambda_1} \cap A_{\lambda_2} = \emptyset$ である。ここで任意の対象 $x$ をとり、背理法のため $x \in \bigcap_{\lambda \in \Lambda} A_\lambda$ と仮定する。@eq-02-04-general-intersection よりすべての $\lambda \in \Lambda$ に対して $x \in A_\lambda$、特に $x \in A_{\lambda_1}$ かつ $x \in A_{\lambda_2}$ であるから $x \in A_{\lambda_1} \cap A_{\lambda_2} = \emptyset$ となり、@def-02-01-empty-set に矛盾する。したがって背理法（@eq-01-04-reductio）により $x \notin \bigcap_{\lambda \in \Lambda} A_\lambda$ である。$x$ は任意であったから、空集合の定義と一意性（@def-02-01-empty-set、@prp-02-01-empty-set-properties の (2)）より $\bigcap_{\lambda \in \Lambda} A_\lambda = \emptyset$ を得る。
+
+**(2)** $\Lambda = \{\lambda_1, \lambda_2\}$（$\lambda_1 \neq \lambda_2$）とする。このとき（Q）は $\bigcap_{\lambda \in \{\lambda_1, \lambda_2\}} A_\lambda = A_{\lambda_1} \cap A_{\lambda_2} = \emptyset$ である。一方、（P）の条件 $\forall \lambda, \mu \in \Lambda,\; (\lambda \neq \mu \Rightarrow A_\lambda \cap A_\mu = \emptyset)$ において前件 $\lambda \neq \mu$ が真となる組 $(\lambda, \mu)$ は $(\lambda_1, \lambda_2)$ と $(\lambda_2, \lambda_1)$ の2通りのみであり、交換法則（@thm-02-02-basic-laws の (2)）により $A_{\lambda_1} \cap A_{\lambda_2} = A_{\lambda_2} \cap A_{\lambda_1}$ であるから、（P）もまた $A_{\lambda_1} \cap A_{\lambda_2} = \emptyset$ と同値である。よって（P）$\Leftrightarrow$（Q）が成り立つ。
+:::
+
+添字集合 $\Lambda$ の元の個数ごとの（P）と（Q）の振る舞いをすべてまとめると @tbl-02-04-pairwise-disjoint-cases のようになる。
+
+| 添字集合 $\Lambda$ の元の個数 | （P）対ごとに互いに素 | （Q）$\bigcap_{\lambda \in \Lambda} A_\lambda = \emptyset$ | （P）と（Q）の論理関係 |
+|:---|:---|:---|:---|
+| $0$ 個（$\Lambda = \emptyset$） | つねに真（空虚な真） | $U$ 固定時のみ定義され、$U = \emptyset$ なら真、$U \neq \emptyset$ なら偽 | $U \neq \emptyset$ のとき（P）$\Rightarrow$（Q）は不成立 |
+| $1$ 個（$\Lambda = \{\lambda_0\}$） | つねに真（空虚な真） | $A_{\lambda_0} = \emptyset$ のときに限り真 | （P）$\Rightarrow$（Q）は一般には不成立（例：$A_{\lambda_0} = \{1\}$） |
+| $2$ 個（$\Lambda = \{\lambda_1, \lambda_2\},\; \lambda_1 \neq \lambda_2$） | $A_{\lambda_1} \cap A_{\lambda_2} = \emptyset$ | $A_{\lambda_1} \cap A_{\lambda_2} = \emptyset$ | **同値**（（P）$\Leftrightarrow$（Q）） |
+| $3$ 個以上（相異なる $\lambda_1, \lambda_2, \lambda_3 \in \Lambda$ が存在） | すべての $\lambda \neq \mu$ で $A_\lambda \cap A_\mu = \emptyset$ | 全集合に共通する元がない | **（P）が真に強い**（（P）$\Rightarrow$（Q）はつねに真、逆は一般には偽） |
+
+: 添字の個数による「対ごとに互いに素（P）」と「全体の共通部分が空（Q）」の関係 {#tbl-02-04-pairwise-disjoint-cases}
+
+@tbl-02-04-pairwise-disjoint-cases が示すように、添字が $0$ 個または $1$ 個の場合は $\lambda \neq \mu$ を満たす $\lambda, \mu \in \Lambda$ が存在しないため、（P）は @eq-02-04-pairwise-disjoint の前件が偽となる空虚な真としてつねに成り立つ一方、（Q）は必ずしも成り立たない。添字が $2$ 個の場合は @prp-02-04-pairwise-disjoint-and-intersection の (2) より両条件は完全に同値であり、添字の個数を固定したときに（P）が（Q）より**真に強い**条件となるのは、**添字が $3$ 個以上の場合**である（反例は直後の @exm-02-04-infinite-unions-intersections の (3) で構成する）。なお、添字が $2$ 個以上の集合族全体を対象として比較すれば、（P）$\Rightarrow$（Q）はつねに成り立ち、かつ $3$ 個以上の場合に逆が成り立たない例が存在するため、集合族全体の上での条件としては（P）の方が真に強いが、添字がちょうど $2$ 個の場合には同値となる点に注意が必要である。
+
 2.2 節の @tbl-02-02-logic-set-correspondence（命題論理と2項集合演算の対応）は、一般の集合族ではそのまま述語論理の量化子と集合演算の対応へ拡張される（@tbl-02-04-quantifier-set-correspondence）。
 
 | 述語論理（1.3 節） | 一般の集合演算（2.4 節） | 対応する帰属条件・法則 |
@@ -121,13 +160,13 @@ size: 900x440
 description: |
   左から右へ2段階のレイアウトで、添字付き集合族 (A_λ)_{λ ∈ Λ} の構造と一般の和集合・共通部分・補集合の関係を視覚化する。
   左側パネル「添字集合 Λ と対応づけ」:
-    縦長の楕円 Λ の中に代表元 λ_1, λ_2, λ_3, ... を配置し、それぞれから中央の全体集合 U（大きな長方形）内にある3つの重なり合う集合 A_{λ_1}, A_{λ_2}, A_{λ_3} へ矢印を引く（矢印に「λ ↦ A_λ」のラベル）。
-  右側パネル（上下2段）「全体集合 U 内での一般の和集合と共通部分」:
+    縦長の楕円 Λ の中に代表元 λ_1, λ_2, λ_3, ... を配置し、それぞれから中央の全体集合 U（大きな長方形）内にある3つの重なり合う代表集合 A_{λ_1}, A_{λ_2}, A_{λ_3} へ矢印を引く（矢印に「λ ↦ A_λ」のラベル）。
+  右側パネル（上下2段）「全体集合 U 内での一般の和集合と共通部分（概念図：Λ = {λ_1, λ_2, λ_3} の3集合で代表図示）」:
     上段「和集合 ⋃_{λ∈Λ} A_λ（∃λ ∈ Λ, x ∈ A_λ）」:
       U 内に重なり合う A_{λ_1}, A_{λ_2}, A_{λ_3} を描き、いずれか1つ以上に覆われた領域全体を淡い青で塗りつぶす。その外側の白抜き領域を指して「外側は (⋃ A_λ)^c = ⋂ A_λ^c」と注記する。
     下段「共通部分 ⋂_{λ∈Λ} A_λ（∀λ ∈ Λ, x ∈ A_λ）」:
       同じく U 内に A_{λ_1}, A_{λ_2}, A_{λ_3} を描き、すべてに共通して重なる中心領域のみを淡い緑で塗りつぶす。その外側を指して「外側は (⋂ A_λ)^c = ⋃ A_λ^c」と注記する。
-  下部に1行の要約帯: 「有限個のベン図が描けない無限集合族でも、∃λ（和集合）と ∀λ（共通部分）で厳密に定義できる」
+  下部に1行の要約帯: 「※ 右図は3集合の代表例による概念図。有限個のベン図が描けない無限集合族でも、∃λ（和集合）と ∀λ（共通部分）で厳密に定義できる」
 labels:
   - "添字集合 Λ"
   - "λ_1, λ_2, λ_3, ..."
@@ -158,7 +197,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。添字集合
    * **$\displaystyle \bigcup_{n=1}^{\infty} C_n = [0, 1)$ かつ $\displaystyle \bigcap_{n=1}^{\infty} C_n = \{0\}$:**
      共通部分は $C_1 = \{0\}$ かつ任意の $n \in \mathbb{N}$ で $0 \in C_n$ より $\bigcap_{n=1}^{\infty} C_n = \{0\}$ である。和集合については、任意の $n \in \mathbb{N}$ で $1 - \frac{1}{n} < 1$ ゆえ $C_n \subseteq [0, 1)$ であるから $\bigcup_{n=1}^{\infty} C_n \subseteq [0, 1)$ を得る。逆に任意の $x \in [0, 1)$ をとると $1 - x > 0$ であるから、アルキメデスの性質により $n_0 > \frac{1}{1 - x}$ すなわち $x < 1 - \frac{1}{n_0}$ を満たす $n_0 \in \mathbb{N}$ が存在する。よって $0 \le x \le 1 - \frac{1}{n_0}$ すなわち $x \in C_{n_0}$ であり、$[0, 1) \subseteq \bigcup_{n=1}^{\infty} C_n$ を得る。したがって $\bigcup_{n=1}^{\infty} C_n = [0, 1)$ である。
 2. **実数添字の例（同心円の和集合）:** @exm-02-04-indexed-families の (3) の $\Lambda = \{r \in \mathbb{R} \mid r > 0\}$ と $C_r = \{(x, y) \in \mathbb{R}^2 \mid x^2 + y^2 = r^2\}$ を考える。相異なる $r_1, r_2 \in \Lambda$ に対し $r_1^2 \neq r_2^2$ であるから $C_{r_1} \cap C_{r_2} = \emptyset$ であり、$(C_r)_{r \in \Lambda}$ は**対ごとに互いに素**である。さらに $(x, y) \in \mathbb{R}^2 \setminus \{(0, 0)\}$ ならば $r_0 = \sqrt{x^2 + y^2} > 0$ とおけば $(x, y) \in C_{r_0}$ であり、逆に $(0, 0)$ はどの $C_r$（$r > 0$）にも属さない。よって $\displaystyle \bigcup_{r \in \Lambda} C_r = \mathbb{R}^2 \setminus \{(0, 0)\}$ である。
-3. **「全体の共通部分が空」と「対ごとに互いに素」の違い（反例）:** $\Lambda = \{1, 2, 3\}$ とし、$A_1 = \{1, 2\}$、$A_2 = \{2, 3\}$、$A_3 = \{3, 1\}$ とおく。すると $A_1 \cap A_2 \cap A_3 = \emptyset$ であるが、$A_1 \cap A_2 = \{2\} \neq \emptyset$（また $A_2 \cap A_3 = \{3\}, A_3 \cap A_1 = \{1\}$）であるため、$(A_i)_{i=1}^{3}$ は対ごとに互いに素ではない。一般に、「対ごとに互いに素」は「$\bigcap_{\lambda \in \Lambda} A_\lambda = \emptyset$」より真に強い条件である（ただし添字が2個以上の場合）。
+3. **「全体の共通部分が空」と「対ごとに互いに素」の違い（添字が3個以上の場合の反例）:** $\Lambda = \{1, 2, 3\}$ とし、$A_1 = \{1, 2\}$、$A_2 = \{2, 3\}$、$A_3 = \{3, 1\}$ とおく。すると $A_1 \cap A_2 \cap A_3 = \emptyset$ であるが、$A_1 \cap A_2 = \{2\} \neq \emptyset$（また $A_2 \cap A_3 = \{3\}, A_3 \cap A_1 = \{1\}$）であるため、$(A_i)_{i=1}^{3}$ は対ごとに互いに素ではない。一般に、相異なる3つ以上の元 $\lambda_1, \lambda_2, \lambda_3 \in \Lambda$ をもつ任意の添字集合 $\Lambda$ に対しても、$A_{\lambda_1} = \{1, 2\}$、$A_{\lambda_2} = \{2, 3\}$、$A_{\lambda_3} = \{3, 1\}$ とし、残りの $\lambda \in \Lambda \setminus \{\lambda_1, \lambda_2, \lambda_3\}$ に対しては $A_\lambda = \{1, 2, 3\}$（あるいは $A_\lambda = \emptyset$）と定めれば、任意の $x$ に対し $x \in \bigcap_{\lambda \in \Lambda} A_\lambda$ と仮定すると @eq-02-04-general-intersection より $x \in A_{\lambda_1} \cap A_{\lambda_2} \cap A_{\lambda_3} = \emptyset$ となり矛盾するため $\bigcap_{\lambda \in \Lambda} A_\lambda = \emptyset$ である一方、$A_{\lambda_1} \cap A_{\lambda_2} = \{2\} \neq \emptyset$ であるため対ごとに互いに素ではない。したがって @prp-02-04-pairwise-disjoint-and-intersection および @tbl-02-04-pairwise-disjoint-cases で整理した通り、添字が $3$ 個以上の場合には「対ごとに互いに素」は「$\bigcap_{\lambda \in \Lambda} A_\lambda = \emptyset$」より真に強い条件である。
 :::
 
 ![無限個の実数区間列における和集合・共通部分の挙動](../../assets/figures/fig-02-04-infinite-intervals.svg){#fig-02-04-infinite-intervals}
@@ -208,7 +247,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。開区間端
 4. **単調性:**
    * 同じ添字集合 $\Lambda$ 上の2つの集合族 $(A_\lambda)_{\lambda \in \Lambda}, (B_\lambda)_{\lambda \in \Lambda}$ が $\forall \lambda \in \Lambda,\; A_\lambda \subseteq B_\lambda$ を満たすならば、
      $$\bigcup_{\lambda \in \Lambda} A_\lambda \subseteq \bigcup_{\lambda \in \Lambda} B_\lambda, \qquad \bigcap_{\lambda \in \Lambda} A_\lambda \subseteq \bigcap_{\lambda \in \Lambda} B_\lambda \quad (\Lambda \neq \emptyset)$$
-     が成り立つ。
+     が成り立つ（全体集合 $U$ を固定しすべての $\lambda \in \Lambda$ で $A_\lambda, B_\lambda \subseteq U$ であるときは、後半は $\Lambda = \emptyset$ でも両辺が $U$ となり成り立つ）。
    * 添字集合の部分集合 $\Lambda_1 \subseteq \Lambda_2$ に対し、添字付き集合族 $(A_\lambda)_{\lambda \in \Lambda_2}$ について
      $$\bigcup_{\lambda \in \Lambda_1} A_\lambda \subseteq \bigcup_{\lambda \in \Lambda_2} A_\lambda, \qquad \bigcap_{\lambda \in \Lambda_2} A_\lambda \subseteq \bigcap_{\lambda \in \Lambda_1} A_\lambda \quad (\Lambda_1 \neq \emptyset)$$
      が成り立つ（全体集合 $U$ を固定し $\forall \lambda \in \Lambda_2,\; A_\lambda \subseteq U$ であるときは、後半は $\Lambda_1 = \emptyset$ でも成り立つ）。
@@ -230,7 +269,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。開区間端
 全体集合 $U$ を固定し $B \subseteq U$ かつ $\Lambda = \emptyset$ のときは、@prp-02-04-empty-index の (2) より左辺は $B \subseteq U$ で真、右辺は @prp-02-01-vacuous-quantifiers の (1) より空虚な真となるため、両辺はともに真で同値である。
 
 **(4)**
-* **各集合に関する単調性:** $\forall \lambda \in \Lambda,\; A_\lambda \subseteq B_\lambda$ と仮定する。任意の $\lambda \in \Lambda$ に対し、(1) より $B_\lambda \subseteq \bigcup_{\mu \in \Lambda} B_\mu$ であるから推移律により $A_\lambda \subseteq \bigcup_{\mu \in \Lambda} B_\mu$ を得る。よって (2)（@eq-02-04-union-bound）を適用して $\bigcup_{\lambda \in \Lambda} A_\lambda \subseteq \bigcup_{\lambda \in \Lambda} B_\lambda$ を得る。共通部分についても $\Lambda \neq \emptyset$ のとき、任意の $\lambda \in \Lambda$ に対し (1) より $\bigcap_{\mu \in \Lambda} A_\mu \subseteq A_\lambda \subseteq B_\lambda$ であるから、(3)（@eq-02-04-intersection-bound）より $\bigcap_{\lambda \in \Lambda} A_\lambda \subseteq \bigcap_{\lambda \in \Lambda} B_\lambda$ を得る。
+* **各集合に関する単調性:** $\forall \lambda \in \Lambda,\; A_\lambda \subseteq B_\lambda$ と仮定する。任意の $\lambda \in \Lambda$ に対し、(1) より $B_\lambda \subseteq \bigcup_{\mu \in \Lambda} B_\mu$ であるから推移律により $A_\lambda \subseteq \bigcup_{\mu \in \Lambda} B_\mu$ を得る。よって (2)（@eq-02-04-union-bound）を適用して $\bigcup_{\lambda \in \Lambda} A_\lambda \subseteq \bigcup_{\lambda \in \Lambda} B_\lambda$ を得る。共通部分についても $\Lambda \neq \emptyset$ のとき、任意の $\lambda \in \Lambda$ に対し (1) より $\bigcap_{\mu \in \Lambda} A_\mu \subseteq A_\lambda \subseteq B_\lambda$ であるから、(3)（@eq-02-04-intersection-bound）より $\bigcap_{\lambda \in \Lambda} A_\lambda \subseteq \bigcap_{\lambda \in \Lambda} B_\lambda$ を得る（全体集合 $U$ を固定し $\Lambda = \emptyset$ のときは @prp-02-04-empty-index の (2) より両辺とも $U$ となり成り立つ）。
 * **添字集合に関する単調性:** $\Lambda_1 \subseteq \Lambda_2$ と仮定する。和集合については、任意の $x \in \bigcup_{\lambda \in \Lambda_1} A_\lambda$ をとるとある $\lambda_0 \in \Lambda_1$ が存在して $x \in A_{\lambda_0}$ であり、$\Lambda_1 \subseteq \Lambda_2$ より $\lambda_0 \in \Lambda_2$ であるから $x \in \bigcup_{\lambda \in \Lambda_2} A_\lambda$ を得る。よって $\bigcup_{\lambda \in \Lambda_1} A_\lambda \subseteq \bigcup_{\lambda \in \Lambda_2} A_\lambda$ である。共通部分については、$\Lambda_1 \neq \emptyset$ のとき $\Lambda_1 \subseteq \Lambda_2$ より $\Lambda_2 \neq \emptyset$ でもある。任意の $x \in \bigcap_{\lambda \in \Lambda_2} A_\lambda$ と任意の $\lambda \in \Lambda_1$ をとると、$\Lambda_1 \subseteq \Lambda_2$ より $\lambda \in \Lambda_2$ であるから $x \in A_\lambda$ を得る。よって $x \in \bigcap_{\lambda \in \Lambda_1} A_\lambda$ となり、$\bigcap_{\lambda \in \Lambda_2} A_\lambda \subseteq \bigcap_{\lambda \in \Lambda_1} A_\lambda$ である（全体集合 $U$ を固定し $\Lambda_1 = \emptyset$ のときも、右辺は $U$ となるため $\bigcap_{\lambda \in \Lambda_2} A_\lambda \subseteq U$ は成り立つ）。
 :::
 
@@ -284,7 +323,9 @@ style_notes: "白背景、クリーンな学術図表スタイル。開区間端
 :::
 
 ::: {.proof}
-**(1)** まず交換法則（@thm-02-02-basic-laws の (2)）と @thm-02-04-general-distributive の (1) を2回適用すると、
+**(1)** まず、任意の $p \in \Lambda \times M$ に対して $p = (\lambda, \mu)$ を満たす $\lambda \in \Lambda$ と $\mu \in M$ は順序対の相等条件（@thm-02-03-ordered-pair-equality）によりただ一つ定まるため、各 $p = (\lambda, \mu) \in \Lambda \times M$ に集合 $A_\lambda \cap B_\mu$ を対応づけたものは $\Lambda \times M$ を添字集合とする添字付き集合族をなす（(2) の $A_\lambda \cup B_\mu$ についても同様である）。
+
+交換法則（@thm-02-02-basic-laws の (2)）と @thm-02-04-general-distributive の (1) を2回適用すると、
 $$\left(\bigcup_{\lambda \in \Lambda} A_\lambda\right) \cap \left(\bigcup_{\mu \in M} B_\mu\right) = \bigcup_{\lambda \in \Lambda} \left(A_\lambda \cap \bigcup_{\mu \in M} B_\mu\right) = \bigcup_{\lambda \in \Lambda} \left(\bigcup_{\mu \in M} (A_\lambda \cap B_\mu)\right)$$
 を得る。ここで任意の対象 $x$ に対し、@eq-02-04-general-union と直積集合の定義（@eq-02-03-cartesian-product、@eq-02-03-pair-membership）を用いると、
 $$\begin{aligned}
@@ -295,7 +336,7 @@ x \in \bigcup_{\lambda \in \Lambda} \left(\bigcup_{\mu \in M} (A_\lambda \cap B_
 \end{aligned}$$
 が成り立つ（$\Lambda = \emptyset$ または $M = \emptyset$ のときも @prp-02-03-cartesian-product-empty-and-subset の (1) より $\Lambda \times M = \emptyset$ であり両辺とも $\emptyset$ となる）。よって外延性の原理（@def-02-01-set-equality）より (1) を得る。
 
-**(2)** $\Lambda \neq \emptyset$ かつ $M \neq \emptyset$ のとき、@prp-02-03-cartesian-product-empty-and-subset の (1) より $\Lambda \times M \neq \emptyset$ である。@thm-02-04-general-distributive の (2) を2回適用して
+**(2)** $\Lambda \neq \emptyset$ かつ $M \neq \emptyset$ のとき、@prp-02-03-cartesian-product-empty-and-subset の (1) より $\Lambda \times M \neq \emptyset$ である。交換法則（@thm-02-02-basic-laws の (2)）と @thm-02-04-general-distributive の (2) を2回適用して
 $$\left(\bigcap_{\lambda \in \Lambda} A_\lambda\right) \cup \left(\bigcap_{\mu \in M} B_\mu\right) = \bigcap_{\lambda \in \Lambda} \left(A_\lambda \cup \bigcap_{\mu \in M} B_\mu\right) = \bigcap_{\lambda \in \Lambda} \left(\bigcap_{\mu \in M} (A_\lambda \cup B_\mu)\right)$$
 とし、任意の対象 $x$ に対し @eq-02-04-general-intersection および @eq-02-03-cartesian-product・@eq-02-03-pair-membership より
 $$x \in \bigcap_{\lambda \in \Lambda} \left(\bigcap_{\mu \in M} (A_\lambda \cup B_\mu)\right) \;\Leftrightarrow\; \forall \lambda \in \Lambda,\; \forall \mu \in M,\; x \in A_\lambda \cup B_\mu \;\Leftrightarrow\; x \in \bigcap_{(\lambda, \mu) \in \Lambda \times M} (A_\lambda \cup B_\mu)$$
@@ -349,6 +390,8 @@ $$x \in \bigcap_{\lambda \in \Lambda} \left(\bigcap_{\mu \in M} (A_\lambda \cup 
 2. $\Lambda \neq \emptyset$ のとき、$\displaystyle \bigcap_{\lambda \in \Lambda} (A_\lambda \cap B_\lambda) = \left(\bigcap_{\lambda \in \Lambda} A_\lambda\right) \cap \left(\bigcap_{\lambda \in \Lambda} B_\lambda\right)$
 3. $\displaystyle \bigcup_{\lambda \in \Lambda} (A_\lambda \cap B_\lambda) \subseteq \left(\bigcup_{\lambda \in \Lambda} A_\lambda\right) \cap \left(\bigcup_{\lambda \in \Lambda} B_\lambda\right)$
 4. $\Lambda \neq \emptyset$ のとき、$\displaystyle \left(\bigcap_{\lambda \in \Lambda} A_\lambda\right) \cup \left(\bigcap_{\lambda \in \Lambda} B_\lambda\right) \subseteq \bigcap_{\lambda \in \Lambda} (A_\lambda \cup B_\lambda)$
+
+（なお、全体集合 $U$ を固定しすべての $\lambda \in \Lambda$ で $A_\lambda, B_\lambda \subseteq U$ であるときは、(2)・(4) は $\Lambda = \emptyset$ でも両辺が $U$ となり成り立つ。）
 :::
 
 ::: {.proof}
@@ -373,6 +416,8 @@ x \in \bigcap_{\lambda \in \Lambda} (A_\lambda \cap B_\lambda)
 **(3)** 任意の $x \in \bigcup_{\lambda \in \Lambda} (A_\lambda \cap B_\lambda)$ をとると、ある $\lambda_0 \in \Lambda$ が存在して $x \in A_{\lambda_0} \cap B_{\lambda_0}$、すなわち $x \in A_{\lambda_0}$ かつ $x \in B_{\lambda_0}$ である。よって同じ $\lambda_0$ により $x \in \bigcup_{\lambda \in \Lambda} A_\lambda$ かつ $x \in \bigcup_{\lambda \in \Lambda} B_\lambda$ が成り立つため、$x \in \left(\bigcup_{\lambda \in \Lambda} A_\lambda\right) \cap \left(\bigcup_{\lambda \in \Lambda} B_\lambda\right)$ を得る。
 
 **(4)** $\Lambda \neq \emptyset$ とし、任意の $x \in \left(\bigcap_{\lambda \in \Lambda} A_\lambda\right) \cup \left(\bigcap_{\lambda \in \Lambda} B_\lambda\right)$ をとる。場合分けの原理（@thm-01-04-inference-laws の (3)）を用いる。$x \in \bigcap_{\lambda \in \Lambda} A_\lambda$ のときは任意の $\lambda \in \Lambda$ で $x \in A_\lambda \subseteq A_\lambda \cup B_\lambda$ であり、$x \in \bigcap_{\lambda \in \Lambda} B_\lambda$ のときは任意の $\lambda \in \Lambda$ で $x \in B_\lambda \subseteq A_\lambda \cup B_\lambda$ である。いずれの場合も $\forall \lambda \in \Lambda,\; x \in A_\lambda \cup B_\lambda$ すなわち $x \in \bigcap_{\lambda \in \Lambda} (A_\lambda \cup B_\lambda)$ を得る。
+
+（全体集合 $U$ を固定しすべての $\lambda \in \Lambda$ で $A_\lambda, B_\lambda \subseteq U$ かつ $\Lambda = \emptyset$ のときは、@prp-02-04-empty-index の (2) とべき等律 @thm-02-02-basic-laws の (1) より、(2)・(4) ともに両辺が $U$ となり成り立つ。）
 :::
 
 @prp-02-04-same-index-operations の (3) および (4) では、@thm-01-03-quantifier-distribution の (3) に対応して**一般には等号は成り立たない**。次の反例で確認しよう。
@@ -401,14 +446,14 @@ $$A_1 = \{1\},\quad A_2 = \{2\}, \qquad B_1 = \{2\},\quad B_2 = \{1\}$$
 たとえば $\mathbb{R}$、正の実数全体 $\mathbb{R}_{>0} = \{x \in \mathbb{R} \mid x > 0\}$、$\{1, \frac{3}{2}, 2, \frac{5}{2}, 3, \dots\}$、そして $\mathbb{N}$ 自身はいずれも継承的集合である。そこで、継承的集合全体からなる集合族を
 $$\mathcal{H} = \bigl\{H \in \mathcal{P}(\mathbb{R}) \;\big|\; 1 \in H \land \forall x \in \mathbb{R},\; (x \in H \Rightarrow x + 1 \in H)\bigr\}$$
 とおく。$\mathbb{R} \in \mathcal{H}$ より $\mathcal{H} \neq \emptyset$ であるから、一般の共通部分
-$$N_0 = \bigcap \mathcal{H} = \bigcap_{H \in \mathcal{H}} H$$
-が定まる（@def-02-04-general-union-intersection の (4)）。この $N_0$ について次の3事実が直ちに証明できる。
+$$H_0 = \bigcap \mathcal{H} = \bigcap_{H \in \mathcal{H}} H$$
+が定まる（@def-02-04-general-union-intersection の (4)）。この $H_0$ について次の3事実が直ちに証明できる。
 
-1. **$N_0$ 自身が継承的集合である（$N_0 \in \mathcal{H}$）:** すべての $H \in \mathcal{H}$ で $1 \in H$ だから $1 \in \bigcap \mathcal{H} = N_0$ である。また任意の $x \in N_0$ をとると、任意の $H \in \mathcal{H}$ に対し $x \in H$ であり、$H$ の継承性から $x + 1 \in H$ となる。$H \in \mathcal{H}$ は任意ゆえ $x + 1 \in \bigcap \mathcal{H} = N_0$ である。
-2. **$N_0$ は最小の継承的集合である:** 任意の継承的集合 $H \in \mathcal{H}$ に対し、@prp-02-04-basic-properties の (1) より $N_0 = \bigcap \mathcal{H} \subseteq H$ が成り立つ。
-3. **数学的帰納法の原理の導出:** $N_0$ 上の述語 $P(n)$ が「$P(1)$ が真」かつ「$\forall k \in N_0,\; (P(k) \Rightarrow P(k + 1))$」を満たすとする。$H_P = \{n \in N_0 \mid P(n)\}$ とおくと、$H_P \subseteq N_0 \subseteq \mathbb{R}$ かつ $1 \in H_P$ であり、任意の $x \in H_P$ は $x \in N_0 \land P(x)$ を満たすため $x + 1 \in N_0$ かつ $P(x + 1)$、すなわち $x + 1 \in H_P$ となる。よって $H_P \in \mathcal{H}$ である。最小性 (2) より $N_0 \subseteq H_P$ であり、一方 $H_P \subseteq N_0$ だから $H_P = N_0$、すなわち $\forall n \in N_0,\; P(n)$ が従う。
+1. **$H_0$ 自身が継承的集合である（$H_0 \in \mathcal{H}$）:** まず $\mathbb{R} \in \mathcal{H}$ と @prp-02-04-basic-properties の (1) より $H_0 = \bigcap \mathcal{H} \subseteq \mathbb{R}$、すなわち $H_0 \in \mathcal{P}(\mathbb{R})$ である。また、すべての $H \in \mathcal{H}$ で $1 \in H$ だから $1 \in \bigcap \mathcal{H} = H_0$ である。さらに任意の $x \in \mathbb{R}$ に対し $x \in H_0$ と仮定すると、任意の $H \in \mathcal{H}$ に対し $x \in H$ であり、$H$ の継承性から $x + 1 \in H$ となる。$H \in \mathcal{H}$ は任意ゆえ $x + 1 \in \bigcap \mathcal{H} = H_0$ である。
+2. **$H_0$ は最小の継承的集合である:** 任意の継承的集合 $H \in \mathcal{H}$ に対し、@prp-02-04-basic-properties の (1) より $H_0 = \bigcap \mathcal{H} \subseteq H$ が成り立つ。
+3. **数学的帰納法の原理の導出:** $H_0$ 上の述語 $P(n)$ が「$P(1)$ が真」かつ「$\forall k \in H_0,\; (P(k) \Rightarrow P(k + 1))$」を満たすとする。$H_P = \{n \in H_0 \mid P(n)\}$ とおくと、$H_P \subseteq H_0 \subseteq \mathbb{R}$ かつ $1 \in H_P$ であり、任意の $x \in \mathbb{R}$ に対し $x \in H_P$ と仮定すれば $x \in H_0 \land P(x)$ を満たすため $x + 1 \in H_0$ かつ $P(x + 1)$、すなわち $x + 1 \in H_P$ となる。よって $H_P \in \mathcal{H}$ である。最小性 (2) より $H_0 \subseteq H_P$ であり、一方 $H_P \subseteq H_0$ だから $H_P = H_0$、すなわち $\forall n \in H_0,\; P(n)$ が従う。
 
-さらに、1.4 節の $\mathbb{N}$ は継承的集合ゆえ $\mathbb{N} \in \mathcal{H}$ より $N_0 \subseteq \mathbb{N}$ であり、逆に $N_0$ が継承的であることから $\mathbb{N}$ 上の数学的帰納法によって $\mathbb{N} \subseteq N_0$ が従うため、$N_0 = \mathbb{N}$ が完全に一致する。
+さらに、1.4 節の $\mathbb{N}$ は継承的集合ゆえ $\mathbb{N} \in \mathcal{H}$ より $H_0 \subseteq \mathbb{N}$ であり、逆に $H_0$ が継承的であることから $\mathbb{N}$ 上の数学的帰納法によって $\mathbb{N} \subseteq H_0$ が従うため、$H_0 = \mathbb{N}$ が完全に一致する。
 
 このように**「ある閉性条件を満たすすべての集合の共通部分をとって最小の構造を切り出す」**という手法は、一般の共通部分 $\bigcap \mathcal{F}$ の最も強力な応用の1つであり、代数学の生成部分群・線形代数の張る部分空間・位相空間論の閉包など、現代数学のあらゆる分野で繰り返し用いられる（なお、$\mathbb{R}$ を前提とせず集合論だけで $0 = \emptyset$、$x^+ = x \cup \{x\}$ に関する最小の継承的集合として非負整数 $\mathbb{N}_0$ を構成する手法はフォン・ノイマンの構成として知られている）。
 :::

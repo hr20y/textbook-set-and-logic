@@ -25,7 +25,7 @@
 3. **互いに素（disjoint）:** $A \cap B = \emptyset$ であるとき、すなわち $A$ と $B$ が共通の元を1つももたないとき、$A$ と $B$ は**互いに素**であるという。
 :::
 
-選言 $\lor$ は 1.1 節（@def-01-01-disjunction）で定義した通り包括的選言であるため、$x \in A$ と $x \in B$ の**両方**を満たす元 $x$ も和集合 $A \cup B$ に属する。なお、共通部分 $A \cap B$ は内包的記法（@eq-02-01-set-builder）によって $A \cap B = \{x \in A \mid x \in B\}$ と表すこともできる。また、2つの集合 $A, B$ がともに既知の集合 $U$ の部分集合であるときには、
+選言 $\lor$ は 1.1 節（@def-01-01-disjunction）で定義した通り包括的選言であるため、$x \in A$ と $x \in B$ の**両方**を満たす元 $x$ も和集合 $A \cup B$ に属する。なお、共通部分 $A \cap B$ は内包的記法（@eq-02-01-set-builder）によって $A \cap B = \{x \in A \mid x \in B\}$ と表すことができる。一方、全体集合を固定しない任意の2つの集合 $A, B$ に対して和集合 $A \cup B$ が1つの集合として存在することは、本書でも認める集合論の基本的な構成原理である（任意の集合族への一般化は 2.4 節で扱う）。また、2つの集合 $A, B$ がともに既知の集合 $U$ の部分集合であるときには、
 $$A \cup B = \{x \in U \mid x \in A \lor x \in B\}, \qquad A \cap B = \{x \in U \mid x \in A \land x \in B\}$$
 と書くこともできる。
 
@@ -354,7 +354,7 @@ $$x \in A \cap B^c \;\Leftrightarrow\; x \in A \land (x \in U \land x \notin B) 
 :::
 
 ::: {.proof}
-条件 (1) が (2)〜(5) のそれぞれと同値であることを示す（論理的同値の推移律 @prp-01-02-equivalence-properties により、これにより (1)〜(5) がすべて互いに同値となる）。
+条件 (1) が (2)〜(5) のそれぞれと同値であることを示す（論理的同値の対称律と推移律 @prp-01-02-equivalence-properties の (2)・(3) により、これにより (1)〜(5) がすべて互いに同値となる）。
 
 * **(1) $\Leftrightarrow$ (2):**
   * （$\Rightarrow$）$A \subseteq B$ と仮定する。@prp-02-02-inclusion-and-operations の (1) より $A \cap B \subseteq A$ はつねに成り立つ。一方、任意の $x \in A$ をとると、仮定 $A \subseteq B$ と肯定前件（@thm-01-04-inference-laws の (1)）より $x \in B$ であるから $x \in A \cap B$ となり、$A \subseteq A \cap B$ を得る。したがって双方向包含（@prp-02-01-inclusion-properties の (2)）により $A \cap B = A$ である。
@@ -508,11 +508,13 @@ A \setminus (A \setminus B)
 
 ::: {#exm-02-02-counterexamples}
 ## 集合演算において成り立たない等式の反例
-1. **差集合は結合法則を満たさない:** 一般には $(A \setminus B) \setminus C \neq A \setminus (B \setminus C)$ である。
+以下の (1)・(2) では、「等式が一般には成り立たない」（両辺が異なる集合の組が存在する）ことを具体的な反例によって示す。これは「どのような集合をとっても等号が成り立たない」という意味ではなく、特殊な場合（たとえば $C = \emptyset$ や $A = \emptyset$ の場合など）には等号が成り立つこともある点に注意せよ。
+
+1. **差集合は結合法則を満たさない:** 等式 $(A \setminus B) \setminus C = A \setminus (B \setminus C)$ は一般には成り立たない。
    * **反例:** $A = \{1, 2\}$、$B = \{2\}$、$C = \{2\}$ とする。すると
      $$(A \setminus B) \setminus C = \{1\} \setminus \{2\} = \{1\}, \qquad A \setminus (B \setminus C) = \{1, 2\} \setminus \emptyset = \{1, 2\}$$
      となり、$2 \in A \setminus (B \setminus C)$ かつ $2 \notin (A \setminus B) \setminus C$ であるため両辺は等しくない。
-2. **和集合と共通部分の混在では括弧を省略できない:** 一般には $(A \cup B) \cap C \neq A \cup (B \cap C)$ である。
+2. **和集合と共通部分の混在では括弧を省略できない:** 等式 $(A \cup B) \cap C = A \cup (B \cap C)$ は一般には成り立たない。
    * **反例:** $A = \{1\}$、$B = \{2\}$、$C = \{2\}$ とする。すると
      $$(A \cup B) \cap C = \{1, 2\} \cap \{2\} = \{2\}, \qquad A \cup (B \cap C) = \{1\} \cup \{2\} = \{1, 2\}$$
      となり、$1$ は右辺に属するが左辺には属さないため両辺は等しくない。

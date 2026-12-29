@@ -210,20 +210,23 @@ $$\forall x,\; x \notin E$$
 を満たす集合 $E$ を**空集合**（empty set）といい、記号 $\emptyset$（または $\{\}$）で表す。
 :::
 
-空集合は次の2つの基本性質を満たす。特に (2) の一意性によって、「**空集合 $\emptyset$**」と単一の記号で表すことの正当性が保証される。
+空集合は次の2つの基本性質を満たす。特に (2) の存在と一意性によって、「**空集合 $\emptyset$**」と単一の記号で表すことの正当性が保証される。
 
 ::: {#prp-02-01-empty-set-properties}
 ## 空集合の基本性質と一意性
-1. 任意の集合 $A$ に対し、$\emptyset \subseteq A$ が成り立つ。
-2. 空集合はただ一つ存在する。すなわち、2つの集合 $E_1, E_2$ がともに元をもたないならば、$E_1 = E_2$ である。
+1. 元をもたない任意の集合 $E$ と任意の集合 $A$ に対し、$E \subseteq A$ が成り立つ（特に $\emptyset \subseteq A$ である）。
+2. 空集合はただ一つ存在する。すなわち、元をもたない集合は少なくとも1つ存在し、さらに2つの集合 $E_1, E_2$ がともに元をもたないならば $E_1 = E_2$ である。
 :::
 
 ::: {.proof}
-**(1)** 任意の集合 $A$ と任意の対象 $x$ をとる。@def-02-01-empty-set により命題 $x \in \emptyset$ の真理値は偽（$F$）である。含意の定義（@def-01-01-implication）によれば、前件が偽である含意は後件の真偽にかかわらず真（$T$）であるから、$x \in \emptyset \Rightarrow x \in A$ は真である。$x$ は任意であったから $\forall x,\; (x \in \emptyset \Rightarrow x \in A)$ が成り立ち、@def-02-01-subset により $\emptyset \subseteq A$ を得る。
+**(1)** 元をもたない任意の集合 $E$ と任意の集合 $A$、および任意の対象 $x$ をとる。@def-02-01-empty-set により命題 $x \in E$ の真理値は偽（$F$）である。含意の定義（@def-01-01-implication）によれば、前件が偽である含意は後件の真偽にかかわらず真（$T$）であるから、$x \in E \Rightarrow x \in A$ は真である。$x$ は任意であったから $\forall x,\; (x \in E \Rightarrow x \in A)$ が成り立ち、@def-02-01-subset により $E \subseteq A$ を得る。
 
-（同じ結論は背理法でも確かめられる。もし $\emptyset \nsubseteq A$ であると仮定すると、@eq-02-01-not-subset より $x \in \emptyset \land x \notin A$ を満たす対象 $x$ が存在するが、特に $x \in \emptyset$ となり @def-02-01-empty-set に矛盾する。よって @eq-01-04-reductio により $\emptyset \subseteq A$ である。）
+（同じ結論は背理法でも確かめられる。もし $E \nsubseteq A$ であると仮定すると、@eq-02-01-not-subset より $x \in E \land x \notin A$ を満たす対象 $x$ が存在するが、特に $x \in E$ となり @def-02-01-empty-set に矛盾する。よって @eq-01-04-reductio により $E \subseteq A$ である。）
 
-**(2)** $E_1, E_2$ がともに元をもたない集合であると仮定する。$E_1$ は元をもたないから、(1) と同じ議論を $E_1$ と $A = E_2$ に適用して $E_1 \subseteq E_2$ を得る。同様に、$E_2$ も元をもたないから $E_2 \subseteq E_1$ を得る。したがって、包含関係の反対称律（@prp-02-01-inclusion-properties の (2)）により $E_1 = E_2$ である。
+**(2)** 一意存在の証明手順（1.4 節）に従い、存在と一意性の2段階に分けて示す。
+
+* **存在:** 既知の集合 $\mathbb{R}$ と述語 $x^2 + 1 = 0$ を用い、内包的記法（@eq-02-01-set-builder）によって集合 $E = \{x \in \mathbb{R} \mid x^2 + 1 = 0\}$ を定める。任意の対象 $x$ に対し、$x \notin \mathbb{R}$ ならば $x \notin E$ であり、$x \in \mathbb{R}$ ならば $x^2 + 1 \ge 1 > 0$ より $x^2 + 1 = 0$ は偽であるためやはり $x \notin E$ である。したがって $\forall x,\; x \notin E$ が成り立ち、元をもたない集合は少なくとも1つ存在する。
+* **一意性:** $E_1, E_2$ がともに元をもたない集合であると仮定する。(1) を $E = E_1, A = E_2$ に適用すると $E_1 \subseteq E_2$ を得、同様に $E = E_2, A = E_1$ に適用すると $E_2 \subseteq E_1$ を得る。したがって、包含関係の反対称律（@prp-02-01-inclusion-properties の (2)）により $E_1 = E_2$ である。
 :::
 
 ここで、1.3 節で保留していた「空集合を変域とする量化子」の扱いを厳密に回収しよう。1.3 節（@def-01-03-quantifiers）では変域 $X$ を空でない集まりに限定して全称命題 $\forall x \in X,\; P(x)$ と存在命題 $\exists x \in X,\; P(x)$ を定義した。集合と帰属記号 $\in$ が導入された今、**任意の集合 $X$（空集合 $X = \emptyset$ を含む）**に対し、変域を制限した量化子（限定量化子）を次のように定義する。
@@ -409,6 +412,6 @@ $X$ の元は $\emptyset$、$\{\emptyset\}$、$\{1, 2\}$ の3つである。
 * $U$ はすべての集合を元として含むから、特に集合 $R$ についても $R \in U$ である。
 * 内包的記法の定義（@eq-02-01-set-builder）に $a = R$ を適用すると、
   $$R \in R \;\Leftrightarrow\; (R \in U \land R \notin R)$$
-  となる。ここで $R \in U$ は真（$T$）であるから、同一律（@thm-01-02-basic-laws）により右辺は $R \notin R$ と同値であり、$R \in R \Leftrightarrow R \notin R$ を得る。
+  となる。ここで $R \in U$ は真（$T$）であるから、交換法則と同一律（@thm-01-02-basic-laws の (3)・(8)）により右辺は $R \notin R$ と同値であり、$R \in R \Leftrightarrow R \notin R$ を得る。
 * これは矛盾 $\bot$ である（@def-01-01-negation、@def-01-01-biconditional）。よって背理法（@eq-01-04-reductio）により、すべての集合を元として含む集合 $U$ は存在しない。
 :::
