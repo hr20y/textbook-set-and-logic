@@ -64,6 +64,14 @@
 | $(x_\lambda)_{\lambda \in \Lambda}$ | 一般の直積集合の元 $x \in \prod_{\lambda \in \Lambda} A_\lambda$ の成分記法（$x_\lambda = x(\lambda) \in A_\lambda$） | `_03_04_general_cartesian_products.md` (`#def-03-04-general-cartesian-product`) |
 | $\pi_\mu$ | 一般の直積集合 $\prod_{\lambda \in \Lambda} A_\lambda$ からの第 $\mu$ 射影（$x \mapsto x(\mu)$） | `_03_04_general_cartesian_products.md` (`#def-03-04-projection`) |
 | $\prod_{\lambda \in \Lambda} g_\lambda$ | 写像の族 $(g_\lambda: A_\lambda \to B_\lambda)_{\lambda \in \Lambda}$ から誘導される直積間の写像（$\bigl((\prod_{\lambda \in \Lambda} g_\lambda)(x)\bigr)(\lambda) = g_\lambda(x(\lambda))$） | `_03_04_general_cartesian_products.md` (`#cor-03-04-product-maps-and-decomposition`) |
+| $x \mathrel{R} y$, $x \not R y$ | 集合 $X$ 上の二項関係 $R \subseteq X \times X$ における中置記法（$(x, y) \in R$）／否定（$(x, y) \notin R$） | `_04_01_binary_relations.md` (`#def-04-01-binary-relation`) |
+| $\Delta_X$ | 集合 $X$ 上の対角集合（恒等関係・等号関係、$\{(x, x) \mid x \in X\}$） | `_04_01_binary_relations.md` (`#def-04-01-special-relations`) |
+| $R^c$ | 二項関係 $R \subseteq X \times X$ の補関係（$(X \times X) \setminus R$） | `_04_01_binary_relations.md` (`#def-04-01-special-relations`) |
+| $R^{-1}$ | 二項関係 $R \subseteq X \times X$ の逆関係（$\{(x, y) \in X \times X \mid (y, x) \in R\}$） | `_04_01_binary_relations.md` (`#def-04-01-relation-operations`) |
+| $S \circ R$ | 二項関係 $R, S \subseteq X \times X$ の合成（$\{(x, z) \in X \times X \mid \exists y \in X,\; ((x, y) \in R \land (y, z) \in S)\}$） | `_04_01_binary_relations.md` (`#def-04-01-relation-operations`) |
+| $R\vert_A$ | 二項関係 $R \subseteq X \times X$ の部分集合 $A \subseteq X$ への制限（$R \cap (A \times A)$） | `_04_01_binary_relations.md` (`#def-04-01-relation-operations`) |
+| $a \mid b$, $a \nmid b$ | 整除関係（$a$ が $b$ を割り切る：$\exists k,\; b = ak$）／割り切らない（$\mathbb{N}$ 上・$\mathbb{Z}$ 上で台集合を明示して使用） | `_04_01_binary_relations.md` (`#exm-04-01-basic-relations`) |
+| $\equiv_m$, $a \equiv b \pmod{m}$ | 固定した $m \in \mathbb{N}$ に対する $\mathbb{Z}$ 上の法 $m$ の合同関係（$\exists k \in \mathbb{Z},\; a - b = mk$；1.2 節の論理的同値 $\equiv$ とは区別する） | `_04_01_binary_relations.md` (`#exm-04-01-basic-relations`) |
 
 ---
 
@@ -111,6 +119,10 @@
 | `#def-03-04-general-cartesian-product` | 一般の直積集合 | `chapters/03_maps/_03_04_general_cartesian_products.md` |
 | `#def-03-04-projection` | 一般の直積集合の射影 | `chapters/03_maps/_03_04_general_cartesian_products.md` |
 | `#def-03-04-choice-function` | 選択関数（集合族・添字付き集合族） | `chapters/03_maps/_03_04_general_cartesian_products.md` |
+| `#def-04-01-binary-relation` | 二項関係（台集合・中置記法） | `chapters/04_relations/_04_01_binary_relations.md` |
+| `#def-04-01-special-relations` | 代表的な二項関係（対角集合・空関係・全関係・補関係） | `chapters/04_relations/_04_01_binary_relations.md` |
+| `#def-04-01-relation-operations` | 逆関係・関係の合成・部分集合への制限 | `chapters/04_relations/_04_01_binary_relations.md` |
+| `#def-04-01-fundamental-properties` | 反射律・対称律・反対称律・推移律（および非反射律・非対称律） | `chapters/04_relations/_04_01_binary_relations.md` |
 
 ---
 
@@ -177,6 +189,10 @@
 | `#thm-03-04-universal-property` | 一般の直積集合の普遍性（$\forall \lambda,\; \pi_\lambda \circ f = f_\lambda$ を満たす写像 $f: W \to \prod A_\lambda$ の一意存在） | `#prp-02-01-vacuous-quantifiers`, `#prp-02-04-basic-properties`, `#def-03-01-map`, `#prp-03-01-map-equality`, `#prp-03-03-composition-basic`, `#def-03-04-general-cartesian-product`, `#prp-03-04-basic-properties`, `#def-03-04-projection` | `chapters/03_maps/_03_04_general_cartesian_products.md` |
 | `#cor-03-04-product-maps-and-decomposition` | 写像空間の分解（$(\prod A_\lambda)^W \to \prod A_\lambda^W$ の全単射）および写像族の直積 $\prod g_\lambda$（単射・全単射の保存と単調性） | `#def-02-04-general-union-intersection`, `#def-03-01-basic-maps`, `#prp-03-03-composition-basic`, `#def-03-03-injective-surjective-bijective`, `#prp-03-03-fiber-characterization`, `#thm-03-03-inverse-existence-uniqueness`, `#def-03-04-general-cartesian-product`, `#prp-03-04-basic-properties`, `#def-03-04-projection`, `#thm-03-04-universal-property` | `chapters/03_maps/_03_04_general_cartesian_products.md` |
 | `#prp-03-04-choice-function-and-sections` | 選択関数・一般の直積・全射の右逆写像の対応（空でない有限個の集合 $A_1, \dots, A_n$（$n \in \mathbb{N}$）の直積の非空性、任意写像 $f$ の右逆写像全体 $= \prod_{y \in Y} f^{-1}(\{y\})$ 等） | `#thm-01-04-inference-laws`, `#def-02-01-set-equality`, `#prp-02-01-inclusion-properties`, `#prp-02-01-empty-set-properties`, `#cor-02-03-finite-product-empty`, `#def-02-04-general-union-intersection`, `#prp-02-04-empty-index`, `#prp-02-04-basic-properties`, `#prp-03-01-map-equality`, `#def-03-01-basic-maps`, `#def-03-02-image-and-preimage`, `#prp-03-03-composition-basic`, `#prp-03-03-fiber-characterization`, `#def-03-03-inverses`, `#def-03-04-general-cartesian-product`, `#prp-03-04-basic-properties`, `#def-03-04-choice-function` | `chapters/03_maps/_03_04_general_cartesian_products.md` |
+| `#prp-04-01-relation-operation-properties` | 逆関係・関係の合成・制限の基本性質（対合律・結合法則・単位律・反準同型律・単調性・制限法則・写像グラフとの整合性） | `#thm-01-02-basic-laws`, `#def-02-01-set-equality`, `#prp-02-01-inclusion-properties`, `#def-02-01-empty-set`, `#thm-02-02-basic-laws`, `#prp-02-02-subset-equivalences`, `#prp-02-03-cartesian-product-empty-and-subset`, `#def-03-01-basic-maps`, `#def-03-03-composition`, `#thm-03-03-inverse-existence-uniqueness`, `#def-04-01-special-relations`, `#def-04-01-relation-operations` | `chapters/04_relations/_04_01_binary_relations.md` |
+| `#thm-04-01-set-theoretic-characterization` | 二項関係の基本性質の集合論的特徴づけ（$\Delta_X \subseteq R$, $R^{-1} = R$, $R \cap R^{-1} \subseteq \Delta_X$, $R \circ R \subseteq R$, 非反射律・非対称律） | `#thm-01-02-implication-laws`, `#thm-01-03-quantifier-negation`, `#thm-01-04-inference-laws`, `#def-02-01-set-equality`, `#def-02-01-subset`, `#prp-02-01-inclusion-properties`, `#def-02-01-empty-set`, `#prp-02-01-empty-set-properties`, `#def-02-02-union-intersection`, `#thm-02-02-basic-laws`, `#prp-02-02-subset-equivalences`, `#def-04-01-special-relations`, `#def-04-01-relation-operations`, `#prp-04-01-relation-operation-properties`, `#def-04-01-fundamental-properties` | `chapters/04_relations/_04_01_binary_relations.md` |
+| `#cor-04-01-symmetric-and-antisymmetric` | 対称律と反対称律が両立する関係（対称かつ反対称 $\Leftrightarrow R \subseteq \Delta_X \Rightarrow$ 推移的；反射かつ対称かつ反対称 $\Leftrightarrow R = \Delta_X$） | `#prp-02-01-inclusion-properties`, `#thm-02-02-basic-laws`, `#prp-02-02-inclusion-and-operations`, `#prp-04-01-relation-operation-properties`, `#thm-04-01-set-theoretic-characterization` | `chapters/04_relations/_04_01_binary_relations.md` |
+| `#prp-04-01-preservation-of-properties` | 基本性質の保存則（逆関係 $R^{-1}$・部分集合への制限 $R\vert_A$・空でない族の共通部分 $\bigcap_{\lambda \in \Lambda} R_\lambda$） | `#def-02-01-empty-set`, `#prp-02-02-inclusion-and-operations`, `#def-02-04-general-union-intersection`, `#prp-02-04-basic-properties`, `#def-04-01-relation-operations`, `#prp-04-01-relation-operation-properties`, `#def-04-01-fundamental-properties`, `#thm-04-01-set-theoretic-characterization` | `chapters/04_relations/_04_01_binary_relations.md` |
 
 ---
 
@@ -222,6 +238,10 @@
 | 空積 | $\Lambda = \emptyset$ の一般の直積 $\prod_{\lambda \in \emptyset} A_\lambda = \{(\emptyset, \emptyset, \emptyset)\}$ は空写像ただ1つからなる単元集合となる | `chapters/03_maps/_03_04_general_cartesian_products.md` |
 | 一般の射影 | $\prod_{\lambda \in \Lambda} A_\lambda$ から第 $\mu$ 成分を取り出す写像 $\pi_\mu: \prod_{\lambda \in \Lambda} A_\lambda \to A_\mu$（$x \mapsto x(\mu)$）。$\Lambda = \{1, 2\}$ では 3.1 節の $\pi_1, \pi_2$ と全単射を介して可換に一致する | `chapters/03_maps/_03_04_general_cartesian_products.md` |
 | 選択関数の2定式化 | 集合族 $\mathcal{F}$（$\emptyset \notin \mathcal{F}$）上の写像 $c: \mathcal{F} \to \bigcup \mathcal{F}$（$\forall A \in \mathcal{F},\; c(A) \in A$）および添字付き集合族 $(A_\lambda)_{\lambda \in \Lambda}$ 上の写像 $x \in \prod_{\lambda \in \Lambda} A_\lambda$ の両者を定義し、前者は $\prod_{A \in \mathcal{F}} A$ と一致することを明記する | `chapters/03_maps/_03_04_general_cartesian_products.md` |
+| 二項関係の台集合と中置記法 | 集合 $X$ 上の二項関係を $R \subseteq X \times X$ と定義し、中置記法は $x \mathrel{R} y$（否定は $x \not R y$）で統一する。反射律・補関係は台集合 $X$ に依存するため、台集合を常に明示する（陽に区別するときは $(X, R)$） | `chapters/04_relations/_04_01_binary_relations.md` |
+| 関係の合成の向き | 合成写像 $g \circ f$ と整合させ、$S \circ R$ は右側 $R$ を先にたどり左側 $S$ を次にたどる向き（$G_{g \circ f} = G_g \circ G_f$）で統一する | `chapters/04_relations/_04_01_binary_relations.md` |
+| 反対称律・非対称律・非反射律の区別 | 反対称律は $x \neq y$ の双方向矢印のみ禁止（自己ループ可）、非対称律は $x = y$ を含むすべての逆向き矢印を禁止（非反射的かつ反対称的と同値）として厳密に区別する | `chapters/04_relations/_04_01_binary_relations.md` |
+| 論理的同値 $\equiv$ と整数の合同 $\equiv_m$ の区別 | 1.2 節の論理的同値 $A \equiv B$ と、$\mathbb{Z}$ 上の法 $m$ の合同関係 $a \equiv_m b$（慣用表記 $a \equiv b \pmod{m}$）は同じ $\equiv$ 記号を用いるため、法 $m$ の明示（下付き添字 $\equiv_m$ または $\pmod{m}$）によって明確に区別する | `chapters/04_relations/_04_01_binary_relations.md` |
 
 ---
 
@@ -250,3 +270,6 @@
 | `#fig-03-04-general-cartesian-product` | 有限直積の順序組から一般の直積の写像表示への発想の転換 | `assets/figures/fig-03-04-general-cartesian-product.svg` | `chapters/03_maps/_03_04_general_cartesian_products.md` |
 | `#fig-03-04-projection-and-universal-property` | 一般の直積集合の射影と普遍性の可換図式 | `assets/figures/fig-03-04-projection-and-universal-property.svg` | `chapters/03_maps/_03_04_general_cartesian_products.md` |
 | `#fig-03-04-choice-function-and-right-inverse` | 選択関数の働きと、全射のファイバー分解・右逆写像との対応 | `assets/figures/fig-03-04-choice-function-and-right-inverse.svg` | `chapters/03_maps/_03_04_general_cartesian_products.md` |
+| `#fig-04-01-relation-representations` | 有限集合上の二項関係の3つの表現と代表的な二項関係 | `assets/figures/fig-04-01-relation-representations.svg` | `chapters/04_relations/_04_01_binary_relations.md` |
+| `#fig-04-01-four-properties` | 二項関係の4つの基本性質（反射律・対称律・反対称律・推移律）の視覚的特徴 | `assets/figures/fig-04-01-four-properties.svg` | `chapters/04_relations/_04_01_binary_relations.md` |
+| `#fig-04-01-pitfalls-and-map` | 対称律と反対称律の独立性・孤立点による誤証明の反例・次節以降への展開マップ | `assets/figures/fig-04-01-pitfalls-and-map.svg` | `chapters/04_relations/_04_01_binary_relations.md` |

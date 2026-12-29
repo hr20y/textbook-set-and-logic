@@ -12,6 +12,7 @@ book:
     - chapters/01_logic/01_logic.md
     - chapters/02_sets/02_sets.md
     - chapters/03_maps/03_maps.md
+    - chapters/04_relations/04_relations.md
 
 format:
   html:
