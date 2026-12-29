@@ -55,6 +55,9 @@
 | $\chi_A$ | 部分集合 $A \subseteq X$ の特性関数（定義関数）$X \to \{0, 1\}$ | `_03_01_definition_of_maps.md` (`#def-03-01-basic-maps`) |
 | $f\vert_A$ | 写像 $f: X \to Y$ の部分集合 $A \subseteq X$ への制限 | `_03_01_definition_of_maps.md` (`#def-03-01-restriction-and-extension`) |
 | $Y^X$, $\operatorname{Map}(X, Y)$ | $X$ から $Y$ への写像全体の集合（配置集合） | `_03_01_definition_of_maps.md` (`#def-03-01-set-of-maps`) |
+| $f(A)$ | 写像 $f: X \to Y$ による部分集合 $A \subseteq X$ の像（$\{y \in Y \mid \exists x \in A,\; y = f(x)\}$） | `_03_02_images_and_preimages.md` (`#def-03-02-image-and-preimage`) |
+| $f^{-1}(B)$ | 写像 $f: X \to Y$ による部分集合 $B \subseteq Y$ の逆像（$\{x \in X \mid f(x) \in B\}$） | `_03_02_images_and_preimages.md` (`#def-03-02-image-and-preimage`) |
+| $f^{-1}(\{y\})$ | 1点 $y \in Y$ の逆像（$y$ 上のファイバー、$\{x \in X \mid f(x) = y\}$） | `_03_02_images_and_preimages.md` (`#def-03-02-image-and-preimage`) |
 
 ---
 
@@ -95,6 +98,7 @@
 | `#def-03-01-basic-maps` | 代表的な写像（恒等写像・包含写像・定値写像・射影・特性関数） | `chapters/03_maps/_03_01_definition_of_maps.md` |
 | `#def-03-01-restriction-and-extension` | 写像の制限と拡張 | `chapters/03_maps/_03_01_definition_of_maps.md` |
 | `#def-03-01-set-of-maps` | 写像全体の集合（配置集合） | `chapters/03_maps/_03_01_definition_of_maps.md` |
+| `#def-03-02-image-and-preimage` | 部分集合の像・逆像・ファイバー | `chapters/03_maps/_03_02_images_and_preimages.md` |
 
 ---
 
@@ -143,6 +147,11 @@
 | `#prp-03-01-gluing-maps` | 写像の貼り合わせ（$X = A \cup B$ 上で共通部分一致時の共通拡張の一意存在） | `#thm-01-04-inference-laws`, `#prp-02-01-inclusion-properties`, `#prp-02-01-vacuous-quantifiers`, `#def-02-02-union-intersection`, `#def-02-03-cartesian-product`, `#prp-02-03-cartesian-product-empty-and-subset`, `#def-03-01-map`, `#prp-03-01-map-equality`, `#def-03-01-restriction-and-extension`, `#prp-03-01-restriction-properties` | `chapters/03_maps/_03_01_definition_of_maps.md` |
 | `#lem-03-01-map-in-ambient-set` | 写像の所在（$f \in \{X\} \times \{Y\} \times \mathcal{P}(X \times Y)$） | `#def-02-03-power-set`, `#def-02-03-cartesian-product`, `#def-02-03-finite-cartesian-product`, `#def-03-01-map` | `chapters/03_maps/_03_01_definition_of_maps.md` |
 | `#prp-03-01-boundary-maps` | 空集合・単元集合に関する写像全体の集合（空写像の一意存在、$X \neq \emptyset$ のとき $\emptyset^X = \emptyset$、$\{b\}^X = \{c_b\}$） | `#thm-01-04-inference-laws`, `#def-02-01-set-equality`, `#prp-02-01-inclusion-properties`, `#def-02-01-empty-set`, `#prp-02-01-empty-set-properties`, `#prp-02-01-vacuous-quantifiers`, `#prp-02-03-cartesian-product-empty-and-subset`, `#def-03-01-map`, `#prp-03-01-map-equality`, `#def-03-01-basic-maps`, `#def-03-01-set-of-maps` | `chapters/03_maps/_03_01_definition_of_maps.md` |
+| `#prp-03-02-basic-properties` | 像と逆像の基本性質（境界値・$\operatorname{Im}(f) = f(X)$・単元集合・単調性・空集合判定） | `#prp-01-01-biconditional-decomposition`, `#thm-01-02-contrapositive`, `#thm-01-04-inference-laws`, `#def-02-01-set-equality`, `#prp-02-01-inclusion-properties`, `#def-02-01-empty-set`, `#prp-02-01-empty-set-properties`, `#prp-02-01-vacuous-quantifiers`, `#def-02-02-union-intersection`, `#def-03-01-map`, `#def-03-02-image-and-preimage` | `chapters/03_maps/_03_02_images_and_preimages.md` |
+| `#thm-03-02-preimage-operations` | 逆像と集合演算の整合性（一般の和集合・共通部分・差集合・補集合の等式） | `#thm-01-02-contrapositive`, `#thm-01-04-inference-laws`, `#prp-02-01-inclusion-properties`, `#prp-02-01-vacuous-quantifiers`, `#def-02-02-difference`, `#def-02-02-universal-and-complement`, `#prp-02-02-inclusion-and-operations`, `#def-02-04-general-union-intersection`, `#prp-02-04-empty-index`, `#prp-02-04-basic-properties`, `#def-03-02-image-and-preimage`, `#prp-03-02-basic-properties` | `chapters/03_maps/_03_02_images_and_preimages.md` |
+| `#thm-03-02-image-operations` | 像と集合演算の関係（一般の和集合の等式、一般の共通部分・差集合の一方向包含） | `#thm-01-04-inference-laws`, `#prp-02-01-inclusion-properties`, `#def-02-02-difference`, `#def-02-04-general-union-intersection`, `#prp-02-04-empty-index`, `#prp-02-04-basic-properties`, `#def-03-02-image-and-preimage`, `#prp-03-02-basic-properties` | `chapters/03_maps/_03_02_images_and_preimages.md` |
+| `#prp-03-02-round-trip` | 像と逆像の往復関係（$A \subseteq f^{-1}(f(A))$、$f(f^{-1}(B)) = B \cap \operatorname{Im}(f) \subseteq B$）と随伴的特徴づけ（$f(A) \subseteq B \Leftrightarrow A \subseteq f^{-1}(B)$） | `#prp-01-01-biconditional-decomposition`, `#prp-02-01-inclusion-properties`, `#def-02-02-union-intersection`, `#prp-02-02-inclusion-and-operations`, `#def-03-01-map`, `#def-03-02-image-and-preimage`, `#prp-03-02-basic-properties` | `chapters/03_maps/_03_02_images_and_preimages.md` |
+| `#cor-03-02-iterated-and-projection` | 像と逆像の交互適用（3回目と1回目の結果の一致）および集合の射影公式（$f(A \cap f^{-1}(B)) = f(A) \cap B$） | `#prp-02-01-inclusion-properties`, `#def-02-02-union-intersection`, `#prp-02-02-inclusion-and-operations`, `#def-03-02-image-and-preimage`, `#prp-03-02-basic-properties`, `#thm-03-02-image-operations`, `#prp-03-02-round-trip` | `chapters/03_maps/_03_02_images_and_preimages.md` |
 
 ---
 
@@ -174,10 +183,12 @@
 | 継承的集合 | $1 \in H$ かつ $\forall x \in \mathbb{R},\; (x \in H \Rightarrow x + 1 \in H)$ を満たす部分集合 $H \subseteq \mathbb{R}$ を「継承的集合（帰納的集合）」と呼ぶ（2.4 節コラム。最小の継承的集合は $\mathbb{N}_0$ との混同を避け $H_0$ と表記） | `chapters/02_sets/_02_04_indexed_families.md` |
 | 写像の三つ組定義 | 終域の区別を厳密に保つため、写像は順序 $3$ 組 $f = (X, Y, G_f)$（$G_f \subseteq X \times Y$）として定義する | `chapters/03_maps/_03_01_definition_of_maps.md` |
 | 矢印 $\to$ と $\mapsto$ の使い分け | 集合間の写像には $f: X \to Y$、元から値への対応には $x \mapsto f(x)$ を用いる | `chapters/03_maps/_03_01_definition_of_maps.md` |
-| 終域と値域の区別 | 終域 $\operatorname{cod}(f) = Y$ と値域 $\operatorname{Im}(f) = \{f(x) \mid x \in X\} \subseteq Y$ を厳密に区別する（一般の部分集合の像 $f(A)$ は 3.2 節） | `chapters/03_maps/_03_01_definition_of_maps.md` |
+| 終域と値域の区別 | 終域 $\operatorname{cod}(f) = Y$ と値域 $\operatorname{Im}(f) = \{f(x) \mid x \in X\} \subseteq Y$ を厳密に区別する（一般の部分集合の像 $f(A)$ は 3.2 節で定義し、$f(X) = \operatorname{Im}(f)$ を回収済み） | `chapters/03_maps/_03_01_definition_of_maps.md` |
 | well-defined 性 | 規則による定義が全域性（終域への所属）と一価性（表示非依存性）を満たし矛盾なく写像を定めること（商集合上の本格的扱いは 4.3 節） | `chapters/03_maps/_03_01_definition_of_maps.md` |
 | 写像全体の集合の表記 | 指数記法 $Y^X$ を基本表記とし、定義域・終域の向きを明示したい場面では $\operatorname{Map}(X, Y)$ も併用する | `chapters/03_maps/_03_01_definition_of_maps.md` |
 | 空写像 | 空集合 $\emptyset$ から任意の集合 $Y$ への唯一の写像 $(\emptyset, Y, \emptyset) \in Y^\emptyset$ を「空写像（empty map）」と呼ぶ | `chapters/03_maps/_03_01_definition_of_maps.md` |
+| 部分集合の像と逆像の表記 | 像は $f(A)$、逆像は $f^{-1}(B)$ で統一する。逆像は逆写像の存在を仮定せず任意の写像に対し定義される（元と部分集合の記法衝突時は文脈を明示する） | `chapters/03_maps/_03_02_images_and_preimages.md` |
+| 1点の逆像（ファイバー） | 逆写像の値との混同を避けるため、1点 $y \in Y$ の逆像は原則として波括弧を明示した $f^{-1}(\{y\})$ を用いる | `chapters/03_maps/_03_02_images_and_preimages.md` |
 
 ---
 
@@ -198,3 +209,5 @@
 | `#fig-02-04-infinite-intervals` | 無限個の実数区間列における和集合・共通部分の挙動 | `assets/figures/fig-02-04-infinite-intervals.svg` | `chapters/02_sets/_02_04_indexed_families.md` |
 | `#fig-03-01-correspondence-and-map` | 対応と写像の違い（矢印図とグラフ表示の対応） | `assets/figures/fig-03-01-correspondence-and-map.svg` | `chapters/03_maps/_03_01_definition_of_maps.md` |
 | `#fig-03-01-restriction-and-extension` | 写像の制限 f\|_A、拡張の非一意性、および2つの写像の貼り合わせ | `assets/figures/fig-03-01-restriction-and-extension.svg` | `chapters/03_maps/_03_01_definition_of_maps.md` |
+| `#fig-03-02-image-and-preimage` | 部分集合の像 f(A)・逆像 f^{-1}(B)・ファイバーおよび往復関係の視覚的イメージ | `assets/figures/fig-03-02-image-and-preimage.svg` | `chapters/03_maps/_03_02_images_and_preimages.md` |
+| `#fig-03-02-image-vs-preimage-ops` | 像の共通部分・差集合で等号が破れる仕組み（元の合流による衝突） | `assets/figures/fig-03-02-image-vs-preimage-ops.svg` | `chapters/03_maps/_03_02_images_and_preimages.md` |
