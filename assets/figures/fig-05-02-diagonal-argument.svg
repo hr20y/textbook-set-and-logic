@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="450" viewBox="0 0 960 450" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">2値無限列に対するカントールの対角線論法と、単射 Φ による開区間 (0, 1) への埋め込み</title>
+<desc id="desc">第 n 行の第 n 成分を反転すると、どの行とも異なる列が得られる。0と1を4と5に置き換えると、最初の異なる桁で生じる差が後続の桁では消えない。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M480 12 L480 439" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="240" y="32" text-anchor="middle" fill="#162c45" font-size="20" font-weight="700">(a) 2値無限列 <tspan class="math" font-weight="400">{0, 1}<tspan font-size="74%" baseline-shift="super">ℕ</tspan></tspan> の対角線論法</text>
+<text x="720" y="32" text-anchor="middle" fill="#162c45" font-size="20" font-weight="700">(b) 単射 <tspan class="math" font-weight="400">Φ : {0, 1}<tspan font-size="74%" baseline-shift="super">ℕ</tspan> → (0, 1)</tspan> の構成</text>
+<text x="64" y="69" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500">列挙</text>
+<text x="269" y="69" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500">成分の番号 <tspan class="math" font-weight="400"><tspan class="var">n</tspan></tspan></text>
+<path d="M24 102 L453 102" stroke="#cfdae6" stroke-width="1.5"/>
+<path d="M112 79 L112 298" stroke="#cfdae6" stroke-width="1.5"/>
+<path d="M149 123 L389 263" stroke="#edf5ff" stroke-width="30"/>
+<text x="149" y="94" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="209" y="94" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<text x="269" y="94" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400">3</tspan></text>
+<text x="329" y="94" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400">4</tspan></text>
+<text x="389" y="94" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400">5</tspan></text>
+<text x="64" y="129" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan>(1)</tspan></text>
+<rect x="129" y="108" width="40" height="30" rx="6" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="149" y="130" text-anchor="middle" fill="#165ca6" font-size="21" font-weight="500"><tspan class="math" font-weight="400">0</tspan></text>
+<text x="209" y="130" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="269" y="130" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="329" y="130" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">0</tspan></text>
+<text x="389" y="130" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="437" y="128" text-anchor="middle" fill="#51657a" font-size="19" font-weight="500"><tspan class="math" font-weight="400">⋯</tspan></text>
+<text x="64" y="164" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan>(2)</tspan></text>
+<text x="149" y="165" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<rect x="189" y="143" width="40" height="30" rx="6" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="209" y="165" text-anchor="middle" fill="#165ca6" font-size="21" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="269" y="165" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">0</tspan></text>
+<text x="329" y="165" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="389" y="165" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">0</tspan></text>
+<text x="437" y="163" text-anchor="middle" fill="#51657a" font-size="19" font-weight="500"><tspan class="math" font-weight="400">⋯</tspan></text>
+<text x="64" y="199" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan>(3)</tspan></text>
+<text x="149" y="200" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">0</tspan></text>
+<text x="209" y="200" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">0</tspan></text>
+<rect x="249" y="178" width="40" height="30" rx="6" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="269" y="200" text-anchor="middle" fill="#165ca6" font-size="21" font-weight="500"><tspan class="math" font-weight="400">0</tspan></text>
+<text x="329" y="200" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="389" y="200" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="437" y="198" text-anchor="middle" fill="#51657a" font-size="19" font-weight="500"><tspan class="math" font-weight="400">⋯</tspan></text>
+<text x="64" y="234" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan>(4)</tspan></text>
+<text x="149" y="235" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="209" y="235" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">0</tspan></text>
+<text x="269" y="235" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<rect x="309" y="213" width="40" height="30" rx="6" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="329" y="235" text-anchor="middle" fill="#165ca6" font-size="21" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="389" y="235" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">0</tspan></text>
+<text x="437" y="233" text-anchor="middle" fill="#51657a" font-size="19" font-weight="500"><tspan class="math" font-weight="400">⋯</tspan></text>
+<text x="64" y="269" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan>(5)</tspan></text>
+<text x="149" y="270" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">0</tspan></text>
+<text x="209" y="270" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="269" y="270" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">0</tspan></text>
+<text x="329" y="270" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">0</tspan></text>
+<rect x="369" y="248" width="40" height="30" rx="6" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="389" y="270" text-anchor="middle" fill="#165ca6" font-size="21" font-weight="500"><tspan class="math" font-weight="400">0</tspan></text>
+<text x="437" y="268" text-anchor="middle" fill="#51657a" font-size="19" font-weight="500"><tspan class="math" font-weight="400">⋯</tspan></text>
+<text x="64" y="296" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400">⋮</tspan></text>
+<text x="149" y="296" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400">⋮</tspan></text>
+<text x="209" y="296" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400">⋮</tspan></text>
+<text x="269" y="296" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400">⋮</tspan></text>
+<text x="329" y="296" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400">⋮</tspan></text>
+<text x="389" y="296" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400">⋮</tspan></text>
+<path d="M64.0 305.0 L64.0 325.88" stroke="#b3283e" stroke-width="2.5"/>
+<path d="M64 337 L58.42 324.88 L69.58 324.88 Z" fill="#b3283e"/>
+<text x="269" y="325" text-anchor="middle" fill="#b3283e" font-size="18" font-weight="600">対角反転　<tspan class="math" font-weight="400"><tspan class="var">u</tspan>(<tspan class="var">n</tspan>) = 1 − (<tspan class="var">f</tspan>(<tspan class="var">n</tspan>))(<tspan class="var">n</tspan>)</tspan></text>
+<rect x="23" y="343" width="434" height="42" rx="7" fill="#ffedf0" stroke="#b3283e" stroke-width="1.8"/>
+<text x="64" y="371" text-anchor="middle" fill="#b3283e" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">u</tspan></tspan></text>
+<text x="149" y="371" text-anchor="middle" fill="#b3283e" font-size="22" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="209" y="371" text-anchor="middle" fill="#b3283e" font-size="22" font-weight="500"><tspan class="math" font-weight="400">0</tspan></text>
+<text x="269" y="371" text-anchor="middle" fill="#b3283e" font-size="22" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="329" y="371" text-anchor="middle" fill="#b3283e" font-size="22" font-weight="500"><tspan class="math" font-weight="400">0</tspan></text>
+<text x="389" y="371" text-anchor="middle" fill="#b3283e" font-size="22" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="437" y="371" text-anchor="middle" fill="#b3283e" font-size="22" font-weight="500"><tspan class="math" font-weight="400">⋯</tspan></text>
+<text x="240" y="411" text-anchor="middle" fill="#162c45" font-size="17" font-weight="500">各 <tspan class="math" font-weight="400"><tspan class="var">n</tspan></tspan> で <tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">n</tspan>)</tspan> と第 <tspan class="math" font-weight="400"><tspan class="var">n</tspan></tspan> 成分が異なる</text>
+<text x="240" y="436" text-anchor="middle" fill="#b3283e" font-size="17" font-weight="700"><tspan class="math" font-weight="400"><tspan class="var">u</tspan> ∉</tspan> Im<tspan class="math" font-weight="400">(<tspan class="var">f</tspan>)</tspan>　全射は存在しない</text>
+<text x="720" y="67" text-anchor="middle" fill="#096d58" font-size="18" font-weight="600">変換例　<tspan class="math" font-weight="400">0 ↦ 4</tspan>　<tspan class="math" font-weight="400">1 ↦ 5</tspan></text>
+<text x="580" y="99" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">u</tspan> =</tspan></text>
+<text x="580" y="158" text-anchor="middle" fill="#096d58" font-size="20" font-weight="500"><tspan class="math" font-weight="400">Φ(<tspan class="var">u</tspan>) = 0.</tspan></text>
+<text x="645" y="99" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">0</tspan></text>
+<path d="M645.0 107.0 L645.0 123.7" stroke="#096d58" stroke-width="2"/>
+<path d="M645 134 L639.80 122.70 L650.20 122.70 Z" fill="#096d58"/>
+<text x="645" y="158" text-anchor="middle" fill="#096d58" font-size="22" font-weight="500"><tspan class="math" font-weight="400">4</tspan></text>
+<text x="694" y="99" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<path d="M694.0 107.0 L694.0 123.7" stroke="#096d58" stroke-width="2"/>
+<path d="M694 134 L688.80 122.70 L699.20 122.70 Z" fill="#096d58"/>
+<text x="694" y="158" text-anchor="middle" fill="#096d58" font-size="22" font-weight="500"><tspan class="math" font-weight="400">5</tspan></text>
+<text x="743" y="99" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<path d="M743.0 107.0 L743.0 123.7" stroke="#096d58" stroke-width="2"/>
+<path d="M743 134 L737.80 122.70 L748.20 122.70 Z" fill="#096d58"/>
+<text x="743" y="158" text-anchor="middle" fill="#096d58" font-size="22" font-weight="500"><tspan class="math" font-weight="400">5</tspan></text>
+<text x="792" y="99" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">0</tspan></text>
+<path d="M792.0 107.0 L792.0 123.7" stroke="#096d58" stroke-width="2"/>
+<path d="M792 134 L786.80 122.70 L797.20 122.70 Z" fill="#096d58"/>
+<text x="792" y="158" text-anchor="middle" fill="#096d58" font-size="22" font-weight="500"><tspan class="math" font-weight="400">4</tspan></text>
+<text x="841" y="99" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<path d="M841.0 107.0 L841.0 123.7" stroke="#096d58" stroke-width="2"/>
+<path d="M841 134 L835.80 122.70 L846.20 122.70 Z" fill="#096d58"/>
+<text x="841" y="158" text-anchor="middle" fill="#096d58" font-size="22" font-weight="500"><tspan class="math" font-weight="400">5</tspan></text>
+<text x="887" y="99" text-anchor="middle" fill="#096d58" font-size="19" font-weight="500"><tspan class="math" font-weight="400">⋯</tspan></text>
+<text x="887" y="158" text-anchor="middle" fill="#096d58" font-size="19" font-weight="500"><tspan class="math" font-weight="400">⋯</tspan></text>
+<text x="720" y="192" text-anchor="middle" fill="#096d58" font-size="20" font-weight="500"><tspan class="math" font-weight="400">Φ(<tspan class="var">u</tspan>) = ∑<tspan font-size="74%" baseline-shift="super">∞</tspan><tspan font-size="74%" baseline-shift="sub"><tspan class="var">k</tspan>=1</tspan> (4 + <tspan class="var">u</tspan>(<tspan class="var">k</tspan>)) / 10<tspan font-size="74%" baseline-shift="super"><tspan class="var">k</tspan></tspan></tspan></text>
+<path d="M531 228 L909 228" stroke="#51657a" stroke-width="2"/>
+<path d="M699 228 L741 228" stroke="#096d58" stroke-width="9"/>
+<ellipse cx="531" cy="228" rx="5" ry="5" fill="white" stroke="#51657a" stroke-width="2"/>
+<text x="531" y="252" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500">0</text>
+<ellipse cx="909" cy="228" rx="5" ry="5" fill="white" stroke="#51657a" stroke-width="2"/>
+<text x="909" y="252" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500">1</text>
+<path d="M699 218 L699 237" stroke="#096d58" stroke-width="2"/>
+<text x="691" y="254" text-anchor="middle" fill="#096d58" font-size="16" font-weight="500"><tspan class="math" font-weight="400">4/9</tspan></text>
+<path d="M741 218 L741 237" stroke="#096d58" stroke-width="2"/>
+<text x="749" y="254" text-anchor="middle" fill="#096d58" font-size="16" font-weight="500"><tspan class="math" font-weight="400">5/9</tspan></text>
+<text x="720" y="282" text-anchor="middle" fill="#096d58" font-size="19" font-weight="500"><tspan class="math" font-weight="400">Φ({0, 1}<tspan font-size="74%" baseline-shift="super">ℕ</tspan>) ⊆ [4/9, 5/9] ⊊ (0, 1)</tspan></text>
+<path d="M501 296 L939 296" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="720" y="321" text-anchor="middle" fill="#162c45" font-size="16" font-weight="500">最初に異なる第 <tspan class="math" font-weight="400"><tspan class="var">m</tspan></tspan> 桁で <tspan class="math" font-weight="400"><tspan class="var">u</tspan>(<tspan class="var">m</tspan>) = 1</tspan>、<tspan class="math" font-weight="400"><tspan class="var">v</tspan>(<tspan class="var">m</tspan>) = 0</tspan></text>
+<path d="M559 344 L847 344" stroke="#096d58" stroke-width="8"/>
+<path d="M847 344 L883 344" stroke="#ad470f" stroke-width="8"/>
+<text x="663" y="370" text-anchor="middle" fill="#096d58" font-size="15" font-weight="500">差 <tspan class="math" font-weight="400">10<tspan font-size="74%" baseline-shift="super">−<tspan class="var">m</tspan></tspan></tspan> のうち <tspan class="math" font-weight="400">8/9</tspan> 以上が残る</text>
+<text x="855" y="370" text-anchor="middle" fill="#ad470f" font-size="15" font-weight="500">後続の差は最大 <tspan class="math" font-weight="400">1/9</tspan></text>
+<rect x="499" y="380" width="442" height="33" rx="8" fill="#e6f7f1" stroke="none" stroke-width="1.8"/>
+<text x="720.0" y="402.77" text-anchor="middle" fill="#096d58" font-size="19" font-weight="600"><tspan class="math" font-weight="400">|Φ(<tspan class="var">u</tspan>) − Φ(<tspan class="var">v</tspan>)| ≥ 8 / (9 · 10<tspan font-size="74%" baseline-shift="super"><tspan class="var">m</tspan></tspan>) &gt; 0</tspan></text>
+<text x="720" y="437" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400">0.1000… = 0.0999…</tspan> のような重複は起こらない</text>
+</svg>

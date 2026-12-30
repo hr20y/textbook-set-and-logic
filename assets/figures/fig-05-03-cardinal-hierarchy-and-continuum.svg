@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">連続体濃度を共有する集合群の挟み撃ち関係と、濃度の大小の全体階層</title>
+<desc id="desc">2値無限列を実数へ、実数を有理数のべき集合へ単射で写すと、両者の濃度は一致する。右の階層は代表例で、可算濃度と連続体濃度の間に濃度が存在しないという主張が連続体仮説である。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M480 12 L480 449" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="240" y="32" text-anchor="middle" fill="#162c45" font-size="20" font-weight="700">(a) 連続体濃度 <tspan class="math" font-weight="400">𝔠</tspan> の挟み撃ち</text>
+<text x="720" y="32" text-anchor="middle" fill="#162c45" font-size="20" font-weight="700">(b) 濃度の階層と連続体仮説</text>
+<rect x="20.0" y="69.0" width="202" height="48" rx="9" fill="#e6f7f1" stroke="#096d58" stroke-width="1.8"/>
+<text x="121" y="99.08" text-anchor="middle" fill="#096d58" font-size="19" font-weight="500"><tspan class="math" font-weight="400">{0, 1}<tspan font-size="74%" baseline-shift="super">ℕ</tspan> ≈ 𝒫(ℕ)</tspan></text>
+<path d="M228.0 93.0 L338.05 93.0" stroke="#096d58" stroke-width="3"/>
+<path d="M350 93 L337.05 98.96 L337.05 87.04 Z" fill="#096d58"/>
+<text x="287" y="78" text-anchor="middle" fill="#096d58" font-size="16" font-weight="600">単射 <tspan class="math" font-weight="400">Φ</tspan></text>
+<text x="287" y="118" text-anchor="middle" fill="#096d58" font-size="16" font-weight="500"><tspan class="math" font-weight="400">(0, 1) ⊆ ℝ</tspan></text>
+<ellipse cx="406" cy="93" rx="43" ry="43" fill="#e6f7f1" stroke="#096d58" stroke-width="2.3"/>
+<text x="406" y="101" text-anchor="middle" fill="#096d58" font-size="20" font-weight="500"><tspan class="math" font-weight="400">𝔠 = |ℝ|</tspan></text>
+<rect x="20.0" y="161.0" width="202" height="48" rx="9" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="121" y="191.08" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">𝒫(ℚ) ≈ 𝒫(ℕ)</tspan></text>
+<defs><marker id="tip165ca6" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#165ca6"/></marker></defs>
+<path d="M406 143 V171 Q406 185 392 185 H229" stroke="#165ca6" stroke-width="3" stroke-linecap="round" fill="none" marker-end="url(#tip165ca6)"/>
+<text x="315" y="171" text-anchor="middle" fill="#165ca6" font-size="16" font-weight="600">単射 <tspan class="math" font-weight="400">Δ</tspan>（稠密性）</text>
+<text x="121" y="146" text-anchor="middle" fill="#51657a" font-size="25" font-weight="500"><tspan class="math" font-weight="400">≈</tspan></text>
+<rect x="18" y="229" width="444" height="69" rx="9" fill="#ffedf0" stroke="#b3283e" stroke-width="1.6"/>
+<text x="240" y="254" text-anchor="middle" fill="#b3283e" font-size="17" font-weight="700">シュレーダー＝ベルンシュタインの定理</text>
+<text x="240" y="283" text-anchor="middle" fill="#b3283e" font-size="21" font-weight="500"><tspan class="math" font-weight="400">ℝ ≈ {0, 1}<tspan font-size="74%" baseline-shift="super">ℕ</tspan> ≈ 𝒫(ℕ)</tspan></text>
+<rect x="18" y="314" width="444" height="132" rx="9" fill="white" stroke="#cfdae6" stroke-width="1.4"/>
+<text x="240" y="339" text-anchor="middle" fill="#096d58" font-size="17" font-weight="700">同じ濃度 <tspan class="math" font-weight="400">𝔠</tspan> をもつ集合</text>
+<text x="42" y="370" text-anchor="start" fill="#51657a" font-size="16" font-weight="600">区間</text>
+<text x="173" y="370" text-anchor="start" fill="#162c45" font-size="18" font-weight="500"><tspan class="math" font-weight="400">(<tspan class="var">a</tspan>, <tspan class="var">b</tspan>),  [<tspan class="var">a</tspan>, <tspan class="var">b</tspan>),  [<tspan class="var">a</tspan>, <tspan class="var">b</tspan>]</tspan>　<tspan class="math" font-weight="400">(<tspan class="var">a</tspan> &lt; <tspan class="var">b</tspan>)</tspan></text>
+<text x="42" y="401" text-anchor="start" fill="#51657a" font-size="16" font-weight="600">空間と数列</text>
+<text x="173" y="401" text-anchor="start" fill="#162c45" font-size="18" font-weight="500"><tspan class="math" font-weight="400">ℝ<tspan font-size="74%" baseline-shift="super"><tspan class="var">n</tspan></tspan></tspan>　<tspan class="math" font-weight="400">(<tspan class="var">n</tspan> ≥ 1)</tspan>、<tspan class="math" font-weight="400">ℕ<tspan font-size="74%" baseline-shift="super">ℕ</tspan></tspan>、<tspan class="math" font-weight="400">ℝ<tspan font-size="74%" baseline-shift="super">ℕ</tspan></tspan></text>
+<text x="42" y="432" text-anchor="start" fill="#51657a" font-size="16" font-weight="600">除去と置換</text>
+<text x="173" y="432" text-anchor="start" fill="#162c45" font-size="18" font-weight="500"><tspan class="math" font-weight="400">ℝ ∖ ℚ</tspan>、Bij<tspan class="math" font-weight="400">(ℕ)</tspan></text>
+<rect x="504" y="51" width="432" height="47" rx="8" fill="#f1eaff" stroke="none" stroke-width="1.8"/>
+<rect x="504" y="56" width="5" height="37" rx="2" fill="#67409d" stroke="none" stroke-width="1.8"/>
+<text x="520" y="80" text-anchor="start" fill="#67409d" font-size="15" font-weight="700">べき集合</text>
+<text x="754" y="81" text-anchor="middle" fill="#67409d" font-size="19" font-weight="500"><tspan class="math" font-weight="400">2<tspan font-size="74%" baseline-shift="super">𝔠</tspan> = |𝒫(ℝ)| = |ℝ<tspan font-size="74%" baseline-shift="super">ℝ</tspan>| &lt; 2<tspan font-size="74%" baseline-shift="super">2<tspan font-size="85%" baseline-shift="super">𝔠</tspan></tspan> &lt; ⋯</tspan></text>
+<rect x="504" y="151" width="432" height="47" rx="8" fill="#e6f7f1" stroke="none" stroke-width="1.8"/>
+<rect x="504" y="156" width="5" height="37" rx="2" fill="#096d58" stroke="none" stroke-width="1.8"/>
+<text x="520" y="180" text-anchor="start" fill="#096d58" font-size="15" font-weight="700">連続体</text>
+<text x="754" y="181" text-anchor="middle" fill="#096d58" font-size="18" font-weight="500"><tspan class="math" font-weight="400">𝔠 = 2<tspan font-size="74%" baseline-shift="super">ℵ₀</tspan> = |ℝ| = |𝒫(ℕ)| = |ℝ<tspan font-size="74%" baseline-shift="super"><tspan class="var">n</tspan></tspan>| = |ℝ<tspan font-size="74%" baseline-shift="super">ℕ</tspan>|</tspan></text>
+<rect x="504" y="269" width="432" height="47" rx="8" fill="#edf5ff" stroke="none" stroke-width="1.8"/>
+<rect x="504" y="274" width="5" height="37" rx="2" fill="#165ca6" stroke="none" stroke-width="1.8"/>
+<text x="520" y="298" text-anchor="start" fill="#165ca6" font-size="15" font-weight="700">可算無限</text>
+<text x="754" y="299" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">ℵ₀ = |ℕ| = |ℤ| = |ℚ| = |𝒫<tspan font-size="74%" baseline-shift="sub"><tspan class="var">f</tspan><tspan class="var">i</tspan><tspan class="var">n</tspan></tspan>(ℕ)|</tspan></text>
+<rect x="504" y="350" width="432" height="47" rx="8" fill="#f4f7fb" stroke="none" stroke-width="1.8"/>
+<rect x="504" y="355" width="5" height="37" rx="2" fill="#51657a" stroke="none" stroke-width="1.8"/>
+<text x="520" y="379" text-anchor="start" fill="#51657a" font-size="15" font-weight="700">有限</text>
+<text x="754" y="380" text-anchor="middle" fill="#51657a" font-size="20" font-weight="500"><tspan class="math" font-weight="400">0 &lt; 1 &lt; 2 &lt; ⋯ &lt; <tspan class="var">n</tspan> &lt; ⋯</tspan></text>
+<path d="M531.0 146.0 L531.0 113.96" stroke="#67409d" stroke-width="2.4"/>
+<path d="M531 103 L536.50 114.96 L525.50 114.96 Z" fill="#67409d"/>
+<path d="M531.0 264.0 L531.0 213.96" stroke="#096d58" stroke-width="2.4"/>
+<path d="M531 203 L536.50 214.96 L525.50 214.96 Z" fill="#096d58"/>
+<path d="M531.0 345.0 L531.0 331.96" stroke="#165ca6" stroke-width="2.4"/>
+<path d="M531 321 L536.50 332.96 L525.50 332.96 Z" fill="#165ca6"/>
+<text x="748" y="121" text-anchor="middle" fill="#51657a" font-size="15" font-weight="500">各段は代表例。中間に別の濃度が</text>
+<text x="748" y="141" text-anchor="middle" fill="#51657a" font-size="15" font-weight="500">存在しないとは限らない。</text>
+<rect x="564" y="206" width="365" height="55" rx="8" fill="white" stroke="#51657a" stroke-width="1.4" stroke-dasharray="7 5"/>
+<text x="746" y="228" text-anchor="middle" fill="#162c45" font-size="16" font-weight="500"><tspan class="math" font-weight="400">ℵ₀</tspan> と <tspan class="math" font-weight="400">𝔠</tspan> の間に別の濃度は存在するか？</text>
+<text x="746" y="251" text-anchor="middle" fill="#67409d" font-size="15" font-weight="700">連続体仮説（CH）は ZFC から独立</text>
+<text x="746" y="338" text-anchor="middle" fill="#51657a" font-size="15" font-weight="500">どの有限濃度よりも大きい</text>
+<rect x="496" y="408" width="448" height="38" rx="8" fill="#f4f7fb" stroke="none" stroke-width="1.8"/>
+<text x="720.0" y="432.28" text-anchor="middle" fill="#162c45" font-size="16" font-weight="600">任意の2集合の比較可能性 ⇔ 選択公理（6.3 節）</text>
+</svg>

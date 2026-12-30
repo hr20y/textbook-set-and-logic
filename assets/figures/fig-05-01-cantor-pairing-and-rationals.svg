@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">カントールの対関数による N × N の対角線走査と有理数集合 Q の可算性</title>
+<desc id="desc">対角線上では行番号が1増えるごとに対関数の値も1増える。正の分数は分子と分母が互いに素なものだけを残して列挙する。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M480 12 L480 448" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="240" y="32" text-anchor="middle" fill="#162c45" font-size="20" font-weight="700">(a) カントールの対関数 <tspan class="math" font-weight="400">φ : ℕ × ℕ → ℕ</tspan></text>
+<text x="720" y="32" text-anchor="middle" fill="#162c45" font-size="20" font-weight="700">(b) 有理数集合 <tspan class="math" font-weight="400">ℚ</tspan> の可算性</text>
+<rect x="16" y="50" width="448" height="41" rx="8" fill="#edf5ff" stroke="none" stroke-width="1.8"/>
+<text x="240.0" y="76.44" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="600">対角線の番号　<tspan class="math" font-weight="400"><tspan class="var">s</tspan> = <tspan class="var">m</tspan> + <tspan class="var">n</tspan> − 1</tspan></text>
+<rect x="496" y="50" width="448" height="41" rx="8" fill="#e6f7f1" stroke="none" stroke-width="1.8"/>
+<text x="720.0" y="76.44" text-anchor="middle" fill="#096d58" font-size="18" font-weight="600">全射　<tspan class="math" font-weight="400"><tspan class="var">q</tspan> : ℤ × ℕ → ℚ</tspan>　　<tspan class="math" font-weight="400"><tspan class="var">q</tspan>(<tspan class="var">a</tspan>, <tspan class="var">b</tspan>) = <tspan class="var">a</tspan> / <tspan class="var">b</tspan></tspan></text>
+<text x="720" y="114" text-anchor="middle" fill="#51657a" font-size="15" font-weight="500">定義域・終域は可算無限。表は正の有理数の例。</text>
+<path d="M121 150 L121 345" stroke="#cfdae6" stroke-width="1"/>
+<path d="M209 150 L209 345" stroke="#cfdae6" stroke-width="1"/>
+<path d="M297 150 L297 345" stroke="#cfdae6" stroke-width="1"/>
+<path d="M385 150 L385 345" stroke="#cfdae6" stroke-width="1"/>
+<path d="M121 150 L385 150" stroke="#cfdae6" stroke-width="1"/>
+<path d="M121 215 L385 215" stroke="#cfdae6" stroke-width="1"/>
+<path d="M121 280 L385 280" stroke="#cfdae6" stroke-width="1"/>
+<path d="M121 345 L385 345" stroke="#cfdae6" stroke-width="1"/>
+<text x="41" y="121" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">m</tspan> ↓</tspan></text>
+<text x="83" y="121" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">n</tspan> →</tspan></text>
+<text x="121" y="121" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="70" y="156" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="436" y="155" text-anchor="middle" fill="#51657a" font-size="18" font-weight="500"><tspan class="math" font-weight="400">⋯</tspan></text>
+<text x="209" y="121" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<text x="70" y="221" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<text x="436" y="220" text-anchor="middle" fill="#51657a" font-size="18" font-weight="500"><tspan class="math" font-weight="400">⋯</tspan></text>
+<text x="297" y="121" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400">3</tspan></text>
+<text x="70" y="286" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400">3</tspan></text>
+<text x="436" y="285" text-anchor="middle" fill="#51657a" font-size="18" font-weight="500"><tspan class="math" font-weight="400">⋯</tspan></text>
+<text x="385" y="121" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400">4</tspan></text>
+<text x="70" y="351" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400">4</tspan></text>
+<text x="436" y="350" text-anchor="middle" fill="#51657a" font-size="18" font-weight="500"><tspan class="math" font-weight="400">⋯</tspan></text>
+<defs><marker id="tip165ca6" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#165ca6"/></marker></defs>
+<path d="M143 164 L187 138" stroke="#165ca6" stroke-width="1.8" stroke-linecap="round" fill="none" stroke-dasharray="4 5" marker-end="url(#tip165ca6)"/>
+<path d="M143 229 L275 138" stroke="#165ca6" stroke-width="1.8" stroke-linecap="round" fill="none" stroke-dasharray="4 5" marker-end="url(#tip165ca6)"/>
+<path d="M143 294 L363 138" stroke="#165ca6" stroke-width="1.8" stroke-linecap="round" fill="none" stroke-dasharray="4 5" marker-end="url(#tip165ca6)"/>
+<ellipse cx="121" cy="150" rx="19" ry="19" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="121" y="156.27" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<path d="M189.7 164.26 L149.12 194.23" stroke="#165ca6" stroke-width="2.4"/>
+<path d="M140.30478549702914 200.74078343969438 L146.66 189.21 L153.19 198.06 Z" fill="#165ca6"/>
+<ellipse cx="209" cy="150" rx="19" ry="19" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="209" y="156.27" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<path d="M277.7 164.26 L237.12 194.23" stroke="#165ca6" stroke-width="2.4"/>
+<path d="M228.30478549702914 200.74078343969438 L234.66 189.21 L241.19 198.06 Z" fill="#165ca6"/>
+<ellipse cx="297" cy="150" rx="19" ry="19" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="297" y="156.27" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">4</tspan></text>
+<path d="M365.7 164.26 L325.12 194.23" stroke="#165ca6" stroke-width="2.4"/>
+<path d="M316.3047854970291 200.74078343969438 L322.66 189.21 L329.19 198.06 Z" fill="#165ca6"/>
+<ellipse cx="385" cy="150" rx="19" ry="19" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="385" y="156.27" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">7</tspan></text>
+<ellipse cx="121" cy="215" rx="19" ry="19" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="121" y="221.27" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">3</tspan></text>
+<path d="M189.7 229.26 L149.12 259.23" stroke="#165ca6" stroke-width="2.4"/>
+<path d="M140.30478549702914 265.7407834396944 L146.66 254.21 L153.19 263.06 Z" fill="#165ca6"/>
+<ellipse cx="209" cy="215" rx="19" ry="19" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="209" y="221.27" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">5</tspan></text>
+<path d="M277.7 229.26 L237.12 259.23" stroke="#165ca6" stroke-width="2.4"/>
+<path d="M228.30478549702914 265.7407834396944 L234.66 254.21 L241.19 263.06 Z" fill="#165ca6"/>
+<ellipse cx="297" cy="215" rx="19" ry="19" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="297" y="221.27" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">8</tspan></text>
+<ellipse cx="385" cy="215" rx="19" ry="19" fill="#f4f7fb" stroke="#51657a" stroke-width="1.7"/>
+<text x="385" y="221.27" text-anchor="middle" fill="#51657a" font-size="19" font-weight="500"><tspan class="math" font-weight="400">12</tspan></text>
+<ellipse cx="121" cy="280" rx="19" ry="19" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="121" y="286.27" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">6</tspan></text>
+<path d="M189.7 294.26 L149.12 324.23" stroke="#165ca6" stroke-width="2.4"/>
+<path d="M140.30478549702914 330.7407834396944 L146.66 319.21 L153.19 328.06 Z" fill="#165ca6"/>
+<ellipse cx="209" cy="280" rx="19" ry="19" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="209" y="286.27" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">9</tspan></text>
+<ellipse cx="297" cy="280" rx="19" ry="19" fill="#f4f7fb" stroke="#51657a" stroke-width="1.7"/>
+<text x="297" y="286.27" text-anchor="middle" fill="#51657a" font-size="19" font-weight="500"><tspan class="math" font-weight="400">13</tspan></text>
+<ellipse cx="385" cy="280" rx="19" ry="19" fill="#f4f7fb" stroke="#51657a" stroke-width="1.7"/>
+<text x="385" y="286.27" text-anchor="middle" fill="#51657a" font-size="19" font-weight="500"><tspan class="math" font-weight="400">18</tspan></text>
+<ellipse cx="121" cy="345" rx="19" ry="19" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="121" y="351.27" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">10</tspan></text>
+<ellipse cx="209" cy="345" rx="19" ry="19" fill="#f4f7fb" stroke="#51657a" stroke-width="1.7"/>
+<text x="209" y="351.27" text-anchor="middle" fill="#51657a" font-size="19" font-weight="500"><tspan class="math" font-weight="400">14</tspan></text>
+<ellipse cx="297" cy="345" rx="19" ry="19" fill="#f4f7fb" stroke="#51657a" stroke-width="1.7"/>
+<text x="297" y="351.27" text-anchor="middle" fill="#51657a" font-size="19" font-weight="500"><tspan class="math" font-weight="400">19</tspan></text>
+<ellipse cx="385" cy="345" rx="19" ry="19" fill="#f4f7fb" stroke="#51657a" stroke-width="1.7"/>
+<text x="385" y="351.27" text-anchor="middle" fill="#51657a" font-size="19" font-weight="500"><tspan class="math" font-weight="400">25</tspan></text>
+<path d="M607 163 L607 346" stroke="#cfdae6" stroke-width="1"/>
+<path d="M690 163 L690 346" stroke="#cfdae6" stroke-width="1"/>
+<path d="M773 163 L773 346" stroke="#cfdae6" stroke-width="1"/>
+<path d="M856 163 L856 346" stroke="#cfdae6" stroke-width="1"/>
+<path d="M607 163 L856 163" stroke="#cfdae6" stroke-width="1"/>
+<path d="M607 224 L856 224" stroke="#cfdae6" stroke-width="1"/>
+<path d="M607 285 L856 285" stroke="#cfdae6" stroke-width="1"/>
+<path d="M607 346 L856 346" stroke="#cfdae6" stroke-width="1"/>
+<text x="527" y="134" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">a</tspan> ↓</tspan></text>
+<text x="569" y="134" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">b</tspan> →</tspan></text>
+<text x="607" y="134" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="556" y="169" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="907" y="168" text-anchor="middle" fill="#51657a" font-size="18" font-weight="500"><tspan class="math" font-weight="400">⋯</tspan></text>
+<text x="690" y="134" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<text x="556" y="230" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<text x="907" y="229" text-anchor="middle" fill="#51657a" font-size="18" font-weight="500"><tspan class="math" font-weight="400">⋯</tspan></text>
+<text x="773" y="134" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400">3</tspan></text>
+<text x="556" y="291" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400">3</tspan></text>
+<text x="907" y="290" text-anchor="middle" fill="#51657a" font-size="18" font-weight="500"><tspan class="math" font-weight="400">⋯</tspan></text>
+<text x="856" y="134" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400">4</tspan></text>
+<text x="556" y="352" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500"><tspan class="math" font-weight="400">4</tspan></text>
+<text x="907" y="351" text-anchor="middle" fill="#51657a" font-size="18" font-weight="500"><tspan class="math" font-weight="400">⋯</tspan></text>
+<ellipse cx="607" cy="163" rx="21" ry="21" fill="#e6f7f1" stroke="#096d58" stroke-width="1.7"/>
+<text x="607" y="168.61" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400">1/1</tspan></text>
+<path d="M670.66 177.21 L635.17 203.3" stroke="#096d58" stroke-width="2.4"/>
+<path d="M626.3388944085818 209.78707760333143 L632.72 198.27 L639.23 207.14 Z" fill="#096d58"/>
+<ellipse cx="690" cy="163" rx="21" ry="21" fill="#e6f7f1" stroke="#096d58" stroke-width="1.7"/>
+<text x="690" y="168.61" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400">1/2</tspan></text>
+<path d="M753.66 177.21 L718.17 203.3" stroke="#096d58" stroke-width="2.4"/>
+<path d="M709.3388944085818 209.78707760333143 L715.72 198.27 L722.23 207.14 Z" fill="#096d58"/>
+<ellipse cx="773" cy="163" rx="21" ry="21" fill="#e6f7f1" stroke="#096d58" stroke-width="1.7"/>
+<text x="773" y="168.61" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400">1/3</tspan></text>
+<path d="M836.66 177.21 L801.17 203.3" stroke="#096d58" stroke-width="2.4"/>
+<path d="M792.3388944085818 209.78707760333143 L798.72 198.27 L805.23 207.14 Z" fill="#096d58"/>
+<ellipse cx="856" cy="163" rx="21" ry="21" fill="#e6f7f1" stroke="#096d58" stroke-width="1.7"/>
+<text x="856" y="168.61" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400">1/4</tspan></text>
+<ellipse cx="607" cy="224" rx="21" ry="21" fill="#e6f7f1" stroke="#096d58" stroke-width="1.7"/>
+<text x="607" y="229.61" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400">2/1</tspan></text>
+<path d="M670.66 238.21 L635.17 264.3" stroke="#096d58" stroke-width="2.4"/>
+<path d="M626.3388944085818 270.78707760333145 L632.72 259.27 L639.23 268.14 Z" fill="#096d58"/>
+<ellipse cx="690" cy="224" rx="21" ry="21" fill="#f4f7fb" stroke="#73869b" stroke-width="1.7"/>
+<text x="690" y="229.61" text-anchor="middle" fill="#73869b" font-size="17" font-weight="500"><tspan class="math" font-weight="400">2/2</tspan></text>
+<path d="M674 237 L706 211" stroke="#51657a" stroke-width="1.9"/>
+<path d="M753.66 238.21 L718.17 264.3" stroke="#096d58" stroke-width="2.4"/>
+<path d="M709.3388944085818 270.78707760333145 L715.72 259.27 L722.23 268.14 Z" fill="#096d58"/>
+<ellipse cx="773" cy="224" rx="21" ry="21" fill="#e6f7f1" stroke="#096d58" stroke-width="1.7"/>
+<text x="773" y="229.61" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400">2/3</tspan></text>
+<path d="M836.66 238.21 L801.17 264.3" stroke="#096d58" stroke-width="2.4"/>
+<path d="M792.3388944085818 270.78707760333145 L798.72 259.27 L805.23 268.14 Z" fill="#096d58"/>
+<ellipse cx="856" cy="224" rx="21" ry="21" fill="#f4f7fb" stroke="#73869b" stroke-width="1.7"/>
+<text x="856" y="229.61" text-anchor="middle" fill="#73869b" font-size="17" font-weight="500"><tspan class="math" font-weight="400">2/4</tspan></text>
+<path d="M840 237 L872 211" stroke="#51657a" stroke-width="1.9"/>
+<ellipse cx="607" cy="285" rx="21" ry="21" fill="#e6f7f1" stroke="#096d58" stroke-width="1.7"/>
+<text x="607" y="290.61" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400">3/1</tspan></text>
+<path d="M670.66 299.21 L635.17 325.3" stroke="#096d58" stroke-width="2.4"/>
+<path d="M626.3388944085818 331.78707760333145 L632.72 320.27 L639.23 329.14 Z" fill="#096d58"/>
+<ellipse cx="690" cy="285" rx="21" ry="21" fill="#e6f7f1" stroke="#096d58" stroke-width="1.7"/>
+<text x="690" y="290.61" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400">3/2</tspan></text>
+<path d="M753.66 299.21 L718.17 325.3" stroke="#096d58" stroke-width="2.4"/>
+<path d="M709.3388944085818 331.78707760333145 L715.72 320.27 L722.23 329.14 Z" fill="#096d58"/>
+<ellipse cx="773" cy="285" rx="21" ry="21" fill="#f4f7fb" stroke="#73869b" stroke-width="1.7"/>
+<text x="773" y="290.61" text-anchor="middle" fill="#73869b" font-size="17" font-weight="500"><tspan class="math" font-weight="400">3/3</tspan></text>
+<path d="M757 298 L789 272" stroke="#51657a" stroke-width="1.9"/>
+<path d="M836.66 299.21 L801.17 325.3" stroke="#096d58" stroke-width="2.4"/>
+<path d="M792.3388944085818 331.78707760333145 L798.72 320.27 L805.23 329.14 Z" fill="#096d58"/>
+<ellipse cx="856" cy="285" rx="21" ry="21" fill="#e6f7f1" stroke="#096d58" stroke-width="1.7"/>
+<text x="856" y="290.61" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400">3/4</tspan></text>
+<ellipse cx="607" cy="346" rx="21" ry="21" fill="#e6f7f1" stroke="#096d58" stroke-width="1.7"/>
+<text x="607" y="351.61" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400">4/1</tspan></text>
+<ellipse cx="690" cy="346" rx="21" ry="21" fill="#f4f7fb" stroke="#73869b" stroke-width="1.7"/>
+<text x="690" y="351.61" text-anchor="middle" fill="#73869b" font-size="17" font-weight="500"><tspan class="math" font-weight="400">4/2</tspan></text>
+<path d="M674 359 L706 333" stroke="#51657a" stroke-width="1.9"/>
+<ellipse cx="773" cy="346" rx="21" ry="21" fill="#e6f7f1" stroke="#096d58" stroke-width="1.7"/>
+<text x="773" y="351.61" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400">4/3</tspan></text>
+<ellipse cx="856" cy="346" rx="21" ry="21" fill="#f4f7fb" stroke="#73869b" stroke-width="1.7"/>
+<text x="856" y="351.61" text-anchor="middle" fill="#73869b" font-size="17" font-weight="500"><tspan class="math" font-weight="400">4/4</tspan></text>
+<path d="M840 359 L872 333" stroke="#51657a" stroke-width="1.9"/>
+<text x="240" y="389" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500">実線は同じ対角線、破線は次の対角線へ</text>
+<rect x="14" y="403" width="452" height="44" rx="8" fill="#edf5ff" stroke="none" stroke-width="1.8"/>
+<text x="240.0" y="430.61" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="600"><tspan class="math" font-weight="400">φ(<tspan class="var">m</tspan>, <tspan class="var">n</tspan>) = (<tspan class="var">m</tspan> + <tspan class="var">n</tspan> − 2)(<tspan class="var">m</tspan> + <tspan class="var">n</tspan> − 1) / 2 + <tspan class="var">m</tspan> = <tspan class="var">T</tspan><tspan font-size="74%" baseline-shift="sub"><tspan class="var">s</tspan></tspan> + <tspan class="var">m</tspan></tspan></text>
+<text x="609" y="389" text-anchor="middle" fill="#096d58" font-size="16" font-weight="700">既約分数（採用）</text>
+<text x="817" y="389" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500">重複（約分で既出）</text>
+<rect x="494" y="403" width="452" height="44" rx="8" fill="#e6f7f1" stroke="none" stroke-width="1.8"/>
+<text x="720.0" y="430.28" text-anchor="middle" fill="#096d58" font-size="16" font-weight="600">対角線順に重複を飛ばすと <tspan class="math" font-weight="400">ℚ<tspan font-size="74%" baseline-shift="sub">&gt;0</tspan></tspan> を列挙できる</text>
+</svg>

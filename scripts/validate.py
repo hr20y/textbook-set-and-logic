@@ -20,7 +20,7 @@ def specifications(path, text):
         yield block.start(), fields
 
 
-LABEL = r"(?:def|thm|prp|lem|cor|exm|fig|tbl|eq)-[a-z0-9_-]+"
+LABEL = r"(?:def|thm|prp|lem|cor|exm|fig|tbl|eq)-[A-Za-z0-9_-]+"
 ENTRY = re.compile(r"""^\s*-\s+['"]?([^'"#\s]+\.md)['"]?\s*(?:#.*)?$""")
 INCLUDE = re.compile(r"""\{\{<\s*include\s+['"]?([^'"\s>]+)['"]?\s*>\}\}""")
 

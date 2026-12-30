@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">有限集合の鳩の巣原理、無限集合の真部分集合との対等、および整数集合 Z と自然数集合 N の全単射</title>
+<desc id="desc">4点から3点への写像では像が重なる。自然数は全員を隣室に移して1号室を空けられる。整数は 0, 1, −1, 2, −2, … の順で重複なく列挙できる。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M320 11 L320 426" stroke="#cfdae6" stroke-width="1.5"/>
+<path d="M640 11 L640 426" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="160" y="32" text-anchor="middle" fill="#162c45" font-size="19" font-weight="700">(a) 鳩の巣原理</text>
+<text x="480" y="32" text-anchor="middle" fill="#162c45" font-size="19" font-weight="700">(b) ヒルベルトのホテル</text>
+<text x="800" y="32" text-anchor="middle" fill="#162c45" font-size="19" font-weight="700">(c) 整数の交互列挙</text>
+<text x="160" y="69" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan> : <tspan class="var">I</tspan><tspan font-size="74%" baseline-shift="sub">4</tspan> → <tspan class="var">I</tspan><tspan font-size="74%" baseline-shift="sub">3</tspan></tspan></text>
+<text x="480" y="69" text-anchor="middle" fill="#165ca6" font-size="22" font-weight="500"><tspan class="math" font-weight="400">ℕ ≈ ℕ ∖ {1}</tspan></text>
+<text x="800" y="69" text-anchor="middle" fill="#096d58" font-size="22" font-weight="500"><tspan class="math" font-weight="400">ℤ ≈ ℕ</tspan></text>
+<ellipse cx="73" cy="116" rx="19" ry="19" fill="#f4f7fb" stroke="#51657a" stroke-width="1.7"/>
+<text x="73" y="122.93" text-anchor="middle" fill="#51657a" font-size="21" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<ellipse cx="73" cy="178" rx="19" ry="19" fill="#f4f7fb" stroke="#51657a" stroke-width="1.7"/>
+<text x="73" y="184.93" text-anchor="middle" fill="#51657a" font-size="21" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<ellipse cx="73" cy="240" rx="19" ry="19" fill="#f4f7fb" stroke="#51657a" stroke-width="1.7"/>
+<text x="73" y="246.93" text-anchor="middle" fill="#51657a" font-size="21" font-weight="500"><tspan class="math" font-weight="400">3</tspan></text>
+<ellipse cx="73" cy="302" rx="19" ry="19" fill="#f4f7fb" stroke="#51657a" stroke-width="1.7"/>
+<text x="73" y="308.93" text-anchor="middle" fill="#51657a" font-size="21" font-weight="500"><tspan class="math" font-weight="400">4</tspan></text>
+<ellipse cx="247" cy="147" rx="19" ry="19" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="247" y="153.93" text-anchor="middle" fill="#165ca6" font-size="21" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<ellipse cx="247" cy="209" rx="19" ry="19" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="247" y="215.93" text-anchor="middle" fill="#165ca6" font-size="21" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<ellipse cx="247" cy="271" rx="19" ry="19" fill="#ffedf0" stroke="#b3283e" stroke-width="1.7"/>
+<text x="247" y="277.93" text-anchor="middle" fill="#b3283e" font-size="21" font-weight="500"><tspan class="math" font-weight="400">3</tspan></text>
+<ellipse cx="247" cy="271" rx="26" ry="26" fill="none" stroke="#b3283e" stroke-width="2"/>
+<path d="M97.0 116.0 L206.23 144.22" stroke="#51657a" stroke-width="2.5"/>
+<path d="M217 147 L203.87 149.37 L206.66 138.57 Z" fill="#51657a"/>
+<path d="M97.0 178.0 L206.23 206.22" stroke="#51657a" stroke-width="2.5"/>
+<path d="M217 209 L203.87 211.37 L206.66 200.57 Z" fill="#51657a"/>
+<path d="M97.0 240.0 L206.07 260.91" stroke="#b3283e" stroke-width="2.5"/>
+<path d="M217 263 L204.04 266.20 L206.14 255.24 Z" fill="#b3283e"/>
+<path d="M97.0 302.0 L206.07 281.09" stroke="#b3283e" stroke-width="2.5"/>
+<path d="M217 279 L206.14 286.76 L204.04 275.80 Z" fill="#b3283e"/>
+<text x="160" y="345" text-anchor="middle" fill="#b3283e" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan>(3) = <tspan class="var">f</tspan>(4) = 3</tspan></text>
+<rect x="15" y="361" width="290" height="64" rx="8" fill="#ffedf0" stroke="none" stroke-width="1.8"/>
+<text x="160" y="386" text-anchor="middle" fill="#b3283e" font-size="17" font-weight="700"><tspan class="math" font-weight="400"><tspan class="var">m</tspan> &gt; <tspan class="var">n</tspan></tspan> なら必ず衝突</text>
+<text x="160" y="412" text-anchor="middle" fill="#b3283e" font-size="16" font-weight="500">単射 <tspan class="math" font-weight="400"><tspan class="var">I</tspan><tspan font-size="74%" baseline-shift="sub"><tspan class="var">m</tspan></tspan> → <tspan class="var">I</tspan><tspan font-size="74%" baseline-shift="sub"><tspan class="var">n</tspan></tspan></tspan> は存在しない</text>
+<text x="480" y="108" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500">移動前の部屋番号</text>
+<ellipse cx="359" cy="143" rx="16" ry="16" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="359" y="149.27" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<path d="M365.0 163.0 L391.14 233.57" stroke="#165ca6" stroke-width="2.5"/>
+<path d="M395 244 L385.56 234.57 L396.02 230.69 Z" fill="#165ca6"/>
+<ellipse cx="401" cy="143" rx="16" ry="16" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="401" y="149.27" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<path d="M407.0 163.0 L433.14 233.57" stroke="#165ca6" stroke-width="2.5"/>
+<path d="M437 244 L427.56 234.57 L438.02 230.69 Z" fill="#165ca6"/>
+<ellipse cx="401" cy="264" rx="16" ry="16" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="401" y="270.27" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<ellipse cx="443" cy="143" rx="16" ry="16" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="443" y="149.27" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">3</tspan></text>
+<path d="M449.0 163.0 L475.14 233.57" stroke="#165ca6" stroke-width="2.5"/>
+<path d="M479 244 L469.56 234.57 L480.02 230.69 Z" fill="#165ca6"/>
+<ellipse cx="443" cy="264" rx="16" ry="16" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="443" y="270.27" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">3</tspan></text>
+<ellipse cx="485" cy="143" rx="16" ry="16" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="485" y="149.27" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">4</tspan></text>
+<path d="M491.0 163.0 L517.14 233.57" stroke="#165ca6" stroke-width="2.5"/>
+<path d="M521 244 L511.56 234.57 L522.02 230.69 Z" fill="#165ca6"/>
+<ellipse cx="485" cy="264" rx="16" ry="16" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="485" y="270.27" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">4</tspan></text>
+<ellipse cx="527" cy="143" rx="16" ry="16" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="527" y="149.27" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">5</tspan></text>
+<path d="M533.0 163.0 L559.14 233.57" stroke="#165ca6" stroke-width="2.5"/>
+<path d="M563 244 L553.56 234.57 L564.02 230.69 Z" fill="#165ca6"/>
+<ellipse cx="527" cy="264" rx="16" ry="16" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="527" y="270.27" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">5</tspan></text>
+<ellipse cx="569" cy="264" rx="16" ry="16" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="569" y="270.27" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">6</tspan></text>
+<text x="615" y="149" text-anchor="middle" fill="#51657a" font-size="21" font-weight="500"><tspan class="math" font-weight="400">⋯</tspan></text>
+<text x="615" y="270" text-anchor="middle" fill="#51657a" font-size="21" font-weight="500"><tspan class="math" font-weight="400">⋯</tspan></text>
+<path d="M343 264 a16 16 0 1 0 32 0 a16 16 0 1 0 -32 0" stroke="#51657a" stroke-width="1.8" stroke-linecap="round" fill="none" stroke-dasharray="4 4"/>
+<text x="359" y="270" text-anchor="middle" fill="#51657a" font-size="18" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="359" y="303" text-anchor="middle" fill="#51657a" font-size="15" font-weight="600">空き</text>
+<text x="506" y="303" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500">移動後の部屋番号</text>
+<text x="480" y="345" text-anchor="middle" fill="#165ca6" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">s</tspan>(<tspan class="var">n</tspan>) = <tspan class="var">n</tspan> + 1</tspan></text>
+<rect x="335" y="361" width="290" height="64" rx="8" fill="#edf5ff" stroke="none" stroke-width="1.8"/>
+<text x="480" y="386" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="700">真部分集合と全単射で対応</text>
+<text x="480" y="412" text-anchor="middle" fill="#165ca6" font-size="16" font-weight="500">有限集合では不可能</text>
+<text x="800" y="105" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500">上段は自然数の番号 <tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">n</tspan>)</tspan></text>
+<path d="M654 228 L946 228" stroke="#cfdae6" stroke-width="2"/>
+<ellipse cx="683" cy="135" rx="14" ry="14" fill="#e6f7f1" stroke="#096d58" stroke-width="1.7"/>
+<text x="683" y="140.61" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400">7</tspan></text>
+<text x="683" y="234" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400">−3</tspan></text>
+<ellipse cx="722" cy="135" rx="14" ry="14" fill="#e6f7f1" stroke="#096d58" stroke-width="1.7"/>
+<text x="722" y="140.61" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400">5</tspan></text>
+<text x="722" y="234" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400">−2</tspan></text>
+<ellipse cx="761" cy="135" rx="14" ry="14" fill="#e6f7f1" stroke="#096d58" stroke-width="1.7"/>
+<text x="761" y="140.61" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400">3</tspan></text>
+<text x="761" y="234" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400">−1</tspan></text>
+<ellipse cx="800" cy="135" rx="14" ry="14" fill="#e6f7f1" stroke="#096d58" stroke-width="1.7"/>
+<text x="800" y="140.61" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<text x="800" y="234" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400">0</tspan></text>
+<ellipse cx="839" cy="135" rx="14" ry="14" fill="#e6f7f1" stroke="#096d58" stroke-width="1.7"/>
+<text x="839" y="140.61" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<text x="839" y="234" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<ellipse cx="878" cy="135" rx="14" ry="14" fill="#e6f7f1" stroke="#096d58" stroke-width="1.7"/>
+<text x="878" y="140.61" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400">4</tspan></text>
+<text x="878" y="234" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<ellipse cx="917" cy="135" rx="14" ry="14" fill="#e6f7f1" stroke="#096d58" stroke-width="1.7"/>
+<text x="917" y="140.61" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400">6</tspan></text>
+<text x="917" y="234" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400">3</tspan></text>
+<text x="659" y="234" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400">…</tspan></text>
+<text x="941" y="234" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400">…</tspan></text>
+<defs><marker id="tip096d58" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#096d58"/></marker></defs>
+<path d="M800 212 C800 190 839 190 839 212" stroke="#096d58" stroke-width="2.1" stroke-linecap="round" fill="none" marker-end="url(#tip096d58)"/>
+<path d="M839 244 C839 275 761 275 761 244" stroke="#096d58" stroke-width="2.1" stroke-linecap="round" fill="none" marker-end="url(#tip096d58)"/>
+<path d="M761 212 C761 172 878 172 878 212" stroke="#096d58" stroke-width="2.1" stroke-linecap="round" fill="none" marker-end="url(#tip096d58)"/>
+<path d="M878 244 C878 293 722 293 722 244" stroke="#096d58" stroke-width="2.1" stroke-linecap="round" fill="none" marker-end="url(#tip096d58)"/>
+<path d="M722 212 C722 154 917 154 917 212" stroke="#096d58" stroke-width="2.1" stroke-linecap="round" fill="none" marker-end="url(#tip096d58)"/>
+<path d="M917 244 C917 311 683 311 683 244" stroke="#096d58" stroke-width="2.1" stroke-linecap="round" fill="none" marker-end="url(#tip096d58)"/>
+<text x="800" y="345" text-anchor="middle" fill="#096d58" font-size="18" font-weight="500"><tspan class="math" font-weight="400">0 → 1 → −1 → 2 → −2 → ⋯</tspan></text>
+<rect x="655" y="361" width="290" height="64" rx="8" fill="#e6f7f1" stroke="none" stroke-width="1.8"/>
+<text x="800" y="387" text-anchor="middle" fill="#096d58" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">n</tspan>) = 2<tspan class="var">n</tspan></tspan>　<tspan class="math" font-weight="400">(<tspan class="var">n</tspan> &gt; 0)</tspan></text>
+<text x="800" y="413" text-anchor="middle" fill="#096d58" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">n</tspan>) = 1 − 2<tspan class="var">n</tspan></tspan>　<tspan class="math" font-weight="400">(<tspan class="var">n</tspan> ≤ 0)</tspan></text>
+</svg>

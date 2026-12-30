@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="450" viewBox="0 0 960 450" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">シュレーダー＝ベルンシュタインの定理における互いに素な和への分解と反復鎖による直感的理解</title>
+<desc id="desc">不動点 M では f、補集合 g(N) では g₂ の逆写像を用いる。最小不動点は g の像の外から f と g を交互にたどって得られる A 側の部分集合の和である。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M480 12 L480 439" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="240" y="32" text-anchor="middle" fill="#162c45" font-size="20" font-weight="700">(a) 不動点 <tspan class="math" font-weight="400"><tspan class="var">M</tspan></tspan> による分解と貼り合わせ</text>
+<text x="720" y="32" text-anchor="middle" fill="#162c45" font-size="20" font-weight="700">(b) 最小不動点 <tspan class="math" font-weight="400"><tspan class="var">X</tspan><tspan font-size="74%" baseline-shift="sub">∗</tspan></tspan> と反復鎖</text>
+<text x="240" y="67" text-anchor="middle" fill="#162c45" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">M</tspan> = Γ(<tspan class="var">M</tspan>)</tspan>　　<tspan class="math" font-weight="400"><tspan class="var">N</tspan> = <tspan class="var">B</tspan> ∖ <tspan class="var">f</tspan>(<tspan class="var">M</tspan>)</tspan></text>
+<text x="720" y="66" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500">青の実線は <tspan class="math" font-weight="400"><tspan class="var">f</tspan></tspan>、橙の破線は <tspan class="math" font-weight="400"><tspan class="var">g</tspan></tspan></text>
+<text x="99" y="100" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan></tspan></text>
+<path d="M19 219 a80 111 0 0 1 160 0 Z" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<path d="M19 219 a80 111 0 0 0 160 0 Z" fill="#e6f7f1" stroke="#096d58" stroke-width="1.8"/>
+<text x="99" y="175" text-anchor="middle" fill="#165ca6" font-size="23" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">M</tspan></tspan></text>
+<text x="99" y="277" text-anchor="middle" fill="#096d58" font-size="23" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">g</tspan>(<tspan class="var">N</tspan>)</tspan></text>
+<text x="381" y="100" text-anchor="middle" fill="#162c45" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">B</tspan></tspan></text>
+<path d="M301 219 a80 111 0 0 1 160 0 Z" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<path d="M301 219 a80 111 0 0 0 160 0 Z" fill="#e6f7f1" stroke="#096d58" stroke-width="1.8"/>
+<text x="381" y="175" text-anchor="middle" fill="#165ca6" font-size="23" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">M</tspan>)</tspan></text>
+<text x="381" y="277" text-anchor="middle" fill="#096d58" font-size="23" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">N</tspan></tspan></text>
+<text x="240" y="150" text-anchor="middle" fill="#165ca6" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">h</tspan> = <tspan class="var">f</tspan></tspan></text>
+<path d="M176.0 168.0 L290.4 168.0" stroke="#165ca6" stroke-width="4"/>
+<path d="M304 168 L289.40 174.72 L289.40 161.28 Z" fill="#165ca6"/>
+<text x="240" y="194" text-anchor="middle" fill="#165ca6" font-size="16" font-weight="500">全単射 <tspan class="math" font-weight="400"><tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="sub">1</tspan></tspan></text>
+<text x="240" y="231" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500">全単射 <tspan class="math" font-weight="400"><tspan class="var">g</tspan><tspan font-size="74%" baseline-shift="sub">2</tspan></tspan></text>
+<defs><marker id="tip51657a" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#51657a"/></marker></defs>
+<path d="M295 245 H185" stroke="#51657a" stroke-width="1.9" stroke-linecap="round" fill="none" stroke-dasharray="5 6" marker-end="url(#tip51657a)"/>
+<path d="M178.0 275.0 L288.4 275.0" stroke="#096d58" stroke-width="4"/>
+<path d="M302 275 L287.40 281.72 L287.40 268.28 Z" fill="#096d58"/>
+<text x="240" y="306" text-anchor="middle" fill="#096d58" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">h</tspan> = <tspan class="var">g</tspan>₂<tspan font-size="74%" baseline-shift="super">−1</tspan></tspan></text>
+<text x="240" y="358" text-anchor="middle" fill="#162c45" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan> ∖ <tspan class="var">M</tspan> = <tspan class="var">g</tspan>(<tspan class="var">N</tspan>)</tspan>　　<tspan class="math" font-weight="400"><tspan class="var">B</tspan> ∖ <tspan class="var">f</tspan>(<tspan class="var">M</tspan>) = <tspan class="var">N</tspan></tspan></text>
+<rect x="18" y="373" width="444" height="66" rx="8" fill="#f4f7fb" stroke="none" stroke-width="1.8"/>
+<text x="83" y="412" text-anchor="middle" fill="#162c45" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">h</tspan>(<tspan class="var">a</tspan>) =</tspan></text>
+<path d="M132 381 Q125 381 125 389 V398 Q125 406 118 406 Q125 406 125 414 V422 Q125 431 132 431" stroke="#51657a" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+<text x="146" y="397" text-anchor="start" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">a</tspan>)</tspan>　<tspan class="math" font-weight="400">(<tspan class="var">a</tspan> ∈ <tspan class="var">M</tspan>)</tspan></text>
+<text x="146" y="425" text-anchor="start" fill="#096d58" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">g</tspan>₂<tspan font-size="74%" baseline-shift="super">−1</tspan>(<tspan class="var">a</tspan>)</tspan>　<tspan class="math" font-weight="400">(<tspan class="var">a</tspan> ∈ <tspan class="var">A</tspan> ∖ <tspan class="var">M</tspan>)</tspan></text>
+<text x="384" y="399" text-anchor="middle" fill="#51657a" font-size="16" font-weight="700">全単射</text>
+<text x="384" y="425" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">h</tspan> : <tspan class="var">A</tspan> → <tspan class="var">B</tspan></tspan></text>
+<rect x="502" y="85" width="196" height="237" rx="12" fill="none" stroke="#165ca6" stroke-width="1.7" stroke-dasharray="7 5"/>
+<text x="600" y="107" text-anchor="middle" fill="#b3283e" font-size="15" font-weight="600"><tspan class="math" font-weight="400"><tspan class="var">g</tspan></tspan> の像の外から開始</text>
+<rect x="516.0" y="118.0" width="168" height="38" rx="9" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="600" y="142.76" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">C</tspan>₀ = <tspan class="var">A</tspan> ∖ <tspan class="var">g</tspan>(<tspan class="var">B</tspan>)</tspan></text>
+<rect x="786.0" y="118.0" width="144" height="38" rx="9" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="858" y="143.08" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">C</tspan>₀)</tspan></text>
+<path d="M702.0 137.0 L768.38 137.0" stroke="#165ca6" stroke-width="2.8"/>
+<path d="M780 137 L767.38 142.81 L767.38 131.19 Z" fill="#165ca6"/>
+<text x="741" y="130" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan></tspan></text>
+<defs><marker id="tipad470f" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#ad470f"/></marker></defs>
+<path d="M784 146 l-96 48" stroke="#ad470f" stroke-width="2.2" stroke-linecap="round" fill="none" stroke-dasharray="6 5" marker-end="url(#tipad470f)"/>
+<text x="766" y="176" text-anchor="middle" fill="#ad470f" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">g</tspan></tspan></text>
+<rect x="516.0" y="183.0" width="168" height="38" rx="9" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="600" y="207.76" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">C</tspan>₁ = <tspan class="var">g</tspan>(<tspan class="var">f</tspan>(<tspan class="var">C</tspan>₀))</tspan></text>
+<rect x="786.0" y="183.0" width="144" height="38" rx="9" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="858" y="208.08" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">C</tspan>₁)</tspan></text>
+<path d="M702.0 202.0 L768.38 202.0" stroke="#165ca6" stroke-width="2.8"/>
+<path d="M780 202 L767.38 207.81 L767.38 196.19 Z" fill="#165ca6"/>
+<text x="741" y="195" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan></tspan></text>
+<path d="M784 211 l-96 48" stroke="#ad470f" stroke-width="2.2" stroke-linecap="round" fill="none" stroke-dasharray="6 5" marker-end="url(#tipad470f)"/>
+<text x="766" y="241" text-anchor="middle" fill="#ad470f" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">g</tspan></tspan></text>
+<rect x="516.0" y="248.0" width="168" height="38" rx="9" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="600" y="272.76" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">C</tspan>₂ = <tspan class="var">g</tspan>(<tspan class="var">f</tspan>(<tspan class="var">C</tspan>₁))</tspan></text>
+<rect x="786.0" y="248.0" width="144" height="38" rx="9" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="858" y="273.08" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">C</tspan>₂)</tspan></text>
+<path d="M702.0 267.0 L768.38 267.0" stroke="#165ca6" stroke-width="2.8"/>
+<path d="M780 267 L767.38 272.81 L767.38 261.19 Z" fill="#165ca6"/>
+<text x="741" y="260" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan></tspan></text>
+<path d="M784 276 l-80 31" stroke="#ad470f" stroke-width="2.2" stroke-linecap="round" fill="none" stroke-dasharray="6 5" marker-end="url(#tipad470f)"/>
+<text x="600" y="311" text-anchor="middle" fill="#165ca6" font-size="20" font-weight="500"><tspan class="math" font-weight="400">⋮</tspan></text>
+<text x="858" y="311" text-anchor="middle" fill="#165ca6" font-size="20" font-weight="500"><tspan class="math" font-weight="400">⋮</tspan></text>
+<text x="720" y="348" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="600"><tspan class="math" font-weight="400"><tspan class="var">X</tspan><tspan font-size="74%" baseline-shift="sub">∗</tspan> = ⋃<tspan font-size="74%" baseline-shift="sub"><tspan class="var">n</tspan> ≥ 0</tspan> <tspan class="var">C</tspan><tspan font-size="74%" baseline-shift="sub"><tspan class="var">n</tspan></tspan></tspan>　ここでは <tspan class="math" font-weight="400"><tspan class="var">f</tspan></tspan> を使う</text>
+<rect x="514.0" y="370.0" width="172" height="38" rx="9" fill="#e6f7f1" stroke="#096d58" stroke-width="1.8"/>
+<text x="600" y="395.08" text-anchor="middle" fill="#096d58" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan> ∖ <tspan class="var">X</tspan><tspan font-size="74%" baseline-shift="sub">∗</tspan></tspan></text>
+<rect x="772.0" y="370.0" width="172" height="38" rx="9" fill="#e6f7f1" stroke="#096d58" stroke-width="1.8"/>
+<text x="858" y="395.08" text-anchor="middle" fill="#096d58" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">B</tspan> ∖ <tspan class="var">f</tspan>(<tspan class="var">X</tspan><tspan font-size="74%" baseline-shift="sub">∗</tspan>)</tspan></text>
+<path d="M691.0 389.0 L754.05 389.0" stroke="#096d58" stroke-width="3"/>
+<path d="M766 389 L753.05 394.96 L753.05 383.04 Z" fill="#096d58"/>
+<text x="729" y="381" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">g</tspan>₂<tspan font-size="74%" baseline-shift="super">−1</tspan></tspan></text>
+<text x="720" y="433" text-anchor="middle" fill="#096d58" font-size="16" font-weight="600">残りの元は <tspan class="math" font-weight="400"><tspan class="var">g</tspan>₂</tspan> の逆写像で一対一に対応</text>
+</svg>
