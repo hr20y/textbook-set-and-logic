@@ -88,7 +88,7 @@ $$G_c = \bigl\{(A, a) \in \mathcal{F} \times U \;\big|\; (a, A) \in S\bigr\}$$
 
 **【(AC1) $\Rightarrow$ (AC5)】** $X$ を任意の集合とし、$\mathcal{F} = \mathcal{P}(X) \setminus \{\emptyset\}$ とおく。明らかに $\emptyset \notin \mathcal{F}$ であり、3.4 節の @def-03-04-choice-function の (1) で確認したとおり $\bigcup \mathcal{F} = X$ である。よって (AC1) を $\mathcal{F}$ に適用すれば、$X$ 上の選択関数 $c: \mathcal{P}(X) \setminus \{\emptyset\} \to X$ が直ちに得られる。
 
-**【(AC5) $\Rightarrow$ (AC1)】** $\mathcal{F}$ を $\emptyset \notin \mathcal{F}$ なる任意の集合族とし、$X = \bigcup \mathcal{F}$ とおく。すべての $A \in \mathcal{F}$ に対して $A \subseteq X$（@prp-02-04-basic-properties の (1)）かつ $A \neq \emptyset$ であるから、$\mathcal{F} \subseteq \mathcal{P}(X) \setminus \{\emptyset\}$ が成り立つ。(AC5) を集合 $X$ に適用すると選択関数 $\tilde{c}: \mathcal{P}(X) \setminus \{\emptyset\} \to X$ が存在するから、その $\mathcal{F}$ への制限 $c = \tilde{c}|_{\mathcal{F}}: \mathcal{F} \to X = \bigcup \mathcal{F}$（@def-03-01-restriction-and-extension）をとれば、任意の $A \in \mathcal{F}$ に対して $c(A) = \tilde{c}(A) \in A$ を満たす $\mathcal{F}$ の選択関数を得る。
+**【(AC5) $\Rightarrow$ (AC1)】** $\mathcal{F}$ を $\emptyset \notin \mathcal{F}$ なる任意の集合族とし、$X = \bigcup \mathcal{F}$ とおく。すべての $A \in \mathcal{F}$ に対して $A \subseteq X$（@prp-02-04-basic-properties の (1)）かつ $A \neq \emptyset$ であるから、$\mathcal{F} \subseteq \mathcal{P}(X) \setminus \{\emptyset\}$ が成り立つ。(AC5) を集合 $X$ に適用すると選択関数 $\tilde{c}: \mathcal{P}(X) \setminus \{\emptyset\} \to X$ が存在するから、その $\mathcal{F}$ への制限 $c = \tilde{c}\vert_{\mathcal{F}}: \mathcal{F} \to X = \bigcup \mathcal{F}$（@def-03-01-restriction-and-extension）をとれば、任意の $A \in \mathcal{F}$ に対して $c(A) = \tilde{c}(A) \in A$ を満たす $\mathcal{F}$ の選択関数を得る。
 :::
 
 ::: {.callout-note}
@@ -316,6 +316,8 @@ $$C = \bigcup_{n \in \mathbb{N}} A_n \subseteq X$$
 公理的集合論では、ZF が無矛盾であるという仮定のもとで、選択原理の間に次のような**真に強さが異なる階層**が存在することが知られている（@fig-06-01-choice-hierarchy-and-applications の (a)）。
 $$\mathrm{AC} \;\Longrightarrow\; \mathrm{DC} \;\Longrightarrow\; \mathrm{AC}_\omega \;\Longrightarrow\; \begin{cases} \text{可算個の可算集合の和集合は可算集合} \\ \text{すべての無限集合はデデキント無限集合} \end{cases}$$
 ここで各矢印の**逆はいずれも ZF では証明できない**（たとえば $\mathrm{AC}_\omega$ だけでは $\mathrm{DC}$ は証明できず、$\mathrm{DC}$ だけでは一般の $\mathrm{AC}$ は証明できない。また、右端の2命題はいずれも ZF からは証明できないが $\mathrm{AC}_\omega$ より真に弱い）。@thm-06-01-infinite-iff-dedekind-infinite の証明で各 $n \in \mathbb{N}$ ごとに**互いに独立な**単射の集合 $E_n$ を用意した工夫こそ、$\mathrm{DC}$ に頼らず一段弱い $\mathrm{AC}_\omega$ だけから結論を導くための核心的な仕掛けだったのである。
+
+なお、@thm-06-01-infinite-iff-dedekind-infinite の (1) では自然数上の再帰定理を暗黙に用いない本書の方針に従い $\text{(b)} \Leftrightarrow \text{(c)} \Rightarrow \text{(d)} \Rightarrow \text{(a)}$ のみを示したが、$\text{(d)} \Rightarrow \text{(b)}$ も自然数上の再帰定理を認めれば選択公理を一切使わずに成り立つ。実際、全単射 $f: X \to Y$（$Y \subsetneq X$）に対し包含写像 $\iota: Y \to X$ と合成した自己単射 $\tilde{f} = \iota \circ f: X \to X$（値域は $\operatorname{Im}(\tilde{f}) = Y$）および固定した1元 $x_0 \in X \setminus Y$ を用いて、漸化式 $a(1) = x_0,\; a(n + 1) = \tilde{f}(a(n))$ で定まる列 $a: \mathbb{N} \to X$ を自然数上の再帰定理で構成すると、$a$ は単射である（もし $a(m) = a(n)$ かつ $m < n$ となる組が存在すれば最小の $m$ をとることで、$m = 1$ なら $x_0 = a(1) = a(n) = \tilde{f}(a(n - 1)) \in Y$ となって $x_0 \notin Y$ に矛盾し、$m \ge 2$ なら $\tilde{f}(a(m - 1)) = \tilde{f}(a(n - 1))$ と $\tilde{f}$ の単射性から $a(m - 1) = a(n - 1)$ を得て $m$ の最小性に矛盾する）。したがって $\text{(b)} \Leftrightarrow \text{(c)} \Leftrightarrow \text{(d)}$ 自体は選択公理不要であり、選択原理が本質的に関わるのは無限集合から可算無限部分集合やデデキント無限性を導く $\text{(a)} \Rightarrow \text{(b)}$［あるいは $\text{(a)} \Rightarrow \text{(d)}$］である。
 :::
 
 選択原理の強さの階層と、@thm-06-01-infinite-iff-dedekind-infinite における $\mathrm{AC}_\omega$ を用いた可算無限部分集合 $C$ の構成・シフト構造を @fig-06-01-choice-hierarchy-and-applications に示す。
@@ -371,7 +373,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
    $$x \sim y \;\Longleftrightarrow\; x - y \in \mathbb{Q}$$
    によって定める。$x - x = 0 \in \mathbb{Q}$、$x - y \in \mathbb{Q} \Rightarrow y - x = -(x - y) \in \mathbb{Q}$、および $(x - y), (y - z) \in \mathbb{Q} \Rightarrow x - z = (x - y) + (y - z) \in \mathbb{Q}$ より、$\sim$ は $\mathbb{R}$ 上の**同値関係**である（4.2 節の $\mathbb{R} / \mathbb{Z}$ の類似）。各実数 $x \in \mathbb{R}$ の同値類は $[x] = x + \mathbb{Q} = \{x + q \mid q \in \mathbb{Q}\}$ である。
 
-   ここで同値関係を半開区間 $I = [0, 1) \subseteq \mathbb{R}$ 上に制限した同値関係 $R = ({\sim})|_I \in \operatorname{Eq}(I)$（@prp-04-02-equivalence-basic-constructions の (2)）を考える。任意の $x \in \mathbb{R}$ に対し、床関数を用いて $r = x - \lfloor x \rfloor \in [0, 1)$ とおくと $x - r = \lfloor x \rfloor \in \mathbb{Z} \subseteq \mathbb{Q}$ ゆえ $x \sim r$ であるから、$\mathbb{R} / {\sim}$ のすべての同値類が $[0, 1)$ の中に代表元をもつ。しかし、4.2 節の $\mathbb{Z} / m\mathbb{Z}$ や $\mathbb{R} / \mathbb{Z}$ とは異なり、各同値類 $[x]_R = (x + \mathbb{Q}) \cap [0, 1)$ は $[0, 1)$ の中で稠密に分布し、とくに無理数 $x$ の同値類には最小元も最大元も存在しない（有理数の類のみ最小元 $0$ をもつが最大元はもたない）。そのため、各同値類から最小元や最大元を取り出すといった単純な手順はそのままでは適用できない（なお、この事実自体は他の方法による完全代表系の構成可能性を否定するものではないが、ZF が無矛盾であるという仮定のもとでは、選択公理を含まない ZF のみから $R$ の完全代表系の存在を証明することはできないことが知られている）。
+   ここで同値関係を半開区間 $I = [0, 1) \subseteq \mathbb{R}$ 上に制限した同値関係 $R = ({\sim})\vert_I \in \operatorname{Eq}(I)$（@prp-04-02-equivalence-basic-constructions の (2)）を考える。任意の $x \in \mathbb{R}$ に対し、床関数を用いて $r = x - \lfloor x \rfloor \in [0, 1)$ とおくと $x - r = \lfloor x \rfloor \in \mathbb{Z} \subseteq \mathbb{Q}$ ゆえ $x \sim r$ であるから、$\mathbb{R} / {\sim}$ のすべての同値類が $[0, 1)$ の中に代表元をもつ。しかし、4.2 節の $\mathbb{Z} / m\mathbb{Z}$ や $\mathbb{R} / \mathbb{Z}$ とは異なり、各同値類 $[x]_R = (x + \mathbb{Q}) \cap [0, 1)$ は $[0, 1)$ の中で稠密に分布し、とくに無理数 $x$ の同値類には最小元も最大元も存在しない（有理数の類のみ最小元 $0$ をもつが最大元はもたない）。そのため、各同値類から最小元や最大元を取り出すといった単純な手順はそのままでは適用できない（なお、この事実自体は他の方法による完全代表系の構成可能性を否定するものではないが、ZF が無矛盾であるという仮定のもとでは、選択公理を含まない ZF のみから $R$ の完全代表系の存在を証明することはできないことが知られている）。
 
    そこで選択公理（@prp-06-01-ac-basic-consequences の (2)）を同値関係 $R \in \operatorname{Eq}([0, 1))$ に適用すると、各同値類 $[x]_R$ からちょうど1点ずつを選んだ**完全代表系 $V \subseteq [0, 1)$** の存在が保証される。測度論（実解析）では、この集合 $V$ を**ヴィタリ集合**（Vitali set）と呼び、実数直線上に「長さ（ルベーグ測度）を整合的に割り当てられない部分集合」が存在することを示す古典的な構成として名高い。
 
@@ -389,7 +391,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
    このように、大学解析学の基本定理の証明にさりげなく現れる「各 $n \in \mathbb{N}$ について条件を満たす $x_n$ を1つとる」という一歩こそが、可算選択公理 $\mathrm{AC}_\omega$ の実践的な出番である。
 
 3. **選択公理が不要な場面との見分け方（よくある誤解への注意）:**
-   * **誤解1「無限個の集合から選ぶなら必ず選択公理が必要」:** 誤りである。たとえば 3.4 節 @exm-03-04-choice-function-examples で見たように、(i) 集合全体にあらかじめ整列順序（最小元をとる規則）が備わっている場合（$\mathcal{P}(\mathbb{N}) \setminus \{\emptyset\}$ の $\min A$、あるいは $\mathbb{Z}, \mathbb{Q}$ のように $\mathbb{N}$ との全単射を通じて整列順序が入る場合）、および (ii) 各集合の構造から一様な規則で代表元を明示できる場合（任意の非可算添字集合 $\Lambda$ 上の有界開区間族 $((a_\lambda, b_\lambda))_{\lambda \in \Lambda}$ に対する中点 $\frac{a_\lambda + b_\lambda}{2}$ や、$\mathbb{R} / \mathbb{Z}$ における $x - \lfloor x \rfloor \in [0, 1)$）には、添字集合がどれほど巨大な無限集合であっても選択公理は一切不要である。
+   * **誤解1「無限個の集合から選ぶなら必ず選択公理が必要」:** 誤りである。たとえば 3.4 節 @exm-03-04-choice-function-examples で見たように、(i) 集合全体にあらかじめ整列順序（最小元をとる規則）が備わっている場合（$\mathcal{P}(\mathbb{N}) \setminus \{\emptyset\}$ の $\min A$、あるいは $\mathbb{Z}, \mathbb{Q}$ のように $\mathbb{N}$ との全単射を通じて整列順序が入る場合）、および (ii) 各集合の構造から一様な規則で代表元を明示できる場合（任意の非可算添字集合 $\Lambda$ 上の有界閉区間族 $([a_\lambda, b_\lambda])_{\lambda \in \Lambda}$（$a_\lambda \le b_\lambda$）や空でない有界開区間族 $((a_\lambda, b_\lambda))_{\lambda \in \Lambda}$（$a_\lambda < b_\lambda$）に対する中点 $\frac{a_\lambda + b_\lambda}{2}$、あるいは $\mathbb{R} / \mathbb{Z}$ における $x - \lfloor x \rfloor \in [0, 1)$）には、添字集合がどれほど巨大な無限集合であっても選択公理は一切不要である。
    * **誤解2「有限回の選択でも選択公理が必要」:** 誤りである。有限個の空でない集合 $A_1, \dots, A_n$ から1つずつ元を選ぶ操作は、存在量化子の除去を有限回繰り返す（数学的帰納法）だけで正当化でき、@prp-03-04-choice-function-and-sections の (2) のとおり選択公理なしで成立する。
 :::
 
@@ -400,7 +402,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 1. （右逆写像と完全代表系の具体構成および非一意性）以下のそれぞれについて答えよ。
    1. 全射 $f: \mathbb{Z} \to \mathbb{N}_0,\; f(n) = \lvert n \rvert$ に対し、相異なる右逆写像 $h_1, h_2: \mathbb{N}_0 \to \mathbb{Z}$ を具体的に2つ構成し、いずれも $f \circ h_i = \mathrm{id}_{\mathbb{N}_0}$ を満たすことを確認せよ。
    2. 整数全体の集合 $\mathbb{Z}$ 上の法 $3$ の合同関係 $\equiv_3$（4.1 節・4.2 節）に対し、標準射影 $\pi_3: \mathbb{Z} \to \mathbb{Z} / 3\mathbb{Z}$ の相異なる2つの右逆写像と、それぞれに対応する完全代表系 $S_1, S_2 \subseteq \mathbb{Z}$ を具体的に与えよ。
-   3. 一般に、全射 $f: X \to Y$ の右逆写像が**ただ一つだけ**存在するための必要十分条件は、$f$ が全単射であること（選択公理を仮定するとき、またはすでに右逆写像が少なくとも1つ存在するとき）を証明せよ。
+   3. 一般に、全射 $f: X \to Y$ の右逆写像が**ただ一つだけ**存在するための必要十分条件は、$f$ が全単射であることを（選択公理を用いずに）証明せよ。
 
 2. （一般の直積の射影に対する右逆写像の直接構成）空でない集合からなる添字付き集合族 $(A_\lambda)_{\lambda \in \Lambda}$（$\forall \lambda \in \Lambda,\; A_\lambda \neq \emptyset$）とその直積集合 $P = \prod_{\lambda \in \Lambda} A_\lambda$ を考える。選択公理の表現 (AC2) を適用することで $P \neq \emptyset$ が成り立つとするとき（あるいは一般に $P \neq \emptyset$ のみを仮定するとき）、任意の添字 $\mu \in \Lambda$ に対し、第 $\mu$ 射影 $\pi_\mu: P \to A_\mu$ の右逆写像 $s_\mu: A_\mu \to P$（$\pi_\mu \circ s_\mu = \mathrm{id}_{A_\mu}$）を、(AC3) を経由せず $P$ の1元 $x_0 \in P$ と写像の貼り合わせ（@prp-03-01-gluing-maps）から直接構成せよ。
 
@@ -426,14 +428,14 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 * **(1)** たとえば $h_1: \mathbb{N}_0 \to \mathbb{Z}$ を $h_1(k) = k$、$h_2: \mathbb{N}_0 \to \mathbb{Z}$ を $h_2(k) = -k$ と定めれば、任意の $k \in \mathbb{N}_0$ に対し $(f \circ h_1)(k) = \lvert k \rvert = k$ かつ $(f \circ h_2)(k) = \lvert -k \rvert = k$ であり、$h_1(1) = 1 \neq -1 = h_2(1)$ より $h_1 \neq h_2$ である。
 * **(2)** たとえば $s_1([0]_3) = 0,\; s_1([1]_3) = 1,\; s_1([2]_3) = 2$（完全代表系 $S_1 = \{0, 1, 2\}$）と、$s_2([0]_3) = 0,\; s_2([1]_3) = 1,\; s_2([2]_3) = -1$（完全代表系 $S_2 = \{-1, 0, 1\}$）が相異なる右逆写像と完全代表系を与える。
 * **(3)** **($\Leftarrow$):** $f$ が全単射なら逆写像 $f^{-1}$ が唯一の右逆写像である（@prp-03-03-one-sided-inverses の (3) および @thm-03-03-inverse-existence-uniqueness）。
-  **($\Rightarrow$):** 対偶で示す。$f: X \to Y$ が全射だが全単射でない（すなわち単射でない）と仮定し、少なくとも1つの右逆写像 $h: Y \to X$ が存在するとする（$\mathrm{AC}$ のもとでは (AC3) より必ず存在する）。$f$ は単射でないから、ある $x_1, x_2 \in X$（$x_1 \neq x_2$）が存在して $f(x_1) = f(x_2) = y_0 \in Y$ を満たす。$h(y_0) \in X$ は $x_1, x_2$ の少なくとも一方とは異なるから、一般性を失わず $h(y_0) \neq x_1$ としてよい。ここで写像 $h': Y \to X$ を
+  **($\Rightarrow$):** $f: X \to Y$ の右逆写像がただ一つ存在すると仮定し、その唯一の右逆写像を $h: Y \to X$ とおく。背理法のため $f$ が全単射でない（すなわち全射だが単射でない）と仮定すると、ある $x_1, x_2 \in X$（$x_1 \neq x_2$）が存在して $f(x_1) = f(x_2) = y_0 \in Y$ を満たす。$h(y_0) \in X$ は $x_1, x_2$ の少なくとも一方とは異なるから、一般性を失わず $h(y_0) \neq x_1$ としてよい。ここで写像 $h': Y \to X$ を
   $$h'(y) = \begin{cases} x_1 & (y = y_0) \\ h(y) & (y \in Y \setminus \{y_0\}) \end{cases}$$
-  と定めると（@prp-03-01-gluing-maps）、$f(h'(y_0)) = f(x_1) = y_0$ および $y \neq y_0$ で $f(h'(y)) = f(h(y)) = y$ ゆえ $f \circ h' = \mathrm{id}_Y$ であり、しかも $h'(y_0) = x_1 \neq h(y_0)$ より $h' \neq h$ となる。よって右逆写像は2つ以上存在する。
+  と定めると（@prp-03-01-gluing-maps）、$f(h'(y_0)) = f(x_1) = y_0$ および $y \neq y_0$ で $f(h'(y)) = f(h(y)) = y$ ゆえ $f \circ h' = \mathrm{id}_Y$ であり、しかも $h'(y_0) = x_1 \neq h(y_0)$ より $h' \neq h$ となる。これは $h$ が唯一の右逆写像である仮定に矛盾する。よって $f$ は単射であり、したがって全単射である（なお、この同値性自体は右逆写像の存在を前件に含むため選択公理不要である。さらに選択公理を仮定すれば、全射だが単射でない写像は (AC3) により必ず右逆写像をもつため、上の構成から右逆写像が2つ以上存在することも直ちにわかる）。
 
 **問2**
 
 * 仮定より $P = \prod_{\lambda \in \Lambda} A_\lambda \neq \emptyset$ であるから、元 $x_0 \in P$ を1つ固定する。$U = \bigcup_{\lambda \in \Lambda} A_\lambda$ とおく。
-* 任意の $a \in A_\mu$ に対し、3.4 節 @prp-03-04-projection-surjectivity の (1) の証明とまったく同様に、$\Lambda = \{\mu\} \cup (\Lambda \setminus \{\mu\})$ 上で定値写像 $c_a: \{\mu\} \to U$ と制限 $x_0|_{\Lambda \setminus \{\mu\}}: \Lambda \setminus \{\mu\} \to U$ を貼り合わせて（@prp-03-01-gluing-maps）、
+* 任意の $a \in A_\mu$ に対し、3.4 節 @prp-03-04-projection-surjectivity の (1) の証明とまったく同様に、$\Lambda = \{\mu\} \cup (\Lambda \setminus \{\mu\})$ 上で定値写像 $c_a: \{\mu\} \to U$ と制限 $x_0\vert_{\Lambda \setminus \{\mu\}}: \Lambda \setminus \{\mu\} \to U$ を貼り合わせて（@prp-03-01-gluing-maps）、
   $$x_a(\lambda) = \begin{cases} a & (\lambda = \mu) \\ x_0(\lambda) & (\lambda \in \Lambda \setminus \{\mu\}) \end{cases}$$
   を満たす唯一の写像 $x_a \in P$ を定める。
 * 各 $a \in A_\mu$ に対して $x_a \in P$ はただ一つ定まるから、写像 $s_\mu: A_\mu \to P,\; s_\mu(a) = x_a$ は well-defined であり、任意の $a \in A_\mu$ に対して $(\pi_\mu \circ s_\mu)(a) = \pi_\mu(x_a) = x_a(\mu) = a$ を満たす。よって $\pi_\mu \circ s_\mu = \mathrm{id}_{A_\mu}$ である（このように、すでに1元 $x_0 \in P$ を固定してしまえば、$s_\mu$ の構成には追加の選択公理は不要である）。

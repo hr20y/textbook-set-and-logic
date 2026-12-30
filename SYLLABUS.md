@@ -103,7 +103,7 @@
 | 5.2 | 非可算集合とカントールの定理 | `chapters/05_cardinality/_05_02_uncountable_sets_and_cantor.md` | $\mathbb{R}$ の非可算性と対角線論法、カントールの定理 | `[x]` |
 | 5.3 | 濃度の大小とベルンシュタインの定理 | `chapters/05_cardinality/_05_03_cardinal_comparison_and_bernstein.md` | 濃度の比較、シュレーダー＝ベルンシュタインの定理の証明、濃度の基本性質 | `[x]` |
 
-### 第6章: 選択公理とその同値命題（`chapters/06_axiom_of_choice/06_axiom_of_choice.md`）｜章レビュー: `[ ]` 未実施
+### 第6章: 選択公理とその同値命題（`chapters/06_axiom_of_choice/06_axiom_of_choice.md`）｜章レビュー: `[x]` 完了
 
 | 節 | タイトル | ファイルパス | 学習目標・扱う内容 | ステータス |
 |---|---|---|---|---|

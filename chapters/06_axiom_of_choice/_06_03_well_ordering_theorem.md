@@ -230,7 +230,7 @@ description: |
         3本目: 和集合 (U, R)（U = ⋃ A_i, R = ⋃ R_i；右にのみ伸びるため任意の空でない S ⊆ U の最小元は最初に S と交わる A_0 内で確定）
       最下部に極大元 (M, R_M) の右端外側に赤い点 x_0 ∈ X \ M を付け足す破線矢印を描き、「最後尾に x_0 を追加 ⇒ 極大性に矛盾 ⇒ M = X」と注記。
     下段（失敗対比：手前へ伸ばすと破綻）:
-      小さな赤枠ボックス内に {−1} ⊂ {−2, −1} ⊂ {−3, −2, −1} ⊂ … と左へ伸びる図を描き、「手前へ拡張すると和集合 ℤ_{<0} に最小元がなく非整列！」と赤注記。
+      小さな赤枠ボックス内に {−1} ⊊ {−2, −1} ⊊ {−3, −2, −1} ⊊ … と左へ伸びる図を描き、「手前へ拡張すると和集合 ℤ_{<0} に最小元がなく非整列！」と赤注記。
   右パネル「(b) 選択公理をめぐる完全同値ネットワーク」:
     中央に正三角形の主サイクルを配置し、太い矢印で結ぶ:
       頂点上: 選択公理 AC（6.1節）
@@ -543,7 +543,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 5. （無限集合の濃度の平方等式：$X \times X \approx X$）選択公理（ツォルンの補題 $\mathrm{ZL}$）を仮定するとき、**任意の無限集合 $X$** に対して
    $$X \times X \approx X \qquad \bigl(\text{すなわち } \lvert X \rvert \cdot \lvert X \rvert = \lvert X \rvert\bigr)$$
    が成り立つことを、以下の手順に従って証明せよ。
-   1. 集合族 $\mathcal{F} = \bigl\{(A, f) \;\big|\; A \in \mathcal{P}(X) \text{ は無限集合},\; f: A \times A \to A \text{ は全単射}\bigr\}$ 上の二項関係 $\preceq$ を
+   1. 集合族 $\mathcal{F} = \bigl\{(A, f) \;\big|\; A \in \mathcal{P}(X) \text{ は無限集合},\; f: A \times A \to A \text{ は全単射}\bigr\}$（三つ組定義より各 $f = (A \times A, A, G_f)$ は $\mathcal{P}(X \times X) \times \mathcal{P}(X) \times \mathcal{P}\bigl((X \times X) \times X\bigr)$ に属するため、$\mathcal{F}$ は既知の直積集合からの切り出しとして集合をなす）上の二項関係 $\preceq$ を
       $$(A_1, f_1) \preceq (A_2, f_2) \;\overset{\text{def}}{\Longleftrightarrow}\; A_1 \subseteq A_2 \;\land\; \forall (x, y) \in A_1 \times A_1,\; f_2(x, y) = f_1(x, y)$$
       で定めるとき、$(\mathcal{F}, \preceq)$ が**帰納的順序集合**であることを証明せよ（非空性には 6.1 節 @thm-06-01-infinite-iff-dedekind-infinite と 5.1 節 @prp-05-01-Z-and-NxN-countable の (2) を用いよ）。
    2. ツォルンの補題により得られる極大元 $(M, f) \in \mathcal{F}$ について、まず $\lvert M \rvert = \lvert I_2 \times M \rvert = \lvert I_3 \times M \rvert$ を確認し、続いて濃度の比較可能性（@thm-06-03-cardinal-comparability）を用いて背理法により $\lvert X \setminus M \rvert \le \lvert M \rvert$ を証明せよ。
@@ -600,7 +600,12 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 
 * **(1)** 半順序性：反射律・推移律は明らか。反対称律は $A_1 = A_2$ かつ $\forall (x, y) \in A_1 \times A_1,\; f_2(x, y) = f_1(x, y)$ より写像の相等条件（@prp-03-01-map-equality）から $f_1 = f_2$ を得る。
   * **非空性:** $\mathrm{AC}$ より $\mathrm{AC}_\omega$ が成り立つ（@prp-06-01-ac-omega-equivalences）から、@thm-06-01-infinite-iff-dedekind-infinite により無限集合 $X$ は可算無限部分集合 $C \subseteq X$（$C \approx \mathbb{N}$）を含む。5.1 節の @prp-05-01-Z-and-NxN-countable の (2) より $\mathbb{N} \times \mathbb{N} \approx \mathbb{N}$ であるから、対等の直積整合性（@prp-05-01-equinumerosity-properties の (3)-(ii)）より $C \times C \approx \mathbb{N} \times \mathbb{N} \approx \mathbb{N} \approx C$ であり、全単射 $f_0: C \times C \to C$ が存在する。よって $(C, f_0) \in \mathcal{F}$ ゆえ $\mathcal{F} \neq \emptyset$。
-  * **空でない鎖の上界:** $\mathcal{K} \subseteq \mathcal{F}$ を任意の空でない鎖とし、$U = \bigcup_{(A, f) \in \mathcal{K}} A \subseteq X$、およびグラフ $G = \bigcup_{(A, f) \in \mathcal{K}} G_f \subseteq (U \times U) \times U$ を考える。任意の $(x, y) \in U \times U$ に対し、鎖性よりある共通の $(A^*, f^*) \in \mathcal{K}$ で $x, y \in A^*$ であり、一価性・単射性・全射性はいずれも鎖性から大きい方の元 $(A^*, f^*) \in \mathcal{K}$ の全単射性に帰着して成立する。よって $h = (U \times U, U, G): U \times U \to U$ は全単射である。また $\mathcal{K} \neq \emptyset$ よりある無限集合 $A_0 \subseteq U$ を含むから $U$ も無限集合（@thm-05-01-finite-set-properties の (2) の対偶）である。よって $(U, h) \in \mathcal{F}$ が $\mathcal{K}$ の上界となり、$(\mathcal{F}, \preceq)$ は帰納的順序集合である。
+  * **空でない鎖の上界:** $\mathcal{K} \subseteq \mathcal{F}$ を任意の空でない鎖とし、$U = \bigcup \bigl\{A \in \mathcal{P}(X) \;\big|\; \exists (A', f) \in \mathcal{K},\; A = A'\bigr\} \subseteq X$、およびグラフ $G = \bigcup \bigl\{S \in \mathcal{P}((X \times X) \times X) \;\big|\; \exists (A, f) \in \mathcal{K},\; S = G_f\bigr\} \subseteq (U \times U) \times U$ を考える。なお、順序 $\preceq$ の定義より $(A_1, f_1) \preceq (A_2, f_2)$ ならば $A_1 \subseteq A_2$ かつ $\forall (x, y) \in A_1 \times A_1,\; f_2(x, y) = f_1(x, y)$ であるため、グラフの包含 $G_{f_1} \subseteq G_{f_2}$ が成り立つ。
+    * **全域性:** 任意の $(x, y) \in U \times U$ に対し、ある $(A_1, f_1), (A_2, f_2) \in \mathcal{K}$ で $x \in A_1,\; y \in A_2$ である。$\mathcal{K}$ の鎖性より大きい方を $(A^*, f^*) \in \mathcal{K}$ とおけば $x, y \in A^*$ であり、$((x, y), f^*(x, y)) \in G_{f^*} \subseteq G$ を得る。
+    * **一価性:** $((x, y), z_1) \in G$ かつ $((x, y), z_2) \in G$ とすると、ある $(A_1, f_1), (A_2, f_2) \in \mathcal{K}$ で $((x, y), z_1) \in G_{f_1}$ かつ $((x, y), z_2) \in G_{f_2}$ である。$\mathcal{K}$ の鎖性と上のグラフ包含 $G_{f_i} \subseteq G_{f^*}$ より、大きい方 $(A^*, f^*) \in \mathcal{K}$ において $((x, y), z_1), ((x, y), z_2) \in G_{f^*}$ となるため、$f^*$ の一価性から $z_1 = f^*(x, y) = z_2$ を得る。よって $h = (U \times U, U, G): U \times U \to U$ は写像を定める。
+    * **単射性:** $h(x_1, y_1) = h(x_2, y_2) = z$ とすると、ある $(A_1, f_1), (A_2, f_2) \in \mathcal{K}$ で $((x_1, y_1), z) \in G_{f_1}$ かつ $((x_2, y_2), z) \in G_{f_2}$ である。同様に鎖性とグラフ包含より大きい方 $(A^*, f^*) \in \mathcal{K}$ において $f^*(x_1, y_1) = z = f^*(x_2, y_2)$ となるため、$f^*$ の単射性から $(x_1, y_1) = (x_2, y_2)$ を得る。
+    * **全射性:** 任意の $z \in U$ に対し、$U$ の定義よりある $(A, f) \in \mathcal{K}$ が存在して $z \in A$ である。$f: A \times A \to A$ は全射であるから、ある $(x, y) \in A \times A \subseteq U \times U$ が存在して $f(x, y) = z$、すなわち $((x, y), z) \in G_f \subseteq G$（よって $h(x, y) = z$）を満たす。
+    以上より $h: U \times U \to U$ は全単射であり、任意の $(A, f) \in \mathcal{K}$ に対し $A \subseteq U$ かつ $G_f \subseteq G$ より $\forall (x, y) \in A \times A,\; h(x, y) = f(x, y)$ すなわち $(A, f) \preceq (U, h)$ が成り立つ。また $\mathcal{K} \neq \emptyset$ よりある無限集合 $A_0 \subseteq U$ を含むから $U$ も無限集合（@thm-05-01-finite-set-properties の (2) の対偶）である。よって $(U, h) \in \mathcal{F}$ が $\mathcal{K}$ の上界となり、$(\mathcal{F}, \preceq)$ は帰納的順序集合である。
 * **(2)** 極大元 $(M, f) \in \mathcal{F}$ をとる。$M$ は無限集合かつ $M \times M \approx M$ である。まず 5.3 節 @prp-05-03-comparison-basic-properties の (4)-(ii) より $\lvert \{1\} \rvert \le \lvert I_2 \rvert \le \lvert I_3 \rvert < \lvert M \rvert$ であるから、直積の単調性（@prp-05-03-cardinal-monotonicity-and-laws の (1)-(ii)）より
   $$\lvert M \rvert = \lvert \{1\} \times M \rvert \le \lvert I_2 \times M \rvert \le \lvert I_3 \times M \rvert \le \lvert M \times M \rvert = \lvert M \rvert$$
   が成り立ち、挟み撃ちの原理（@cor-05-03-bernstein-consequences の (1)）より **$M \approx I_2 \times M \approx I_3 \times M$** を得る。

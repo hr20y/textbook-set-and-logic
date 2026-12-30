@@ -108,7 +108,7 @@ description: |
     上下2段で2つの典型反例を描く:
       上段「(ℕ, ≤)（鎖に上界なし）」: 1 → 2 → 3 → 4 → … と右へ果てしなく伸びる鎖を描き、右端に赤破線矢印で「鎖 ℕ 自体に上界がない ⇒ 極大元なし」。
       下段「(P_fin(ℕ), ⊆)（和集合が族の外へ飛び出す）」:
-        枠内に有限部分集合の鎖 {1} ⊂ {1, 2} ⊂ {1, 2, 3} ⊂ … を青丸で描き、その極限の和集合 ℕ = ⋃ {1, …, n} を枠の外側（赤い破線枠）に配置する。
+        枠内に有限部分集合の鎖 {1} ⊊ {1, 2} ⊊ {1, 2, 3} ⊊ … を青丸で描き、その極限の和集合 ℕ = ⋃ {1, …, n} を枠の外側（赤い破線枠）に配置する。
         「和集合 ℕ は無限集合のため P_fin(ℕ) の外に出る ⇒ 族内に上界なし・極大元なし」と赤注記する。
 labels:
   - "(a) 帰納的順序集合とツォルンの補題"
@@ -289,10 +289,10 @@ $$x_0 \le m \quad\text{かつ}\quad m \text{ は } (X, \le) \text{ の極大元}
 ::: {.proof}
 $x_0 \in X$ 以上の元からなる**上集合**（upper set）
 $$X_{\ge x_0} = \bigl\{x \in X \;\big|\; x_0 \le x\bigr\} \subseteq X$$ {#eq-06-02-upper-set}
-に誘導順序 $\le|_{X_{\ge x_0}}$ を入れた部分順序集合 $(X_{\ge x_0}, \le|_{X_{\ge x_0}})$ を考える。
+に誘導順序 $\le\vert_{X_{\ge x_0}}$ を入れた部分順序集合 $(X_{\ge x_0}, \le\vert_{X_{\ge x_0}})$ を考える。
 
-* **$(X_{\ge x_0}, \le|_{X_{\ge x_0}})$ は帰納的順序集合である:** まず反射律より $x_0 \le x_0$ ゆえ $x_0 \in X_{\ge x_0}$、したがって $X_{\ge x_0} \neq \emptyset$ である。次に $C \subseteq X_{\ge x_0}$ を任意の空でない鎖とする。$C$ は $(X, \le)$ の鎖でもあるから、$(X, \le)$ の帰納性により $X$ 内に上界 $u \in X$（$\forall c \in C,\; c \le u$）が存在する。ここで $C \neq \emptyset$ よりある元 $c_0 \in C \subseteq X_{\ge x_0}$ が存在し、$x_0 \le c_0$ かつ $c_0 \le u$ が成り立つから、推移律により $x_0 \le u$ すなわち $u \in X_{\ge x_0}$ を得る。よって $u$ は $X_{\ge x_0}$ 内における $C$ の上界である。したがって @prp-06-02-inductive-characterization-and-chains の (1) より $(X_{\ge x_0}, \le|_{X_{\ge x_0}})$ は帰納的順序集合である。
-* **極大元の存在と $X$ 全体での極大性:** ツォルンの補題（$\mathrm{ZL}$）を $(X_{\ge x_0}, \le|_{X_{\ge x_0}})$ に適用すると、少なくとも1つの極大元 $m \in X_{\ge x_0}$ が存在する。定義より $x_0 \le m$ である。さらに任意の $y \in X$ に対し $m \le y$ と仮定すると、$x_0 \le m$ と $m \le y$ から推移律により $x_0 \le y$ すなわち $y \in X_{\ge x_0}$ を得る。よって $m$ の $X_{\ge x_0}$ における極大性から $y = m$ が従う。したがって $m$ は $(X, \le)$ 自身の極大元である。
+* **$(X_{\ge x_0}, \le\vert_{X_{\ge x_0}})$ は帰納的順序集合である:** まず反射律より $x_0 \le x_0$ ゆえ $x_0 \in X_{\ge x_0}$、したがって $X_{\ge x_0} \neq \emptyset$ である。次に $C \subseteq X_{\ge x_0}$ を任意の空でない鎖とする。$C$ は $(X, \le)$ の鎖でもあるから、$(X, \le)$ の帰納性により $X$ 内に上界 $u \in X$（$\forall c \in C,\; c \le u$）が存在する。ここで $C \neq \emptyset$ よりある元 $c_0 \in C \subseteq X_{\ge x_0}$ が存在し、$x_0 \le c_0$ かつ $c_0 \le u$ が成り立つから、推移律により $x_0 \le u$ すなわち $u \in X_{\ge x_0}$ を得る。よって $u$ は $X_{\ge x_0}$ 内における $C$ の上界である。したがって @prp-06-02-inductive-characterization-and-chains の (1) より $(X_{\ge x_0}, \le\vert_{X_{\ge x_0}})$ は帰納的順序集合である。
+* **極大元の存在と $X$ 全体での極大性:** ツォルンの補題（$\mathrm{ZL}$）を $(X_{\ge x_0}, \le\vert_{X_{\ge x_0}})$ に適用すると、少なくとも1つの極大元 $m \in X_{\ge x_0}$ が存在する。定義より $x_0 \le m$ である。さらに任意の $y \in X$ に対し $m \le y$ と仮定すると、$x_0 \le m$ と $m \le y$ から推移律により $x_0 \le y$ すなわち $y \in X_{\ge x_0}$ を得る。よって $m$ の $X_{\ge x_0}$ における極大性から $y = m$ が従う。したがって $m$ は $(X, \le)$ 自身の極大元である。
 
 （なお、逆にこの主張が成り立てば、任意の帰納的順序集合 $(X, \le)$ は $X \neq \emptyset$ ゆえ元 $x_0 \in X$ を1つとることで極大元が得られるため、$\mathrm{ZL}$ と完全に同値である。）
 :::
@@ -409,7 +409,7 @@ $$\mathcal{P}_R = \bigl\{S \in \operatorname{PO}(X) \;\big|\; R \subseteq S\bigr
 **【ステップ 4：$T$ が全順序であることの証明（背理法）】**
 背理法のため、$T$ は全順序でないと仮定する。すると全順序律 @eq-04-04-total-order の否定により、$T$ に関して比較不能な2元 $a, b \in X$——すなわち
 $$(a, b) \notin T \quad\text{かつ}\quad (b, a) \notin T$$ {#eq-06-02-szpilrajn-incomparable}
-を満たす $a, b \in X$——が存在する。そこで、$a$ を $b$ の下に置いた関係に推移律を補った二項関係
+を満たす $a, b \in X$——が存在する。ここで $a$ を $b$ の下に置きたいが、単に1組の順序対 $(a, b)$ だけを追加した $T \cup \{(a, b)\}$ では、$(x, a) \in T$ や $(b, y) \in T$ を満たす元に対して推移律が保たれない可能性がある。そこで、$a$ 以下の元と $b$ 以上の元の組を一括して補った二項関係
 $$T' = T \cup W, \qquad W = \bigl\{(x, y) \in X \times X \;\big|\; (x, a) \in T \land (b, y) \in T\bigr\}$$ {#eq-06-02-szpilrajn-extension-rel}
 を定義する。まず、$T$ の反射律より $(a, a) \in T$ かつ $(b, b) \in T$ であるから $(a, b) \in W \subseteq T'$ であり、一方 @eq-06-02-szpilrajn-incomparable より $(a, b) \notin T$ であるから **$T \subsetneq T'$**（かつ $R \subseteq T \subsetneq T'$）である。以下、$T' \in \operatorname{PO}(X)$ であることを検証する。
 
