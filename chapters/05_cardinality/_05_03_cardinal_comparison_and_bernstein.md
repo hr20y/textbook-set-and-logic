@@ -241,7 +241,7 @@ $$h: A \to B, \quad h(a) = \begin{cases} f(a) & (a \in M) \\ g_2^{-1}(a) & (a \i
 $$\Gamma(X) = A \setminus \bigl(g(B) \setminus g(f(X))\bigr) = \bigl(A \setminus g(B)\bigr) \cup g\bigl(f(X)\bigr)$$ {#eq-05-03-sb-operator-alt}
 と書き換えられる！
 
-この右辺を見ると、不動点 $M$ の正体が鮮やかに浮かび上がる。$C_0 = A \setminus g(B)$ は「$B$ からの矢印 $g$ が届かない $A$ の元たち」である。これらに対しては $g^{-1}$ を定義できないため、必ず $f$ を使って $B$ へ送るしかない。すると $f(C_0) \subseteq B$ が $f$ によって占有されるから、$C_1 = g(f(C_0))$ に属する $A$ の元も $g^{-1}$ で戻すわけにはいかず、やはり $f$ を使って $B$ へ送るしかない。この連鎖を $C_0 \xrightarrow{f} f(C_0) \xrightarrow{g} C_1 \xrightarrow{f} f(C_1) \xrightarrow{g} C_2 \to \cdots$ と反復して得られる和集合 $C = \bigcup_{n=0}^{\infty} C_n$ が、まさに**最小不動点 $X_*$** に一致する（演習問題 3 で証明する）。対称に、$B \setminus f(A)$（「$A$ からの矢印 $f$ が届かない $B$ の元たち」）から $g$ と $f$ を交互にたどって得られる鎖（$B$ 側で始まる鎖）の元に対しては、始点の元が $f$ の像に属さないため、本節の貼り合わせ構成では必ず $g^{-1}$ を使って戻すしかなく、どの不動点 $M$ にも含まれない（選択の自由度はない）。一方、どちらの端点にも行き当たらない**両方向に無限に続く鎖**や**閉ループ**については、**各鎖（連結成分）ごとに一括して**「その鎖の元をすべて $f$ で送る（$M$ に含める）」か「すべて $g^{-1}$ で戻す（$M$ から除く）」かを選ぶ自由度が残っている。最小不動点 $X_*$ はこれら自由度のある無限鎖・閉ループをすべて $g^{-1}$ で戻す選択（$A$ 側で始まる鎖のみを $f$ で送る選択）、最大不動点 $X^*$ はそれらをすべて $f$ で送る選択（$B$ 側で始まる鎖のみを $g^{-1}$ で戻す選択）に対応している。
+この右辺を見ると、不動点 $M$ の正体が鮮やかに浮かび上がる（$A$ と $B$ が共通の元をもつ場合も含め、以下では $A$ 側の元と $B$ 側の元を役割によって区別して考える。形式的には直和 $(A \times \{0\}) \cup (B \times \{1\})$ 上の点として区別する）。$C_0 = A \setminus g(B)$ は「$B$ からの矢印 $g$ が届かない $A$ 側の元たち」である。これらに対しては $g^{-1}$ を定義できないため、必ず $f$ を使って $B$ へ送るしかない。すると $f(C_0) \subseteq B$ が $f$ によって占有されるから、$C_1 = g(f(C_0))$ に属する $A$ 側の元も $g^{-1}$ で戻すわけにはいかず、やはり $f$ を使って $B$ へ送るしかない。この連鎖を $C_0 \xrightarrow{f} f(C_0) \xrightarrow{g} C_1 \xrightarrow{f} f(C_1) \xrightarrow{g} C_2 \to \cdots$ と反復して得られる和集合 $C = \bigcup_{n=0}^{\infty} C_n$ が、まさに**最小不動点 $X_*$** に一致する（演習問題 3 で証明する）。対称に、$B \setminus f(A)$（「$A$ からの矢印 $f$ が届かない $B$ 側の元たち」）から $g$ と $f$ を交互にたどって得られる鎖（$B$ 側で始まる鎖）に属する **$A$ 側の元** に対しては、始点の $B$ 側の元が $f$ の像に属さないため、本節の貼り合わせ構成では必ず $g_2^{-1}$ を使って戻すしかなく、どの不動点 $M \subseteq A$ にも含まれない（選択の自由度はない）。一方、どちらの端点にも行き当たらない**両方向に無限に続く鎖**や**閉ループ**については、**各鎖（連結成分）ごとに一括して**「その鎖に属する $A$ 側の元をすべて $f$ で送る（$M$ に含める）」か「すべて $g_2^{-1}$ で戻す（$M$ から除く）」かを選ぶ自由度が残っている。最小不動点 $X_*$ はこれら自由度のある無限鎖・閉ループの $A$ 側の元をすべて $g_2^{-1}$ で戻す選択（$A$ 側で始まる鎖の $A$ 側の元のみを $f$ で送る選択）、最大不動点 $X^*$ はそれらをすべて $f$ で送る選択（$B$ 側で始まる鎖の $A$ 側の元のみを $g_2^{-1}$ で戻す選択）に対応している。
 
 @lem-05-03-knaster-tarski-powerset を経由した本節の主証明は、この「無限回の反復列 $C_n$ の存在（再帰定理）」や「軌道の4分類」をすべて1本の不動点議論に凝縮し、完全な厳密さと簡潔さを両立させている。
 :::
@@ -395,9 +395,9 @@ $$mx < \lfloor mx \rfloor + 1 = k \le mx + 1 < mx + m(y - x) = my$$
 
 **(2)** 任意の実数 $a < b$ に対し、5.1 節の @exm-05-01-cardinality-examples の (2) で証明した全単射 $f(x) = \ln\frac{x}{1 - x}$ により $(0, 1) \approx \mathbb{R}$、さらに 5.2 節の @thm-05-02-reals-uncountable の (2) の証明で構成した1次関数 $\ell(x) = a + (b - a)x$ により $(0, 1) \approx (a, b)$ であるから、対等の推移律より $(a, b) \approx \mathbb{R}$ である。
 
-いま $J$ を $[a, b), (a, b], [a, b]$ のいずれか、または $(a, \infty), [a, \infty)$ とすると、包含列
+いま $J$ を $[a, b), (a, b], [a, b], (a, \infty), [a, \infty), (-\infty, b), (-\infty, b]$ のいずれとしても、$a < b$ より包含列
 $$(a, b) \subseteq J \subseteq \mathbb{R}$$
-が成り立つ（また $J$ が $(-\infty, b)$ または $(-\infty, b]$ のときも、$a = b - 1 < b$ とおけば $(b - 1, b) \subseteq J \subseteq \mathbb{R}$ が成り立つ）。両端が $(a, b) \approx \mathbb{R}$ であるから、挟み撃ちの原理（@cor-05-03-bernstein-consequences の (1)）により直ちに $J \approx \mathbb{R}$ を得る。
+が成り立つ（単独の $b \in \mathbb{R}$ に対する半直線 $(-\infty, b), (-\infty, b]$ でも $b - 1 < b$ ととれば $(b - 1, b) \subseteq J \subseteq \mathbb{R}$ を得る）。両端が $(a, b) \approx \mathbb{R}$ であるから、挟み撃ちの原理（@cor-05-03-bernstein-consequences の (1)）により直ちに $J \approx \mathbb{R}$ を得る。
 
 **(3)**
 
@@ -475,6 +475,7 @@ description: |
       3段目（緑）: 連続体濃度 𝔠 = 2^{ℵ_0} = |ℝ| = |P(ℕ)| = |ℝ^n| = |ℝ^ℕ|
       4段目（紫）: 2^{𝔠} = |P(ℝ)| = |ℝ^ℝ| < 2^{2^{𝔠}} < …（終わりなき上昇）
     2段目と3段目の間の縦矢印横に点線吹き出し「中間の濃度は存在するか？ → 連続体仮説（ZFC から独立）」。
+    3段目と4段目の間の縦矢印横にも「各段は代表例（中間に別の濃度がないとは限らない）」と小注を添え、図示した濃度が必ずしも直後の連続する濃度ではないことを明確にする。
     右余白に縦の括弧または補足ボックス「任意の2集合の比較可能性（全順序性）は選択公理と同値（第6章 6.3 節）」。
 labels:
   - "(a) 連続体濃度 𝔠 の挟み撃ち構造"
@@ -590,7 +591,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 
 * **(1)** 任意の $X \subseteq A$ に対し、$g: B \to A$ は単射であるから @prp-03-03-image-preimage-characterization の (1)-(e) より $g\bigl(B \setminus f(X)\bigr) = g(B) \setminus g(f(X))$ である。$g(f(X)) \subseteq g(B) \subseteq A$ であるから、任意の $a \in A$ に対し
   $$a \in \Gamma(X) \;\Longleftrightarrow\; a \notin \bigl(g(B) \setminus g(f(X))\bigr) \;\Longleftrightarrow\; \neg\bigl(a \in g(B) \land a \notin g(f(X))\bigr) \;\Longleftrightarrow\; a \notin g(B) \lor a \in g(f(X))$$
-  （ド・モルガンの法則 @thm-01-02-basic-laws）が成り立ち、$\Gamma(X) = \bigl(A \setminus g(B)\bigr) \cup g(f(X))$（@eq-05-03-sb-operator-alt）を得る。
+  （ド・モルガンの法則 @thm-01-02-basic-laws の (10)）が成り立ち、$\Gamma(X) = \bigl(A \setminus g(B)\bigr) \cup g(f(X))$（@eq-05-03-sb-operator-alt）を得る。
   次に $C = \bigcup_{n \in \mathbb{N}_0} C_n$ に $\Gamma$ を適用すると、@thm-03-02-image-operations の (1)（像と一般の和集合）を $f$ と $g$ に順に適用して
   $$g\bigl(f(C)\bigr) = g\!\left(\bigcup_{n \in \mathbb{N}_0} f(C_n)\right) = \bigcup_{n \in \mathbb{N}_0} g\bigl(f(C_n)\bigr) = \bigcup_{n \in \mathbb{N}_0} C_{n+1}$$
   を得るから、$\Gamma(C) = C_0 \cup \bigcup_{n \in \mathbb{N}_0} C_{n+1} = \bigcup_{n \in \mathbb{N}_0} C_n = C$ である。
