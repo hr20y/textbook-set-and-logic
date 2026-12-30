@@ -87,6 +87,12 @@
 | $\bar{f}$ | 商集合の普遍性により整合的写像 $f: X \to Y$ から誘導される写像（$\bar{f}: X / R \to Y,\; \bar{f} \circ \pi_R = f$、または商集合間では $\bar{f}: X / R \to Y / S,\; \bar{f} \circ \pi_R = \pi_S \circ f$） | `_04_03_universal_property_of_quotients.md` (`#thm-04-03-universal-property-of-quotient`) |
 | $\operatorname{Map}_R(X, Y)$ | 同値関係 $R \in \operatorname{Eq}(X)$ と整合的な写像全体の集合（$\{f \in Y^X \mid R \subseteq R_f\}$） | `_04_03_universal_property_of_quotients.md` (`#cor-04-03-quotient-universal-applications`) |
 | $\tilde{f}$ | 写像 $f: X \to Y$ の標準分解における全単射 $X / R_f \to \operatorname{Im}(f)$（$\tilde{f}([x]_{R_f}) = f(x)$、終域 $Y$ の $\bar{f}$ と区別） | `_04_03_universal_property_of_quotients.md` (`#thm-04-03-canonical-decomposition`) |
+| $\le, \ge, <, >$, $\not\le, \not<$ | 抽象的な半順序の中置記法・逆向き記法・付随する狭義記法（$x < y \Leftrightarrow x \le y \land x \neq y$）および否定（複数順序の区別時は $\le_X, \preceq$ を併用） | `_04_04_order_relations.md` (`#def-04-04-partial-order`) |
+| $\operatorname{PO}(X)$, $\operatorname{SPO}(X)$ | 集合 $X$ 上の半順序全体の集合および狭義半順序全体の集合（$\subseteq \mathcal{P}(X \times X)$） | `_04_04_order_relations.md` (`#def-04-04-partial-order`, `#def-04-04-strict-partial-order`) |
+| $\le_{\mathrm{prod}}$, $\le_{\mathrm{lex}}$ | 直積集合 $X \times Y$ 上の直積順序（成分ごとの順序）および辞書式順序 | `_04_04_order_relations.md` (`#prp-04-04-induced-dual-product-orders`) |
+| $\max A$, $\min A$ | 半順序集合 $(X, \le)$ の部分集合 $A \subseteq X$ の（唯一の）最大元・最小元 | `_04_04_order_relations.md` (`#thm-04-04-max-and-maximal-properties`) |
+| $\operatorname{UB}_X(A)$, $\operatorname{LB}_X(A)$ | 半順序集合 $(X, \le)$ における部分集合 $A \subseteq X$ の上界全体の集合・下界全体の集合（文脈明白時は $\operatorname{UB}(A), \operatorname{LB}(A)$） | `_04_04_order_relations.md` (`#def-04-04-bounds-and-sup-inf`) |
+| $\sup_X A$, $\inf_X A$ | 半順序集合 $(X, \le)$ における部分集合 $A \subseteq X$ の上限（最小上界）・下限（最大下界）（略記 $\sup A, \inf A$） | `_04_04_order_relations.md` (`#def-04-04-bounds-and-sup-inf`) |
 
 ---
 
@@ -143,6 +149,12 @@
 | `#def-04-02-quotient-set` | 商集合と完全代表系 | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
 | `#def-04-02-partition` | 集合の分割（ブロック）および分割全体の集合 $\operatorname{Part}(X)$ | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
 | `#def-04-03-canonical-projection` | 標準射影（自然な射影・商写像）$\pi_R: X \to X / R$ | `chapters/04_relations/_04_03_universal_property_of_quotients.md` |
+| `#def-04-04-partial-order` | 半順序（順序関係）・半順序集合（順序集合）$(X, \le)$ および $\operatorname{PO}(X)$ | `chapters/04_relations/_04_04_order_relations.md` |
+| `#def-04-04-strict-partial-order` | 狭義半順序および $\operatorname{SPO}(X)$ | `chapters/04_relations/_04_04_order_relations.md` |
+| `#def-04-04-total-order-and-chain` | 比較可能性・全順序（線形順序）・部分順序集合（誘導順序）・鎖（chain） | `chapters/04_relations/_04_04_order_relations.md` |
+| `#def-04-04-max-min-maximal-minimal` | 最大元・最小元・極大元・極小元 | `chapters/04_relations/_04_04_order_relations.md` |
+| `#def-04-04-bounds-and-sup-inf` | 上界・下界・有界性および上限（$\sup$）・下限（$\inf$） | `chapters/04_relations/_04_04_order_relations.md` |
+| `#def-04-04-well-ordered-set` | 整列順序と整列集合 | `chapters/04_relations/_04_04_order_relations.md` |
 
 ---
 
@@ -224,6 +236,13 @@
 | `#cor-04-03-quotient-universal-applications` | 商集合の普遍性の応用（$Y^{X/R} \to \operatorname{Map}_R(X, Y)$ の全単射、商集合間の誘導写像、細分による標準的全射、普遍性による商集合の全単射を除いた一意性） | `#prp-03-03-composition-basic`, `#prp-03-03-fiber-characterization`, `#thm-03-03-composition-inj-surj`, `#thm-03-03-inverse-existence-uniqueness`, `#prp-04-02-equivalence-basic-constructions`, `#thm-04-02-equivalence-class-properties`, `#prp-04-02-refinement`, `#prp-04-03-canonical-projection-properties`, `#thm-04-03-universal-property-of-quotient` | `chapters/04_relations/_04_03_universal_property_of_quotients.md` |
 | `#thm-04-03-canonical-decomposition` | 写像の標準分解定理（任意の写像 $f: X \to Y$ の $f = \iota \circ \tilde{f} \circ \pi_{R_f}$ への一意分解：全射・全単射・単射） | `#def-03-01-map`, `#prp-03-01-map-equality`, `#def-03-01-basic-maps`, `#prp-03-03-composition-basic`, `#prp-04-02-equivalence-basic-constructions`, `#def-04-03-canonical-projection`, `#prp-04-03-canonical-projection-properties`, `#thm-04-03-universal-property-of-quotient` | `chapters/04_relations/_04_03_universal_property_of_quotients.md` |
 | `#prp-04-03-uniqueness-of-decomposition` | 全射・単射分解の本質的一意性（$f = j \circ p$ に対し $R_p = R_f, \operatorname{Im}(j) = \operatorname{Im}(f)$、および $\phi \circ \pi_{R_f} = p \land j \circ \phi = \iota \circ \tilde{f}$ を満たす全単射 $\phi: X / R_f \to Z$ と $\psi \circ p = \tilde{f} \circ \pi_{R_f} \land \iota \circ \psi = j$ を満たす全単射 $\psi: Z \to \operatorname{Im}(f)$ の一意存在） | `#def-02-01-set-equality`, `#def-03-01-map`, `#prp-03-01-map-equality`, `#prp-03-02-basic-properties`, `#prp-03-03-composition-image-preimage`, `#prp-03-03-fiber-characterization`, `#thm-03-03-composition-inj-surj`, `#thm-03-03-inverse-existence-uniqueness`, `#thm-04-03-universal-property-of-quotient`, `#thm-04-03-canonical-decomposition` | `chapters/04_relations/_04_03_universal_property_of_quotients.md` |
+| `#prp-04-04-weak-strict-correspondence` | 広義半順序と狭義半順序の一対一対応（狭義半順序の非対称性、および $\Phi(R) = R \setminus \Delta_X$ と $\Psi(S) = S \cup \Delta_X$ が互いに逆写像をなす全単射であること） | `#thm-01-04-inference-laws`, `#def-02-01-set-equality`, `#def-02-02-difference`, `#thm-02-02-basic-laws`, `#prp-02-02-inclusion-and-operations`, `#prp-02-02-subset-equivalences`, `#prp-03-01-map-equality`, `#thm-03-03-inverse-existence-uniqueness`, `#def-04-01-special-relations`, `#thm-04-01-set-theoretic-characterization`, `#def-04-04-partial-order`, `#def-04-04-strict-partial-order` | `chapters/04_relations/_04_04_order_relations.md` |
+| `#prp-04-04-induced-dual-product-orders` | 順序の基本構成と保存則（部分順序集合・逆順序/双対順序・直積順序 $\le_{\mathrm{prod}}$・辞書式順序 $\le_{\mathrm{lex}}$ の半順序性と全順序性） | `#thm-01-02-basic-laws`, `#thm-02-03-ordered-pair-equality`, `#def-04-01-relation-operations`, `#prp-04-01-preservation-of-properties`, `#def-04-04-partial-order`, `#prp-04-04-weak-strict-correspondence`, `#def-04-04-total-order-and-chain` | `chapters/04_relations/_04_04_order_relations.md` |
+| `#thm-04-04-max-and-maximal-properties` | 最大元・最小元・極大元・極小元の基本性質（双対原理、最大・最小の一意性、最大 $\Rightarrow$ 唯一の極大、全順序での一致、空でない有限部分集合での極大・極小元の存在） | `#thm-01-02-basic-laws`, `#thm-01-04-inference-laws`, `#prp-01-04-mathematical-induction`, `#def-04-04-total-order-and-chain`, `#prp-04-04-induced-dual-product-orders`, `#def-04-04-max-min-maximal-minimal` | `chapters/04_relations/_04_04_order_relations.md` |
+| `#prp-04-04-sup-inf-properties` | 上限・下限の基本性質とべき集合における特徴づけ（一意性と双対性、最大・最小元との関係、単調性、空集合の境界挙動 $\sup \emptyset = \min X, \inf \emptyset = \max X$、べき集合での $\sup = \bigcup, \inf = \bigcap$） | `#prp-02-01-vacuous-quantifiers`, `#prp-02-04-empty-index`, `#prp-02-04-basic-properties`, `#thm-04-04-max-and-maximal-properties`, `#def-04-04-bounds-and-sup-inf` | `chapters/04_relations/_04_04_order_relations.md` |
+| `#prp-04-04-well-ordered-basic` | 整列集合の基本性質（整列 $\Rightarrow$ 全順序、部分集合への遺伝、空集合および有限全順序集合の整列性） | `#prp-02-01-inclusion-properties`, `#prp-04-04-induced-dual-product-orders`, `#thm-04-04-max-and-maximal-properties`, `#def-04-04-well-ordered-set` | `chapters/04_relations/_04_04_order_relations.md` |
+| `#thm-04-04-transfinite-induction` | 整列集合上の超限帰納法の原理（任意の $x \in X$ に対し $(\forall y \in X,\; y < x \Rightarrow y \in A) \Rightarrow x \in A$ ならば $A = X$） | `#thm-01-04-inference-laws`, `#prp-02-02-subset-equivalences`, `#def-04-04-well-ordered-set` | `chapters/04_relations/_04_04_order_relations.md` |
+| `#thm-04-04-natural-numbers-well-ordering` | 自然数 $\mathbb{N}$ の整列性と数学的帰納法・累積帰納法の同値性（1.4 節・3.4 節の回収） | `#thm-01-02-contrapositive`, `#prp-01-04-mathematical-induction`, `#thm-01-04-strong-induction`, `#def-04-04-well-ordered-set` | `chapters/04_relations/_04_04_order_relations.md` |
 
 ---
 
@@ -282,6 +301,12 @@
 | 整合的（compatible）と well-defined 性 | 写像 $f: X \to Y$ が $x_1 \mathrel{R} x_2 \Rightarrow f(x_1) = f(x_2)$（すなわち $R \subseteq R_f$）を満たすとき「$R$ と整合的」といい、商集合からの誘導写像 $\bar{f}: X / R \to Y$ が well-defined に定まる必要十分条件となる（3.1 節の予告を回収済み） | `chapters/04_relations/_04_03_universal_property_of_quotients.md` |
 | 誘導写像 $\bar{f}$ と標準分解の $\tilde{f}$ の区別 | 三つ組定義に基づき、普遍性で終域 $Y$ へ誘導される写像 $\bar{f}: X / R \to Y$ と、標準分解で終域を値域 $\operatorname{Im}(f)$ に絞った全単射 $\tilde{f}: X / R_f \to \operatorname{Im}(f)$ を記号で厳密に区別する（特に $R = R_f$ のとき $\bar{f} = \iota \circ \tilde{f}$ が成り立つ） | `chapters/04_relations/_04_03_universal_property_of_quotients.md` |
 | 写像の標準分解 | 任意の写像 $f: X \to Y$ を全射 $\pi_{R_f}: X \to X / R_f$・全単射 $\tilde{f}: X / R_f \to \operatorname{Im}(f)$・単射 $\iota: \operatorname{Im}(f) \to Y$ の合成 $f = \iota \circ \tilde{f} \circ \pi_{R_f}$ として表すこと | `chapters/04_relations/_04_03_universal_property_of_quotients.md` |
+| 半順序・全順序・鎖の用語統一 | 反射・反対称・推移の3公理を満たす関係を「半順序（順序集合は半順序集合）」、さらに比較可能性を満たすものを「全順序（線形順序）」と区別して呼ぶ。全順序な部分集合を「鎖（chain）」と呼ぶ（空集合・単元集合も鎖） | `chapters/04_relations/_04_04_order_relations.md` |
+| 広義半順序と狭義半順序の対応 | $\le$（反射・反対称・推移）と $<$（非反射・推移、自動的に非対称）は対角集合 $\Delta_X$ の除去・付加によって全単射対応する | `chapters/04_relations/_04_04_order_relations.md` |
+| 被覆関係とハッセ図 | $x < y$ かつ $x < z < y$ なる $z$ が存在しないとき「$y$ が $x$ を被覆する」といい、有限半順序集合の反射ループと推移辺を省いて下から上へ結んだ図を「ハッセ図（Hasse diagram）」と呼ぶ | `chapters/04_relations/_04_04_order_relations.md` |
+| 双対原理（逆順序） | 逆関係 $\ge\; := (\le)^{-1}$ により最小/最大・極小/極大・下界/上界・下限/上限が互いに入れ替わる性質を「双対原理」として活用する | `chapters/04_relations/_04_04_order_relations.md` |
+| 上界・下界の集合記号 | 全体集合 $U$ との記号衝突を避け、部分集合 $A \subseteq X$ の上界全体・下界全体は $\operatorname{UB}_X(A), \operatorname{LB}_X(A)$（略記 $\operatorname{UB}(A), \operatorname{LB}(A)$）で表記する | `chapters/04_relations/_04_04_order_relations.md` |
+| 整列集合と超限帰納法 | 任意の空でない部分集合が最小元をもつ半順序集合を「整列集合」と呼ぶ（自動的に全順序）。整列集合上で成り立つ帰納法を「超限帰納法の原理」と呼び、$(\mathbb{N}, \le)$ の整列性は数学的帰納法・累積帰納法と同値（1.4 節・3.4 節の予告を回収済み） | `chapters/04_relations/_04_04_order_relations.md` |
 
 ---
 
@@ -319,3 +344,6 @@
 | `#fig-04-03-universal-property-and-welldefined` | 商集合の普遍性の可換図式と、well-defined 性の成立・破綻の視覚的比較 | `assets/figures/fig-04-03-universal-property-and-welldefined.svg` | `chapters/04_relations/_04_03_universal_property_of_quotients.md` |
 | `#fig-04-03-canonical-decomposition` | 写像の標準分解の可換図式と、有限集合上の具体例における全射・全単射・単射の3段階分解 | `assets/figures/fig-04-03-canonical-decomposition.svg` | `chapters/04_relations/_04_03_universal_property_of_quotients.md` |
 | `#fig-04-03-concrete-quotient-maps` | R/Z から単位円周への標準分解の幾何学的イメージと、剰余類集合間の well-defined 性の比較 | `assets/figures/fig-04-03-concrete-quotient-maps.svg` | `chapters/04_relations/_04_03_universal_property_of_quotients.md` |
+| `#fig-04-04-hasse-and-orders` | 代表的な半順序集合のハッセ図と鎖、および直積順序と辞書式順序の比較 | `assets/figures/fig-04-04-hasse-and-orders.svg` | `chapters/04_relations/_04_04_order_relations.md` |
+| `#fig-04-04-extremal-and-bounds` | 最大元と極大元の違い（無限反例を含む）および上界・上限・最大元の視覚的比較 | `assets/figures/fig-04-04-extremal-and-bounds.svg` | `chapters/04_relations/_04_04_order_relations.md` |
+| `#fig-04-04-well-ordered-and-lex` | 整列集合と非整列集合の対比および直積 N × N の辞書式順序の整列構造 | `assets/figures/fig-04-04-well-ordered-and-lex.svg` | `chapters/04_relations/_04_04_order_relations.md` |
