@@ -83,6 +83,10 @@
 | $\mathbb{Z} / m\mathbb{Z}$ | 固定した $m \in \mathbb{N}$ に対する法 $m$ の剰余類集合（商集合 $\mathbb{Z} / {\equiv_m}$） | `_04_02_equivalence_relations_and_quotients.md` (`#exm-04-02-quotient-examples`) |
 | $\mathcal{D}$, $\operatorname{Part}(X)$ | 集合 $X$ の分割（$\mathcal{D} \subseteq \mathcal{P}(X)$）および分割全体の集合（$\subseteq \mathcal{P}(\mathcal{P}(X))$） | `_04_02_equivalence_relations_and_quotients.md` (`#def-04-02-partition`) |
 | $R_{\mathcal{D}}$ | 分割 $\mathcal{D} \in \operatorname{Part}(X)$ から誘導される同値関係（$\{(x, y) \in X \times X \mid \exists B \in \mathcal{D},\; (x \in B \land y \in B)\}$） | `_04_02_equivalence_relations_and_quotients.md` (`#prp-04-02-relation-from-partition`) |
+| $\pi_R$, $\pi_\sim$, $\pi$ | 同値関係 $R$（$\sim$）に関する標準射影（$X \to X / R,\; x \mapsto [x]_R$；直積の射影 $\pi_1, \pi_2, \pi_\mu$ とは添字・文脈で区別） | `_04_03_universal_property_of_quotients.md` (`#def-04-03-canonical-projection`) |
+| $\bar{f}$ | 商集合の普遍性により整合的写像 $f: X \to Y$ から誘導される写像（$\bar{f}: X / R \to Y,\; \bar{f} \circ \pi_R = f$、または商集合間では $\bar{f}: X / R \to Y / S,\; \bar{f} \circ \pi_R = \pi_S \circ f$） | `_04_03_universal_property_of_quotients.md` (`#thm-04-03-universal-property-of-quotient`) |
+| $\operatorname{Map}_R(X, Y)$ | 同値関係 $R \in \operatorname{Eq}(X)$ と整合的な写像全体の集合（$\{f \in Y^X \mid R \subseteq R_f\}$） | `_04_03_universal_property_of_quotients.md` (`#cor-04-03-quotient-universal-applications`) |
+| $\tilde{f}$ | 写像 $f: X \to Y$ の標準分解における全単射 $X / R_f \to \operatorname{Im}(f)$（$\tilde{f}([x]_{R_f}) = f(x)$、終域 $Y$ の $\bar{f}$ と区別） | `_04_03_universal_property_of_quotients.md` (`#thm-04-03-canonical-decomposition`) |
 
 ---
 
@@ -138,6 +142,7 @@
 | `#def-04-02-equivalence-class` | 同値類と代表元 | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
 | `#def-04-02-quotient-set` | 商集合と完全代表系 | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
 | `#def-04-02-partition` | 集合の分割（ブロック）および分割全体の集合 $\operatorname{Part}(X)$ | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
+| `#def-04-03-canonical-projection` | 標準射影（自然な射影・商写像）$\pi_R: X \to X / R$ | `chapters/04_relations/_04_03_universal_property_of_quotients.md` |
 
 ---
 
@@ -214,6 +219,11 @@
 | `#prp-04-02-relation-from-partition` | 分割から誘導される同値関係 $R_{\mathcal{D}}$（同値性・$[x]_{R_{\mathcal{D}}} = B$・$X / R_{\mathcal{D}} = \mathcal{D}$） | `#thm-01-02-basic-laws`, `#def-04-02-equivalence-relation`, `#def-04-02-equivalence-class`, `#def-04-02-quotient-set`, `#def-04-02-partition` | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
 | `#thm-04-02-equivalence-partition-bijection` | 同値関係と分割の基本定理（$\Phi: \operatorname{Eq}(X) \to \operatorname{Part}(X)$ と $\Psi: \operatorname{Part}(X) \to \operatorname{Eq}(X)$ が互いに逆写像をなす全単射であること） | `#prp-03-01-map-equality`, `#thm-03-03-inverse-existence-uniqueness`, `#def-04-02-equivalence-relation`, `#def-04-02-equivalence-class`, `#thm-04-02-equivalence-class-properties`, `#def-04-02-partition`, `#cor-04-02-quotient-is-partition`, `#prp-04-02-relation-from-partition` | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
 | `#prp-04-02-refinement` | 同値関係の包含と分割の細分（$R_1 \subseteq R_2 \Leftrightarrow \forall x,\; [x]_{R_1} \subseteq [x]_{R_2} \Leftrightarrow$ 細分、およびブロックの和集合分解） | `#prp-02-04-basic-properties`, `#def-04-02-equivalence-relation`, `#def-04-02-equivalence-class`, `#thm-04-02-equivalence-class-properties`, `#def-04-02-quotient-set`, `#def-04-02-partition` | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
+| `#prp-04-03-canonical-projection-properties` | 標準射影の基本性質（全射性、$R_{\pi_R} = R$ とファイバー、単射条件 $R = \Delta_X$、右逆写像・選択関数・完全代表系の対応） | `#def-02-01-set-equality`, `#prp-02-01-inclusion-properties`, `#def-03-01-map`, `#prp-03-01-map-equality`, `#def-03-03-injective-surjective-bijective`, `#def-03-03-inverses`, `#def-03-04-choice-function`, `#prp-03-04-choice-function-and-sections`, `#prp-04-02-equivalence-basic-constructions`, `#thm-04-02-equivalence-class-properties`, `#def-04-02-quotient-set`, `#def-04-02-partition`, `#cor-04-02-quotient-is-partition`, `#def-04-03-canonical-projection` | `chapters/04_relations/_04_03_universal_property_of_quotients.md` |
+| `#thm-04-03-universal-property-of-quotient` | 商集合の普遍性・商集合からの写像の誘導定理（$R \subseteq R_f \Leftrightarrow \exists! \bar{f},\; \bar{f} \circ \pi_R = f$、および値域・全射・単射・全単射の特徴づけ） | `#def-02-01-set-equality`, `#def-02-01-subset`, `#prp-02-01-inclusion-properties`, `#def-03-01-map`, `#prp-03-01-map-equality`, `#prp-03-03-composition-image-preimage`, `#def-03-03-injective-surjective-bijective`, `#prp-03-03-fiber-characterization`, `#thm-04-02-equivalence-class-properties`, `#def-04-02-quotient-set`, `#def-04-03-canonical-projection`, `#prp-04-03-canonical-projection-properties` | `chapters/04_relations/_04_03_universal_property_of_quotients.md` |
+| `#cor-04-03-quotient-universal-applications` | 商集合の普遍性の応用（$Y^{X/R} \to \operatorname{Map}_R(X, Y)$ の全単射、商集合間の誘導写像、細分による標準的全射、普遍性による商集合の全単射を除いた一意性） | `#prp-03-03-composition-basic`, `#prp-03-03-fiber-characterization`, `#thm-03-03-composition-inj-surj`, `#thm-03-03-inverse-existence-uniqueness`, `#prp-04-02-equivalence-basic-constructions`, `#thm-04-02-equivalence-class-properties`, `#prp-04-02-refinement`, `#prp-04-03-canonical-projection-properties`, `#thm-04-03-universal-property-of-quotient` | `chapters/04_relations/_04_03_universal_property_of_quotients.md` |
+| `#thm-04-03-canonical-decomposition` | 写像の標準分解定理（任意の写像 $f: X \to Y$ の $f = \iota \circ \tilde{f} \circ \pi_{R_f}$ への一意分解：全射・全単射・単射） | `#def-03-01-map`, `#prp-03-01-map-equality`, `#def-03-01-basic-maps`, `#prp-03-03-composition-basic`, `#prp-04-02-equivalence-basic-constructions`, `#def-04-03-canonical-projection`, `#prp-04-03-canonical-projection-properties`, `#thm-04-03-universal-property-of-quotient` | `chapters/04_relations/_04_03_universal_property_of_quotients.md` |
+| `#prp-04-03-uniqueness-of-decomposition` | 全射・単射分解の本質的一意性（$f = j \circ p$ に対し $R_p = R_f, \operatorname{Im}(j) = \operatorname{Im}(f)$、および $\phi \circ \pi_{R_f} = p \land j \circ \phi = \iota \circ \tilde{f}$ を満たす全単射 $\phi: X / R_f \to Z$ と $\psi \circ p = \tilde{f} \circ \pi_{R_f} \land \iota \circ \psi = j$ を満たす全単射 $\psi: Z \to \operatorname{Im}(f)$ の一意存在） | `#def-02-01-set-equality`, `#def-03-01-map`, `#prp-03-01-map-equality`, `#prp-03-02-basic-properties`, `#prp-03-03-composition-image-preimage`, `#prp-03-03-fiber-characterization`, `#thm-03-03-composition-inj-surj`, `#thm-03-03-inverse-existence-uniqueness`, `#thm-04-03-universal-property-of-quotient`, `#thm-04-03-canonical-decomposition` | `chapters/04_relations/_04_03_universal_property_of_quotients.md` |
 
 ---
 
@@ -246,7 +256,7 @@
 | 写像の三つ組定義 | 終域の区別を厳密に保つため、写像は順序 $3$ 組 $f = (X, Y, G_f)$（$G_f \subseteq X \times Y$）として定義する | `chapters/03_maps/_03_01_definition_of_maps.md` |
 | 矢印 $\to$ と $\mapsto$ の使い分け | 集合間の写像には $f: X \to Y$、元から値への対応には $x \mapsto f(x)$ を用いる | `chapters/03_maps/_03_01_definition_of_maps.md` |
 | 終域と値域の区別 | 終域 $\operatorname{cod}(f) = Y$ と値域 $\operatorname{Im}(f) = \{f(x) \mid x \in X\} \subseteq Y$ を厳密に区別する（一般の部分集合の像 $f(A)$ は 3.2 節で定義し、$f(X) = \operatorname{Im}(f)$ を回収済み） | `chapters/03_maps/_03_01_definition_of_maps.md` |
-| well-defined 性 | 規則による定義が全域性（終域への所属）と一価性（表示非依存性）を満たし矛盾なく写像を定めること（商集合上の本格的扱いは 4.3 節） | `chapters/03_maps/_03_01_definition_of_maps.md` |
+| well-defined 性 | 規則による定義が全域性（終域への所属）と一価性（表示非依存性）を満たし矛盾なく写像を定めること（商集合上の本格的扱いは 4.3 節で回収済み） | `chapters/03_maps/_03_01_definition_of_maps.md` |
 | 写像全体の集合の表記 | 指数記法 $Y^X$ を基本表記とし、定義域・終域の向きを明示したい場面では $\operatorname{Map}(X, Y)$ も併用する | `chapters/03_maps/_03_01_definition_of_maps.md` |
 | 空写像 | 空集合 $\emptyset$ から任意の集合 $Y$ への唯一の写像 $(\emptyset, Y, \emptyset) \in Y^\emptyset$ を「空写像（empty map）」と呼ぶ | `chapters/03_maps/_03_01_definition_of_maps.md` |
 | 部分集合の像と逆像の表記 | 像は $f(A)$、逆像は $f^{-1}(B)$ で統一する。逆像は逆写像の存在を仮定せず任意の写像に対し定義される（元と部分集合の記法衝突時は文脈を明示する） | `chapters/03_maps/_03_02_images_and_preimages.md` |
@@ -268,6 +278,10 @@
 | 核同値関係とファイバー分解 | 写像 $f: X \to Y$ に対し $x_1 \sim_f x_2 \Leftrightarrow f(x_1) = f(x_2)$ で定まる同値関係 $R_f$ を「核同値関係」と呼び、$[x]_{R_f} = f^{-1}(\{f(x)\})$ により $X / R_f$ が空でないファイバーからなる定義域 $X$ の分割を与える（4.3 節の標準分解へ接続） | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
 | 完全代表系と選択公理 | 各同値類からちょうど1元ずつ含む部分集合 $S \subseteq X$ を「完全代表系」と呼ぶ。一般の商集合に対する存在は第6章の選択公理に譲る | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
 | 分割の細分 | 分割 $X / R_1$ の各ブロックが $X / R_2$ のあるブロックに含まれるとき（$R_1 \subseteq R_2$ と同値）、$X / R_1$ を $X / R_2$ の「細分（refinement）」と呼ぶ | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
+| 標準射影と直積の射影の区別 | 同値関係 $R$（$\sim$）に対する標準射影は $\pi_R$（$\pi_\sim$、文脈明白時は $\pi$）で表記し、直積の射影 $\pi_1, \pi_2, \pi_\mu$ と添字・文脈で区別する | `chapters/04_relations/_04_03_universal_property_of_quotients.md` |
+| 整合的（compatible）と well-defined 性 | 写像 $f: X \to Y$ が $x_1 \mathrel{R} x_2 \Rightarrow f(x_1) = f(x_2)$（すなわち $R \subseteq R_f$）を満たすとき「$R$ と整合的」といい、商集合からの誘導写像 $\bar{f}: X / R \to Y$ が well-defined に定まる必要十分条件となる（3.1 節の予告を回収済み） | `chapters/04_relations/_04_03_universal_property_of_quotients.md` |
+| 誘導写像 $\bar{f}$ と標準分解の $\tilde{f}$ の区別 | 三つ組定義に基づき、普遍性で終域 $Y$ へ誘導される写像 $\bar{f}: X / R \to Y$ と、標準分解で終域を値域 $\operatorname{Im}(f)$ に絞った全単射 $\tilde{f}: X / R_f \to \operatorname{Im}(f)$ を記号で厳密に区別する（特に $R = R_f$ のとき $\bar{f} = \iota \circ \tilde{f}$ が成り立つ） | `chapters/04_relations/_04_03_universal_property_of_quotients.md` |
+| 写像の標準分解 | 任意の写像 $f: X \to Y$ を全射 $\pi_{R_f}: X \to X / R_f$・全単射 $\tilde{f}: X / R_f \to \operatorname{Im}(f)$・単射 $\iota: \operatorname{Im}(f) \to Y$ の合成 $f = \iota \circ \tilde{f} \circ \pi_{R_f}$ として表すこと | `chapters/04_relations/_04_03_universal_property_of_quotients.md` |
 
 ---
 
@@ -302,3 +316,6 @@
 | `#fig-04-02-equivalence-classes-and-quotient` | 同値関係から同値類によるグループ分けを経て商集合を構成する手順と代表元の非一意性 | `assets/figures/fig-04-02-equivalence-classes-and-quotient.svg` | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
 | `#fig-04-02-concrete-quotients` | 代表的な3つの商集合の視覚化（Z/3Z の剰余類・R/Z の完全代表系・整数対の比の同値類） | `assets/figures/fig-04-02-concrete-quotients.svg` | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
 | `#fig-04-02-eq-partition-bijection` | 同値関係と分割の全単射対応および3元集合上の全5通りの細分階層 | `assets/figures/fig-04-02-eq-partition-bijection.svg` | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` |
+| `#fig-04-03-universal-property-and-welldefined` | 商集合の普遍性の可換図式と、well-defined 性の成立・破綻の視覚的比較 | `assets/figures/fig-04-03-universal-property-and-welldefined.svg` | `chapters/04_relations/_04_03_universal_property_of_quotients.md` |
+| `#fig-04-03-canonical-decomposition` | 写像の標準分解の可換図式と、有限集合上の具体例における全射・全単射・単射の3段階分解 | `assets/figures/fig-04-03-canonical-decomposition.svg` | `chapters/04_relations/_04_03_universal_property_of_quotients.md` |
+| `#fig-04-03-concrete-quotient-maps` | R/Z から単位円周への標準分解の幾何学的イメージと、剰余類集合間の well-defined 性の比較 | `assets/figures/fig-04-03-concrete-quotient-maps.svg` | `chapters/04_relations/_04_03_universal_property_of_quotients.md` |
