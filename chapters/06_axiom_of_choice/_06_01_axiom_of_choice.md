@@ -95,7 +95,7 @@ $$G_c = \bigl\{(A, a) \in \mathcal{F} \times U \;\big|\; (a, A) \in S\bigr\}$$
 ## 補足：(AC4) と同値関係の完全代表系、および (AC5) の次節での活躍
 @thm-06-01-ac-equivalences の証明中（`【(AC3) ⇒ (AC4)】`）で見たとおり、4.2 節の同値関係と分割の基本定理（@thm-04-02-equivalence-partition-bijection）を通じて、**(AC4) は「任意の集合 $X$ とその上の任意の同値関係 $R \in \operatorname{Eq}(X)$ に対して、$R$ の完全代表系 $S \subseteq X$ が存在する」という命題とそのまま同値**である（実際、任意の同値関係 $R$ に対し $\mathcal{D} = X / R$ は空集合を元にもたず対ごとに互いに素な集合族であり、逆にそのような任意の集合族 $\mathcal{D}$ に対し $X = \bigcup \mathcal{D}$ 上の $R_{\mathcal{D}}$ が $X / R_{\mathcal{D}} = \mathcal{D}$ を与える）。
 
-また、**(AC5)「任意の集合 $X$ 上の選択関数 $c: \mathcal{P}(X) \setminus \{\emptyset\} \to X$ の存在」**は、次節 6.2 節で選択公理からツォルンの補題を証明する際、および 6.3 節で整列可能定理を証明する際に直接の道具として用いられる極めて便利な定式化である。
+また、**(AC5)「任意の集合 $X$ 上の選択関数 $c: \mathcal{P}(X) \setminus \{\emptyset\} \to X$ の存在」**は、次節 6.2 節で選択公理からツォルンの補題を証明する際（ひいては 6.3 節でツォルンの補題を経由して整列可能定理を導く際）の出発点として直接用いられる極めて便利な定式化である。
 :::
 
 @thm-06-01-ac-equivalences における5つの同値表現の循環証明マップと、`【(AC4) ⇒ (AC1)】` の鍵であるタグ付け $\widetilde{A} = A \times \{A\}$ による互いに素化の仕組みを @fig-06-01-ac-equivalences に示す。

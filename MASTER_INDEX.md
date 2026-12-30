@@ -113,6 +113,14 @@
 | $\mathrm{ZL}$ | ツォルンの補題（Zorn's Lemma） | `_06_02_zorns_lemma.md` (`#def-06-02-zorns-lemma`) |
 | $X_{\ge x_0}$ | 半順序集合 $(X, \le)$ における元 $x_0$ 以上の上集合（$\{x \in X \mid x_0 \le x\}$） | `_06_02_zorns_lemma.md` (`#cor-06-02-zorn-above-element`) |
 | $\operatorname{TO}(X)$ | 集合 $X$ 上の全順序全体の集合（$\subseteq \operatorname{PO}(X)$） | `_06_02_zorns_lemma.md`（演習問題 5） |
+| $\mathrm{WO}$ | 整列可能定理（Well-Ordering Theorem） | `_06_03_well_ordering_theorem.md` (`#def-06-03-well-ordering-theorem`) |
+| $\cong$, $\not\cong$ | 半順序集合間の順序同型関係（$(X, \le_X) \cong (Y, \le_Y)$）／非同型（対等 $\approx$・同値関係 $\sim$・論理的同値 $\equiv$ と区別） | `_06_03_well_ordering_theorem.md` (`#def-06-03-order-isomorphism-and-segment`) |
+| $X_{< a}$, $(X, R)_{< a}$ | 半順序集合 $(X, \le)$ における元 $a \in X$ が定める真始切片（$\{x \in X \mid x < a\}$） | `_06_03_well_ordering_theorem.md` (`#def-06-03-order-isomorphism-and-segment`) |
+| $\mathcal{W}(X)$ | 集合 $X$ の部分集合上の整列順序全体の集合（$\{(A, R) \in \mathcal{P}(X) \times \mathcal{P}(X \times X) \mid R \subseteq A \times A \land (A, R) \text{ は整列集合}\}$） | `_06_03_well_ordering_theorem.md` (`#thm-06-03-zorn-implies-well-ordering`) |
+| $H(A)$ | 集合 $A$ のハルトークス集合（商集合 $\mathcal{W}(A) / {\cong}$、始切片埋め込み順序 $\le_H$ を備えた整列集合） | `_06_03_well_ordering_theorem.md` (`#thm-06-03-hartogs`) |
+| $\mathrm{CC}$, $\mathrm{CT}$ | 濃度の比較可能性（Cardinal Comparability）および濃度の三分律（Cardinal Trichotomy） | `_06_03_well_ordering_theorem.md` (`#thm-06-03-cardinal-comparability`) |
+| $\omega_1$ | 第1非可算順序数（公理的集合論における $H(\mathbb{N})$ の順序型に相当する対象の紹介表記） | `_06_03_well_ordering_theorem.md` (`#exm-06-03-well-ordering-examples-and-pitfalls`) |
+| $\aleph_1$ | 最小の非可算濃度（選択公理のもとで $\lvert H(\mathbb{N}) \rvert$ が与える $\aleph_0$ の直後の濃度） | `_06_03_well_ordering_theorem.md` (`#exm-06-03-well-ordering-examples-and-pitfalls`・演習問題 3) |
 
 ---
 
@@ -186,6 +194,8 @@
 | `#def-06-02-inductive-poset` | 帰納的順序集合 | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
 | `#def-06-02-zorns-lemma` | ツォルンの補題（$\mathrm{ZL}$） | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
 | `#def-06-02-inflationary-map` | 膨張写像と不動点 | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
+| `#def-06-03-well-ordering-theorem` | 整列可能定理（$\mathrm{WO}$） | `chapters/06_axiom_of_choice/_06_03_well_ordering_theorem.md` |
+| `#def-06-03-order-isomorphism-and-segment` | 順序保存写像・狭義順序保存写像・順序同型（$\cong$）・始切片・真始切片（$X_{< a}$） | `chapters/06_axiom_of_choice/_06_03_well_ordering_theorem.md` |
 
 ---
 
@@ -306,6 +316,13 @@
 | `#cor-06-02-zorn-above-element` | 指定元以上の極大元の存在（上集合版ツォルンの補題：帰納的順序集合 $(X, \le)$ と $x_0 \in X$ に対し $x_0 \le m$ なる極大元 $m \in X$ が存在し、$\mathrm{ZL}$ と同値） | `#def-06-02-zorns-lemma`, `#prp-06-02-inductive-characterization-and-chains` | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
 | `#thm-06-02-hausdorff-maximal-principle` | ハウスドルフの極大原理（任意の半順序集合と鎖 $C_0$ に対し $C_0 \subseteq M$ なる極大な鎖 $M$ の存在）とツォルンの補題（$\mathrm{ZL}$）の同値性 | `#def-06-02-zorns-lemma`, `#prp-06-02-inductive-characterization-and-chains`, `#cor-06-02-zorn-above-element` | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
 | `#thm-06-02-szpilrajn-extension` | シュピルラインの定理（ツォルンの補題のもとで、任意の集合 $X$ 上の任意の半順序 $R \in \operatorname{PO}(X)$ は $R \subseteq T$ を満たす全順序 $T$ へ拡張できる） | `#prp-02-04-basic-properties`, `#thm-04-01-set-theoretic-characterization`, `#def-04-04-partial-order`, `#def-04-04-total-order-and-chain`, `#def-06-02-zorns-lemma`, `#prp-06-02-inductive-characterization-and-chains` | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
+| `#lem-06-03-well-ordered-basic-tools` | 整列集合の始切片・引き戻し・順序同型の剛性（選択公理不要：順序同型の同値律・全順序での特徴づけ・真始切片保存、真の始切片の特徴づけ $S = X_{< a}$、単射による整列順序の引き戻し、狭義順序保存写像の膨張性 $x \le f(x)$、真始切片との非同型性と順序同型の一意性） | `#thm-01-02-contrapositive`, `#thm-01-04-inference-laws`, `#def-02-01-set-equality`, `#prp-02-01-inclusion-properties`, `#prp-03-01-map-equality`, `#prp-03-02-basic-properties`, `#thm-03-03-composition-inj-surj`, `#thm-03-03-inverse-existence-uniqueness`, `#def-04-04-total-order-and-chain`, `#thm-04-04-max-and-maximal-properties`, `#prp-04-04-well-ordered-basic`, `#def-06-03-order-isomorphism-and-segment` | `chapters/06_axiom_of_choice/_06_03_well_ordering_theorem.md` |
+| `#thm-06-03-zorn-implies-well-ordering` | ツォルンの補題から整列可能定理の導出（$\mathrm{ZL} \Rightarrow \mathrm{WO}$：部分整列集合族 $\mathcal{W}(X)$ に始切片延長順序 $\preceq$ を入れて帰納性を検証し、極大元 $(M, R_M)$ が $M = X$ を満たすことを背理法で証明） | `#prp-04-01-relation-operation-properties`, `#prp-04-04-well-ordered-basic`, `#def-06-02-zorns-lemma`, `#prp-06-02-inductive-characterization-and-chains`, `#def-06-03-well-ordering-theorem`, `#def-06-03-order-isomorphism-and-segment` | `chapters/06_axiom_of_choice/_06_03_well_ordering_theorem.md` |
+| `#thm-06-03-three-equivalences` | 選択公理・ツォルンの補題・整列可能定理の同値性（$\mathrm{AC} \Leftrightarrow \mathrm{ZL} \Leftrightarrow \mathrm{WO}$：$\mathrm{WO} \Rightarrow \mathrm{AC}$ を $c(A) = \min A$ で導き三者同値を完結） | `#prp-02-04-basic-properties`, `#thm-04-04-max-and-maximal-properties`, `#def-04-04-well-ordered-set`, `#def-06-01-axiom-of-choice`, `#def-06-02-zorns-lemma`, `#thm-06-02-ac-implies-zorn`, `#def-06-03-well-ordering-theorem`, `#thm-06-03-zorn-implies-well-ordering` | `chapters/06_axiom_of_choice/_06_03_well_ordering_theorem.md` |
+| `#thm-06-03-well-ordered-comparison` | 整列集合の比較定理（選択公理不要：任意の2つの整列集合は $X \cong Y$・$X \cong Y_{< b}$・$X_{< a} \cong Y$ のちょうど1つを満たす；$F = \{(x, y) \mid X_{< x} \cong Y_{< y}\}$ による超限再帰不要の証明） | `#def-03-01-map`, `#prp-03-03-fiber-characterization`, `#prp-04-04-well-ordered-basic`, `#lem-06-03-well-ordered-basic-tools` | `chapters/06_axiom_of_choice/_06_03_well_ordering_theorem.md` |
+| `#thm-06-03-hartogs` | ハルトークスの定理（選択公理不要：任意の集合 $A$ に対し商集合 $H(A) = \mathcal{W}(A) / {\cong}$ は始切片埋め込み順序 $\le_H$ で整列集合となり、$H(A)_{< [(B, R)]} \cong (B, R)$ および $\lvert H(A) \rvert \not\le \lvert A \rvert$ を満たす） | `#def-04-02-equivalence-relation`, `#thm-04-02-equivalence-class-properties`, `#def-04-02-quotient-set`, `#def-04-04-well-ordered-set`, `#prp-04-04-well-ordered-basic`, `#def-06-03-order-isomorphism-and-segment`, `#lem-06-03-well-ordered-basic-tools`, `#thm-06-03-well-ordered-comparison` | `chapters/06_axiom_of_choice/_06_03_well_ordering_theorem.md` |
+| `#thm-06-03-cardinal-comparability` | 濃度の比較可能性定理・三分律（$\mathrm{CC} \Leftrightarrow \mathrm{CT}$）および選択公理・ツォルンの補題・整列可能定理との同値性（5.3 節の回収：$\mathrm{WO} \Rightarrow \mathrm{CC}$ は比較定理、$\mathrm{CC} \Rightarrow \mathrm{WO}$ はハルトークスの定理と単射引き戻し） | `#thm-01-02-basic-laws`, `#def-03-01-basic-maps`, `#thm-03-03-composition-inj-surj`, `#def-05-03-cardinal-comparison`, `#prp-05-03-comparison-basic-properties`, `#cor-05-03-bernstein-consequences`, `#lem-06-03-well-ordered-basic-tools`, `#thm-06-03-three-equivalences`, `#thm-06-03-well-ordered-comparison`, `#thm-06-03-hartogs` | `chapters/06_axiom_of_choice/_06_03_well_ordering_theorem.md` |
+| `#cor-06-03-cardinal-total-order` | 濃度の商集合の全順序構造（選択公理のもとで固定集合族 $\mathcal{U}$ の商集合 $(\mathcal{U} / {\approx}, \le)$ は全順序集合；5.3 節の回収。演習問題 4 で整列性も回収） | `#cor-05-03-bernstein-consequences`, `#thm-06-03-cardinal-comparability` | `chapters/06_axiom_of_choice/_06_03_well_ordering_theorem.md` |
 
 ---
 
@@ -392,6 +409,12 @@
 | ハウスドルフの極大原理 | 任意の半順序集合と鎖 $C_0$ に対し $C_0 \subseteq M$ なる極大な鎖 $M$ が存在する原理（$\mathrm{ZL}$ と選択公理なしで同値） | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
 | シュピルラインの定理 | 任意の半順序 $R \in \operatorname{PO}(X)$ が全順序 $T \supseteq R$ へ拡張できる定理（演習問題 5 で全順序拡張全体の共通部分による特徴づけも回収） | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
 | 有限特性（タイヒミュラー＝テューキーの補題） | $A \in \mathcal{F} \Leftrightarrow$ $A$ のすべての有限部分集合が $\mathcal{F}$ に属する、を満たす集合族の性質（演習問題 3 で空でない有限特性族が帰納的順序集合になり極大元をもつことを証明） | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
+| 整列可能定理（$\mathrm{WO}$） | 任意の集合 $X$ 上に整列順序が存在する主張（選択公理 $\mathrm{AC}$・ツォルンの補題 $\mathrm{ZL}$ と同値；4.4 節の予告を回収済み） | `chapters/06_axiom_of_choice/_06_03_well_ordering_theorem.md` |
+| 順序同型（$\cong$）と始切片（真始切片 $X_{< a}$） | 全単射かつ $x_1 \le_X x_2 \Leftrightarrow f(x_1) \le_Y f(x_2)$ を満たす写像を「順序同型」（記号 $\cong$）、下向き閉部分集合を「始切片」、$X_{< a} = \{x \in X \mid x < a\}$ を「元 $a$ が定める真始切片」と呼ぶ（6.3 節本文で正式定義し、整列集合の剛性を確立） | `chapters/06_axiom_of_choice/_06_03_well_ordering_theorem.md` |
+| 始切片延長順序 | 部分整列集合族 $\mathcal{W}(X)$ 上の半順序 $(A, R_A) \preceq (B, R_B) \Leftrightarrow A \subseteq B \land R_B\vert_A = R_A \land A \text{ は } (B, R_B) \text{ の始切片}$（後ろ側へのみ拡張することで鎖の和集合の整列性を保存する） | `chapters/06_axiom_of_choice/_06_03_well_ordering_theorem.md` |
+| 整列集合の比較定理 | 任意の2つの整列集合は $X \cong Y$・$X \cong Y_{< b}$・$X_{< a} \cong Y$ のちょうど1つを満たす（選択公理・超限再帰不要） | `chapters/06_axiom_of_choice/_06_03_well_ordering_theorem.md` |
+| ハルトークスの定理（ハルトークス集合 $H(A)$） | 任意の集合 $A$ に対し商集合 $H(A) = \mathcal{W}(A) / {\cong}$ は始切片埋め込み順序 $\le_H$ で整列集合となり $\lvert H(A) \rvert \not\le \lvert A \rvert$ を満たす（選択公理不要；特に $H(\mathbb{N})$ はすべての真始切片が可算な非可算整列集合を与える） | `chapters/06_axiom_of_choice/_06_03_well_ordering_theorem.md` |
+| 濃度の比較可能性（$\mathrm{CC}$）・三分律（$\mathrm{CT}$） | 任意の2集合に対し $\lvert A \rvert \le \lvert B \rvert \lor \lvert B \rvert \le \lvert A \rvert$（同値に $<, =, >$ のちょうど1つ）が成り立つ主張（$\mathrm{AC} \Leftrightarrow \mathrm{ZL} \Leftrightarrow \mathrm{WO} \Leftrightarrow \mathrm{CC} \Leftrightarrow \mathrm{CT}$；5.3 節の予告を回収済み） | `chapters/06_axiom_of_choice/_06_03_well_ordering_theorem.md` |
 
 ---
 
@@ -443,3 +466,5 @@
 | `#fig-06-01-choice-hierarchy-and-applications` | 選択原理の強さの階層と、可算選択公理による無限集合のデデキント無限性の証明構造 | `assets/figures/fig-06-01-choice-hierarchy-and-applications.svg` | `chapters/06_axiom_of_choice/_06_01_axiom_of_choice.md` |
 | `#fig-06-02-inductive-and-zorn` | 帰納的順序集合とツォルンの補題の直感的構造、および非帰納的反例との対比 | `assets/figures/fig-06-02-inductive-and-zorn.svg` | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
 | `#fig-06-02-bourbaki-witt-and-zorn-proof` | ブルバキ＝ヴィットの不動点定理と選択公理からツォルンの補題を導く証明の仕組み | `assets/figures/fig-06-02-bourbaki-witt-and-zorn-proof.svg` | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
+| `#fig-06-03-well-ordering-and-equivalence` | 整列可能定理の証明における始切片延長順序の構造と、選択公理をめぐる諸命題の同値ネットワーク | `assets/figures/fig-06-03-well-ordering-and-equivalence.svg` | `chapters/06_axiom_of_choice/_06_03_well_ordering_theorem.md` |
+| `#fig-06-03-wo-comparison-and-hartogs` | 整列集合の比較定理の3分類と、ハルトークスの定理による濃度の比較可能性から整列可能定理への導出フロー | `assets/figures/fig-06-03-wo-comparison-and-hartogs.svg` | `chapters/06_axiom_of_choice/_06_03_well_ordering_theorem.md` |
