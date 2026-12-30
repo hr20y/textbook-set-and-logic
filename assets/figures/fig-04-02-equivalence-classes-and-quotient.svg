@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">同値関係から同値類によるグループ分けを経て商集合を構成する手順と代表元の非一意性</title>
+<desc id="desc">集合 X の6元は {1, 4}、{2, 5, 6}、{3} に分かれる。各同値類は商集合の1元である。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<text x="145" y="32" text-anchor="middle" fill="#162c45" font-size="19" font-weight="700">(a) 同値関係 <tspan class="math" font-weight="400">∼</tspan> の有向グラフ</text>
+<text x="475" y="32" text-anchor="middle" fill="#162c45" font-size="19" font-weight="700">(b) 同値類（<tspan class="math" font-weight="400"><tspan class="var">X</tspan></tspan> の部分集合）</text>
+<text x="812" y="32" text-anchor="middle" fill="#162c45" font-size="19" font-weight="700">(c) 商集合 <tspan class="math" font-weight="400"><tspan class="var">X</tspan> / ∼</tspan></text>
+<text x="145" y="71" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan> = {1, 2, 3, 4, 5, 6}</tspan></text>
+<text x="475" y="71" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500">同じ色の枠が一つの同値類</text>
+<text x="812" y="71" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan> / ∼ = {[1], [2], [3]}</tspan></text>
+<rect x="325" y="91" width="300" height="315" rx="24" fill="#f4f7fb" stroke="#cfdae6" stroke-width="1.8"/>
+<ellipse cx="812" cy="240" rx="99" ry="146" fill="#f4f7fb" stroke="#51657a" stroke-width="1.8"/>
+<path d="M109.96 123.0 L180.04 123.0" stroke="#165ca6" stroke-width="2.4"/>
+<path d="M191.0 123.0 L179.04 128.50 L179.04 117.50 Z" fill="#165ca6"/>
+<path d="M99.0 123.0 L110.96 117.50 L110.96 128.50 Z" fill="#165ca6"/>
+<g transform="translate(78 123) rotate(270)">
+<defs><marker id="tip165ca6" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#165ca6"/></marker></defs>
+<path d="M-9 -16 C-44 -56 44 -56 9 -16" stroke="#165ca6" stroke-width="2.3" stroke-linecap="round" fill="none" marker-end="url(#tip165ca6)"/>
+</g>
+<ellipse cx="78" cy="123" rx="19" ry="19" fill="#edf5ff" stroke="#165ca6" stroke-width="2"/>
+<text x="78" y="129" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<g transform="translate(212 123) rotate(90)">
+<path d="M-9 -16 C-44 -56 44 -56 9 -16" stroke="#165ca6" stroke-width="2.3" stroke-linecap="round" fill="none" marker-end="url(#tip165ca6)"/>
+</g>
+<ellipse cx="212" cy="123" rx="19" ry="19" fill="#edf5ff" stroke="#165ca6" stroke-width="2"/>
+<text x="212" y="129" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">4</tspan></text>
+<rect x="338" y="101" width="274" height="58" rx="12" fill="#edf5ff" stroke="#165ca6" stroke-width="1.9" stroke-dasharray="7 5"/>
+<text x="475" y="137" text-anchor="middle" fill="#165ca6" font-size="20" font-weight="500"><tspan class="math" font-weight="400">[1] = [4] = {1, 4}</tspan></text>
+<ellipse cx="781" cy="146" rx="13" ry="13" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<text x="837" y="154" text-anchor="middle" fill="#165ca6" font-size="25" font-weight="500"><tspan class="math" font-weight="400">[1]</tspan></text>
+<path d="M123.33 234.5 L95.67 264.5" stroke="#096d58" stroke-width="2.4"/>
+<path d="M88.23555257641513 272.56144298050754 L92.30 260.04 L100.39 267.50 Z" fill="#096d58"/>
+<path d="M130.76444742358487 226.43855701949246 L126.70 238.96 L118.61 231.50 Z" fill="#096d58"/>
+<path d="M166.67 234.5 L194.33 264.5" stroke="#096d58" stroke-width="2.4"/>
+<path d="M201.76444742358487 272.56144298050754 L189.61 267.50 L197.70 260.04 Z" fill="#096d58"/>
+<path d="M159.23555257641513 226.43855701949246 L171.39 231.50 L163.30 238.96 Z" fill="#096d58"/>
+<path d="M105.96 288.0 L184.04 288.0" stroke="#096d58" stroke-width="2.4"/>
+<path d="M195.0 288.0 L183.04 293.50 L183.04 282.50 Z" fill="#096d58"/>
+<path d="M95.0 288.0 L106.96 282.50 L106.96 293.50 Z" fill="#096d58"/>
+<g transform="translate(145 211) rotate(360)">
+<defs><marker id="tip096d58" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#096d58"/></marker></defs>
+<path d="M-9 -16 C-44 -56 44 -56 9 -16" stroke="#096d58" stroke-width="2.3" stroke-linecap="round" fill="none" marker-end="url(#tip096d58)"/>
+</g>
+<ellipse cx="145" cy="211" rx="19" ry="19" fill="#e6f7f1" stroke="#096d58" stroke-width="2"/>
+<text x="145" y="217" text-anchor="middle" fill="#096d58" font-size="19" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<g transform="translate(74 288) rotate(270)">
+<path d="M-9 -16 C-44 -56 44 -56 9 -16" stroke="#096d58" stroke-width="2.3" stroke-linecap="round" fill="none" marker-end="url(#tip096d58)"/>
+</g>
+<ellipse cx="74" cy="288" rx="19" ry="19" fill="#e6f7f1" stroke="#096d58" stroke-width="2"/>
+<text x="74" y="294" text-anchor="middle" fill="#096d58" font-size="19" font-weight="500"><tspan class="math" font-weight="400">5</tspan></text>
+<g transform="translate(216 288) rotate(90)">
+<path d="M-9 -16 C-44 -56 44 -56 9 -16" stroke="#096d58" stroke-width="2.3" stroke-linecap="round" fill="none" marker-end="url(#tip096d58)"/>
+</g>
+<ellipse cx="216" cy="288" rx="19" ry="19" fill="#e6f7f1" stroke="#096d58" stroke-width="2"/>
+<text x="216" y="294" text-anchor="middle" fill="#096d58" font-size="19" font-weight="500"><tspan class="math" font-weight="400">6</tspan></text>
+<rect x="338" y="223" width="274" height="58" rx="12" fill="#e6f7f1" stroke="#096d58" stroke-width="1.9" stroke-dasharray="7 5"/>
+<text x="475" y="259" text-anchor="middle" fill="#096d58" font-size="20" font-weight="500"><tspan class="math" font-weight="400">[2] = [5] = [6] = {2, 5, 6}</tspan></text>
+<ellipse cx="781" cy="252" rx="13" ry="13" fill="#096d58" stroke="white" stroke-width="1.2"/>
+<text x="837" y="260" text-anchor="middle" fill="#096d58" font-size="25" font-weight="500"><tspan class="math" font-weight="400">[2]</tspan></text>
+<g transform="translate(145 365) rotate(90)">
+<defs><marker id="tipad470f" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#ad470f"/></marker></defs>
+<path d="M-9 -16 C-44 -56 44 -56 9 -16" stroke="#ad470f" stroke-width="2.3" stroke-linecap="round" fill="none" marker-end="url(#tipad470f)"/>
+</g>
+<ellipse cx="145" cy="365" rx="19" ry="19" fill="#fff2e6" stroke="#ad470f" stroke-width="2"/>
+<text x="145" y="371" text-anchor="middle" fill="#ad470f" font-size="19" font-weight="500"><tspan class="math" font-weight="400">3</tspan></text>
+<rect x="338" y="326" width="274" height="58" rx="12" fill="#fff2e6" stroke="#ad470f" stroke-width="1.9" stroke-dasharray="7 5"/>
+<text x="475" y="362" text-anchor="middle" fill="#ad470f" font-size="20" font-weight="500"><tspan class="math" font-weight="400">[3] = {3}</tspan></text>
+<ellipse cx="781" cy="339" rx="13" ry="13" fill="#ad470f" stroke="white" stroke-width="1.2"/>
+<text x="837" y="347" text-anchor="middle" fill="#ad470f" font-size="25" font-weight="500"><tspan class="math" font-weight="400">[3]</tspan></text>
+<text x="475" y="189" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="500">代表元が <tspan class="math" font-weight="400">1</tspan> でも <tspan class="math" font-weight="400">4</tspan> でも同じ</text>
+<path d="M268.0 247.0 L299.57 247.0" stroke="#51657a" stroke-width="4.5"/>
+<path d="M314 247 L298.57 254.10 L298.57 239.90 Z" fill="#51657a"/>
+<path d="M638.0 247.0 L669.58 247.0" stroke="#51657a" stroke-width="4.5"/>
+<path d="M684 247 L668.58 254.10 L668.58 239.90 Z" fill="#51657a"/>
+<text x="145" y="426" text-anchor="middle" fill="#51657a" font-size="17" font-weight="500">同値な元どうしを結ぶ</text>
+<text x="811" y="423" text-anchor="middle" fill="#162c45" font-size="18" font-weight="500"><tspan class="math" font-weight="400">1 ∈ [1] ⊆ <tspan class="var">X</tspan>,　[1] ∈ <tspan class="var">X</tspan> / ∼ ⊆ 𝒫(<tspan class="var">X</tspan>)</tspan></text>
+</svg>

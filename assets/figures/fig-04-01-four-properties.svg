@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">二項関係の4つの基本性質（反射律・対称律・反対称律・推移律）の視覚的特徴</title>
+<desc id="desc">反射律は対角線、対称律は鏡映、反対称律は禁止された逆向きの辺、推移律は近道の辺で確認する。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M480 10 L480 530" stroke="#cfdae6" stroke-width="1.5"/>
+<path d="M12 270 L948 270" stroke="#cfdae6" stroke-width="1.5"/>
+<rect x="12" y="9" width="456" height="43" rx="8" fill="#f4f7fb" stroke="none" stroke-width="1.8"/>
+<text x="240.0" y="36.77" text-anchor="middle" fill="#162c45" font-size="19" font-weight="600">(1) 反射律　<tspan class="math" font-weight="400">∀<tspan class="var">x</tspan>,　<tspan class="var">x</tspan> <tspan class="var">R</tspan> <tspan class="var">x</tspan></tspan></text>
+<g transform="translate(129 106.38) rotate(360)">
+<defs><marker id="tip165ca6" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#165ca6"/></marker></defs>
+<path d="M-9 -13 C-44 -53 44 -53 9 -13" stroke="#165ca6" stroke-width="2.3" stroke-linecap="round" fill="none" marker-end="url(#tip165ca6)"/>
+</g>
+<ellipse cx="129" cy="106.38" rx="16" ry="16" fill="#edf5ff" stroke="#165ca6" stroke-width="2"/>
+<text x="129" y="112.38" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan></tspan></text>
+<g transform="translate(84.5 183.81) rotate(235)">
+<path d="M-9 -13 C-44 -53 44 -53 9 -13" stroke="#165ca6" stroke-width="2.3" stroke-linecap="round" fill="none" marker-end="url(#tip165ca6)"/>
+</g>
+<ellipse cx="84.5" cy="183.81" rx="16" ry="16" fill="#edf5ff" stroke="#165ca6" stroke-width="2"/>
+<text x="84.5" y="189.81" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan></tspan></text>
+<g transform="translate(173.5 183.81) rotate(125)">
+<path d="M-9 -13 C-44 -53 44 -53 9 -13" stroke="#165ca6" stroke-width="2.3" stroke-linecap="round" fill="none" marker-end="url(#tip165ca6)"/>
+</g>
+<ellipse cx="173.5" cy="183.81" rx="16" ry="16" fill="#edf5ff" stroke="#165ca6" stroke-width="2"/>
+<text x="173.5" y="189.81" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">z</tspan></tspan></text>
+<path d="M315 86 L315 180" stroke="#cfdae6" stroke-width="1.5"/>
+<path d="M315 180 L409 180" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="315" y="204" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan></tspan></text>
+<text x="294" y="185" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan></tspan></text>
+<path d="M362 86 L362 180" stroke="#cfdae6" stroke-width="1.5"/>
+<path d="M315 133 L409 133" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="362" y="204" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan></tspan></text>
+<text x="294" y="138" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan></tspan></text>
+<path d="M409 86 L409 180" stroke="#cfdae6" stroke-width="1.5"/>
+<path d="M315 86 L409 86" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="409" y="204" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">z</tspan></tspan></text>
+<text x="294" y="91" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">z</tspan></tspan></text>
+<path d="M308 187 l108 -108" stroke="#a4b4c6" stroke-width="1.5" stroke-linecap="round" fill="none" stroke-dasharray="4 4"/>
+<ellipse cx="315" cy="180" rx="7" ry="7" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<ellipse cx="362" cy="133" rx="7" ry="7" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<ellipse cx="409" cy="86" rx="7" ry="7" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<text x="128" y="253" text-anchor="middle" fill="#162c45" font-size="16" font-weight="500">各頂点に自己ループ</text>
+<text x="358" y="253" text-anchor="middle" fill="#165ca6" font-size="20" font-weight="500"><tspan class="math" font-weight="400">Δ<tspan font-size="74%" baseline-shift="sub"><tspan class="var">X</tspan></tspan> ⊆ <tspan class="var">R</tspan></tspan></text>
+<rect x="492" y="9" width="456" height="43" rx="8" fill="#f4f7fb" stroke="none" stroke-width="1.8"/>
+<text x="720.0" y="36.77" text-anchor="middle" fill="#162c45" font-size="19" font-weight="600">(2) 対称律　<tspan class="math" font-weight="400"><tspan class="var">x</tspan> <tspan class="var">R</tspan> <tspan class="var">y</tspan> ⇒ <tspan class="var">y</tspan> <tspan class="var">R</tspan> <tspan class="var">x</tspan></tspan></text>
+<path d="M594.57 131.49 L578.93 158.7" stroke="#165ca6" stroke-width="2.4"/>
+<path d="M573.4691097653623 168.20374900826968 L574.66 155.09 L584.20 160.58 Z" fill="#165ca6"/>
+<path d="M600.0308902346377 121.98625099173032 L598.84 135.10 L589.30 129.61 Z" fill="#165ca6"/>
+<ellipse cx="609" cy="106.38" rx="16" ry="16" fill="#edf5ff" stroke="#165ca6" stroke-width="2"/>
+<text x="609" y="112.38" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan></tspan></text>
+<ellipse cx="564.5" cy="183.81" rx="16" ry="16" fill="#edf5ff" stroke="#165ca6" stroke-width="2"/>
+<text x="564.5" y="189.81" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan></tspan></text>
+<ellipse cx="653.5" cy="183.81" rx="16" ry="16" fill="#edf5ff" stroke="#165ca6" stroke-width="2"/>
+<text x="653.5" y="189.81" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">z</tspan></tspan></text>
+<path d="M795 86 L795 180" stroke="#cfdae6" stroke-width="1.5"/>
+<path d="M795 180 L889 180" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="795" y="204" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan></tspan></text>
+<text x="774" y="185" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan></tspan></text>
+<path d="M842 86 L842 180" stroke="#cfdae6" stroke-width="1.5"/>
+<path d="M795 133 L889 133" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="842" y="204" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan></tspan></text>
+<text x="774" y="138" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan></tspan></text>
+<path d="M889 86 L889 180" stroke="#cfdae6" stroke-width="1.5"/>
+<path d="M795 86 L889 86" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="889" y="204" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">z</tspan></tspan></text>
+<text x="774" y="91" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">z</tspan></tspan></text>
+<path d="M788 187 l108 -108" stroke="#a4b4c6" stroke-width="1.5" stroke-linecap="round" fill="none" stroke-dasharray="4 4"/>
+<path d="M795 133 L842 180" stroke="#165ca6" stroke-width="1.7" stroke-linecap="round" fill="none" stroke-dasharray="3 5"/>
+<ellipse cx="795" cy="133" rx="7" ry="7" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<ellipse cx="842" cy="180" rx="7" ry="7" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<text x="608" y="253" text-anchor="middle" fill="#162c45" font-size="16" font-weight="500">逆向きの辺も存在</text>
+<text x="838" y="253" text-anchor="middle" fill="#165ca6" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">R</tspan><tspan font-size="74%" baseline-shift="super">−1</tspan> = <tspan class="var">R</tspan></tspan></text>
+<rect x="12" y="279" width="456" height="43" rx="8" fill="#f4f7fb" stroke="none" stroke-width="1.8"/>
+<text x="240.0" y="306.77" text-anchor="middle" fill="#162c45" font-size="19" font-weight="600">(3) 反対称律　<tspan class="math" font-weight="400">(<tspan class="var">x</tspan> <tspan class="var">R</tspan> <tspan class="var">y</tspan> ∧ <tspan class="var">y</tspan> <tspan class="var">R</tspan> <tspan class="var">x</tspan>) ⇒ <tspan class="var">x</tspan> = <tspan class="var">y</tspan></tspan></text>
+<path d="M120.03 391.99 L98.93 428.7" stroke="#165ca6" stroke-width="2.4"/>
+<path d="M93.46910976536225 438.2037490082697 L94.66 425.09 L104.20 430.58 Z" fill="#165ca6"/>
+<ellipse cx="129" cy="376.38" rx="16" ry="16" fill="#edf5ff" stroke="#165ca6" stroke-width="2"/>
+<text x="129" y="382.38" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan></tspan></text>
+<ellipse cx="84.5" cy="453.81" rx="16" ry="16" fill="#edf5ff" stroke="#165ca6" stroke-width="2"/>
+<text x="84.5" y="459.81" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan></tspan></text>
+<g transform="translate(173.5 453.81) rotate(125)">
+<defs><marker id="tip096d58" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#096d58"/></marker></defs>
+<path d="M-9 -13 C-44 -53 44 -53 9 -13" stroke="#096d58" stroke-width="2.3" stroke-linecap="round" fill="none" marker-end="url(#tip096d58)"/>
+</g>
+<ellipse cx="173.5" cy="453.81" rx="16" ry="16" fill="#e6f7f1" stroke="#096d58" stroke-width="2"/>
+<text x="173.5" y="459.81" text-anchor="middle" fill="#096d58" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">z</tspan></tspan></text>
+<path d="M315 356 L315 450" stroke="#cfdae6" stroke-width="1.5"/>
+<path d="M315 450 L409 450" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="315" y="474" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan></tspan></text>
+<text x="294" y="455" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan></tspan></text>
+<path d="M362 356 L362 450" stroke="#cfdae6" stroke-width="1.5"/>
+<path d="M315 403 L409 403" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="362" y="474" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan></tspan></text>
+<text x="294" y="408" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan></tspan></text>
+<path d="M409 356 L409 450" stroke="#cfdae6" stroke-width="1.5"/>
+<path d="M315 356 L409 356" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="409" y="474" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">z</tspan></tspan></text>
+<text x="294" y="361" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">z</tspan></tspan></text>
+<path d="M308 457 l108 -108" stroke="#a4b4c6" stroke-width="1.5" stroke-linecap="round" fill="none" stroke-dasharray="4 4"/>
+<ellipse cx="315" cy="403" rx="7" ry="7" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<ellipse cx="409" cy="356" rx="7" ry="7" fill="#096d58" stroke="white" stroke-width="1.2"/>
+<text x="128" y="523" text-anchor="middle" fill="#162c45" font-size="16" font-weight="500">異なる頂点の往復は禁止</text>
+<text x="358" y="523" text-anchor="middle" fill="#165ca6" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">R</tspan> ∩ <tspan class="var">R</tspan><tspan font-size="74%" baseline-shift="super">−1</tspan> ⊆ Δ<tspan font-size="74%" baseline-shift="sub"><tspan class="var">X</tspan></tspan></tspan></text>
+<rect x="492" y="279" width="456" height="43" rx="8" fill="#f4f7fb" stroke="none" stroke-width="1.8"/>
+<text x="720.0" y="306.77" text-anchor="middle" fill="#162c45" font-size="19" font-weight="600">(4) 推移律　<tspan class="math" font-weight="400">(<tspan class="var">x</tspan> <tspan class="var">R</tspan> <tspan class="var">y</tspan> ∧ <tspan class="var">y</tspan> <tspan class="var">R</tspan> <tspan class="var">z</tspan>) ⇒ <tspan class="var">x</tspan> <tspan class="var">R</tspan> <tspan class="var">z</tspan></tspan></text>
+<path d="M600.03 391.99 L578.93 428.7" stroke="#165ca6" stroke-width="2.4"/>
+<path d="M573.4691097653623 438.2037490082697 L574.66 425.09 L584.20 430.58 Z" fill="#165ca6"/>
+<path d="M617.97 391.99 L639.07 428.7" stroke="#096d58" stroke-width="2.4"/>
+<path d="M644.5308902346377 438.2037490082697 L633.80 430.58 L643.34 425.09 Z" fill="#096d58"/>
+<path d="M582.5 453.81 L624.54 453.81" stroke="#165ca6" stroke-width="2.4"/>
+<path d="M635.5 453.81 L623.54 459.31 L623.54 448.31 Z" fill="#165ca6"/>
+<ellipse cx="609" cy="376.38" rx="16" ry="16" fill="#edf5ff" stroke="#165ca6" stroke-width="2"/>
+<text x="609" y="382.38" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan></tspan></text>
+<ellipse cx="564.5" cy="453.81" rx="16" ry="16" fill="#edf5ff" stroke="#165ca6" stroke-width="2"/>
+<text x="564.5" y="459.81" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan></tspan></text>
+<ellipse cx="653.5" cy="453.81" rx="16" ry="16" fill="#edf5ff" stroke="#165ca6" stroke-width="2"/>
+<text x="653.5" y="459.81" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">z</tspan></tspan></text>
+<path d="M795 356 L795 450" stroke="#cfdae6" stroke-width="1.5"/>
+<path d="M795 450 L889 450" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="795" y="474" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan></tspan></text>
+<text x="774" y="455" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan></tspan></text>
+<path d="M842 356 L842 450" stroke="#cfdae6" stroke-width="1.5"/>
+<path d="M795 403 L889 403" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="842" y="474" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan></tspan></text>
+<text x="774" y="408" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan></tspan></text>
+<path d="M889 356 L889 450" stroke="#cfdae6" stroke-width="1.5"/>
+<path d="M795 356 L889 356" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="889" y="474" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">z</tspan></tspan></text>
+<text x="774" y="361" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">z</tspan></tspan></text>
+<path d="M788 457 l108 -108" stroke="#a4b4c6" stroke-width="1.5" stroke-linecap="round" fill="none" stroke-dasharray="4 4"/>
+<ellipse cx="795" cy="403" rx="7" ry="7" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<ellipse cx="795" cy="356" rx="7" ry="7" fill="#096d58" stroke="white" stroke-width="1.2"/>
+<ellipse cx="842" cy="356" rx="7" ry="7" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<text x="608" y="523" text-anchor="middle" fill="#096d58" font-size="16" font-weight="500">2歩で行ければ1歩でも行ける</text>
+<text x="838" y="523" text-anchor="middle" fill="#165ca6" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">R</tspan> ∘ <tspan class="var">R</tspan> ⊆ <tspan class="var">R</tspan></tspan></text>
+<defs><marker id="tipb3283e" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#b3283e"/></marker></defs>
+<path d="M71 435 Q55 370 109 369" stroke="#b3283e" stroke-width="2" stroke-linecap="round" fill="none" stroke-dasharray="5 5" marker-end="url(#tipb3283e)"/>
+<path d="M63 383 L77 397" stroke="#b3283e" stroke-width="3"/>
+<path d="M63 397 L77 383" stroke="#b3283e" stroke-width="3"/>
+<path d="M355 443 L369 457" stroke="#b3283e" stroke-width="3"/>
+<path d="M355 457 L369 443" stroke="#b3283e" stroke-width="3"/>
+<text x="211" y="417" text-anchor="middle" fill="#096d58" font-size="14" font-weight="500">○ ループ可</text>
+</svg>

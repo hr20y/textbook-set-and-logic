@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">R/Z から単位円周への標準分解の幾何学的イメージと、剰余類集合間の well-defined 性の比較</title>
+<desc id="desc">差が整数の実数は単位円周上の同じ点に移る。法6から法2への自然な全射は定まるが、逆向きに同じ代表元をそのまま使うと値が定まらない。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M480 12 L480 449" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="240" y="32" text-anchor="middle" fill="#162c45" font-size="19" font-weight="700">(a) 標準分解　<tspan class="math" font-weight="400">ℝ → ℝ / ℤ → <tspan class="var">S</tspan>¹ ↪ ℝ²</tspan></text>
+<text x="720" y="32" text-anchor="middle" fill="#162c45" font-size="19" font-weight="700">(b) 剰余類集合間の well-defined 性</text>
+<path d="M37.0 101.0 L435.03 101.0" stroke="#51657a" stroke-width="1.8"/>
+<path d="M445 101 L434.03 106.05 L434.03 95.95 Z" fill="#51657a"/>
+<path d="M59 96 L59 107" stroke="#51657a" stroke-width="1.5"/>
+<text x="59" y="128" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400">−1</tspan></text>
+<path d="M178 96 L178 107" stroke="#51657a" stroke-width="1.5"/>
+<text x="178" y="128" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400">0</tspan></text>
+<path d="M297 96 L297 107" stroke="#51657a" stroke-width="1.5"/>
+<text x="297" y="128" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<path d="M416 96 L416 107" stroke="#51657a" stroke-width="1.5"/>
+<text x="416" y="128" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<path d="M89 101 q59.5 -52 119 0" stroke="#165ca6" stroke-width="2" stroke-linecap="round" fill="none" stroke-dasharray="5 4"/>
+<ellipse cx="89" cy="101" rx="6" ry="6" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<text x="89" y="65" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="500"><tspan class="math" font-weight="400">−0.75</tspan></text>
+<path d="M208 101 q59.5 -52 119 0" stroke="#165ca6" stroke-width="2" stroke-linecap="round" fill="none" stroke-dasharray="5 4"/>
+<ellipse cx="208" cy="101" rx="6" ry="6" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<text x="208" y="65" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="500"><tspan class="math" font-weight="400">0.25</tspan></text>
+<ellipse cx="327" cy="101" rx="6" ry="6" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<text x="327" y="65" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="500"><tspan class="math" font-weight="400">1.25</tspan></text>
+<text x="448" y="87" text-anchor="middle" fill="#162c45" font-size="18" font-weight="500"><tspan class="math" font-weight="400">ℝ</tspan></text>
+<path d="M117.0 134.0 L117.0 160.05" stroke="#096d58" stroke-width="3"/>
+<path d="M117 172 L111.04 159.05 L122.96 159.05 Z" fill="#096d58"/>
+<text x="172" y="158" text-anchor="middle" fill="#096d58" font-size="16" font-weight="500"><tspan class="math" font-weight="400">π</tspan>（全射）</text>
+<text x="117" y="197" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">ℝ / ℤ</tspan></text>
+<path d="M38 246 L196 246" stroke="#165ca6" stroke-width="4"/>
+<ellipse cx="38" cy="246" rx="6" ry="6" fill="#162c45" stroke="white" stroke-width="1.2"/>
+<text x="38" y="234" text-anchor="middle" fill="#162c45" font-size="16" font-weight="500">0</text>
+<ellipse cx="196" cy="246" rx="6" ry="6" fill="#162c45" stroke="white" stroke-width="1.2"/>
+<text x="196" y="234" text-anchor="middle" fill="#162c45" font-size="16" font-weight="500">1</text>
+<ellipse cx="77.5" cy="246" rx="7" ry="7" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<text x="90" y="231" text-anchor="middle" fill="#165ca6" font-size="16" font-weight="500"><tspan class="math" font-weight="400">[0.25]</tspan></text>
+<defs><marker id="tip51657a" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#51657a"/></marker></defs>
+<path d="M38 255 C41 302 193 302 196 255" stroke="#51657a" stroke-width="2" stroke-linecap="round" fill="none" stroke-dasharray="5 5" marker-end="url(#tip51657a)"/>
+<text x="117" y="317" text-anchor="middle" fill="#162c45" font-size="17" font-weight="500"><tspan class="math" font-weight="400">0 ∼ 1　[0] = [1]</tspan></text>
+<text x="117" y="343" text-anchor="middle" fill="#162c45" font-size="16" font-weight="500">閉区間の両端を同一視</text>
+<path d="M208.0 246.0 L286.05 246.0" stroke="#67409d" stroke-width="3"/>
+<path d="M298 246 L285.05 251.96 L285.05 240.04 Z" fill="#67409d"/>
+<text x="253" y="226" text-anchor="middle" fill="#67409d" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f̃</tspan></tspan></text>
+<text x="253" y="273" text-anchor="middle" fill="#67409d" font-size="16" font-weight="500">全単射</text>
+<ellipse cx="364" cy="240" rx="55" ry="55" fill="#edf5ff" stroke="#165ca6" stroke-width="2.3"/>
+<ellipse cx="364" cy="185" rx="7" ry="7" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<text x="364" y="167" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400">(0, 1)</tspan></text>
+<text x="364" y="247" text-anchor="middle" fill="#165ca6" font-size="23" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">S</tspan>¹</tspan></text>
+<path d="M364.0 302.0 L364.0 330.05" stroke="#ad470f" stroke-width="3"/>
+<path d="M364 342 L358.04 329.05 L369.96 329.05 Z" fill="#ad470f"/>
+<text x="411" y="326" text-anchor="middle" fill="#ad470f" font-size="16" font-weight="500"><tspan class="math" font-weight="400">ι</tspan>（単射）</text>
+<rect x="271" y="348" width="187" height="102" rx="7" fill="white" stroke="#cfdae6" stroke-width="1.8"/>
+<path d="M290.0 400.0 L432.36 400.0" stroke="#51657a" stroke-width="1.6"/>
+<path d="M442 400 L431.36 404.89 L431.36 395.11 Z" fill="#51657a"/>
+<path d="M364.0 442.0 L364.0 364.64" stroke="#51657a" stroke-width="1.6"/>
+<path d="M364 355 L368.89 365.64 L359.11 365.64 Z" fill="#51657a"/>
+<ellipse cx="364" cy="400" rx="31" ry="31" fill="none" stroke="#165ca6" stroke-width="2.2"/>
+<ellipse cx="364" cy="369" rx="5" ry="5" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<text x="425" y="379" text-anchor="middle" fill="#162c45" font-size="17" font-weight="500"><tspan class="math" font-weight="400">ℝ²</tspan></text>
+<text x="135" y="386" text-anchor="middle" fill="#162c45" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">x</tspan>) = (<tspan class="var">c</tspan><tspan class="var">o</tspan><tspan class="var">s</tspan> 2π<tspan class="var">x</tspan>, <tspan class="var">s</tspan><tspan class="var">i</tspan><tspan class="var">n</tspan> 2π<tspan class="var">x</tspan>)</tspan></text>
+<text x="135" y="421" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f̃</tspan>([0.25]) = (0, 1)</tspan></text>
+<rect x="493" y="49" width="454" height="38" rx="8" fill="#e6f7f1" stroke="none" stroke-width="1.8"/>
+<text x="720.0" y="73.61" text-anchor="middle" fill="#096d58" font-size="17" font-weight="600">○　<tspan class="math" font-weight="400"><tspan class="var">p</tspan>([<tspan class="var">a</tspan>]₆) = [<tspan class="var">a</tspan>]₂</tspan>　well-defined・全射</text>
+<text x="590" y="108" text-anchor="middle" fill="#162c45" font-size="18" font-weight="500"><tspan class="math" font-weight="400">ℤ / 6ℤ</tspan></text>
+<text x="831" y="108" text-anchor="middle" fill="#162c45" font-size="18" font-weight="500"><tspan class="math" font-weight="400">ℤ / 2ℤ</tspan></text>
+<rect x="551" y="115" width="78" height="63" rx="9" fill="#edf5ff" stroke="none" stroke-width="1.8"/>
+<rect x="793.0" y="125.0" width="76" height="42" rx="9" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="831" y="152.72" text-anchor="middle" fill="#165ca6" font-size="21" font-weight="500"><tspan class="math" font-weight="400">[0]₂</tspan></text>
+<text x="590" y="131" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="500"><tspan class="math" font-weight="400">[0]₆</tspan></text>
+<path d="M632.0 126.0 L780.88 135.36" stroke="#165ca6" stroke-width="1.9"/>
+<path d="M791 136 L779.57 140.41 L780.21 130.19 Z" fill="#165ca6"/>
+<text x="590" y="151" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="500"><tspan class="math" font-weight="400">[2]₆</tspan></text>
+<path d="M632.0 146.0 L780.87 146.0" stroke="#165ca6" stroke-width="1.9"/>
+<path d="M791 146 L779.87 151.12 L779.87 140.88 Z" fill="#165ca6"/>
+<text x="590" y="171" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="500"><tspan class="math" font-weight="400">[4]₆</tspan></text>
+<path d="M632.0 166.0 L780.88 156.64" stroke="#165ca6" stroke-width="1.9"/>
+<path d="M791 156 L780.21 161.81 L779.57 151.59 Z" fill="#165ca6"/>
+<rect x="551" y="183" width="78" height="63" rx="9" fill="#e6f7f1" stroke="none" stroke-width="1.8"/>
+<rect x="793.0" y="193.0" width="76" height="42" rx="9" fill="#e6f7f1" stroke="#096d58" stroke-width="1.8"/>
+<text x="831" y="220.72" text-anchor="middle" fill="#096d58" font-size="21" font-weight="500"><tspan class="math" font-weight="400">[1]₂</tspan></text>
+<text x="590" y="199" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400">[1]₆</tspan></text>
+<path d="M632.0 194.0 L780.88 203.36" stroke="#096d58" stroke-width="1.9"/>
+<path d="M791 204 L779.57 208.41 L780.21 198.19 Z" fill="#096d58"/>
+<text x="590" y="219" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400">[3]₆</tspan></text>
+<path d="M632.0 214.0 L780.87 214.0" stroke="#096d58" stroke-width="1.9"/>
+<path d="M791 214 L779.87 219.12 L779.87 208.88 Z" fill="#096d58"/>
+<text x="590" y="239" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400">[5]₆</tspan></text>
+<path d="M632.0 234.0 L780.88 224.64" stroke="#096d58" stroke-width="1.9"/>
+<path d="M791 224 L780.21 229.81 L779.57 219.59 Z" fill="#096d58"/>
+<text x="720" y="269" text-anchor="middle" fill="#096d58" font-size="16" font-weight="500">差が6の倍数なら、差は2の倍数</text>
+<rect x="493" y="281" width="454" height="36" rx="8" fill="#ffedf0" stroke="none" stroke-width="1.8"/>
+<text x="720.0" y="304.61" text-anchor="middle" fill="#b3283e" font-size="17" font-weight="600">×　<tspan class="math" font-weight="400">[<tspan class="var">a</tspan>]₂ ↦ [<tspan class="var">a</tspan>]₆</tspan>　代表元によって値が異なる</text>
+<text x="602" y="365" text-anchor="middle" fill="#b3283e" font-size="19" font-weight="500"><tspan class="math" font-weight="400">[0]₂ = [2]₂ = [4]₂</tspan></text>
+<defs><marker id="tipb3283e" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#b3283e"/></marker></defs>
+<path d="M693 359 L837 335" stroke="#b3283e" stroke-width="1.9" stroke-linecap="round" fill="none" stroke-dasharray="5 5" marker-end="url(#tipb3283e)"/>
+<text x="866" y="341" text-anchor="middle" fill="#b3283e" font-size="18" font-weight="500"><tspan class="math" font-weight="400">[0]₆</tspan></text>
+<path d="M693 359 L837 359" stroke="#b3283e" stroke-width="1.9" stroke-linecap="round" fill="none" stroke-dasharray="5 5" marker-end="url(#tipb3283e)"/>
+<text x="866" y="365" text-anchor="middle" fill="#b3283e" font-size="18" font-weight="500"><tspan class="math" font-weight="400">[2]₆</tspan></text>
+<path d="M693 359 L837 383" stroke="#b3283e" stroke-width="1.9" stroke-linecap="round" fill="none" stroke-dasharray="5 5" marker-end="url(#tipb3283e)"/>
+<text x="866" y="389" text-anchor="middle" fill="#b3283e" font-size="18" font-weight="500"><tspan class="math" font-weight="400">[4]₆</tspan></text>
+<path d="M757 350 L775 368" stroke="#b3283e" stroke-width="3"/>
+<path d="M757 368 L775 350" stroke="#b3283e" stroke-width="3"/>
+<rect x="494" y="404" width="452" height="42" rx="8" fill="#edf5ff" stroke="none" stroke-width="1.8"/>
+<text x="720.0" y="430.28" text-anchor="middle" fill="#165ca6" font-size="16" font-weight="600"><tspan class="math" font-weight="400">[<tspan class="var">a</tspan>]₂ ↦ [3<tspan class="var">a</tspan>]₆</tspan> は単射　<tspan class="math" font-weight="400">[0]₂ ↦ [0]₆,　[1]₂ ↦ [3]₆</tspan></text>
+</svg>

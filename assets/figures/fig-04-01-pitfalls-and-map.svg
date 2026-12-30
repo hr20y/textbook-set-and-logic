@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">対称律と反対称律の独立性・孤立点による誤証明の反例・次節以降への展開マップ</title>
+<desc id="desc">対称律と反対称律には4通りの組合せがある。孤立点があると対称律と推移律だけでは反射律は導けない。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M320 11 L320 466" stroke="#cfdae6" stroke-width="1.5"/>
+<path d="M640 11 L640 466" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="160" y="32" text-anchor="middle" fill="#162c45" font-size="19" font-weight="700">(a) 対称律と反対称律の4分類</text>
+<text x="480" y="32" text-anchor="middle" fill="#162c45" font-size="19" font-weight="700">(b) 対称＋推移 <tspan class="math" font-weight="400">⇏</tspan> 反射</text>
+<text x="800" y="32" text-anchor="middle" fill="#162c45" font-size="19" font-weight="700">(c) 第4章の展開マップ</text>
+<rect x="12" y="54" width="296" height="271" rx="12" fill="white" stroke="#cfdae6" stroke-width="1.8"/>
+<text x="160" y="82" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan> = {1, 2, 3}</tspan></text>
+<ellipse cx="109" cy="195" rx="90" ry="90" fill="#edf5ff" stroke="none" stroke-width="1.6"/>
+<text x="89" y="150" text-anchor="middle" fill="#165ca6" font-size="16" font-weight="700">対称的</text>
+<ellipse cx="211" cy="195" rx="90" ry="90" fill="#e6f7f1" stroke="none" stroke-width="1.6"/>
+<text x="231" y="150" text-anchor="middle" fill="#096d58" font-size="16" font-weight="700">反対称的</text>
+<ellipse cx="109" cy="195" rx="90" ry="90" fill="none" stroke="#165ca6" stroke-width="1.6"/>
+<ellipse cx="211" cy="195" rx="90" ry="90" fill="none" stroke="#096d58" stroke-width="1.6"/>
+<text x="160" y="192" text-anchor="middle" fill="#162c45" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">R</tspan>₁ = Δ<tspan font-size="74%" baseline-shift="sub"><tspan class="var">X</tspan></tspan></tspan></text>
+<text x="160" y="223" text-anchor="middle" fill="#162c45" font-size="20" font-weight="500"><tspan class="math" font-weight="400">∅</tspan></text>
+<text x="71" y="185" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">R</tspan>₂ =</tspan></text>
+<text x="71" y="208" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="500"><tspan class="math" font-weight="400">{(1, 2),</tspan></text>
+<text x="71" y="231" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="500"><tspan class="math" font-weight="400">(2, 1)}</tspan></text>
+<text x="249" y="192" text-anchor="middle" fill="#096d58" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">R</tspan>₃ =</tspan></text>
+<text x="249" y="219" text-anchor="middle" fill="#096d58" font-size="18" font-weight="500"><tspan class="math" font-weight="400">{(1, 2)}</tspan></text>
+<text x="160" y="312" text-anchor="middle" fill="#162c45" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">R</tspan>₄ = {(1, 2), (2, 1), (1, 3)}</tspan></text>
+<rect x="13" y="340" width="294" height="42" rx="8" fill="#f4f7fb" stroke="none" stroke-width="1.8"/>
+<text x="160.0" y="366.94" text-anchor="middle" fill="#162c45" font-size="18" font-weight="600"><tspan class="math" font-weight="400"><tspan class="var">R</tspan> ⊆ Δ<tspan font-size="74%" baseline-shift="sub"><tspan class="var">X</tspan></tspan> ⇒</tspan> 推移的</text>
+<text x="160" y="416" text-anchor="middle" fill="#162c45" font-size="17" font-weight="500">2元集合では両円の外側が空</text>
+<text x="160" y="450" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="700">全4通りには3元以上が必要</text>
+<text x="480" y="85" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan> = {1, 2},　<tspan class="var">R</tspan> = {(1, 1)}</tspan></text>
+<g transform="translate(411 183) rotate(360)">
+<defs><marker id="tip165ca6" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#165ca6"/></marker></defs>
+<path d="M-9 -19 C-44 -59 44 -59 9 -19" stroke="#165ca6" stroke-width="2.3" stroke-linecap="round" fill="none" marker-end="url(#tip165ca6)"/>
+</g>
+<ellipse cx="411" cy="183" rx="22" ry="22" fill="#edf5ff" stroke="#165ca6" stroke-width="2"/>
+<text x="411" y="189" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<rect x="505" y="138" width="86" height="90" rx="13" fill="#ffedf0" stroke="#b3283e" stroke-width="1.8" stroke-dasharray="7 5"/>
+<ellipse cx="548" cy="183" rx="22" ry="22" fill="white" stroke="#b3283e" stroke-width="2"/>
+<text x="548" y="189" text-anchor="middle" fill="#b3283e" font-size="19" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<text x="480" y="266" text-anchor="middle" fill="#b3283e" font-size="17" font-weight="700">孤立点 <tspan class="math" font-weight="400">2</tspan> では <tspan class="math" font-weight="400">∃<tspan class="var">y</tspan>,　2 <tspan class="var">R</tspan> <tspan class="var">y</tspan></tspan> が偽</text>
+<text x="480" y="302" text-anchor="middle" fill="#b3283e" font-size="18" font-weight="500"><tspan class="math" font-weight="400">(2, 2) ∉ <tspan class="var">R</tspan></tspan>　反射律が不成立</text>
+<rect x="335" y="340" width="290" height="120" rx="12" fill="#e6f7f1" stroke="none" stroke-width="1.8"/>
+<text x="480" y="369" text-anchor="middle" fill="#096d58" font-size="17" font-weight="700">対称律 ＋ 推移律 ＋ 左全域性</text>
+<text x="480" y="404" text-anchor="middle" fill="#096d58" font-size="19" font-weight="500"><tspan class="math" font-weight="400">∀<tspan class="var">x</tspan> ∈ <tspan class="var">X</tspan>,　∃<tspan class="var">y</tspan> ∈ <tspan class="var">X</tspan>,　<tspan class="var">x</tspan> <tspan class="var">R</tspan> <tspan class="var">y</tspan></tspan></text>
+<text x="480" y="440" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500">この3条件から反射律が従う</text>
+<rect x="661" y="73" width="278" height="59" rx="8" fill="#f4f7fb" stroke="none" stroke-width="1.8"/>
+<text x="800.0" y="109.43" text-anchor="middle" fill="#162c45" font-size="21" font-weight="600">反射律 ＋ 推移律</text>
+<path d="M800 133 V157 H725 V183" stroke="#165ca6" stroke-width="2.4" stroke-linecap="round" fill="none" marker-end="url(#tip165ca6)"/>
+<text x="725" y="208" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="700">＋ 対称律</text>
+<rect x="660" y="228" width="130" height="232" rx="12" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="725" y="263" text-anchor="middle" fill="#165ca6" font-size="21" font-weight="700">同値関係</text>
+<text x="725" y="291" text-anchor="middle" fill="#165ca6" font-size="16" font-weight="500">4.2〜4.3 節</text>
+<path d="M676 305 L774 305" stroke="#165ca6" stroke-width="1.5"/>
+<text x="725" y="335" text-anchor="middle" fill="#162c45" font-size="18" font-weight="500">同値類</text>
+<text x="725" y="369" text-anchor="middle" fill="#162c45" font-size="18" font-weight="500">商集合</text>
+<text x="725" y="403" text-anchor="middle" fill="#162c45" font-size="18" font-weight="500">分割</text>
+<text x="725" y="437" text-anchor="middle" fill="#162c45" font-size="18" font-weight="500">普遍性</text>
+<defs><marker id="tip096d58" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#096d58"/></marker></defs>
+<path d="M800 133 V157 H875 V183" stroke="#096d58" stroke-width="2.4" stroke-linecap="round" fill="none" marker-end="url(#tip096d58)"/>
+<text x="875" y="208" text-anchor="middle" fill="#096d58" font-size="18" font-weight="700">＋ 反対称律</text>
+<rect x="810" y="228" width="130" height="232" rx="12" fill="#e6f7f1" stroke="#096d58" stroke-width="1.8"/>
+<text x="875" y="263" text-anchor="middle" fill="#096d58" font-size="21" font-weight="700">順序関係</text>
+<text x="875" y="291" text-anchor="middle" fill="#096d58" font-size="16" font-weight="500">4.4 節</text>
+<path d="M826 305 L924 305" stroke="#096d58" stroke-width="1.5"/>
+<text x="875" y="335" text-anchor="middle" fill="#162c45" font-size="18" font-weight="500">半順序</text>
+<text x="875" y="369" text-anchor="middle" fill="#162c45" font-size="18" font-weight="500">全順序</text>
+<text x="875" y="403" text-anchor="middle" fill="#162c45" font-size="18" font-weight="500">上限</text>
+<text x="875" y="437" text-anchor="middle" fill="#162c45" font-size="18" font-weight="500">整列集合</text>
+</svg>

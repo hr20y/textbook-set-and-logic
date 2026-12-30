@@ -90,10 +90,10 @@
 
 | 節 | タイトル | ファイルパス | 学習目標・扱う内容 | ステータス |
 |---|---|---|---|---|
-| 4.1 | 二項関係の基本性質 | `chapters/04_relations/_04_01_binary_relations.md` | 二項関係の定義、反射律・対称律・反対称律・推移律 | `[w]` |
-| 4.2 | 同値関係と商集合 | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` | 同値関係、同値類、商集合、集合の分割との一対一対応 | `[w]` |
-| 4.3 | 商集合の普遍性と写像の分解 | `chapters/04_relations/_04_03_universal_property_of_quotients.md` | 標準射影、well-defined性、商集合からの写像の誘導定理、写像の標準分解 | `[w]` |
-| 4.4 | 順序関係と順序集合 | `chapters/04_relations/_04_04_order_relations.md` | 半順序・全順序、最大/最小・極大/極小、上界/下界・上限/下限、整列集合 | `[w]` |
+| 4.1 | 二項関係の基本性質 | `chapters/04_relations/_04_01_binary_relations.md` | 二項関係の定義、反射律・対称律・反対称律・推移律 | `[x]` |
+| 4.2 | 同値関係と商集合 | `chapters/04_relations/_04_02_equivalence_relations_and_quotients.md` | 同値関係、同値類、商集合、集合の分割との一対一対応 | `[x]` |
+| 4.3 | 商集合の普遍性と写像の分解 | `chapters/04_relations/_04_03_universal_property_of_quotients.md` | 標準射影、well-defined性、商集合からの写像の誘導定理、写像の標準分解 | `[x]` |
+| 4.4 | 順序関係と順序集合 | `chapters/04_relations/_04_04_order_relations.md` | 半順序・全順序、最大/最小・極大/極小、上界/下界・上限/下限、整列集合 | `[x]` |
 
 ### 第5章: 濃度（`chapters/05_cardinality/05_cardinality.md`）｜章レビュー: `[ ]` 未実施
 

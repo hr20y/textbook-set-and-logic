@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">代表的な半順序集合のハッセ図と鎖、および直積順序と辞書式順序の比較</title>
+<desc id="desc">上向きの経路は順序を表す。べき集合の鎖を青で示す。12の約数では2から12への経路は2本ある。直積順序で比較不能な (1, 2) と (2, 1) は辞書式順序では比較できる。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M320 11 L320 466" stroke="#cfdae6" stroke-width="1.5"/>
+<path d="M640 11 L640 466" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="160" y="32" text-anchor="middle" fill="#162c45" font-size="19" font-weight="700">(a) べき集合と鎖</text>
+<text x="480" y="32" text-anchor="middle" fill="#162c45" font-size="19" font-weight="700">(b) 整除順序　<tspan class="math" font-weight="400">(<tspan class="var">D</tspan><tspan font-size="74%" baseline-shift="sub">12</tspan>, ∣)</tspan></text>
+<text x="800" y="32" text-anchor="middle" fill="#162c45" font-size="19" font-weight="700">(c) 直積順序と辞書式順序</text>
+<text x="160" y="68" text-anchor="middle" fill="#162c45" font-size="20" font-weight="500"><tspan class="math" font-weight="400">(𝒫({1, 2, 3}), ⊆)</tspan></text>
+<path d="M58 260 L160 185" stroke="white" stroke-width="8"/>
+<path d="M58 260 L160 185" stroke="#51657a" stroke-width="2.2"/>
+<path d="M160 185 L160 110" stroke="white" stroke-width="8"/>
+<path d="M160 185 L160 110" stroke="#51657a" stroke-width="2.2"/>
+<path d="M160 260 L58 185" stroke="white" stroke-width="8"/>
+<path d="M160 260 L58 185" stroke="#51657a" stroke-width="2.2"/>
+<path d="M160 260 L262 185" stroke="white" stroke-width="8"/>
+<path d="M160 260 L262 185" stroke="#51657a" stroke-width="2.2"/>
+<path d="M160 335 L160 260" stroke="white" stroke-width="8"/>
+<path d="M160 335 L160 260" stroke="#51657a" stroke-width="2.2"/>
+<path d="M160 335 L262 260" stroke="white" stroke-width="8"/>
+<path d="M160 335 L262 260" stroke="#51657a" stroke-width="2.2"/>
+<path d="M262 185 L160 110" stroke="white" stroke-width="8"/>
+<path d="M262 185 L160 110" stroke="#51657a" stroke-width="2.2"/>
+<path d="M262 260 L160 185" stroke="white" stroke-width="8"/>
+<path d="M262 260 L160 185" stroke="#51657a" stroke-width="2.2"/>
+<path d="M262 260 L262 185" stroke="white" stroke-width="8"/>
+<path d="M262 260 L262 185" stroke="#51657a" stroke-width="2.2"/>
+<path d="M58 185 L160 110" stroke="white" stroke-width="8"/>
+<path d="M58 185 L160 110" stroke="#165ca6" stroke-width="4.4"/>
+<path d="M58 260 L58 185" stroke="white" stroke-width="8"/>
+<path d="M58 260 L58 185" stroke="#165ca6" stroke-width="4.4"/>
+<path d="M160 335 L58 260" stroke="white" stroke-width="8"/>
+<path d="M160 335 L58 260" stroke="#165ca6" stroke-width="4.4"/>
+<rect x="130.0" y="316.5" width="60" height="37" rx="9" fill="#edf5ff" stroke="#165ca6" stroke-width="2.8"/>
+<text x="160" y="340.76" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400">∅</tspan></text>
+<rect x="28.0" y="241.5" width="60" height="37" rx="9" fill="#edf5ff" stroke="#165ca6" stroke-width="2.8"/>
+<text x="58" y="265.76" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400">{1}</tspan></text>
+<rect x="130.0" y="241.5" width="60" height="37" rx="9" fill="#f4f7fb" stroke="#51657a" stroke-width="1.6"/>
+<text x="160" y="265.76" text-anchor="middle" fill="#162c45" font-size="18" font-weight="500"><tspan class="math" font-weight="400">{2}</tspan></text>
+<rect x="232.0" y="241.5" width="60" height="37" rx="9" fill="#f4f7fb" stroke="#51657a" stroke-width="1.6"/>
+<text x="262" y="265.76" text-anchor="middle" fill="#162c45" font-size="18" font-weight="500"><tspan class="math" font-weight="400">{3}</tspan></text>
+<rect x="15.0" y="166.5" width="86" height="37" rx="9" fill="#edf5ff" stroke="#165ca6" stroke-width="2.8"/>
+<text x="58" y="190.76" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400">{1, 2}</tspan></text>
+<rect x="117.0" y="166.5" width="86" height="37" rx="9" fill="#f4f7fb" stroke="#51657a" stroke-width="1.6"/>
+<text x="160" y="190.76" text-anchor="middle" fill="#162c45" font-size="18" font-weight="500"><tspan class="math" font-weight="400">{1, 3}</tspan></text>
+<rect x="219.0" y="166.5" width="86" height="37" rx="9" fill="#f4f7fb" stroke="#51657a" stroke-width="1.6"/>
+<text x="262" y="190.76" text-anchor="middle" fill="#162c45" font-size="18" font-weight="500"><tspan class="math" font-weight="400">{2, 3}</tspan></text>
+<rect x="117.0" y="91.5" width="86" height="37" rx="9" fill="#edf5ff" stroke="#165ca6" stroke-width="2.8"/>
+<text x="160" y="115.76" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400">{1, 2, 3}</tspan></text>
+<rect x="13" y="366" width="294" height="42" rx="8" fill="#edf5ff" stroke="none" stroke-width="1.8"/>
+<text x="160.0" y="392.61" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="600">鎖 <tspan class="math" font-weight="400"><tspan class="var">C</tspan></tspan>（全順序な部分集合）</text>
+<text x="160" y="434" text-anchor="middle" fill="#b3283e" font-size="17" font-weight="500"><tspan class="math" font-weight="400">{1}</tspan> と <tspan class="math" font-weight="400">{2}</tspan> は比較不能</text>
+<text x="160" y="461" text-anchor="middle" fill="#b3283e" font-size="16" font-weight="500"><tspan class="math" font-weight="400">{1} ⊈ {2}</tspan> かつ <tspan class="math" font-weight="400">{2} ⊈ {1}</tspan></text>
+<text x="480" y="68" text-anchor="middle" fill="#162c45" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">D</tspan><tspan font-size="74%" baseline-shift="sub">12</tspan> = {1, 2, 3, 4, 6, 12}</tspan></text>
+<path d="M378 260 L446 185" stroke="white" stroke-width="8"/>
+<path d="M378 260 L446 185" stroke="#51657a" stroke-width="2.2"/>
+<path d="M446 185 L514 110" stroke="white" stroke-width="8"/>
+<path d="M446 185 L514 110" stroke="#51657a" stroke-width="2.2"/>
+<path d="M446 335 L378 260" stroke="white" stroke-width="8"/>
+<path d="M446 335 L378 260" stroke="#51657a" stroke-width="2.2"/>
+<path d="M446 335 L514 260" stroke="white" stroke-width="8"/>
+<path d="M446 335 L514 260" stroke="#51657a" stroke-width="2.2"/>
+<path d="M514 260 L446 185" stroke="white" stroke-width="8"/>
+<path d="M514 260 L446 185" stroke="#51657a" stroke-width="2.2"/>
+<path d="M514 260 L582 185" stroke="white" stroke-width="8"/>
+<path d="M514 260 L582 185" stroke="#51657a" stroke-width="2.2"/>
+<path d="M582 185 L514 110" stroke="white" stroke-width="8"/>
+<path d="M582 185 L514 110" stroke="#51657a" stroke-width="2.2"/>
+<rect x="421.0" y="317.0" width="50" height="36" rx="9" fill="#f4f7fb" stroke="#51657a" stroke-width="1.8"/>
+<text x="446" y="341.72" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<rect x="489.0" y="242.0" width="50" height="36" rx="9" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="514" y="266.72" text-anchor="middle" fill="#165ca6" font-size="21" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<rect x="353.0" y="242.0" width="50" height="36" rx="9" fill="#f4f7fb" stroke="#51657a" stroke-width="1.8"/>
+<text x="378" y="266.72" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">3</tspan></text>
+<rect x="557.0" y="167.0" width="50" height="36" rx="9" fill="#f4f7fb" stroke="#51657a" stroke-width="1.8"/>
+<text x="582" y="191.72" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">4</tspan></text>
+<rect x="421.0" y="167.0" width="50" height="36" rx="9" fill="#f4f7fb" stroke="#51657a" stroke-width="1.8"/>
+<text x="446" y="191.72" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400">6</tspan></text>
+<rect x="489.0" y="92.0" width="50" height="36" rx="9" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="514" y="116.72" text-anchor="middle" fill="#165ca6" font-size="21" font-weight="500"><tspan class="math" font-weight="400">12</tspan></text>
+<rect x="333" y="366" width="294" height="42" rx="8" fill="#edf5ff" stroke="none" stroke-width="1.8"/>
+<text x="480.0" y="392.61" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="600"><tspan class="math" font-weight="400">2 ∣ 12</tspan> を示す上向きの経路</text>
+<text x="480" y="435" text-anchor="middle" fill="#162c45" font-size="20" font-weight="500"><tspan class="math" font-weight="400">2 → 6 → 12</tspan></text>
+<text x="480" y="461" text-anchor="middle" fill="#162c45" font-size="20" font-weight="500"><tspan class="math" font-weight="400">2 → 4 → 12</tspan></text>
+<text x="800" y="68" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="700">直積順序　<tspan class="math" font-weight="400">≤<tspan font-size="74%" baseline-shift="sub"><tspan class="var">p</tspan><tspan class="var">r</tspan><tspan class="var">o</tspan><tspan class="var">d</tspan></tspan></tspan>（半順序）</text>
+<path d="M707 160 L800 98" stroke="white" stroke-width="8"/>
+<path d="M707 160 L800 98" stroke="#51657a" stroke-width="2.2"/>
+<path d="M800 222 L707 160" stroke="white" stroke-width="8"/>
+<path d="M800 222 L707 160" stroke="#51657a" stroke-width="2.2"/>
+<path d="M800 222 L893 160" stroke="white" stroke-width="8"/>
+<path d="M800 222 L893 160" stroke="#51657a" stroke-width="2.2"/>
+<path d="M893 160 L800 98" stroke="white" stroke-width="8"/>
+<path d="M893 160 L800 98" stroke="#51657a" stroke-width="2.2"/>
+<path d="M743 160 H857" stroke="#b3283e" stroke-width="2" stroke-linecap="round" fill="none" stroke-dasharray="3 4"/>
+<rect x="762" y="146" width="76" height="27" rx="12" fill="white" stroke="none" stroke-width="1.8"/>
+<text x="800" y="165" text-anchor="middle" fill="#b3283e" font-size="15" font-weight="500">比較不能</text>
+<rect x="764.5" y="206.0" width="71" height="32" rx="9" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="800" y="227.76" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400">(1, 1)</tspan></text>
+<rect x="671.5" y="144.0" width="71" height="32" rx="9" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="707" y="165.76" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400">(1, 2)</tspan></text>
+<rect x="857.5" y="144.0" width="71" height="32" rx="9" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="893" y="165.76" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400">(2, 1)</tspan></text>
+<rect x="764.5" y="82.0" width="71" height="32" rx="9" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="800" y="103.76" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400">(2, 2)</tspan></text>
+<path d="M659 250 L941 250" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="800" y="277" text-anchor="middle" fill="#096d58" font-size="17" font-weight="700">辞書式順序　<tspan class="math" font-weight="400">≤<tspan font-size="74%" baseline-shift="sub"><tspan class="var">l</tspan><tspan class="var">e</tspan><tspan class="var">x</tspan></tspan></tspan>（全順序）</text>
+<path d="M800 354 L800 307" stroke="white" stroke-width="8"/>
+<path d="M800 354 L800 307" stroke="#096d58" stroke-width="4.4"/>
+<path d="M800 401 L800 354" stroke="white" stroke-width="8"/>
+<path d="M800 401 L800 354" stroke="#096d58" stroke-width="4.4"/>
+<path d="M800 448 L800 401" stroke="white" stroke-width="8"/>
+<path d="M800 448 L800 401" stroke="#096d58" stroke-width="4.4"/>
+<rect x="757.0" y="432.5" width="86" height="31" rx="9" fill="#e6f7f1" stroke="#096d58" stroke-width="1.8"/>
+<text x="800" y="453.76" text-anchor="middle" fill="#096d58" font-size="18" font-weight="500"><tspan class="math" font-weight="400">(1, 1)</tspan></text>
+<rect x="757.0" y="385.5" width="86" height="31" rx="9" fill="#e6f7f1" stroke="#096d58" stroke-width="1.8"/>
+<text x="800" y="406.76" text-anchor="middle" fill="#096d58" font-size="18" font-weight="500"><tspan class="math" font-weight="400">(1, 2)</tspan></text>
+<rect x="757.0" y="338.5" width="86" height="31" rx="9" fill="#e6f7f1" stroke="#096d58" stroke-width="1.8"/>
+<text x="800" y="359.76" text-anchor="middle" fill="#096d58" font-size="18" font-weight="500"><tspan class="math" font-weight="400">(2, 1)</tspan></text>
+<rect x="757.0" y="291.5" width="86" height="31" rx="9" fill="#e6f7f1" stroke="#096d58" stroke-width="1.8"/>
+<text x="800" y="312.76" text-anchor="middle" fill="#096d58" font-size="18" font-weight="500"><tspan class="math" font-weight="400">(2, 2)</tspan></text>
+</svg>

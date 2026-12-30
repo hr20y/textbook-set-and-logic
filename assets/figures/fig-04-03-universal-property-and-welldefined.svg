@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">商集合の普遍性の可換図式と、well-defined 性の成立・破綻の視覚的比較</title>
+<desc id="desc">同じ同値類の元がすべて同じ値に移るとき、代表元に依存しない写像が一意に定まる。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M480 12 L480 468" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="240" y="32" text-anchor="middle" fill="#162c45" font-size="20" font-weight="700">(a) 商集合の普遍性</text>
+<text x="720" y="32" text-anchor="middle" fill="#162c45" font-size="20" font-weight="700">(b) 代表元の選び方と well-defined 性</text>
+<path d="M14 256 L466 256" stroke="#cfdae6" stroke-width="1.5"/>
+<path d="M495 256 L946 256" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="82" y="98" text-anchor="middle" fill="#162c45" font-size="26" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan></tspan></text>
+<text x="390" y="98" text-anchor="middle" fill="#162c45" font-size="26" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">Y</tspan></tspan></text>
+<text x="82" y="187" text-anchor="middle" fill="#162c45" font-size="25" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan> / <tspan class="var">R</tspan></tspan></text>
+<path d="M105.0 90.0 L355.38 90.0" stroke="#165ca6" stroke-width="2.8"/>
+<path d="M367 90 L354.38 95.81 L354.38 84.19 Z" fill="#165ca6"/>
+<text x="236" y="74" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan></tspan>　<tspan class="math" font-weight="400"><tspan class="var">R</tspan> ⊆ <tspan class="var">R</tspan><tspan font-size="74%" baseline-shift="sub"><tspan class="var">f</tspan></tspan></tspan>（整合的）</text>
+<path d="M82.0 109.0 L82.0 149.38" stroke="#096d58" stroke-width="2.8"/>
+<path d="M82 161 L76.19 148.38 L87.81 148.38 Z" fill="#096d58"/>
+<text x="56" y="137" text-anchor="middle" fill="#096d58" font-size="21" font-weight="500"><tspan class="math" font-weight="400">π<tspan font-size="74%" baseline-shift="sub"><tspan class="var">R</tspan></tspan></tspan></text>
+<text x="119" y="141" text-anchor="middle" fill="#096d58" font-size="16" font-weight="500">全射</text>
+<defs><marker id="tip67409d" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#67409d"/></marker></defs>
+<path d="M128 180 L369 103" stroke="#67409d" stroke-width="2.8" stroke-linecap="round" fill="none" stroke-dasharray="7 6" marker-end="url(#tip67409d)"/>
+<text x="276" y="166" text-anchor="middle" fill="#67409d" font-size="22" font-weight="500"><tspan class="math" font-weight="400">∃! <tspan class="var">f̄</tspan></tspan></text>
+<rect x="29" y="205" width="422" height="41" rx="8" fill="#f4f7fb" stroke="none" stroke-width="1.8"/>
+<text x="240.0" y="232.43" text-anchor="middle" fill="#67409d" font-size="21" font-weight="600"><tspan class="math" font-weight="400"><tspan class="var">f̄</tspan> ∘ π<tspan font-size="74%" baseline-shift="sub"><tspan class="var">R</tspan></tspan> = <tspan class="var">f</tspan></tspan></text>
+<text x="82" y="309" text-anchor="middle" fill="#162c45" font-size="26" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan></tspan></text>
+<text x="390" y="309" text-anchor="middle" fill="#162c45" font-size="26" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">Y</tspan></tspan></text>
+<text x="82" y="398" text-anchor="middle" fill="#162c45" font-size="25" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan> / <tspan class="var">R</tspan></tspan></text>
+<path d="M105.0 301.0 L355.38 301.0" stroke="#165ca6" stroke-width="2.8"/>
+<path d="M367 301 L354.38 306.81 L354.38 295.19 Z" fill="#165ca6"/>
+<text x="236" y="285" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan></tspan>　<tspan class="math" font-weight="400"><tspan class="var">R</tspan> ⊆ <tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="super">∗</tspan>(<tspan class="var">S</tspan>)</tspan></text>
+<path d="M82.0 320.0 L82.0 360.38" stroke="#096d58" stroke-width="2.8"/>
+<path d="M82 372 L76.19 359.38 L87.81 359.38 Z" fill="#096d58"/>
+<text x="56" y="348" text-anchor="middle" fill="#096d58" font-size="21" font-weight="500"><tspan class="math" font-weight="400">π<tspan font-size="74%" baseline-shift="sub"><tspan class="var">R</tspan></tspan></tspan></text>
+<text x="119" y="352" text-anchor="middle" fill="#096d58" font-size="16" font-weight="500">全射</text>
+<text x="390" y="398" text-anchor="middle" fill="#162c45" font-size="25" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">Y</tspan> / <tspan class="var">S</tspan></tspan></text>
+<path d="M390.0 320.0 L390.0 360.38" stroke="#096d58" stroke-width="2.8"/>
+<path d="M390 372 L384.19 359.38 L395.81 359.38 Z" fill="#096d58"/>
+<text x="419" y="348" text-anchor="middle" fill="#096d58" font-size="21" font-weight="500"><tspan class="math" font-weight="400">π<tspan font-size="74%" baseline-shift="sub"><tspan class="var">S</tspan></tspan></tspan></text>
+<path d="M128 390 H344" stroke="#67409d" stroke-width="2.8" stroke-linecap="round" fill="none" stroke-dasharray="7 6" marker-end="url(#tip67409d)"/>
+<text x="236" y="376" text-anchor="middle" fill="#67409d" font-size="22" font-weight="500"><tspan class="math" font-weight="400">∃! <tspan class="var">f̄</tspan></tspan></text>
+<rect x="29" y="416" width="422" height="41" rx="8" fill="#f4f7fb" stroke="none" stroke-width="1.8"/>
+<text x="240.0" y="443.43" text-anchor="middle" fill="#67409d" font-size="21" font-weight="600"><tspan class="math" font-weight="400"><tspan class="var">f̄</tspan> ∘ π<tspan font-size="74%" baseline-shift="sub"><tspan class="var">R</tspan></tspan> = π<tspan font-size="74%" baseline-shift="sub"><tspan class="var">S</tspan></tspan> ∘ <tspan class="var">f</tspan></tspan></text>
+<rect x="500" y="49" width="440" height="36" rx="8" fill="#edf5ff" stroke="none" stroke-width="1.8"/>
+<text x="720.0" y="72.94" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="600">○ well-defined　<tspan class="math" font-weight="400"><tspan class="var">R</tspan> ⊆ <tspan class="var">R</tspan><tspan font-size="74%" baseline-shift="sub"><tspan class="var">f</tspan></tspan></tspan></text>
+<rect x="536" y="98" width="113" height="65" rx="17" fill="#edf5ff" stroke="#165ca6" stroke-width="1.6" stroke-dasharray="7 5"/>
+<text x="517" y="135" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan></tspan></text>
+<text x="920" y="135" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">Y</tspan></tspan></text>
+<ellipse cx="847" cy="131" rx="52" ry="38" fill="#f4f7fb" stroke="#51657a" stroke-width="1.8"/>
+<text x="588" y="121" text-anchor="middle" fill="#165ca6" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan><tspan font-size="74%" baseline-shift="sub">1</tspan></tspan></text>
+<path d="M616.0 115.0 L808.39 127.32" stroke="#165ca6" stroke-width="2.2"/>
+<path d="M819 128 L807.05 132.60 L807.74 121.92 Z" fill="#165ca6"/>
+<text x="588" y="152" text-anchor="middle" fill="#165ca6" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan><tspan font-size="74%" baseline-shift="sub">2</tspan></tspan></text>
+<path d="M616.0 146.0 L808.39 133.68" stroke="#165ca6" stroke-width="2.2"/>
+<path d="M819 133 L807.74 139.08 L807.05 128.40 Z" fill="#165ca6"/>
+<text x="716" y="107" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan></tspan></text>
+<text x="847" y="136" text-anchor="middle" fill="#165ca6" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan></tspan></text>
+<text x="580" y="196" text-anchor="middle" fill="#67409d" font-size="17" font-weight="500"><tspan class="math" font-weight="400">[<tspan class="var">x</tspan>₁] ∈ <tspan class="var">X</tspan> / <tspan class="var">R</tspan></tspan></text>
+<path d="M650.0 190.0 L811.37 190.0" stroke="#67409d" stroke-width="2.2"/>
+<path d="M822 190 L810.37 195.35 L810.37 184.65 Z" fill="#67409d"/>
+<text x="736" y="179" text-anchor="middle" fill="#67409d" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f̄</tspan></tspan></text>
+<text x="847" y="196" text-anchor="middle" fill="#67409d" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan></tspan></text>
+<text x="720" y="234" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">x</tspan>₁) = <tspan class="var">f</tspan>(<tspan class="var">x</tspan>₂)</tspan>　代表元によらず値が一つに定まる</text>
+<rect x="500" y="260" width="440" height="36" rx="8" fill="#ffedf0" stroke="none" stroke-width="1.8"/>
+<text x="720.0" y="283.94" text-anchor="middle" fill="#b3283e" font-size="18" font-weight="600">× well-defined でない　<tspan class="math" font-weight="400"><tspan class="var">R</tspan> ⊈ <tspan class="var">R</tspan><tspan font-size="74%" baseline-shift="sub"><tspan class="var">f</tspan></tspan></tspan></text>
+<rect x="536" y="309" width="113" height="65" rx="17" fill="#ffedf0" stroke="#b3283e" stroke-width="1.6" stroke-dasharray="7 5"/>
+<text x="517" y="346" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan></tspan></text>
+<text x="920" y="346" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">Y</tspan></tspan></text>
+<ellipse cx="847" cy="342" rx="52" ry="38" fill="#f4f7fb" stroke="#51657a" stroke-width="1.8"/>
+<text x="588" y="332" text-anchor="middle" fill="#b3283e" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan><tspan font-size="74%" baseline-shift="sub">1</tspan></tspan></text>
+<path d="M616.0 326.0 L808.37 326.0" stroke="#b3283e" stroke-width="2.2"/>
+<path d="M819 326 L807.37 331.35 L807.37 320.65 Z" fill="#b3283e"/>
+<text x="847" y="332" text-anchor="middle" fill="#b3283e" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan><tspan font-size="74%" baseline-shift="sub">1</tspan></tspan></text>
+<text x="588" y="363" text-anchor="middle" fill="#b3283e" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan><tspan font-size="74%" baseline-shift="sub">2</tspan></tspan></text>
+<path d="M616.0 357.0 L808.37 357.0" stroke="#b3283e" stroke-width="2.2"/>
+<path d="M819 357 L807.37 362.35 L807.37 351.65 Z" fill="#b3283e"/>
+<text x="847" y="363" text-anchor="middle" fill="#b3283e" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan><tspan font-size="74%" baseline-shift="sub">2</tspan></tspan></text>
+<text x="716" y="318" text-anchor="middle" fill="#b3283e" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan></tspan></text>
+<text x="590" y="408" text-anchor="middle" fill="#b3283e" font-size="20" font-weight="500"><tspan class="math" font-weight="400">[<tspan class="var">x</tspan>₁]</tspan></text>
+<defs><marker id="tipb3283e" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#b3283e"/></marker></defs>
+<path d="M620 402 L820 387" stroke="#b3283e" stroke-width="2" stroke-linecap="round" fill="none" stroke-dasharray="5 5" marker-end="url(#tipb3283e)"/>
+<path d="M620 402 L820 415" stroke="#b3283e" stroke-width="2" stroke-linecap="round" fill="none" stroke-dasharray="5 5" marker-end="url(#tipb3283e)"/>
+<text x="851" y="393" text-anchor="middle" fill="#b3283e" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan>₁</tspan></text>
+<text x="851" y="421" text-anchor="middle" fill="#b3283e" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan>₂</tspan></text>
+<path d="M710 392 L730 412" stroke="#b3283e" stroke-width="3"/>
+<path d="M710 412 L730 392" stroke="#b3283e" stroke-width="3"/>
+<text x="720" y="448" text-anchor="middle" fill="#b3283e" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan>(<tspan class="var">x</tspan>₁) ≠ <tspan class="var">f</tspan>(<tspan class="var">x</tspan>₂)</tspan>　同じ同値類に異なる値が対応</text>
+</svg>

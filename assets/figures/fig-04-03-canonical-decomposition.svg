@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">写像の標準分解の可換図式と、有限集合上の具体例における全射・全単射・単射の3段階分解</title>
+<desc id="desc">標準射影で同値類にまとめ、値域と一対一に対応させ、値域を終域に含める。右の例では d は終域に属するが値域には属さない。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M416 12 L416 465" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="208" y="32" text-anchor="middle" fill="#162c45" font-size="20" font-weight="700">(a) 写像の標準分解</text>
+<text x="687" y="32" text-anchor="middle" fill="#162c45" font-size="20" font-weight="700">(b) 具体例での3段階分解</text>
+<text x="72" y="104" text-anchor="middle" fill="#162c45" font-size="28" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan></tspan></text>
+<text x="344" y="104" text-anchor="middle" fill="#162c45" font-size="28" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">Y</tspan></tspan></text>
+<path d="M100.0 95.0 L303.06 95.0" stroke="#165ca6" stroke-width="3.6"/>
+<path d="M316 95 L302.06 101.41 L302.06 88.59 Z" fill="#165ca6"/>
+<text x="208" y="79" text-anchor="middle" fill="#165ca6" font-size="26" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan></tspan></text>
+<path d="M72.0 123.0 L72.0 250.05" stroke="#096d58" stroke-width="3"/>
+<path d="M72 262 L66.04 249.05 L77.96 249.05 Z" fill="#096d58"/>
+<text x="42" y="178" text-anchor="middle" fill="#096d58" font-size="23" font-weight="500"><tspan class="math" font-weight="400">π<tspan font-size="74%" baseline-shift="sub"><tspan class="var">R</tspan><tspan class="var" font-size="80%" baseline-shift="sub">f</tspan></tspan></tspan></text>
+<text x="42" y="215" text-anchor="middle" fill="#096d58" font-size="17" font-weight="600">全射</text>
+<path d="M344.0 262.0 L344.0 134.95" stroke="#ad470f" stroke-width="3"/>
+<path d="M344 123 L349.96 135.95 L338.04 135.95 Z" fill="#ad470f"/>
+<text x="374" y="178" text-anchor="middle" fill="#ad470f" font-size="25" font-weight="500"><tspan class="math" font-weight="400">ι</tspan></text>
+<text x="374" y="211" text-anchor="middle" fill="#ad470f" font-size="17" font-weight="600">単射</text>
+<text x="374" y="238" text-anchor="middle" fill="#ad470f" font-size="16" font-weight="500">包含</text>
+<text x="72" y="300" text-anchor="middle" fill="#162c45" font-size="25" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan> / <tspan class="var">R</tspan><tspan font-size="74%" baseline-shift="sub"><tspan class="var">f</tspan></tspan></tspan></text>
+<text x="344" y="300" text-anchor="middle" fill="#162c45" font-size="23" font-weight="500">Im<tspan class="math" font-weight="400">(<tspan class="var">f</tspan>)</tspan></text>
+<defs><marker id="tip67409d" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#67409d"/></marker></defs>
+<path d="M121 292 H291" stroke="#67409d" stroke-width="3" stroke-linecap="round" fill="none" stroke-dasharray="7 6" marker-end="url(#tip67409d)"/>
+<text x="208" y="275" text-anchor="middle" fill="#67409d" font-size="23" font-weight="500"><tspan class="math" font-weight="400">∃! <tspan class="var">f̃</tspan></tspan></text>
+<text x="208" y="326" text-anchor="middle" fill="#67409d" font-size="18" font-weight="700">全単射</text>
+<defs><marker id="tip51657a" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#51657a"/></marker></defs>
+<path d="M101 269 L317 116" stroke="#51657a" stroke-width="2" stroke-linecap="round" fill="none" stroke-dasharray="3 6" marker-end="url(#tip51657a)"/>
+<text x="194" y="184" text-anchor="middle" fill="#51657a" font-size="22" font-weight="500" transform="rotate(-35 194 184)"><tspan class="math" font-weight="400"><tspan class="var">f̄</tspan> = ι ∘ <tspan class="var">f̃</tspan></tspan></text>
+<rect x="14" y="360" width="388" height="54" rx="8" fill="#edf5ff" stroke="none" stroke-width="1.8"/>
+<text x="208.0" y="394.92" text-anchor="middle" fill="#165ca6" font-size="24" font-weight="600"><tspan class="math" font-weight="400"><tspan class="var">f</tspan> = ι ∘ <tspan class="var">f̃</tspan> ∘ π<tspan font-size="74%" baseline-shift="sub"><tspan class="var">R</tspan><tspan class="var" font-size="80%" baseline-shift="sub">f</tspan></tspan></tspan></text>
+<text x="208" y="451" text-anchor="middle" fill="#162c45" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f̃</tspan></tspan> の終域は値域 Im<tspan class="math" font-weight="400">(<tspan class="var">f</tspan>)</tspan>、<tspan class="math" font-weight="400"><tspan class="var">f̄</tspan></tspan> の終域は <tspan class="math" font-weight="400"><tspan class="var">Y</tspan></tspan></text>
+<text x="483" y="79" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan></tspan></text>
+<ellipse cx="483" cy="225" rx="50" ry="134" fill="#f4f7fb" stroke="#51657a" stroke-width="1.8"/>
+<text x="631" y="79" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan> / <tspan class="var">R</tspan><tspan font-size="74%" baseline-shift="sub"><tspan class="var">f</tspan></tspan></tspan></text>
+<ellipse cx="631" cy="225" rx="52" ry="134" fill="#f4f7fb" stroke="#51657a" stroke-width="1.8"/>
+<text x="765" y="79" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500">Im<tspan class="math" font-weight="400">(<tspan class="var">f</tspan>)</tspan></text>
+<ellipse cx="765" cy="225" rx="39" ry="134" fill="#f4f7fb" stroke="#51657a" stroke-width="1.8"/>
+<text x="898" y="79" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">Y</tspan></tspan></text>
+<ellipse cx="898" cy="225" rx="48" ry="134" fill="#f4f7fb" stroke="#51657a" stroke-width="1.8"/>
+<rect x="871" y="118" width="54" height="169" rx="22" fill="white" stroke="#67409d" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="456" y="126" width="54" height="46" rx="14" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="479" y="144" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<path d="M496.0 138.0 L589.71 142.96" stroke="#096d58" stroke-width="2"/>
+<path d="M600 143.5 L588.44 148.09 L588.99 137.71 Z" fill="#096d58"/>
+<text x="479" y="166" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<path d="M496.0 160.0 L589.71 155.04" stroke="#096d58" stroke-width="2"/>
+<path d="M600 154.5 L588.99 160.29 L588.44 149.91 Z" fill="#096d58"/>
+<text x="631" y="155" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">[1]<tspan font-size="74%" baseline-shift="sub"><tspan class="var">R</tspan><tspan class="var" font-size="80%" baseline-shift="sub">f</tspan></tspan></tspan></text>
+<path d="M659 149 H744" stroke="#67409d" stroke-width="2.5" stroke-linecap="round" fill="none" stroke-dasharray="6 5" marker-end="url(#tip67409d)"/>
+<text x="765" y="155" text-anchor="middle" fill="#165ca6" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">a</tspan></tspan></text>
+<path d="M785.0 149.0 L866.71 149.0" stroke="#ad470f" stroke-width="2.6"/>
+<path d="M878 149 L865.71 154.65 L865.71 143.35 Z" fill="#ad470f"/>
+<text x="898" y="155" text-anchor="middle" fill="#165ca6" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">a</tspan></tspan></text>
+<rect x="456" y="181" width="54" height="46" rx="14" fill="#e6f7f1" stroke="#096d58" stroke-width="1.8"/>
+<text x="479" y="210" text-anchor="middle" fill="#096d58" font-size="17" font-weight="500"><tspan class="math" font-weight="400">3</tspan></text>
+<path d="M496.0 204.0 L589.7 204.0" stroke="#096d58" stroke-width="2"/>
+<path d="M600 204.0 L588.70 209.20 L588.70 198.80 Z" fill="#096d58"/>
+<text x="631" y="210" text-anchor="middle" fill="#096d58" font-size="19" font-weight="500"><tspan class="math" font-weight="400">[3]<tspan font-size="74%" baseline-shift="sub"><tspan class="var">R</tspan><tspan class="var" font-size="80%" baseline-shift="sub">f</tspan></tspan></tspan></text>
+<path d="M659 204 H744" stroke="#67409d" stroke-width="2.5" stroke-linecap="round" fill="none" stroke-dasharray="6 5" marker-end="url(#tip67409d)"/>
+<text x="765" y="210" text-anchor="middle" fill="#096d58" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">b</tspan></tspan></text>
+<path d="M785.0 204.0 L866.71 204.0" stroke="#ad470f" stroke-width="2.6"/>
+<path d="M878 204 L865.71 209.65 L865.71 198.35 Z" fill="#ad470f"/>
+<text x="898" y="210" text-anchor="middle" fill="#096d58" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">b</tspan></tspan></text>
+<rect x="456" y="236" width="54" height="46" rx="14" fill="#fff2e6" stroke="#ad470f" stroke-width="1.8"/>
+<text x="479" y="254" text-anchor="middle" fill="#ad470f" font-size="17" font-weight="500"><tspan class="math" font-weight="400">4</tspan></text>
+<path d="M496.0 248.0 L589.71 252.96" stroke="#096d58" stroke-width="2"/>
+<path d="M600 253.5 L588.44 258.09 L588.99 247.71 Z" fill="#096d58"/>
+<text x="479" y="276" text-anchor="middle" fill="#ad470f" font-size="17" font-weight="500"><tspan class="math" font-weight="400">5</tspan></text>
+<path d="M496.0 270.0 L589.71 265.04" stroke="#096d58" stroke-width="2"/>
+<path d="M600 264.5 L588.99 270.29 L588.44 259.91 Z" fill="#096d58"/>
+<text x="631" y="265" text-anchor="middle" fill="#ad470f" font-size="19" font-weight="500"><tspan class="math" font-weight="400">[4]<tspan font-size="74%" baseline-shift="sub"><tspan class="var">R</tspan><tspan class="var" font-size="80%" baseline-shift="sub">f</tspan></tspan></tspan></text>
+<path d="M659 259 H744" stroke="#67409d" stroke-width="2.5" stroke-linecap="round" fill="none" stroke-dasharray="6 5" marker-end="url(#tip67409d)"/>
+<text x="765" y="265" text-anchor="middle" fill="#ad470f" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">c</tspan></tspan></text>
+<path d="M785.0 259.0 L866.71 259.0" stroke="#ad470f" stroke-width="2.6"/>
+<path d="M878 259 L865.71 264.65 L865.71 253.35 Z" fill="#ad470f"/>
+<text x="898" y="265" text-anchor="middle" fill="#ad470f" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">c</tspan></tspan></text>
+<text x="898" y="326" text-anchor="middle" fill="#51657a" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">d</tspan></tspan></text>
+<text x="555" y="115" text-anchor="middle" fill="#096d58" font-size="21" font-weight="500"><tspan class="math" font-weight="400">π<tspan font-size="74%" baseline-shift="sub"><tspan class="var">R</tspan><tspan class="var" font-size="80%" baseline-shift="sub">f</tspan></tspan></tspan></text>
+<text x="701" y="115" text-anchor="middle" fill="#67409d" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f̃</tspan></tspan></text>
+<text x="833" y="115" text-anchor="middle" fill="#ad470f" font-size="21" font-weight="500"><tspan class="math" font-weight="400">ι</tspan></text>
+<text x="689" y="389" text-anchor="middle" fill="#162c45" font-size="18" font-weight="500"><tspan class="math" font-weight="400">[1] = {1, 2},　[3] = {3},　[4] = {4, 5}</tspan></text>
+<rect x="435" y="412" width="510" height="48" rx="8" fill="#f4f7fb" stroke="none" stroke-width="1.8"/>
+<text x="690.0" y="442.27" text-anchor="middle" fill="#162c45" font-size="19" font-weight="600">Im<tspan class="math" font-weight="400">(<tspan class="var">f</tspan>) = {<tspan class="var">a</tspan>, <tspan class="var">b</tspan>, <tspan class="var">c</tspan>}</tspan>　　 <tspan class="math" font-weight="400"><tspan class="var">d</tspan> ∈ <tspan class="var">Y</tspan> ∖</tspan> Im<tspan class="math" font-weight="400">(<tspan class="var">f</tspan>)</tspan></text>
+</svg>
