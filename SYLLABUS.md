@@ -86,7 +86,7 @@
 | 3.3 | 合成写像と単射・全射・全単射 | `chapters/03_maps/_03_03_composition_and_bijections.md` | 合成写像と結合法則、単射・全射・全単射、逆写像の存在と一意性 | `[x]` |
 | 3.4 | 一般の直積集合と選択関数 | `chapters/03_maps/_03_04_general_cartesian_products.md` | 集合族の直積、射影、選択関数の定義 | `[x]` |
 
-### 第4章: 二項関係（`chapters/04_relations/04_relations.md`）｜章レビュー: `[ ]` 未実施
+### 第4章: 二項関係（`chapters/04_relations/04_relations.md`）｜章レビュー: `[x]` 完了
 
 | 節 | タイトル | ファイルパス | 学習目標・扱う内容 | ステータス |
 |---|---|---|---|---|

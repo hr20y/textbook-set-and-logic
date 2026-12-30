@@ -185,7 +185,7 @@ $$R = R_f \;\Longleftrightarrow\; R_f \subseteq R \;\Longleftrightarrow\; \foral
    を満たす写像 $p: X / R_1 \to X / R_2$ が**ただ一つ**存在し、$p$ はつねに**全射**である。
 4. **普遍性による商集合の一意性:** 集合 $Q$ と写像 $q: X \to Q$ が次の2条件を満たすと仮定する。
    * **(i)** $R \subseteq R_q$（すなわち $\forall x_1, x_2 \in X,\; (x_1 \mathrel{R} x_2 \Rightarrow q(x_1) = q(x_2))$）。
-   * **(ii)** 任意の集合 $Z$ と $R \subseteq R_f$ を満たす任意の写像 $f: X \to Z$ に対し、$\tilde{f} \circ q = f$ を満たす写像 $\tilde{f}: Q \to Z$ が**ただ一つ**存在する。
+   * **(ii)** 任意の集合 $Z$ と $R \subseteq R_f$ を満たす任意の写像 $f: X \to Z$ に対し、$g \circ q = f$ を満たす写像 $g: Q \to Z$ が**ただ一つ**存在する。
 
    このとき、$h \circ \pi_R = q$ を満たす写像 $h: X / R \to Q$ がただ一つ存在し、しかも **$h$ は全単射**である。
 :::
@@ -414,7 +414,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。3つの射�
    * **well-defined かつ全射な例（法 $6$ から法 $2$ へ）:**
      4.2 節（演習問題 6 の (2) とも整合するが、ここでは直接確認する）において、任意の $a, b \in \mathbb{Z}$ に対し $a \equiv_6 b$ ならばある $k \in \mathbb{Z}$ で $a - b = 6k = 2(3k)$（$3k \in \mathbb{Z}$）ゆえ $a \equiv_2 b$ である。すなわち $R_{\equiv_6} \subseteq R_{\equiv_2}$ が成り立つから、@cor-04-03-quotient-universal-applications の (3) により、
      $$p: \mathbb{Z} / 6\mathbb{Z} \to \mathbb{Z} / 2\mathbb{Z}, \qquad p\bigl([a]_6\bigr) = [a]_2$$
-     は well-defined な**全射**である（具体的には $[0]_6, [2]_6, [4]_6 \mapsto [0]_2$、$[1]_6, [3]_6, [5]_6 \mapsto [1]_2$）。一方、$0 \equiv_2 2$ だが $0 \not\equiv_6 2$ ゆえ $R_{\equiv_6} \subsetneq R_{\equiv_2}$ であり、@thm-04-03-universal-property-of-quotient の (b) より $p$ は単射ではない。
+     は well-defined な**全射**である（具体的には $[0]_6, [2]_6, [4]_6 \mapsto [0]_2$、$[1]_6, [3]_6, [5]_6 \mapsto [1]_2$）。一方、$0 \equiv_2 2$ だが $0 \not\equiv_6 2$ ゆえ $R_{\equiv_6} \subsetneq R_{\equiv_2} = \mathrm{id}_{\mathbb{Z}}^*(R_{\equiv_2})$ であり、@cor-04-03-quotient-universal-applications の (2) より $p$ は単射ではない。
    * **well-defined でない反例（法 $2$ から法 $6$ への素朴な試み）:**
      逆向きに「$q([a]_2) = [a]_6$」によって写像 $q: \mathbb{Z} / 2\mathbb{Z} \to \mathbb{Z} / 6\mathbb{Z}$ を定義しようと試みる。しかし $0 \equiv_2 2$ すなわち $[0]_2 = [2]_2$ であるにもかかわらず、$[0]_6 \neq [2]_6$ である。よって整合条件 @eq-04-03-quotient-to-quotient-compat（$R_{\equiv_2} \subseteq R_{\equiv_6}$）が破綻しており、この規則は **well-defined ではなく写像を定めない**。
    * **well-defined かつ単射な例（$3$ 倍写像）:**

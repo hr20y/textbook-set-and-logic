@@ -267,7 +267,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。3つの同�
    半開区間 $S = [0, 1) = \{s \in \mathbb{R} \mid 0 \le s < 1\}$ はこの同値関係の完全代表系である。実際、任意の実数 $x \in \mathbb{R}$ に対し $n \le x < n + 1$ を満たす整数 $n \in \mathbb{Z}$ がただ一つ存在し、$s = x - n \in [0, 1)$ は $x - s = n \in \mathbb{Z}$ ゆえ $x \sim s$ を満たす（存在性）。また $s_1, s_2 \in [0, 1)$ が $x \sim s_1$ かつ $x \sim s_2$ を満たせば、対称律と推移律より $s_1 - s_2 \in \mathbb{Z}$ であり、$-1 < s_1 - s_2 < 1$ とあわせて $s_1 - s_2 = 0$、すなわち $s_1 = s_2$ を得る（一意性）。一方、閉区間 $[0, 1]$ は $0 \sim 1$ かつ $0 \neq 1$ のため代表が重複して完全代表系にならず、開区間 $(0, 1)$ は $[0] = \mathbb{Z}$ の代表元を欠くため完全代表系にならない。
 :::
 
-@exm-04-02-quotient-examples で扱った3つの代表的な商集合——$\mathbb{Z} / 3\mathbb{Z}$、$\mathbb{R} / \mathbb{Z}$、および有理数構成モデル $\mathbb{Z} \times (\mathbb{Z} \setminus \{0\}) / {\sim}$——の幾何学的イメージを @fig-04-02-concrete-quotients に示す。
+@exm-04-02-quotient-examples で扱った3つの代表的な商集合——$\mathbb{Z} / 3\mathbb{Z}$、$\mathbb{R} / \mathbb{Z}$、および有理数構成モデル $\bigl(\mathbb{Z} \times (\mathbb{Z} \setminus \{0\})\bigr) / {\sim}$——の幾何学的イメージを @fig-04-02-concrete-quotients に示す。
 
 ![代表的な3つの商集合の視覚化（Z/3Z の剰余類・R/Z の完全代表系・整数対の比の同値類）](../../assets/figures/fig-04-02-concrete-quotients.svg){#fig-04-02-concrete-quotients}
 

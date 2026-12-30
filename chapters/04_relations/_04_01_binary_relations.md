@@ -221,9 +221,9 @@ $$\begin{aligned}
 
 **(5)** $R \subseteq X \times X$ より $R\vert_X = R \cap (X \times X) = R$（@prp-02-02-subset-equivalences）。$B \subseteq A$ より $B \times B \subseteq A \times A$（@prp-02-03-cartesian-product-empty-and-subset の (2)）であるから、共通部分の結合法則（@thm-02-02-basic-laws の (3)）と @prp-02-02-subset-equivalences より
 $$(R\vert_A)\vert_B = \bigl(R \cap (A \times A)\bigr) \cap (B \times B) = R \cap \bigl((A \times A) \cap (B \times B)\bigr) = R \cap (B \times B) = R\vert_B$$
-を得る。また (4) と (1) より $(A \times A)^{-1} = A \times A$ であるから、$(R\vert_A)^{-1} = (R \cap (A \times A))^{-1} = R^{-1} \cap (A \times A)^{-1} = R^{-1} \cap (A \times A) = (R^{-1})\vert_A$ である。さらに任意の $(x, y) \in A \times A$ に対し、$(x, y) \in \Delta_X\vert_A \Leftrightarrow (x, y) \in \Delta_X \land (x, y) \in A \times A \Leftrightarrow x = y \land x, y \in A \Leftrightarrow (x, y) \in \Delta_A$ ゆえ $\Delta_X\vert_A = \Delta_A$ である。
+を得る。また $(R\vert_A)^{-1}$ と $(R^{-1})\vert_A$ はともに $A \times A$ の部分集合であり、任意の $(x, y) \in A \times A$ に対して $(y, x) \in A \times A$ も成り立つから、$(x, y) \in (R\vert_A)^{-1} \Leftrightarrow (y, x) \in R\vert_A \Leftrightarrow (y, x) \in R \land (y, x) \in A \times A \Leftrightarrow (x, y) \in R^{-1} \land (x, y) \in A \times A \Leftrightarrow (x, y) \in (R^{-1})\vert_A$ となり、$(R\vert_A)^{-1} = (R^{-1})\vert_A$ である。さらに任意の $(x, y) \in A \times A$ に対し、$(x, y) \in \Delta_X\vert_A \Leftrightarrow (x, y) \in \Delta_X \land (x, y) \in A \times A \Leftrightarrow x = y \land x, y \in A \Leftrightarrow (x, y) \in \Delta_A$ ゆえ $\Delta_X\vert_A = \Delta_A$ である。
 
-**(6)** $G_{\mathrm{id}_X} = \Delta_X$ は @def-03-01-basic-maps の (1) と @eq-04-01-diagonal の定義そのものである。次に $f, g: X \to X$ に対し、任意の $(x, z) \in X \times X$ をとる。合成写像の定義（@def-03-03-composition, @eq-03-03-composition-graph）と @eq-03-01-graph-value、@eq-04-01-composition-relation より、
+**(6)** $G_{\mathrm{id}_X} = \Delta_X$ は @def-03-01-basic-maps の (1) と @eq-04-01-diagonal の定義そのものである。次に $f, g: X \to X$ に対し、任意の $(x, z) \in X \times X$ をとる。合成写像の定義と値（@def-03-03-composition, @prp-03-03-composition-basic の (1), @eq-03-03-composition-value）、@eq-03-01-graph-value、および @eq-04-01-composition-relation より、
 $$\begin{aligned}
 (x, z) \in G_{g \circ f}
 &\;\Leftrightarrow\; z = g(f(x)) \\
@@ -414,9 +414,9 @@ $$\bigl(R \text{ が反射的・対称的・反対称的}\bigr) \;\Leftrightarro
 ## 基本性質の保存則（逆関係・制限・共通部分）
 集合 $X$ 上の二項関係について、以下が成り立つ。
 
-1. **逆関係による保存:** $X$ 上の二項関係 $R$ が反射的（resp. 対称的、反対称的、推移的、非反射的、非対称的）ならば、逆関係 $R^{-1}$ も反射的（resp. 対称的、反対称的、推移的、非反射的、非対称的）である。
-2. **部分集合への制限による保存:** 部分集合 $A \subseteq X$ に対し、$X$ 上の二項関係 $R$ が反射的（resp. 対称的、反対称的、推移的、非反射的、非対称的）ならば、制限 $R\vert_A$ も $A$ 上の二項関係として同じ性質を満たす。
-3. **共通部分による保存:** **空でない**添字集合 $\Lambda \neq \emptyset$ 上の $X$ 上の二項関係の族 $(R_\lambda)_{\lambda \in \Lambda}$ に対し、すべての $\lambda \in \Lambda$ で $R_\lambda$ が反射的（resp. 対称的、反対称的、推移的、非反射的、非対称的）ならば、共通部分
+1. **逆関係による保存:** $X$ 上の二項関係 $R$ が反射的・対称的・反対称的・推移的・非反射的・非対称的のいずれかの性質を満たすならば、逆関係 $R^{-1}$ も同じ性質を満たす。
+2. **部分集合への制限による保存:** 部分集合 $A \subseteq X$ に対し、$X$ 上の二項関係 $R$ が反射的・対称的・反対称的・推移的・非反射的・非対称的のいずれかの性質を満たすならば、制限 $R\vert_A$ も $A$ 上の二項関係として同じ性質を満たす。
+3. **共通部分による保存:** **空でない**添字集合 $\Lambda \neq \emptyset$ 上の $X$ 上の二項関係の族 $(R_\lambda)_{\lambda \in \Lambda}$ に対し、反射的・対称的・反対称的・推移的・非反射的・非対称的のいずれかの性質をすべての $\lambda \in \Lambda$ で $R_\lambda$ が満たすならば、共通部分
    $$R = \bigcap_{\lambda \in \Lambda} R_\lambda \subseteq X \times X$$
    も同じ性質を満たす。
 :::
@@ -626,7 +626,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
    2. $R$ が対称的かつ推移的であり、さらに $\forall x \in X,\; \exists y \in X,\; x \mathrel{R} y$（左全域性）を満たすならば、$R$ は反射的である。
 
 4. （和集合・合成と4つの基本性質）集合 $X$ 上の2つの二項関係 $R, S \subseteq X \times X$ について、以下を示せ。
-   1. $R$ と $S$ がともに反射的（resp. 対称的）ならば、和集合 $R \cup S$ も反射的（resp. 対称的）であることを証明せよ。一方、$R, S$ がともに反対称的かつ推移的であっても、$R \cup S$ は反対称的でなく推移的でもない場合があることを具体的な反例によって示せ。
+   1. $R$ と $S$ がともに反射的（あるいはともに対称的）ならば、和集合 $R \cup S$ もそれぞれ反射的（あるいは対称的）であることを証明せよ。一方、$R, S$ がともに反対称的かつ推移的であっても、$R \cup S$ は反対称的でなく推移的でもない場合があることを具体的な反例によって示せ。
    2. $R$ と $S$ がともに対称的であるとき、合成 $S \circ R$ が対称的であるための必要十分条件は $S \circ R = R \circ S$ であることを証明せよ。
 
 5. （補関係と4つの基本性質）集合 $X$ 上の二項関係 $R \subseteq X \times X$ とその補関係 $R^c = (X \times X) \setminus R$ について、以下を示せ。
@@ -637,7 +637,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 6. （写像による二項関係の引き戻し）写像 $f: X \to Y$ と、集合 $Y$ 上の二項関係 $S \subseteq Y \times Y$ が与えられているとする。このとき、$X$ 上の二項関係 $f^*(S) \subseteq X \times X$ を
    $$f^*(S) = \bigl\{(x_1, x_2) \in X \times X \;\big|\; f(x_1) \mathrel{S} f(x_2)\bigr\}$$
    によって定める（$f^*(S)$ を $f$ による $S$ の**引き戻し**という）。
-   1. $S$ が反射的（resp. 対称的、推移的）ならば、$f^*(S)$ も反射的（resp. 対称的、推移的）であることを証明せよ。
+   1. $S$ が反射的・対称的・推移的のいずれかの性質を満たすならば、$f^*(S)$ も同じ性質を満たすことを証明せよ。
    2. $S$ が反対称的であり、さらに $f$ が**単射**（@def-03-03-injective-surjective-bijective）ならば、$f^*(S)$ も反対称的であることを証明せよ。
    3. 特に $S = \Delta_Y$ とおいた二項関係 $R_f = f^*(\Delta_Y) = \{(x_1, x_2) \in X \times X \mid f(x_1) = f(x_2)\}$ は、反射律・対称律・推移律をすべて満たし、さらに「$R_f$ が反対称的である $\Leftrightarrow$ $f$ が単射である」が成り立つことを証明せよ。
 
