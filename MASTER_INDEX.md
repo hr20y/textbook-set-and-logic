@@ -93,6 +93,10 @@
 | $\max A$, $\min A$ | 半順序集合 $(X, \le)$ の部分集合 $A \subseteq X$ の（唯一の）最大元・最小元 | `_04_04_order_relations.md` (`#thm-04-04-max-and-maximal-properties`) |
 | $\operatorname{UB}_X(A)$, $\operatorname{LB}_X(A)$ | 半順序集合 $(X, \le)$ における部分集合 $A \subseteq X$ の上界全体の集合・下界全体の集合（文脈明白時は $\operatorname{UB}(A), \operatorname{LB}(A)$） | `_04_04_order_relations.md` (`#def-04-04-bounds-and-sup-inf`) |
 | $\sup_X A$, $\inf_X A$ | 半順序集合 $(X, \le)$ における部分集合 $A \subseteq X$ の上限（最小上界）・下限（最大下界）（略記 $\sup A, \inf A$） | `_04_04_order_relations.md` (`#def-04-04-bounds-and-sup-inf`) |
+| $A \approx B$, $A \not\approx B$ | 集合 $A$ と $B$ が対等であること（全単射 $f: A \to B$ の存在）／対等でないこと（4.2 節の一般同値関係 $\sim$ と区別） | `_05_01_equinumerosity_and_countable_sets.md` (`#def-05-01-equinumerosity`) |
+| $I_n$ | 非負整数 $n \in \mathbb{N}_0$ に対する標準有限集合 $\{1, 2, \dots, n\}$（ただし $I_0 = \emptyset$） | `_05_01_equinumerosity_and_countable_sets.md` (`#def-05-01-finite-and-infinite`) |
+| $\lvert A \rvert$ | 有限集合 $A$ の元の個数（$A \approx I_n$ を満たす唯一の $n \in \mathbb{N}_0$） | `_05_01_equinumerosity_and_countable_sets.md` (`#thm-05-01-finite-set-properties`) |
+| $\mathcal{P}_{\mathrm{fin}}(A)$ | 集合 $A$ の有限部分集合全体の集合（$\{F \in \mathcal{P}(A) \mid F \text{ は有限集合}\}$） | `_05_01_equinumerosity_and_countable_sets.md` (`#cor-05-01-finite-sequences-and-subsets`) |
 
 ---
 
@@ -155,6 +159,9 @@
 | `#def-04-04-max-min-maximal-minimal` | 最大元・最小元・極大元・極小元 | `chapters/04_relations/_04_04_order_relations.md` |
 | `#def-04-04-bounds-and-sup-inf` | 上界・下界・有界性および上限（$\sup$）・下限（$\inf$） | `chapters/04_relations/_04_04_order_relations.md` |
 | `#def-04-04-well-ordered-set` | 整列順序と整列集合 | `chapters/04_relations/_04_04_order_relations.md` |
+| `#def-05-01-equinumerosity` | 集合の対等（$A \approx B$） | `chapters/05_cardinality/_05_01_equinumerosity_and_countable_sets.md` |
+| `#def-05-01-finite-and-infinite` | 標準有限集合 $I_n$・有限集合・無限集合 | `chapters/05_cardinality/_05_01_equinumerosity_and_countable_sets.md` |
+| `#def-05-01-countable-set` | 可算無限集合・可算集合（高々可算）・非可算集合 | `chapters/05_cardinality/_05_01_equinumerosity_and_countable_sets.md` |
 
 ---
 
@@ -243,6 +250,15 @@
 | `#prp-04-04-well-ordered-basic` | 整列集合の基本性質（整列 $\Rightarrow$ 全順序、部分集合への遺伝、空集合および有限全順序集合の整列性） | `#prp-02-01-inclusion-properties`, `#prp-04-04-induced-dual-product-orders`, `#thm-04-04-max-and-maximal-properties`, `#def-04-04-well-ordered-set` | `chapters/04_relations/_04_04_order_relations.md` |
 | `#thm-04-04-transfinite-induction` | 整列集合上の超限帰納法の原理（任意の $x \in X$ に対し $(\forall y \in X,\; y < x \Rightarrow y \in A) \Rightarrow x \in A$ ならば $A = X$） | `#thm-01-04-inference-laws`, `#prp-02-02-subset-equivalences`, `#def-04-04-well-ordered-set` | `chapters/04_relations/_04_04_order_relations.md` |
 | `#thm-04-04-natural-numbers-well-ordering` | 自然数 $\mathbb{N}$ の整列性と数学的帰納法・累積帰納法の同値性（1.4 節・3.4 節の回収） | `#thm-01-02-contrapositive`, `#thm-01-04-inference-laws`, `#prp-01-04-mathematical-induction`, `#thm-01-04-strong-induction`, `#def-04-04-well-ordered-set` | `chapters/04_relations/_04_04_order_relations.md` |
+| `#prp-05-01-equinumerosity-properties` | 対等の基本性質（同値律・固定集合族上での同値関係性・空集合/単元集合との対等・互いに素な和集合/直積/配置集合/べき集合との整合性） | `#thm-01-02-contrapositive`, `#prp-02-01-vacuous-quantifiers`, `#thm-02-03-ordered-pair-equality`, `#prp-03-01-map-equality`, `#def-03-01-basic-maps`, `#prp-03-01-gluing-maps`, `#prp-03-01-boundary-maps`, `#def-03-02-image-and-preimage`, `#prp-03-02-basic-properties`, `#prp-03-03-composition-basic`, `#prp-03-03-composition-image-preimage`, `#thm-03-03-composition-inj-surj`, `#thm-03-03-inverse-existence-uniqueness`, `#prp-03-03-inverse-properties`, `#def-04-02-equivalence-relation`, `#def-05-01-equinumerosity` | `chapters/05_cardinality/_05_01_equinumerosity_and_countable_sets.md` |
+| `#lem-05-01-pigeonhole-and-finite-subsets` | 鳩の巣原理（単射 $I_m \to I_n \Rightarrow m \le n$）および標準有限集合 $I_n$ の部分集合の有限性（真部分集合で $k < n$） | `#thm-01-02-basic-laws`, `#prp-01-04-mathematical-induction`, `#prp-02-01-empty-set-properties`, `#prp-03-01-boundary-maps`, `#thm-03-03-composition-inj-surj`, `#thm-03-03-inverse-existence-uniqueness`, `#prp-05-01-equinumerosity-properties`, `#def-05-01-finite-and-infinite` | `chapters/05_cardinality/_05_01_equinumerosity_and_countable_sets.md` |
+| `#thm-05-01-finite-set-properties` | 有限集合の基本性質（元の個数 $\lvert A \rvert$ の一意性、部分集合の有限性と真部分集合との非対等性、有限和の加法性、同個数集合間の単射$\Leftrightarrow$全射$\Leftrightarrow$全単射、$\mathbb{N}$ の無限性） | `#def-02-02-difference`, `#prp-03-02-basic-properties`, `#prp-03-03-composition-basic`, `#def-03-03-injective-surjective-bijective`, `#prp-03-03-fiber-characterization`, `#prp-03-03-one-sided-inverses`, `#thm-03-03-inverse-existence-uniqueness`, `#thm-04-04-natural-numbers-well-ordering`, `#prp-05-01-equinumerosity-properties`, `#def-05-01-finite-and-infinite`, `#lem-05-01-pigeonhole-and-finite-subsets` | `chapters/05_cardinality/_05_01_equinumerosity_and_countable_sets.md` |
+| `#lem-05-01-subset-of-N` | $\mathbb{N}$ の任意の部分集合 $S \subseteq \mathbb{N}$ の可算性（無限部分集合では計数写像 $g(s) = \lvert S_{\le s} \rvert$ により $S \approx \mathbb{N}$） | `#prp-01-04-mathematical-induction`, `#thm-04-04-natural-numbers-well-ordering`, `#thm-05-01-finite-set-properties`, `#def-05-01-countable-set` | `chapters/05_cardinality/_05_01_equinumerosity_and_countable_sets.md` |
+| `#thm-05-01-countable-characterizations` | 可算集合の同値な特徴づけ（単射 $A \to \mathbb{N}$、非空時の全射 $\mathbb{N} \to A$）および継承性（部分集合・全射像・無限部分集合を含む場合の可算無限性） | `#prp-03-03-fiber-characterization`, `#thm-03-03-composition-inj-surj`, `#prp-03-03-one-sided-inverses`, `#thm-04-04-natural-numbers-well-ordering`, `#prp-05-01-equinumerosity-properties`, `#thm-05-01-finite-set-properties`, `#def-05-01-countable-set`, `#lem-05-01-subset-of-N` | `chapters/05_cardinality/_05_01_equinumerosity_and_countable_sets.md` |
+| `#prp-05-01-Z-and-NxN-countable` | $\mathbb{Z} \approx \mathbb{N}$ およびカントールの対関数 $\varphi(m, n) = \frac{(m+n-2)(m+n-1)}{2} + m$ による $\mathbb{N} \times \mathbb{N} \approx \mathbb{N}$ | `#thm-02-03-ordered-pair-equality`, `#prp-03-01-map-equality`, `#thm-03-03-inverse-existence-uniqueness`, `#thm-04-04-natural-numbers-well-ordering`, `#def-05-01-equinumerosity` | `chapters/05_cardinality/_05_01_equinumerosity_and_countable_sets.md` |
+| `#thm-05-01-finite-ops-and-Q` | 有限個の可算集合の直積（特に $\mathbb{N}^n \approx \mathbb{N}$）・和集合の可算性および有理数集合の可算無限性（$\mathbb{Q} \approx \mathbb{N}$） | `#prp-01-04-mathematical-induction`, `#thm-02-03-ordered-pair-equality`, `#def-02-03-finite-cartesian-product`, `#thm-03-03-composition-inj-surj`, `#thm-05-01-finite-set-properties`, `#thm-05-01-countable-characterizations`, `#prp-05-01-Z-and-NxN-countable` | `chapters/05_cardinality/_05_01_equinumerosity_and_countable_sets.md` |
+| `#thm-05-01-countable-union` | 可算和の可算性（単射族 $(f_\lambda: A_\lambda \to \mathbb{N})_{\lambda \in \Lambda}$ または非空成分上の全射族が与えられた場合の選択公理不要な証明） | `#thm-02-03-ordered-pair-equality`, `#def-02-04-general-union-intersection`, `#thm-04-04-natural-numbers-well-ordering`, `#thm-05-01-countable-characterizations`, `#prp-05-01-Z-and-NxN-countable` | `chapters/05_cardinality/_05_01_equinumerosity_and_countable_sets.md` |
+| `#cor-05-01-finite-sequences-and-subsets` | 可算集合 $A$ の有限部分集合全体 $\mathcal{P}_{\mathrm{fin}}(A)$、有限直積の可算和 $\bigcup_{n \in \mathbb{N}} A^n$、および写像表示による有限列全体 $\bigcup_{n \in \mathbb{N}_0} A^{I_n}$ の可算性（2進展開による単射性） | `#prp-02-03-n-tuple-equality`, `#prp-03-01-map-equality`, `#def-03-01-basic-maps`, `#prp-03-03-image-preimage-characterization`, `#prp-03-04-basic-properties`, `#thm-04-04-max-and-maximal-properties`, `#thm-05-01-finite-set-properties`, `#lem-05-01-subset-of-N`, `#thm-05-01-countable-characterizations`, `#thm-05-01-countable-union` | `chapters/05_cardinality/_05_01_equinumerosity_and_countable_sets.md` |
 
 ---
 
@@ -307,6 +323,11 @@
 | 双対原理（逆順序） | 逆関係 $\ge\; := (\le)^{-1}$ により最小/最大・極小/極大・下界/上界・下限/上限が互いに入れ替わる性質を「双対原理」として活用する | `chapters/04_relations/_04_04_order_relations.md` |
 | 上界・下界の集合記号 | 全体集合 $U$ との記号衝突を避け、部分集合 $A \subseteq X$ の上界全体・下界全体は $\operatorname{UB}_X(A), \operatorname{LB}_X(A)$（略記 $\operatorname{UB}(A), \operatorname{LB}(A)$）で表記する | `chapters/04_relations/_04_04_order_relations.md` |
 | 整列集合と超限帰納法 | 任意の空でない部分集合が最小元をもつ半順序集合を「整列集合」と呼ぶ（自動的に全順序）。整列集合上で成り立つ帰納法を「超限帰納法の原理」と呼び、$(\mathbb{N}, \le)$ の整列性は数学的帰納法・累積帰納法と同値（1.4 節・3.4 節の予告を回収済み） | `chapters/04_relations/_04_04_order_relations.md` |
+| 対等の記号 $\approx$ | 4.2 節の一般同値関係 $\sim$ との衝突を避け、2集合間に全単射が存在すること（対等）を $A \approx B$（否定 $A \not\approx B$）で統一する | `chapters/05_cardinality/_05_01_equinumerosity_and_countable_sets.md` |
+| 標準有限集合 $I_n$ と有限・無限集合 | $I_n = \{1, \dots, n\}$（$I_0 = \emptyset$）と対等な集合を「有限集合」、そうでない集合を「無限集合」と呼び、元の個数を $\lvert A \rvert$ で表記する | `chapters/05_cardinality/_05_01_equinumerosity_and_countable_sets.md` |
+| 可算無限・可算・非可算集合の用語統一 | $A \approx \mathbb{N}$ を「可算無限集合」、有限または可算無限（高々可算）を「可算集合」、その否定を「非可算集合」と広義の流儀で統一する | `chapters/05_cardinality/_05_01_equinumerosity_and_countable_sets.md` |
+| カントールの対関数 | $\varphi(m, n) = \frac{(m+n-2)(m+n-1)}{2} + m$ により $\mathbb{N} \times \mathbb{N} \to \mathbb{N}$ の全単射を与える基本関数（射影 $\pi$ との衝突を避け $\varphi$ を使用） | `chapters/05_cardinality/_05_01_equinumerosity_and_countable_sets.md` |
+| 可算和の可算性と選択公理の分離 | 5.1 節では選択公理を暗黙に使わず、単射族（または全射族）を与えた定式化で証明する。「可算集合からなる一般の可算族の和集合が可算であること」および「すべての無限集合がデデキント無限であること」はいずれも ZF のみでは証明できず（かつ可算選択公理 $\mathrm{AC}_\omega$ より真に弱いが $\mathrm{AC}_\omega$ から導かれる）、それらの導出と位置づけは第6章 6.1 節に譲る | `chapters/05_cardinality/_05_01_equinumerosity_and_countable_sets.md` |
 
 ---
 
@@ -347,3 +368,6 @@
 | `#fig-04-04-hasse-and-orders` | 代表的な半順序集合のハッセ図と鎖、および直積順序と辞書式順序の比較 | `assets/figures/fig-04-04-hasse-and-orders.svg` | `chapters/04_relations/_04_04_order_relations.md` |
 | `#fig-04-04-extremal-and-bounds` | 最大元と極大元の違い（無限反例を含む）および上界・上限・最大元の視覚的比較 | `assets/figures/fig-04-04-extremal-and-bounds.svg` | `chapters/04_relations/_04_04_order_relations.md` |
 | `#fig-04-04-well-ordered-and-lex` | 整列集合と非整列集合の対比および直積 N × N の辞書式順序の整列構造 | `assets/figures/fig-04-04-well-ordered-and-lex.svg` | `chapters/04_relations/_04_04_order_relations.md` |
+| `#fig-05-01-equinumerosity-and-hilbert` | 有限集合の鳩の巣原理、無限集合の真部分集合との対等、および整数集合 Z と自然数集合 N の全単射 | `assets/figures/fig-05-01-equinumerosity-and-hilbert.svg` | `chapters/05_cardinality/_05_01_equinumerosity_and_countable_sets.md` |
+| `#fig-05-01-cantor-pairing-and-rationals` | カントールの対関数による N × N の対角線走査と有理数集合 Q の可算性 | `assets/figures/fig-05-01-cantor-pairing-and-rationals.svg` | `chapters/05_cardinality/_05_01_equinumerosity_and_countable_sets.md` |
+| `#fig-05-01-countable-union-and-interval` | 可算和の N × N への単射埋め込みと、開区間 (0, 1) と実数直線 R の全単射 | `assets/figures/fig-05-01-countable-union-and-interval.svg` | `chapters/05_cardinality/_05_01_equinumerosity_and_countable_sets.md` |

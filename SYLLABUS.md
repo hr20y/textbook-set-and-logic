@@ -99,7 +99,7 @@
 
 | 節 | タイトル | ファイルパス | 学習目標・扱う内容 | ステータス |
 |---|---|---|---|---|
-| 5.1 | 対等と可算集合 | `chapters/05_cardinality/_05_01_equinumerosity_and_countable_sets.md` | 集合の対等、有限・無限集合、可算集合、$\mathbb{Z}, \mathbb{Q}$ の可算性、可算和の可算性 | `[ ]` |
+| 5.1 | 対等と可算集合 | `chapters/05_cardinality/_05_01_equinumerosity_and_countable_sets.md` | 集合の対等、有限・無限集合、可算集合、$\mathbb{Z}, \mathbb{Q}$ の可算性、可算和の可算性 | `[w]` |
 | 5.2 | 非可算集合とカントールの定理 | `chapters/05_cardinality/_05_02_uncountable_sets_and_cantor.md` | $\mathbb{R}$ の非可算性と対角線論法、カントールの定理 | `[ ]` |
 | 5.3 | 濃度の大小とベルンシュタインの定理 | `chapters/05_cardinality/_05_03_cardinal_comparison_and_bernstein.md` | 濃度の比較、シュレーダー＝ベルンシュタインの定理の証明、濃度の基本性質 | `[ ]` |
 
