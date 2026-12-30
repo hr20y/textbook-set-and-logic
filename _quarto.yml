@@ -14,6 +14,7 @@ book:
     - chapters/03_maps/03_maps.md
     - chapters/04_relations/04_relations.md
     - chapters/05_cardinality/05_cardinality.md
+    - chapters/06_axiom_of_choice/06_axiom_of_choice.md
 
 format:
   html:
