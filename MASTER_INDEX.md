@@ -109,6 +109,10 @@
 | $\mathrm{AC}$ | 選択公理（Axiom of Choice） | `_06_01_axiom_of_choice.md` (`#def-06-01-axiom-of-choice`) |
 | $\mathrm{AC}_\omega$ | 可算選択公理（Axiom of Countable Choice） | `_06_01_axiom_of_choice.md` (`#def-06-01-countable-choice`) |
 | $\mathrm{DC}$ | 従属選択公理（Axiom of Dependent Choice、コラム紹介） | `_06_01_axiom_of_choice.md`（選択原理の階層コラム） |
+| $\mathcal{C}(X)$ | 半順序集合 $(X, \le)$ のすべての鎖からなる集合族（$\{C \in \mathcal{P}(X) \mid C \text{ は } (X, \le) \text{ の鎖}\}$） | `_06_02_zorns_lemma.md` (`#prp-06-02-inductive-characterization-and-chains`) |
+| $\mathrm{ZL}$ | ツォルンの補題（Zorn's Lemma） | `_06_02_zorns_lemma.md` (`#def-06-02-zorns-lemma`) |
+| $X_{\ge x_0}$ | 半順序集合 $(X, \le)$ における元 $x_0$ 以上の上集合（$\{x \in X \mid x_0 \le x\}$） | `_06_02_zorns_lemma.md` (`#cor-06-02-zorn-above-element`) |
+| $\operatorname{TO}(X)$ | 集合 $X$ 上の全順序全体の集合（$\subseteq \operatorname{PO}(X)$） | `_06_02_zorns_lemma.md`（演習問題 5） |
 
 ---
 
@@ -179,6 +183,9 @@
 | `#def-06-01-axiom-of-choice` | 選択公理（$\mathrm{AC}$） | `chapters/06_axiom_of_choice/_06_01_axiom_of_choice.md` |
 | `#def-06-01-countable-choice` | 可算選択公理（$\mathrm{AC}_\omega$） | `chapters/06_axiom_of_choice/_06_01_axiom_of_choice.md` |
 | `#def-06-01-dedekind-infinite` | デデキント無限集合・デデキント有限集合 | `chapters/06_axiom_of_choice/_06_01_axiom_of_choice.md` |
+| `#def-06-02-inductive-poset` | 帰納的順序集合 | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
+| `#def-06-02-zorns-lemma` | ツォルンの補題（$\mathrm{ZL}$） | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
+| `#def-06-02-inflationary-map` | 膨張写像と不動点 | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
 
 ---
 
@@ -293,6 +300,12 @@
 | `#prp-06-01-ac-omega-equivalences` | 可算選択公理の同値な表現（$\mathbb{N}$ 添字直積・任意可算添字直積・可算集合族の選択関数・可算終域全射の右逆写像の4者の同値性）および $\mathrm{AC} \Rightarrow \mathrm{AC}_\omega$ | `#prp-03-04-choice-function-and-sections`, `#def-05-01-countable-set`, `#thm-05-01-countable-characterizations`, `#thm-06-01-ac-equivalences`, `#def-06-01-countable-choice` | `chapters/06_axiom_of_choice/_06_01_axiom_of_choice.md` |
 | `#thm-06-01-ac-omega-countable-union` | 可算選択公理のもとでの可算和の可算性（可算個の可算集合の和集合は可算集合；5.1 節の回収） | `#thm-05-01-countable-characterizations`, `#thm-05-01-countable-union`, `#prp-06-01-ac-omega-equivalences` | `chapters/06_axiom_of_choice/_06_01_axiom_of_choice.md` |
 | `#thm-06-01-infinite-iff-dedekind-infinite` | 無限集合とデデキント無限集合の同値性（選択公理なしで $\aleph_0 \le \lvert X \rvert \Leftrightarrow$ 可算無限部分集合を含む $\Rightarrow$ デデキント無限 $\Rightarrow$ 無限；$\mathrm{AC}_\omega$ のもとで全4条件が同値かつ $\aleph_0$ が最小の無限濃度；5.1 節の回収） | `#thm-01-02-contrapositive`, `#thm-01-04-inference-laws`, `#thm-02-02-basic-laws`, `#def-03-01-basic-maps`, `#thm-03-03-composition-inj-surj`, `#thm-03-03-inverse-existence-uniqueness`, `#prp-05-01-equinumerosity-properties`, `#def-05-01-finite-and-infinite`, `#thm-05-01-finite-set-properties`, `#def-05-01-countable-set`, `#thm-05-01-countable-union`, `#prp-05-03-comparison-basic-properties`, `#def-06-01-countable-choice`, `#def-06-01-dedekind-infinite` | `chapters/06_axiom_of_choice/_06_01_axiom_of_choice.md` |
+| `#prp-06-02-inductive-characterization-and-chains` | 帰納的順序集合の同値条件（空な鎖の回収：$X \neq \emptyset$ かつ空でない鎖が上界をもつ；4.4 節の回収）および鎖全体の集合 $(\mathcal{C}(X), \subseteq)$ の鎖完備性（$\sup_{\mathcal{C}(X)} \mathcal{K} = \bigcup \mathcal{K}$） | `#thm-01-04-inference-laws`, `#prp-02-01-vacuous-quantifiers`, `#def-02-04-general-union-intersection`, `#prp-02-04-empty-index`, `#prp-02-04-basic-properties`, `#def-04-04-total-order-and-chain`, `#prp-04-04-induced-dual-product-orders`, `#def-04-04-bounds-and-sup-inf`, `#prp-04-04-sup-inf-properties`, `#def-06-02-inductive-poset` | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
+| `#thm-06-02-bourbaki-witt` | ブルバキ＝ヴィットの不動点定理（選択公理不要：空でない鎖がすべて上限をもつ空でない半順序集合 $(P, \le)$ 上の膨張写像 $F: P \to P$ は任意の基準元 $a \in P$ に対し $a \le m \land F(m) = m$ なる不動点をもつ） | `#thm-01-02-basic-laws`, `#thm-01-03-quantifier-negation`, `#thm-01-04-inference-laws`, `#prp-02-01-vacuous-quantifiers`, `#def-02-04-general-union-intersection`, `#prp-02-04-basic-properties`, `#def-04-04-bounds-and-sup-inf`, `#def-06-02-inflationary-map` | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
+| `#thm-06-02-ac-implies-zorn` | 選択公理からツォルンの補題の導出（$\mathrm{AC} \Rightarrow \mathrm{ZL}$：鎖の族 $(\mathcal{C}(X), \subseteq)$ 上で (AC5) の選択関数 $g$ により各鎖の真上界 $g(S(C))$ を選び、それを付け加える膨張写像 $F(C) = C \cup \{g(S(C))\}$ を構成してブルバキ＝ヴィットの不動点定理から矛盾を導く） | `#thm-01-04-inference-laws`, `#def-02-01-set-equality`, `#prp-02-02-inclusion-and-operations`, `#prp-04-04-weak-strict-correspondence`, `#def-04-04-max-min-maximal-minimal`, `#def-06-01-axiom-of-choice`, `#thm-06-01-ac-equivalences`, `#def-06-02-zorns-lemma`, `#prp-06-02-inductive-characterization-and-chains`, `#thm-06-02-bourbaki-witt` | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
+| `#cor-06-02-zorn-above-element` | 指定元以上の極大元の存在（上集合版ツォルンの補題：帰納的順序集合 $(X, \le)$ と $x_0 \in X$ に対し $x_0 \le m$ なる極大元 $m \in X$ が存在し、$\mathrm{ZL}$ と同値） | `#def-06-02-zorns-lemma`, `#prp-06-02-inductive-characterization-and-chains` | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
+| `#thm-06-02-hausdorff-maximal-principle` | ハウスドルフの極大原理（任意の半順序集合と鎖 $C_0$ に対し $C_0 \subseteq M$ なる極大な鎖 $M$ の存在）とツォルンの補題（$\mathrm{ZL}$）の同値性 | `#def-06-02-zorns-lemma`, `#prp-06-02-inductive-characterization-and-chains`, `#cor-06-02-zorn-above-element` | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
+| `#thm-06-02-szpilrajn-extension` | シュピルラインの定理（ツォルンの補題のもとで、任意の集合 $X$ 上の任意の半順序 $R \in \operatorname{PO}(X)$ は $R \subseteq T$ を満たす全順序 $T$ へ拡張できる） | `#prp-02-04-basic-properties`, `#thm-04-01-set-theoretic-characterization`, `#def-04-04-partial-order`, `#def-04-04-total-order-and-chain`, `#def-06-02-zorns-lemma`, `#prp-06-02-inductive-characterization-and-chains` | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
 
 ---
 
@@ -373,6 +386,12 @@
 | 選択集合（横断集合） | 空集合を元にもたず対ごとに互いに素な集合族 $\mathcal{D}$ に対し、各 $A \in \mathcal{D}$ とちょうど1点で交わる部分集合 $S \subseteq \bigcup \mathcal{D}$ を「選択集合（横断集合）」と呼ぶ（同値関係の完全代表系と一致） | `chapters/06_axiom_of_choice/_06_01_axiom_of_choice.md` |
 | 可算選択公理（$\mathrm{AC}_\omega$）と従属選択公理（$\mathrm{DC}$） | 自然数添字の空でない集合列 $(A_n)_{n \in \mathbb{N}}$ の直積非空性を「可算選択公理（$\mathrm{AC}_\omega$）」と呼び、直前の選択結果に依存する可算連鎖の選択を「従属選択公理（$\mathrm{DC}$）」と呼ぶ（強さの階層 $\mathrm{AC} \Rightarrow \mathrm{DC} \Rightarrow \mathrm{AC}_\omega$） | `chapters/06_axiom_of_choice/_06_01_axiom_of_choice.md` |
 | デデキント無限集合 | 自身の真部分集合と対等になる集合（$\exists Y \subsetneq X,\; Y \approx X$）を「デデキント無限集合」（否定を「デデキント有限集合」）と呼ぶ。$\mathrm{AC}_\omega$ のもとで無限集合および $\aleph_0 \le \lvert X \rvert$ と同値（5.1 節の予告を回収済み） | `chapters/06_axiom_of_choice/_06_01_axiom_of_choice.md` |
+| 帰納的順序集合と空な鎖 | 任意の鎖（空な鎖 $\emptyset$ を含む）が上界をもつ半順序集合を「帰納的順序集合」と定義する。「$X \neq \emptyset$ かつ任意の空でない鎖が上界をもつ」と同値（4.4 節の予告を回収済み） | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
+| ツォルンの補題（$\mathrm{ZL}$） | 任意の帰納的順序集合が少なくとも1つの極大元をもつという主張。本書では順序数・超限再帰を用いず、ブルバキ＝ヴィットの不動点定理と (AC5) から証明する（指定元以上の上集合版・極小元の双対版も整備） | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
+| 膨張写像とブルバキ＝ヴィットの不動点定理 | $\forall x \in P,\; x \le F(x)$ を満たす写像 $F: P \to P$ を「膨張写像」と呼ぶ。空でない鎖がすべて上限をもつ空でない半順序集合上の膨張写像は必ず不動点をもつ（選択公理不要・順序保存性不要） | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
+| ハウスドルフの極大原理 | 任意の半順序集合と鎖 $C_0$ に対し $C_0 \subseteq M$ なる極大な鎖 $M$ が存在する原理（$\mathrm{ZL}$ と選択公理なしで同値） | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
+| シュピルラインの定理 | 任意の半順序 $R \in \operatorname{PO}(X)$ が全順序 $T \supseteq R$ へ拡張できる定理（演習問題 5 で全順序拡張全体の共通部分による特徴づけも回収） | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
+| 有限特性（タイヒミュラー＝テューキーの補題） | $A \in \mathcal{F} \Leftrightarrow$ $A$ のすべての有限部分集合が $\mathcal{F}$ に属する、を満たす集合族の性質（演習問題 3 で空でない有限特性族が帰納的順序集合になり極大元をもつことを証明） | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
 
 ---
 
@@ -422,3 +441,5 @@
 | `#fig-05-03-cardinal-hierarchy-and-continuum` | 連続体濃度を共有する集合群の挟み撃ち関係と、濃度の大小の全体階層 | `assets/figures/fig-05-03-cardinal-hierarchy-and-continuum.svg` | `chapters/05_cardinality/_05_03_cardinal_comparison_and_bernstein.md` |
 | `#fig-06-01-ac-equivalences` | 選択公理の5つの同値表現の循環関係と、タグ付けによる互いに素化の仕組み | `assets/figures/fig-06-01-ac-equivalences.svg` | `chapters/06_axiom_of_choice/_06_01_axiom_of_choice.md` |
 | `#fig-06-01-choice-hierarchy-and-applications` | 選択原理の強さの階層と、可算選択公理による無限集合のデデキント無限性の証明構造 | `assets/figures/fig-06-01-choice-hierarchy-and-applications.svg` | `chapters/06_axiom_of_choice/_06_01_axiom_of_choice.md` |
+| `#fig-06-02-inductive-and-zorn` | 帰納的順序集合とツォルンの補題の直感的構造、および非帰納的反例との対比 | `assets/figures/fig-06-02-inductive-and-zorn.svg` | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
+| `#fig-06-02-bourbaki-witt-and-zorn-proof` | ブルバキ＝ヴィットの不動点定理と選択公理からツォルンの補題を導く証明の仕組み | `assets/figures/fig-06-02-bourbaki-witt-and-zorn-proof.svg` | `chapters/06_axiom_of_choice/_06_02_zorns_lemma.md` |
