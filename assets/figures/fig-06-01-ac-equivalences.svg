@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="450" viewBox="0 0 960 450" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">選択公理の5つの同値表現の循環関係と、タグ付けによる互いに素化の仕組み</title>
+<desc id="desc">AC1 から AC2、AC3、AC4 を経て AC1 に戻り、AC1 と AC5 は互いに導ける。共通元 y に所属集合のタグを付けると別々の順序対となり、両方を選んでよい。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M480 12 L480 438" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="240" y="32" text-anchor="middle" fill="#162c45" font-size="20" font-weight="700">(a) 5つの同値表現と証明の循環</text>
+<text x="720" y="32" text-anchor="middle" fill="#162c45" font-size="20" font-weight="700">(b) タグ付けによる互いに素化</text>
+<rect x="27.0" y="54.0" width="212" height="70" rx="10" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="133" y="83" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="700">(AC1) 集合族の選択関数</text>
+<text x="133" y="108" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">c</tspan> : ℱ → ⋃ℱ</tspan></text>
+<rect x="296.0" y="54.0" width="172" height="70" rx="10" fill="#f1eaff" stroke="#67409d" stroke-width="1.7"/>
+<text x="382" y="83" text-anchor="middle" fill="#67409d" font-size="17" font-weight="700">(AC5) 選択関数</text>
+<text x="382" y="108" text-anchor="middle" fill="#67409d" font-size="18" font-weight="500"><tspan class="math" font-weight="400">𝒫(<tspan class="var">X</tspan>) ∖ {∅} → <tspan class="var">X</tspan></tspan></text>
+<path d="M257.45 89.0 L277.55 89.0" stroke="#67409d" stroke-width="2.7"/>
+<path d="M289 89 L276.55 94.73 L276.55 83.27 Z" fill="#67409d"/>
+<path d="M246 89 L258.45 83.27 L258.45 94.73 Z" fill="#67409d"/>
+<text x="267" y="74" text-anchor="middle" fill="#67409d" font-size="15" font-weight="500">特殊化</text>
+<text x="267" y="114" text-anchor="middle" fill="#67409d" font-size="15" font-weight="500">制限</text>
+<rect x="12.0" y="203.0" width="186" height="80" rx="10" fill="#ffedf0" stroke="#b3283e" stroke-width="1.7"/>
+<text x="105" y="237" text-anchor="middle" fill="#b3283e" font-size="17" font-weight="700">(AC4) 選択集合 <tspan class="math" font-weight="400"><tspan class="var">S</tspan></tspan></text>
+<text x="105" y="262" text-anchor="middle" fill="#b3283e" font-size="18" font-weight="500">完全代表系</text>
+<rect x="257.0" y="203.0" width="210" height="80" rx="10" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="362" y="237" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="700">(AC2) 直積の非空性</text>
+<text x="362" y="262" text-anchor="middle" fill="#165ca6" font-size="20" font-weight="500"><tspan class="math" font-weight="400">∏<tspan font-size="74%" baseline-shift="sub">λ ∈ Λ</tspan> <tspan class="var">A</tspan><tspan font-size="74%" baseline-shift="sub">λ</tspan> ≠ ∅</tspan></text>
+<rect x="124.0" y="364.0" width="216" height="72" rx="10" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="232" y="394" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="700">(AC3) 全射の右逆写像</text>
+<text x="232" y="419" text-anchor="middle" fill="#165ca6" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan> ∘ <tspan class="var">h</tspan> = id<tspan font-size="74%" baseline-shift="sub"><tspan class="var">Y</tspan></tspan></tspan></text>
+<defs><marker id="tipb3283e" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#b3283e"/></marker></defs>
+<path d="M64 196 Q64 155 92 130" stroke="#b3283e" stroke-width="3.4" stroke-linecap="round" fill="none" marker-end="url(#tipb3283e)"/>
+<text x="151" y="153" text-anchor="middle" fill="#b3283e" font-size="16" font-weight="700">タグ付け</text>
+<text x="151" y="180" text-anchor="middle" fill="#b3283e" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan> × {<tspan class="var">A</tspan>}</tspan></text>
+<defs><marker id="tip165ca6" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#165ca6"/></marker></defs>
+<path d="M220 130 Q294 153 294 196" stroke="#165ca6" stroke-width="3" stroke-linecap="round" fill="none" marker-end="url(#tip165ca6)"/>
+<text x="381" y="153" text-anchor="middle" fill="#165ca6" font-size="16" font-weight="700">値域の集合族</text>
+<text x="381" y="180" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="500"><tspan class="math" font-weight="400">ℱ = {<tspan class="var">A</tspan><tspan font-size="74%" baseline-shift="sub">λ</tspan> ∣ λ ∈ Λ}</tspan></text>
+<path d="M410 290 Q410 371 347 394" stroke="#165ca6" stroke-width="3" stroke-linecap="round" fill="none" marker-end="url(#tip165ca6)"/>
+<text x="320" y="311" text-anchor="middle" fill="#165ca6" font-size="16" font-weight="700">ファイバー族</text>
+<text x="320" y="339" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="super">−1</tspan>({<tspan class="var">y</tspan>})</tspan></text>
+<path d="M117 395 Q45 371 45 290" stroke="#165ca6" stroke-width="3" stroke-linecap="round" fill="none" marker-end="url(#tip165ca6)"/>
+<text x="146" y="311" text-anchor="middle" fill="#165ca6" font-size="16" font-weight="700">標準射影 <tspan class="math" font-weight="400">π<tspan font-size="74%" baseline-shift="sub"><tspan class="var">R</tspan></tspan></tspan> の</text>
+<text x="146" y="338" text-anchor="middle" fill="#165ca6" font-size="16" font-weight="700">右逆写像</text>
+<text x="720" y="64" text-anchor="middle" fill="#51657a" font-size="18" font-weight="600">元の集合族 <tspan class="math" font-weight="400">ℱ = {<tspan class="var">A</tspan>, <tspan class="var">B</tspan>}</tspan></text>
+<ellipse cx="646" cy="126" rx="108" ry="48" fill="#edf5ff" stroke="#165ca6" stroke-width="2"/>
+<text x="646" y="108" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan> = {<tspan class="var">x</tspan>, <tspan class="var">y</tspan>}</tspan></text>
+<ellipse cx="794" cy="126" rx="108" ry="48" fill="#e6f7f1" stroke="#096d58" stroke-width="2"/>
+<text x="794" y="108" text-anchor="middle" fill="#096d58" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">B</tspan> = {<tspan class="var">y</tspan>, <tspan class="var">z</tspan>}</tspan></text>
+<clipPath id="overlap"><ellipse cx="646" cy="126" rx="108" ry="48"/></clipPath>
+<g clip-path="url(#overlap)">
+<ellipse cx="794" cy="126" rx="108" ry="48" fill="#fff2e6" stroke="#ad470f" stroke-width="1.5"/>
+</g>
+<ellipse cx="646" cy="126" rx="108" ry="48" fill="none" stroke="#165ca6" stroke-width="2"/>
+<ellipse cx="633" cy="124" rx="5" ry="5" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<text x="633" y="148" text-anchor="middle" fill="#165ca6" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan></tspan></text>
+<ellipse cx="720" cy="124" rx="5" ry="5" fill="#ad470f" stroke="white" stroke-width="1.2"/>
+<text x="720" y="148" text-anchor="middle" fill="#ad470f" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">y</tspan></tspan></text>
+<ellipse cx="807" cy="124" rx="5" ry="5" fill="#096d58" stroke="white" stroke-width="1.2"/>
+<text x="807" y="148" text-anchor="middle" fill="#096d58" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">z</tspan></tspan></text>
+<path d="M720.0 182.0 L720.0 206.4" stroke="#51657a" stroke-width="4"/>
+<path d="M720 220 L713.28 205.40 L726.72 205.40 Z" fill="#51657a"/>
+<text x="609" y="207" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan> ↦ <tspan class="var">A</tspan> × {<tspan class="var">A</tspan>}</tspan></text>
+<text x="831" y="207" text-anchor="middle" fill="#096d58" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">B</tspan> ↦ <tspan class="var">B</tspan> × {<tspan class="var">B</tspan>}</tspan></text>
+<text x="720" y="244" text-anchor="middle" fill="#51657a" font-size="17" font-weight="600">タグ付き集合族 <tspan class="math" font-weight="400">𝒟</tspan>（対ごとに互いに素）</text>
+<rect x="505" y="258" width="202" height="85" rx="14" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="606" y="285" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan> × {<tspan class="var">A</tspan>}</tspan></text>
+<text x="562" y="321" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">(<tspan class="var">x</tspan>, <tspan class="var">A</tspan>)</tspan></text>
+<g stroke-dasharray="5 3">
+<ellipse cx="650" cy="315" rx="39" ry="20" fill="#ffedf0" stroke="#b3283e" stroke-width="2"/>
+</g>
+<text x="650" y="321" text-anchor="middle" fill="#b3283e" font-size="19" font-weight="500"><tspan class="math" font-weight="400">(<tspan class="var">y</tspan>, <tspan class="var">A</tspan>)</tspan></text>
+<rect x="733" y="258" width="202" height="85" rx="14" fill="#e6f7f1" stroke="#096d58" stroke-width="1.8"/>
+<text x="834" y="285" text-anchor="middle" fill="#096d58" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">B</tspan> × {<tspan class="var">B</tspan>}</tspan></text>
+<g stroke-dasharray="5 3">
+<ellipse cx="790" cy="315" rx="39" ry="20" fill="#ffedf0" stroke="#b3283e" stroke-width="2"/>
+</g>
+<text x="790" y="321" text-anchor="middle" fill="#b3283e" font-size="19" font-weight="500"><tspan class="math" font-weight="400">(<tspan class="var">y</tspan>, <tspan class="var">B</tspan>)</tspan></text>
+<text x="878" y="321" text-anchor="middle" fill="#096d58" font-size="19" font-weight="500"><tspan class="math" font-weight="400">(<tspan class="var">z</tspan>, <tspan class="var">B</tspan>)</tspan></text>
+<text x="720" y="367" text-anchor="middle" fill="#b3283e" font-size="18" font-weight="700">選択集合 <tspan class="math" font-weight="400"><tspan class="var">S</tspan></tspan> の 2 点　<tspan class="math" font-weight="400">(<tspan class="var">y</tspan>, <tspan class="var">A</tspan>) ≠ (<tspan class="var">y</tspan>, <tspan class="var">B</tspan>)</tspan></text>
+<text x="720" y="399" text-anchor="middle" fill="#162c45" font-size="17" font-weight="500">第1成分を取り出して選択関数 <tspan class="math" font-weight="400"><tspan class="var">c</tspan></tspan> を構成</text>
+<text x="720" y="430" text-anchor="middle" fill="#ad470f" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">c</tspan>(<tspan class="var">A</tspan>) = <tspan class="var">c</tspan>(<tspan class="var">B</tspan>) = <tspan class="var">y</tspan> ∈ <tspan class="var">A</tspan> ∩ <tspan class="var">B</tspan></tspan></text>
+</svg>

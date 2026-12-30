@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="450" viewBox="0 0 960 450" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">選択原理の強さの階層と、可算選択公理による無限集合のデデキント無限性の証明構造</title>
+<desc id="desc">AC から DC、可算選択公理の順に弱くなる。無限集合 X への各単射 fₙ を同時に選び、像の和集合 C を列挙する。C だけを一つずつずらすと、X はその真部分集合と対等になる。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M480 12 L480 439" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="240" y="32" text-anchor="middle" fill="#162c45" font-size="20" font-weight="700">(a) 選択原理の強さの階層</text>
+<text x="720" y="32" text-anchor="middle" fill="#162c45" font-size="20" font-weight="700">(b) <tspan class="math" font-weight="400">AC<tspan font-size="74%" baseline-shift="sub">ω</tspan></tspan> からデデキント無限性へ</text>
+<text x="240" y="60" text-anchor="middle" fill="#51657a" font-size="15" font-weight="500">ZF が無矛盾なら、各矢印の逆は ZF で証明できない</text>
+<rect x="23.0" y="74.0" width="434" height="60" rx="10" fill="#f1eaff" stroke="#67409d" stroke-width="1.7"/>
+<text x="240" y="98" text-anchor="middle" fill="#67409d" font-size="18" font-weight="700">AC　選択公理</text>
+<text x="240" y="123" text-anchor="middle" fill="#67409d" font-size="16" font-weight="500">ツォルンの補題・整列可能定理と同値</text>
+<path d="M240.0 136.0 L240.0 141.56" stroke="#67409d" stroke-width="3.3"/>
+<path d="M240 154 L233.82 140.56 L246.18 140.56 Z" fill="#67409d"/>
+<rect x="23.0" y="156.0" width="434" height="60" rx="10" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="240" y="180" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="700">DC　従属選択公理</text>
+<text x="240" y="205" text-anchor="middle" fill="#165ca6" font-size="16" font-weight="500">直前の選択に依存する可算列の構成</text>
+<path d="M240.0 218.0 L240.0 223.56" stroke="#165ca6" stroke-width="3.3"/>
+<path d="M240 236 L233.82 222.56 L246.18 222.56 Z" fill="#165ca6"/>
+<rect x="23.0" y="238.0" width="434" height="60" rx="10" fill="#e6f7f1" stroke="#096d58" stroke-width="1.7"/>
+<text x="240" y="262" text-anchor="middle" fill="#096d58" font-size="18" font-weight="700"><tspan class="math" font-weight="400">AC<tspan font-size="74%" baseline-shift="sub">ω</tspan></tspan>　可算選択公理</text>
+<text x="240" y="287" text-anchor="middle" fill="#096d58" font-size="16" font-weight="500">空でない集合の列 <tspan class="math" font-weight="400">(<tspan class="var">A</tspan><tspan font-size="74%" baseline-shift="sub"><tspan class="var">n</tspan></tspan>)<tspan font-size="74%" baseline-shift="sub"><tspan class="var">n</tspan> ∈ ℕ</tspan></tspan> からの同時選択</text>
+<path d="M128.0 300.0 L128.0 306.05" stroke="#096d58" stroke-width="3"/>
+<path d="M128 318 L122.04 305.05 L133.96 305.05 Z" fill="#096d58"/>
+<rect x="22.0" y="320.0" width="212" height="56" rx="10" fill="#e6f7f1" stroke="#096d58" stroke-width="1.7"/>
+<text x="128" y="342" text-anchor="middle" fill="#096d58" font-size="16" font-weight="700">可算個の可算集合</text>
+<text x="128" y="367" text-anchor="middle" fill="#096d58" font-size="16" font-weight="500">その和集合も可算</text>
+<path d="M352.0 300.0 L352.0 306.05" stroke="#096d58" stroke-width="3"/>
+<path d="M352 318 L346.04 305.05 L357.96 305.05 Z" fill="#096d58"/>
+<rect x="246.0" y="320.0" width="212" height="56" rx="10" fill="#e6f7f1" stroke="#096d58" stroke-width="1.7"/>
+<text x="352" y="342" text-anchor="middle" fill="#096d58" font-size="16" font-weight="700">無限 ⇔ デデキント無限</text>
+<text x="352" y="367" text-anchor="middle" fill="#096d58" font-size="16" font-weight="500"><tspan class="math" font-weight="400">ℵ<tspan font-size="74%" baseline-shift="sub">0</tspan> ≤ |<tspan class="var">X</tspan>|</tspan></text>
+<rect x="23.0" y="386.5" width="434" height="55" rx="10" fill="#f4f7fb" stroke="#51657a" stroke-width="1.7"/>
+<text x="240" y="408" text-anchor="middle" fill="#51657a" font-size="16" font-weight="700">ZF のみで成立</text>
+<text x="240" y="433" text-anchor="middle" fill="#51657a" font-size="15" font-weight="500">有限族の選択・列挙族付き可算和の可算性・SB 定理</text>
+<text x="720" y="64" text-anchor="middle" fill="#162c45" font-size="17" font-weight="500">無限集合 <tspan class="math" font-weight="400"><tspan class="var">X</tspan></tspan> に対し　<tspan class="math" font-weight="400"><tspan class="var">E</tspan><tspan font-size="74%" baseline-shift="sub"><tspan class="var">n</tspan></tspan> = {<tspan class="var">f</tspan> : <tspan class="var">I</tspan><tspan font-size="74%" baseline-shift="sub"><tspan class="var">n</tspan></tspan> → <tspan class="var">X</tspan> ∣ <tspan class="var">f</tspan></tspan> は単射<tspan class="math" font-weight="400">} ≠ ∅</tspan></text>
+<ellipse cx="544" cy="99" rx="34" ry="21" fill="#e6f7f1" stroke="#096d58" stroke-width="1.6"/>
+<text x="544" y="105" text-anchor="middle" fill="#096d58" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">E</tspan><tspan font-size="74%" baseline-shift="sub">1</tspan></tspan></text>
+<path d="M544.0 122.0 L544.0 132.38" stroke="#096d58" stroke-width="2.8"/>
+<path d="M544 144 L538.19 131.38 L549.81 131.38 Z" fill="#096d58"/>
+<text x="544" y="165" text-anchor="middle" fill="#096d58" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="sub">1</tspan></tspan></text>
+<ellipse cx="633" cy="99" rx="34" ry="21" fill="#e6f7f1" stroke="#096d58" stroke-width="1.6"/>
+<text x="633" y="105" text-anchor="middle" fill="#096d58" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">E</tspan><tspan font-size="74%" baseline-shift="sub">2</tspan></tspan></text>
+<path d="M633.0 122.0 L633.0 132.38" stroke="#096d58" stroke-width="2.8"/>
+<path d="M633 144 L627.19 131.38 L638.81 131.38 Z" fill="#096d58"/>
+<text x="633" y="165" text-anchor="middle" fill="#096d58" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="sub">2</tspan></tspan></text>
+<ellipse cx="722" cy="99" rx="34" ry="21" fill="#e6f7f1" stroke="#096d58" stroke-width="1.6"/>
+<text x="722" y="105" text-anchor="middle" fill="#096d58" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">E</tspan><tspan font-size="74%" baseline-shift="sub">3</tspan></tspan></text>
+<path d="M722.0 122.0 L722.0 132.38" stroke="#096d58" stroke-width="2.8"/>
+<path d="M722 144 L716.19 131.38 L727.81 131.38 Z" fill="#096d58"/>
+<text x="722" y="165" text-anchor="middle" fill="#096d58" font-size="20" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="sub">3</tspan></tspan></text>
+<text x="786" y="106" text-anchor="middle" fill="#096d58" font-size="21" font-weight="500">…</text>
+<text x="786" y="163" text-anchor="middle" fill="#096d58" font-size="21" font-weight="500">…</text>
+<text x="877" y="109" text-anchor="middle" fill="#096d58" font-size="18" font-weight="700"><tspan class="math" font-weight="400">AC<tspan font-size="74%" baseline-shift="sub">ω</tspan></tspan> で</text>
+<text x="877" y="135" text-anchor="middle" fill="#096d58" font-size="17" font-weight="700">同時に選択</text>
+<text x="877" y="161" text-anchor="middle" fill="#096d58" font-size="19" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="sub"><tspan class="var">n</tspan></tspan> ∈ <tspan class="var">E</tspan><tspan font-size="74%" baseline-shift="sub"><tspan class="var">n</tspan></tspan></tspan></text>
+<ellipse cx="720" cy="222" rx="216" ry="48" fill="#f4f7fb" stroke="#51657a" stroke-width="1.6"/>
+<text x="529" y="229" text-anchor="middle" fill="#162c45" font-size="21" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan></tspan></text>
+<ellipse cx="579" cy="222" rx="26" ry="25" fill="#edf5ff" stroke="#165ca6" stroke-width="1.5"/>
+<text x="579" y="228" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan><tspan font-size="74%" baseline-shift="sub">1</tspan></tspan></text>
+<ellipse cx="651" cy="222" rx="40" ry="25" fill="#edf5ff" stroke="#165ca6" stroke-width="1.5"/>
+<text x="651" y="228" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan><tspan font-size="74%" baseline-shift="sub">2</tspan></tspan></text>
+<ellipse cx="718" cy="222" rx="40" ry="25" fill="#edf5ff" stroke="#165ca6" stroke-width="1.5"/>
+<text x="718" y="228" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan><tspan font-size="74%" baseline-shift="sub">3</tspan></tspan></text>
+<ellipse cx="651" cy="222" rx="40" ry="25" fill="none" stroke="#165ca6" stroke-width="1.5"/>
+<text x="776" y="227" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="500">…</text>
+<text x="842" y="214" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">C</tspan> = ⋃<tspan font-size="74%" baseline-shift="sub"><tspan class="var">n</tspan></tspan> <tspan class="var">A</tspan><tspan font-size="74%" baseline-shift="sub"><tspan class="var">n</tspan></tspan></tspan></text>
+<text x="842" y="239" text-anchor="middle" fill="#165ca6" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">A</tspan><tspan font-size="74%" baseline-shift="sub"><tspan class="var">n</tspan></tspan> = Im(<tspan class="var">f</tspan><tspan font-size="74%" baseline-shift="sub"><tspan class="var">n</tspan></tspan>)</tspan></text>
+<text x="720" y="293" text-anchor="middle" fill="#162c45" font-size="17" font-weight="500">単射 <tspan class="math" font-weight="400"><tspan class="var">g</tspan><tspan font-size="74%" baseline-shift="sub"><tspan class="var">n</tspan></tspan> : <tspan class="var">A</tspan><tspan font-size="74%" baseline-shift="sub"><tspan class="var">n</tspan></tspan> → ℕ</tspan> が明示できるので <tspan class="math" font-weight="400"><tspan class="var">C</tspan></tspan> は可算</text>
+<text x="720" y="320" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400">|<tspan class="var">A</tspan><tspan font-size="74%" baseline-shift="sub"><tspan class="var">m</tspan>+1</tspan>| = <tspan class="var">m</tspan> + 1</tspan> より <tspan class="math" font-weight="400"><tspan class="var">C</tspan></tspan> は無限　<tspan class="math" font-weight="400">⇒</tspan>　<tspan class="math" font-weight="400"><tspan class="var">C</tspan> ≈ ℕ</tspan></text>
+<path d="M502 333 L938 333" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="534" y="367" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">β(1)</tspan></text>
+<path d="M557.0 361.0 L578.21 361.0" stroke="#165ca6" stroke-width="2.3"/>
+<path d="M589 361 L577.21 366.43 L577.21 355.57 Z" fill="#165ca6"/>
+<text x="614" y="367" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">β(2)</tspan></text>
+<path d="M637.0 361.0 L658.21 361.0" stroke="#165ca6" stroke-width="2.3"/>
+<path d="M669 361 L657.21 366.43 L657.21 355.57 Z" fill="#165ca6"/>
+<text x="694" y="367" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">β(3)</tspan></text>
+<path d="M717.0 361.0 L738.21 361.0" stroke="#165ca6" stroke-width="2.3"/>
+<path d="M749 361 L737.21 366.43 L737.21 355.57 Z" fill="#165ca6"/>
+<text x="773" y="366" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500">…</text>
+<text x="872" y="355" text-anchor="middle" fill="#51657a" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan> ∖ <tspan class="var">C</tspan></tspan></text>
+<text x="872" y="378" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500">恒等写像</text>
+<rect x="502" y="390" width="436" height="48" rx="8" fill="#e6f7f1" stroke="none" stroke-width="1.8"/>
+<text x="720.0" y="420.27" text-anchor="middle" fill="#096d58" font-size="19" font-weight="600"><tspan class="math" font-weight="400"><tspan class="var">X</tspan> ≈ <tspan class="var">X</tspan> ∖ {β(1)}</tspan>　デデキント無限</text>
+</svg>

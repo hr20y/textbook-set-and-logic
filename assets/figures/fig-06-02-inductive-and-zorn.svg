@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="450" viewBox="0 0 960 450" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">帰納的順序集合とツォルンの補題の直感的構造、および非帰納的反例との対比</title>
+<desc id="desc">左の鎖 C に上界 u があり、この順序集合には比較できない極大元が二つある。自然数の鎖と有限部分集合の鎖には、それぞれの順序集合内に上界がない。いずれの例でも、各元より真に大きい元が存在する。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M480 12 L480 440" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="240" y="32" text-anchor="middle" fill="#162c45" font-size="19" font-weight="700">(a) 帰納的順序集合とツォルンの補題</text>
+<text x="720" y="32" text-anchor="middle" fill="#162c45" font-size="19" font-weight="700">(b) 帰納的でない反例（極大元なし）</text>
+<rect x="20" y="52" width="440" height="266" rx="20" fill="#f4f7fb" stroke="#cfdae6" stroke-width="1.8"/>
+<text x="46" y="83" text-anchor="middle" fill="#51657a" font-size="22" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">X</tspan></tspan></text>
+<path d="M249.11 283.84 L289.81 256.3" stroke="#a4b4c6" stroke-width="2.4"/>
+<path d="M298.8888824555924 250.1634030447463 L292.07 261.42 L285.90 252.31 Z" fill="#a4b4c6"/>
+<path d="M315.86 236.3 L341.31 211.37" stroke="#a4b4c6" stroke-width="2.4"/>
+<path d="M349.1420556048737 203.69757818298086 L344.45 216.00 L336.75 208.14 Z" fill="#a4b4c6"/>
+<path d="M357.0 185.0 L357.0 160.96" stroke="#a4b4c6" stroke-width="2.4"/>
+<path d="M357.0 150.0 L362.50 161.96 L351.50 161.96 Z" fill="#a4b4c6"/>
+<path d="M357.0 128.0 L357.0 112.96" stroke="#a4b4c6" stroke-width="2.4"/>
+<path d="M357.0 102.0 L362.50 113.96 L351.50 113.96 Z" fill="#a4b4c6"/>
+<ellipse cx="308" cy="244" rx="8" ry="8" fill="#51657a" stroke="white" stroke-width="1.2"/>
+<ellipse cx="357" cy="196" rx="8" ry="8" fill="#51657a" stroke="white" stroke-width="1.2"/>
+<ellipse cx="357" cy="139" rx="8" ry="8" fill="#51657a" stroke="white" stroke-width="1.2"/>
+<path d="M230.06 283.28 L191.02 256.86" stroke="#165ca6" stroke-width="2.4"/>
+<path d="M181.93940095753555 250.7237124124505 L194.93 252.87 L188.76 261.98 Z" fill="#165ca6"/>
+<path d="M163.7 235.34 L141.89 212.58" stroke="#165ca6" stroke-width="2.4"/>
+<path d="M134.30286435882738 204.66385846138508 L146.55 209.49 L138.61 217.11 Z" fill="#165ca6"/>
+<path d="M126.0 183.0 L126.0 165.29" stroke="#096d58" stroke-width="2.6"/>
+<path d="M126 154 L131.65 166.29 L120.35 166.29 Z" fill="#096d58"/>
+<path d="M126.0 124.0 L126.0 113.8" stroke="#51657a" stroke-width="2.3"/>
+<path d="M126 103 L131.43 114.80 L120.57 114.80 Z" fill="#51657a"/>
+<ellipse cx="240" cy="290" rx="10" ry="10" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<ellipse cx="172" cy="244" rx="10" ry="10" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<ellipse cx="126" cy="196" rx="10" ry="10" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<ellipse cx="126" cy="139" rx="12" ry="12" fill="#096d58" stroke="white" stroke-width="1.2"/>
+<text x="88" y="243" text-anchor="middle" fill="#165ca6" font-size="20" font-weight="700">鎖 <tspan class="math" font-weight="400"><tspan class="var">C</tspan></tspan></text>
+<text x="236" y="138" text-anchor="middle" fill="#096d58" font-size="19" font-weight="700">上界 <tspan class="math" font-weight="400"><tspan class="var">u</tspan> ∈ <tspan class="var">X</tspan></tspan></text>
+<text x="236" y="167" text-anchor="middle" fill="#096d58" font-size="19" font-weight="500"><tspan class="math" font-weight="400">∀<tspan class="var">c</tspan> ∈ <tspan class="var">C</tspan>,　<tspan class="var">c</tspan> ≤ <tspan class="var">u</tspan></tspan></text>
+<rect x="67" y="66" width="118" height="35" rx="16" fill="#fff2e6" stroke="#ad470f" stroke-width="2.3"/>
+<text x="126" y="89" text-anchor="middle" fill="#ad470f" font-size="18" font-weight="700">極大元 <tspan class="math" font-weight="400"><tspan class="var">m</tspan><tspan font-size="74%" baseline-shift="sub">1</tspan></tspan></text>
+<rect x="298" y="66" width="118" height="35" rx="16" fill="#fff2e6" stroke="#ad470f" stroke-width="2.3"/>
+<text x="357" y="89" text-anchor="middle" fill="#ad470f" font-size="18" font-weight="700">極大元 <tspan class="math" font-weight="400"><tspan class="var">m</tspan><tspan font-size="74%" baseline-shift="sub">2</tspan></tspan></text>
+<text x="240" y="347" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="600">どの鎖も <tspan class="math" font-weight="400"><tspan class="var">X</tspan></tspan> 内に上界をもつ</text>
+<text x="240" y="379" text-anchor="middle" fill="#ad470f" font-size="19" font-weight="700"><tspan class="math" font-weight="400">⇒</tspan>　極大元 <tspan class="math" font-weight="400"><tspan class="var">m</tspan></tspan> が少なくとも1つ存在</text>
+<text x="240" y="414" text-anchor="middle" fill="#51657a" font-size="16" font-weight="500">この例では <tspan class="math" font-weight="400"><tspan class="var">m</tspan><tspan font-size="74%" baseline-shift="sub">1</tspan></tspan> と <tspan class="math" font-weight="400"><tspan class="var">m</tspan><tspan font-size="74%" baseline-shift="sub">2</tspan></tspan> は比較できず、最大元はない。</text>
+<text x="720" y="70" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="700"><tspan class="math" font-weight="400">(ℕ, ≤)</tspan>　自然数の鎖</text>
+<ellipse cx="548" cy="109" rx="19" ry="19" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="548" y="115.27" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">1</tspan></text>
+<path d="M572.0 109.0 L599.88 109.0" stroke="#165ca6" stroke-width="2.5"/>
+<path d="M611 109 L598.88 114.58 L598.88 103.42 Z" fill="#165ca6"/>
+<ellipse cx="635" cy="109" rx="19" ry="19" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="635" y="115.27" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">2</tspan></text>
+<path d="M659.0 109.0 L686.88 109.0" stroke="#165ca6" stroke-width="2.5"/>
+<path d="M698 109 L685.88 114.58 L685.88 103.42 Z" fill="#165ca6"/>
+<ellipse cx="722" cy="109" rx="19" ry="19" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="722" y="115.27" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">3</tspan></text>
+<path d="M746.0 109.0 L773.88 109.0" stroke="#165ca6" stroke-width="2.5"/>
+<path d="M785 109 L772.88 114.58 L772.88 103.42 Z" fill="#165ca6"/>
+<ellipse cx="809" cy="109" rx="19" ry="19" fill="#edf5ff" stroke="#165ca6" stroke-width="1.7"/>
+<text x="809" y="115.27" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="500"><tspan class="math" font-weight="400">4</tspan></text>
+<defs><marker id="tipb3283e" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#b3283e"/></marker></defs>
+<path d="M835 109 H895" stroke="#b3283e" stroke-width="2.4" stroke-linecap="round" fill="none" stroke-dasharray="5 5" marker-end="url(#tipb3283e)"/>
+<text x="914" y="115" text-anchor="middle" fill="#b3283e" font-size="21" font-weight="500">…</text>
+<text x="720" y="155" text-anchor="middle" fill="#b3283e" font-size="17" font-weight="600">鎖 <tspan class="math" font-weight="400">ℕ</tspan> 自体に <tspan class="math" font-weight="400">ℕ</tspan> 内の上界はない。</text>
+<text x="720" y="182" text-anchor="middle" fill="#162c45" font-size="16" font-weight="500">各 <tspan class="math" font-weight="400"><tspan class="var">n</tspan></tspan> に対し <tspan class="math" font-weight="400"><tspan class="var">n</tspan> &lt; <tspan class="var">n</tspan> + 1</tspan> なので極大元もない。</text>
+<path d="M502 200 L938 200" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="720" y="231" text-anchor="middle" fill="#165ca6" font-size="19" font-weight="700"><tspan class="math" font-weight="400">(𝒫<tspan font-size="74%" baseline-shift="sub">fin</tspan>(ℕ), ⊆)</tspan>　有限部分集合の鎖</text>
+<rect x="500" y="250" width="273" height="95" rx="11" fill="#edf5ff" stroke="#165ca6" stroke-width="1.8"/>
+<text x="636" y="274" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="500">鎖 <tspan class="math" font-weight="400">𝒦 = {<tspan class="var">I</tspan><tspan font-size="74%" baseline-shift="sub"><tspan class="var">n</tspan></tspan> ∣ <tspan class="var">n</tspan> ∈ ℕ}</tspan></text>
+<ellipse cx="531" cy="310" rx="20" ry="22" fill="white" stroke="#165ca6" stroke-width="1.6"/>
+<text x="531" y="316" text-anchor="middle" fill="#165ca6" font-size="16" font-weight="500"><tspan class="math" font-weight="400">{1}</tspan></text>
+<ellipse cx="607" cy="310" rx="28" ry="22" fill="white" stroke="#165ca6" stroke-width="1.6"/>
+<text x="607" y="316" text-anchor="middle" fill="#165ca6" font-size="16" font-weight="500"><tspan class="math" font-weight="400">{1, 2}</tspan></text>
+<ellipse cx="697" cy="310" rx="36" ry="22" fill="white" stroke="#165ca6" stroke-width="1.6"/>
+<text x="697" y="316" text-anchor="middle" fill="#165ca6" font-size="16" font-weight="500"><tspan class="math" font-weight="400">{1, 2, 3}</tspan></text>
+<text x="565" y="316" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="500"><tspan class="math" font-weight="400">⊊</tspan></text>
+<text x="648" y="316" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="500"><tspan class="math" font-weight="400">⊊</tspan></text>
+<text x="754" y="315" text-anchor="middle" fill="#165ca6" font-size="17" font-weight="500">…</text>
+<path d="M777 298 H807" stroke="#b3283e" stroke-width="2" stroke-linecap="round" fill="none" stroke-dasharray="4 4" marker-end="url(#tipb3283e)"/>
+<rect x="812" y="250" width="133" height="95" rx="10" fill="#ffedf0" stroke="#b3283e" stroke-width="1.8" stroke-dasharray="7 5"/>
+<text x="878" y="277" text-anchor="middle" fill="#b3283e" font-size="16" font-weight="700">族の外</text>
+<text x="878" y="304" text-anchor="middle" fill="#b3283e" font-size="19" font-weight="500"><tspan class="math" font-weight="400">⋃𝒦 = ℕ</tspan></text>
+<text x="878" y="329" text-anchor="middle" fill="#b3283e" font-size="17" font-weight="500"><tspan class="math" font-weight="400">ℕ ∉ 𝒫<tspan font-size="74%" baseline-shift="sub">fin</tspan>(ℕ)</tspan></text>
+<text x="720" y="379" text-anchor="middle" fill="#b3283e" font-size="16" font-weight="600">有限集合は <tspan class="math" font-weight="400">ℕ</tspan> を含めないため、この鎖に上界はない。</text>
+<text x="720" y="411" text-anchor="middle" fill="#162c45" font-size="15" font-weight="500">どの有限集合にも新たな自然数を加えられ、極大元もない。</text>
+</svg>

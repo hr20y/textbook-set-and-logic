@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" role="img" aria-labelledby="title desc" xml:lang="ja">
+<title id="title">ブルバキ＝ヴィットの不動点定理と選択公理からツォルンの補題を導く証明の仕組み</title>
+<desc id="desc">最小の許容部分集合 M は鎖で、その上限 m は膨張写像 F の不動点である。極大元がないと仮定すると、選択公理で各鎖に真の上界を付け加える膨張写像を作れる。この写像は不動点をもたず、左の定理に矛盾する。</desc>
+<style>
+text { font-family: "Noto Sans JP", "Yu Gothic", "Meiryo", "Hiragino Sans", sans-serif; }
+.math { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", "Times New Roman", serif; }
+.var { font-family: "Times New Roman", "Liberation Serif", serif; font-style: italic; }
+</style>
+<rect width="100%" height="100%" fill="white"/>
+<path d="M480 12 L480 449" stroke="#cfdae6" stroke-width="1.5"/>
+<text x="240" y="32" text-anchor="middle" fill="#162c45" font-size="18" font-weight="700">(a) ブルバキ＝ヴィットの不動点定理（AC 不要）</text>
+<text x="720" y="32" text-anchor="middle" fill="#162c45" font-size="18" font-weight="700">(b) AC ⇒ ツォルンの補題（背理法）</text>
+<rect x="18" y="50" width="444" height="40" rx="8" fill="#edf5ff" stroke="none" stroke-width="1.8"/>
+<text x="240.0" y="75.94" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="600">最小の許容部分集合　<tspan class="math" font-weight="400"><tspan class="var">M</tspan> = ⋂𝒜</tspan></text>
+<path d="M84.0 408.0 L84.0 401.61" stroke="#165ca6" stroke-width="3.4"/>
+<path d="M84 389 L90.26 402.61 L77.74 402.61 Z" fill="#165ca6"/>
+<path d="M84.0 369.0 L84.0 362.61" stroke="#165ca6" stroke-width="3.4"/>
+<path d="M84 350 L90.26 363.61 L77.74 363.61 Z" fill="#165ca6"/>
+<defs><marker id="tip165ca6" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#165ca6"/></marker></defs>
+<path d="M84 330 V271" stroke="#165ca6" stroke-width="3.2" stroke-linecap="round" fill="none" stroke-dasharray="3 6" marker-end="url(#tip165ca6)"/>
+<path d="M84.0 249.0 L84.0 224.61" stroke="#165ca6" stroke-width="3.4"/>
+<path d="M84 212 L90.26 225.61 L77.74 225.61 Z" fill="#165ca6"/>
+<path d="M84 192 V144" stroke="#165ca6" stroke-width="3.2" stroke-linecap="round" fill="none" stroke-dasharray="3 6" marker-end="url(#tip165ca6)"/>
+<ellipse cx="84" cy="418" rx="8" ry="8" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<text x="108" y="424" text-anchor="start" fill="#165ca6" font-size="18" font-weight="500">基準元　<tspan class="math" font-weight="400"><tspan class="var">a</tspan> = min <tspan class="var">M</tspan></tspan></text>
+<ellipse cx="84" cy="379" rx="8" ry="8" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<text x="108" y="385" text-anchor="start" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">F</tspan>(<tspan class="var">a</tspan>)</tspan></text>
+<ellipse cx="84" cy="340" rx="8" ry="8" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<text x="108" y="346" text-anchor="start" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">F</tspan>(<tspan class="var">F</tspan>(<tspan class="var">a</tspan>))</tspan></text>
+<ellipse cx="84" cy="259" rx="8" ry="8" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<text x="108" y="265" text-anchor="start" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">c</tspan> = sup <tspan class="var">C</tspan></tspan></text>
+<ellipse cx="84" cy="202" rx="8" ry="8" fill="#165ca6" stroke="white" stroke-width="1.2"/>
+<text x="108" y="208" text-anchor="start" fill="#165ca6" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">F</tspan>(<tspan class="var">c</tspan>)</tspan></text>
+<defs><marker id="tip096d58" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0 1 L12 6 L0 11 Z" fill="#096d58"/></marker></defs>
+<path d="M74 124 C18 76 18 184 72 142" stroke="#096d58" stroke-width="2.7" stroke-linecap="round" fill="none" marker-end="url(#tip096d58)"/>
+<ellipse cx="84" cy="132" rx="12" ry="12" fill="#096d58" stroke="white" stroke-width="1.2"/>
+<text x="112" y="123" text-anchor="start" fill="#096d58" font-size="18" font-weight="700">上限　<tspan class="math" font-weight="400"><tspan class="var">m</tspan> = sup <tspan class="var">M</tspan> ∈ <tspan class="var">M</tspan></tspan></text>
+<text x="112" y="151" text-anchor="start" fill="#096d58" font-size="17" font-weight="600"><tspan class="math" font-weight="400"><tspan class="var">m</tspan> ≤ <tspan class="var">F</tspan>(<tspan class="var">m</tspan>) ≤ <tspan class="var">m</tspan>　⇒　<tspan class="var">F</tspan>(<tspan class="var">m</tspan>) = <tspan class="var">m</tspan></tspan>（不動点）</text>
+<path d="M67 202 H52 V259 H67" stroke="#67409d" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+<path d="M98 230 H210" stroke="#67409d" stroke-width="1.8" stroke-linecap="round" fill="none" stroke-dasharray="4 5"/>
+<rect x="211" y="177" width="251" height="112" rx="10" fill="#f1eaff" stroke="#67409d" stroke-width="1.8"/>
+<text x="336" y="203" text-anchor="middle" fill="#67409d" font-size="17" font-weight="700">極端元 <tspan class="math" font-weight="400"><tspan class="var">c</tspan> ∈ <tspan class="var">E</tspan></tspan> による二分</text>
+<text x="336" y="229" text-anchor="middle" fill="#67409d" font-size="16" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">M</tspan> = <tspan class="var">M</tspan><tspan font-size="74%" baseline-shift="sub"><tspan class="var">c</tspan></tspan></tspan> の各 <tspan class="math" font-weight="400"><tspan class="var">x</tspan></tspan> について</text>
+<text x="336" y="264" text-anchor="middle" fill="#67409d" font-size="18" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">x</tspan> ≤ <tspan class="var">c</tspan></tspan> または <tspan class="math" font-weight="400"><tspan class="var">F</tspan>(<tspan class="var">c</tspan>) ≤ <tspan class="var">x</tspan></tspan></text>
+<path d="M336.0 294.0 L336.0 302.71" stroke="#67409d" stroke-width="2.6"/>
+<path d="M336 314 L330.35 301.71 L341.65 301.71 Z" fill="#67409d"/>
+<rect x="211" y="318" width="251" height="79" rx="10" fill="#edf5ff" stroke="none" stroke-width="1.8"/>
+<text x="336" y="346" text-anchor="middle" fill="#165ca6" font-size="16" font-weight="600">すべての元が極端元 <tspan class="math" font-weight="400"><tspan class="var">E</tspan> = <tspan class="var">M</tspan></tspan></text>
+<text x="336" y="377" text-anchor="middle" fill="#165ca6" font-size="18" font-weight="700"><tspan class="math" font-weight="400">⇒</tspan>　<tspan class="math" font-weight="400"><tspan class="var">M</tspan></tspan> は1本の鎖</text>
+<rect x="500" y="50" width="440" height="84" rx="10" fill="#f4f7fb" stroke="#cfdae6" stroke-width="1.5"/>
+<ellipse cx="525" cy="70" rx="13" ry="13" fill="#162c45" stroke="none" stroke-width="1.6"/>
+<text x="525" y="76" text-anchor="middle" fill="white" font-size="16" font-weight="700">1</text>
+<text x="730" y="76" text-anchor="middle" fill="#162c45" font-size="17" font-weight="700">帰納的順序集合 <tspan class="math" font-weight="400">(<tspan class="var">X</tspan>, ≤)</tspan> に極大元がないと仮定</text>
+<text x="720" y="111" text-anchor="middle" fill="#162c45" font-size="17" font-weight="500">任意の鎖 <tspan class="math" font-weight="400"><tspan class="var">C</tspan> ∈ 𝒞(<tspan class="var">X</tspan>)</tspan> に対し、上界 <tspan class="math" font-weight="400"><tspan class="var">u</tspan> ∈ <tspan class="var">X</tspan></tspan> が存在</text>
+<path d="M720.0 135.0 L720.0 139.71" stroke="#51657a" stroke-width="2.6"/>
+<path d="M720 151 L714.35 138.71 L725.65 138.71 Z" fill="#51657a"/>
+<rect x="500" y="153" width="440" height="84" rx="10" fill="#f4f7fb" stroke="#cfdae6" stroke-width="1.5"/>
+<ellipse cx="525" cy="173" rx="13" ry="13" fill="#162c45" stroke="none" stroke-width="1.6"/>
+<text x="525" y="179" text-anchor="middle" fill="white" font-size="16" font-weight="700">2</text>
+<text x="730" y="179" text-anchor="middle" fill="#162c45" font-size="17" font-weight="700">上界 <tspan class="math" font-weight="400"><tspan class="var">u</tspan></tspan> は極大でないので <tspan class="math" font-weight="400"><tspan class="var">u</tspan> &lt; <tspan class="var">v</tspan></tspan> となる <tspan class="math" font-weight="400"><tspan class="var">v</tspan></tspan> が存在</text>
+<text x="720" y="201" text-anchor="middle" fill="#162c45" font-size="17" font-weight="500">各 <tspan class="math" font-weight="400"><tspan class="var">c</tspan> ∈ <tspan class="var">C</tspan></tspan> で <tspan class="math" font-weight="400"><tspan class="var">c</tspan> ≤ <tspan class="var">u</tspan> &lt; <tspan class="var">v</tspan></tspan> より、真上界集合は空でない</text>
+<text x="720" y="225" text-anchor="middle" fill="#162c45" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">S</tspan>(<tspan class="var">C</tspan>) = {<tspan class="var">y</tspan> ∈ <tspan class="var">X</tspan> ∣ ∀<tspan class="var">c</tspan> ∈ <tspan class="var">C</tspan>,　<tspan class="var">c</tspan> &lt; <tspan class="var">y</tspan>} ≠ ∅</tspan></text>
+<path d="M720.0 238.0 L720.0 242.71" stroke="#51657a" stroke-width="2.6"/>
+<path d="M720 254 L714.35 241.71 L725.65 241.71 Z" fill="#51657a"/>
+<rect x="500" y="256" width="440" height="84" rx="10" fill="#ffedf0" stroke="#b3283e" stroke-width="2"/>
+<ellipse cx="525" cy="276" rx="13" ry="13" fill="#b3283e" stroke="none" stroke-width="1.6"/>
+<text x="525" y="282" text-anchor="middle" fill="white" font-size="16" font-weight="700">3</text>
+<text x="730" y="282" text-anchor="middle" fill="#b3283e" font-size="17" font-weight="700">選択公理 (AC5) を使うのはこの段階だけ</text>
+<text x="720" y="304" text-anchor="middle" fill="#162c45" font-size="17" font-weight="500">選択関数 <tspan class="math" font-weight="400"><tspan class="var">g</tspan></tspan> で <tspan class="math" font-weight="400"><tspan class="var">g</tspan>(<tspan class="var">S</tspan>(<tspan class="var">C</tspan>)) ∈ <tspan class="var">S</tspan>(<tspan class="var">C</tspan>)</tspan> を選び、膨張写像を定義</text>
+<text x="720" y="328" text-anchor="middle" fill="#162c45" font-size="17" font-weight="500"><tspan class="math" font-weight="400"><tspan class="var">F</tspan>(<tspan class="var">C</tspan>) = <tspan class="var">C</tspan> ∪ {<tspan class="var">g</tspan>(<tspan class="var">S</tspan>(<tspan class="var">C</tspan>))} ∈ 𝒞(<tspan class="var">X</tspan>)</tspan></text>
+<path d="M720.0 341.0 L720.0 345.71" stroke="#51657a" stroke-width="2.6"/>
+<path d="M720 357 L714.35 344.71 L725.65 344.71 Z" fill="#51657a"/>
+<rect x="500" y="359" width="440" height="84" rx="10" fill="#e6f7f1" stroke="#096d58" stroke-width="1.5"/>
+<ellipse cx="525" cy="379" rx="13" ry="13" fill="#096d58" stroke="none" stroke-width="1.6"/>
+<text x="525" y="385" text-anchor="middle" fill="white" font-size="16" font-weight="700">4</text>
+<text x="730" y="385" text-anchor="middle" fill="#096d58" font-size="17" font-weight="700"><tspan class="math" font-weight="400"><tspan class="var">g</tspan>(<tspan class="var">S</tspan>(<tspan class="var">C</tspan>)) ∉ <tspan class="var">C</tspan></tspan> より <tspan class="math" font-weight="400"><tspan class="var">C</tspan> ⊊ <tspan class="var">F</tspan>(<tspan class="var">C</tspan>)</tspan> で不動点がない</text>
+<text x="720" y="407" text-anchor="middle" fill="#162c45" font-size="17" font-weight="500">一方、<tspan class="math" font-weight="400">(𝒞(<tspan class="var">X</tspan>), ⊆)</tspan> は空でなく鎖完備</text>
+<text x="720" y="431" text-anchor="middle" fill="#162c45" font-size="17" font-weight="500">左の不動点定理に矛盾　<tspan class="math" font-weight="400">⇒</tspan>　極大元が存在</text>
+</svg>
