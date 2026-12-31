@@ -58,13 +58,13 @@
 ::: {.proof}
 循環 $\text{(AC1)} \Rightarrow \text{(AC2)} \Rightarrow \text{(AC3)} \Rightarrow \text{(AC4)} \Rightarrow \text{(AC1)}$、および双方向 $\text{(AC1)} \Leftrightarrow \text{(AC5)}$ を順に証明する。
 
-**【(AC1) $\Rightarrow$ (AC2)】** $(A_\lambda)_{\lambda \in \Lambda}$ を空でない集合からなる任意の添字付き集合族とする。その値域として定まる集合族 $\mathcal{F} = \{A_\lambda \mid \lambda \in \Lambda\}$ を考えると、すべての $\lambda \in \Lambda$ で $A_\lambda \neq \emptyset$ であるから $\emptyset \notin \mathcal{F}$ である。(AC1) により $\mathcal{F}$ には選択関数 $c: \mathcal{F} \to \bigcup \mathcal{F}$ が存在する。したがって 3.4 節の @prp-03-04-choice-function-and-sections の (1)（後半）より、$\prod_{\lambda \in \Lambda} A_\lambda \neq \emptyset$ を得る（なお $\Lambda = \emptyset$ のときは $\mathcal{F} = \emptyset$ であり、@prp-03-04-basic-properties の (2) より $\prod_{\lambda \in \emptyset} A_\lambda = \{(\emptyset, \emptyset, \emptyset)\} \neq \emptyset$ である）。
+**【(AC1) $\Rightarrow$ (AC2)】** $(A_\lambda)_{\lambda \in \Lambda}$ を空でない集合からなる任意の添字付き集合族とする。その値域として定まる集合族 $\mathcal{F} = \{A_\lambda \mid \lambda \in \Lambda\}$ を考えると、すべての $\lambda \in \Lambda$ で $A_\lambda \neq \emptyset$ であるから $\emptyset \notin \mathcal{F}$ である。(AC1) により $\mathcal{F}$ には選択関数 $c: \mathcal{F} \to \bigcup \mathcal{F}$ が存在する。したがって @prp-03-04-choice-function-and-sections の (1)（後半）より、$\prod_{\lambda \in \Lambda} A_\lambda \neq \emptyset$ を得る（なお $\Lambda = \emptyset$ のときは $\mathcal{F} = \emptyset$ であり、@prp-03-04-basic-properties の (2) より $\prod_{\lambda \in \emptyset} A_\lambda = \{(\emptyset, \emptyset, \emptyset)\} \neq \emptyset$ である）。
 
-**【(AC2) $\Rightarrow$ (AC3)】** $f: X \to Y$ を任意の全射とする。$f$ の全射性のファイバーによる特徴づけ（@prp-03-03-fiber-characterization の (2)）により、すべての $y \in Y$ に対してファイバー $f^{-1}(\{y\}) \subseteq X$ は空でない。よって $(f^{-1}(\{y\}))_{y \in Y}$ は空でない集合からなる添字付き集合族であるから、(AC2) より $\prod_{y \in Y} f^{-1}(\{y\}) \neq \emptyset$ を得る。3.4 節の @prp-03-04-choice-function-and-sections の (3)（@eq-03-04-right-inverses-as-product）より、これは $f$ の右逆写像 $h: Y \to X$ が存在することにほかならない。
+**【(AC2) $\Rightarrow$ (AC3)】** $f: X \to Y$ を任意の全射とする。@prp-03-03-fiber-characterization の (2) により、すべての $y \in Y$ に対してファイバー $f^{-1}(\{y\}) \subseteq X$ は空でない。よって $(f^{-1}(\{y\}))_{y \in Y}$ は空でない集合からなる添字付き集合族であるから、(AC2) より $\prod_{y \in Y} f^{-1}(\{y\}) \neq \emptyset$ を得る。@prp-03-04-choice-function-and-sections の (3)（@eq-03-04-right-inverses-as-product）より、これは $f$ の右逆写像 $h: Y \to X$ が存在することにほかならない。
 
 **【(AC3) $\Rightarrow$ (AC4)】** $\mathcal{D}$ を、空集合を元にもたず対ごとに互いに素な任意の集合族とし、$X = \bigcup \mathcal{D}$ とおく。このとき $\mathcal{D}$ は「$\emptyset \notin \mathcal{D}$」「対ごとに互いに素」「$\bigcup \mathcal{D} = X$」の3条件をすべて満たすため、集合 $X$ の**分割**である（@def-04-02-partition；$\mathcal{D} = \emptyset$ のときも $X = \emptyset$ の唯一の分割となる）。
 
-4.2 節の @prp-04-02-relation-from-partition により、分割 $\mathcal{D}$ から誘導される同値関係 $R = R_{\mathcal{D}} \in \operatorname{Eq}(X)$ に関して商集合が $X / R = \mathcal{D}$ となる。標準射影 $\pi_R: X \to X / R = \mathcal{D}$ はつねに全射であるから（@prp-04-03-canonical-projection-properties の (1)）、(AC3) により $\pi_R$ の右逆写像 $s: \mathcal{D} \to X$ が存在する。すると 4.3 節の @prp-04-03-canonical-projection-properties の (4) により、値域 $S = \operatorname{Im}(s) \subseteq X = \bigcup \mathcal{D}$ は $R$ の完全代表系である。完全代表系の定義（@def-04-02-quotient-set）と $X / R = \mathcal{D}$ より、$S$ はすべての $A \in \mathcal{D}$ に対して $\exists! x \in S,\; x \in A$（@eq-06-01-choice-set）を満たす。
+@prp-04-02-relation-from-partition により、分割 $\mathcal{D}$ から誘導される同値関係 $R = R_{\mathcal{D}} \in \operatorname{Eq}(X)$ に関して商集合が $X / R = \mathcal{D}$ となる。標準射影 $\pi_R: X \to X / R = \mathcal{D}$ はつねに全射であるから（@prp-04-03-canonical-projection-properties の (1)）、(AC3) により $\pi_R$ の右逆写像 $s: \mathcal{D} \to X$ が存在する。すると @prp-04-03-canonical-projection-properties の (4) により、値域 $S = \operatorname{Im}(s) \subseteq X = \bigcup \mathcal{D}$ は $R$ の完全代表系である。@def-04-02-quotient-set と $X / R = \mathcal{D}$ より、$S$ はすべての $A \in \mathcal{D}$ に対して $\exists! x \in S,\; x \in A$（@eq-06-01-choice-set）を満たす。
 
 **【(AC4) $\Rightarrow$ (AC1)】** $\mathcal{F}$ を $\emptyset \notin \mathcal{F}$ なる任意の集合族とし、$U = \bigcup \mathcal{F}$ とおく。$\mathcal{F}$ に属する集合たちは互いに交わり得るため、各集合 $A \in \mathcal{F}$ に自分自身 $A$ を第2成分の「名札（タグ）」として付けた直積
 $$\widetilde{A} = A \times \{A\} = \bigl\{(a, A) \in U \times \mathcal{F} \;\big|\; a \in A\bigr\} \subseteq U \times \mathcal{F}$$
@@ -72,8 +72,8 @@ $$\widetilde{A} = A \times \{A\} = \bigl\{(a, A) \in U \times \mathcal{F} \;\big
 $$\mathcal{D} = \bigl\{D \in \mathcal{P}(U \times \mathcal{F}) \;\big|\; \exists A \in \mathcal{F},\; D = \widetilde{A}\bigr\} = \bigl\{\widetilde{A} \;\big|\; A \in \mathcal{F}\bigr\}$$
 を定める（@fig-06-01-ac-equivalences の (b)）。以下、$\mathcal{D}$ が (AC4) の仮定を満たすことを確認する。
 
-* **$\emptyset \notin \mathcal{D}$:** 任意の $A \in \mathcal{F}$ は $A \neq \emptyset$ かつ $\{A\} \neq \emptyset$ であるから、直積の空集合条件（@prp-02-03-cartesian-product-empty-and-subset の (1)）より $\widetilde{A} = A \times \{A\} \neq \emptyset$ である。
-* **$\mathcal{D}$ は対ごとに互いに素:** 任意の $A, B \in \mathcal{F}$ に対し $\widetilde{A} \cap \widetilde{B} \neq \emptyset$ と仮定する（対偶で示す）。するとある元 $z \in \widetilde{A} \cap \widetilde{B}$ が存在し、$\widetilde{A} = A \times \{A\}$ かつ $\widetilde{B} = B \times \{B\}$ より、ある $a \in A$ と $b \in B$ が存在して $z = (a, A) = (b, B)$ となる。順序対の相等条件（@thm-02-03-ordered-pair-equality）より $A = B$ を得、したがって $\widetilde{A} = \widetilde{B}$ である。対偶（@thm-01-02-contrapositive）より、$\widetilde{A} \neq \widetilde{B}$ ならば $\widetilde{A} \cap \widetilde{B} = \emptyset$ である。
+* **$\emptyset \notin \mathcal{D}$:** 任意の $A \in \mathcal{F}$ は $A \neq \emptyset$ かつ $\{A\} \neq \emptyset$ であるから、@prp-02-03-cartesian-product-empty-and-subset の (1) より $\widetilde{A} = A \times \{A\} \neq \emptyset$ である。
+* **$\mathcal{D}$ は対ごとに互いに素:** 任意の $A, B \in \mathcal{F}$ に対し $\widetilde{A} \cap \widetilde{B} \neq \emptyset$ と仮定する（対偶で示す）。するとある元 $z \in \widetilde{A} \cap \widetilde{B}$ が存在し、$\widetilde{A} = A \times \{A\}$ かつ $\widetilde{B} = B \times \{B\}$ より、ある $a \in A$ と $b \in B$ が存在して $z = (a, A) = (b, B)$ となる。@thm-02-03-ordered-pair-equality より $A = B$ を得、したがって $\widetilde{A} = \widetilde{B}$ である。@thm-01-02-contrapositive より、$\widetilde{A} \neq \widetilde{B}$ ならば $\widetilde{A} \cap \widetilde{B} = \emptyset$ である。
 
 よって (AC4) を $\mathcal{D}$ に適用すると、すべての $A \in \mathcal{F}$ に対して
 $$\exists! z \in S,\; z \in A \times \{A\}$$ {#eq-06-01-tagged-unique}
@@ -82,11 +82,11 @@ $$G_c = \bigl\{(A, a) \in \mathcal{F} \times U \;\big|\; (a, A) \in S\bigr\}$$
 をグラフにもつ対応 $c = (\mathcal{F}, U, G_c)$ を考え、任意の $A \in \mathcal{F}$ に対して $(A, a) \in G_c$ を満たす $a \in U$ がただ一つ存在し、かつそれが $a \in A$ を満たすことを確認する（$\mathcal{F} = \emptyset$ のときは $U = \emptyset,\; G_c = \emptyset$ ゆえ空写像 $c = (\emptyset, \emptyset, \emptyset)$ が空虚な真として選択関数となる）。
 
 * **存在性および $a \in A$:** @eq-06-01-tagged-unique より、ある元 $z \in S \cap (A \times \{A\})$ が存在する。$z \in A \times \{A\}$ であるからある $a \in A$ で $z = (a, A)$ と表され、$A \subseteq U$（@prp-02-04-basic-properties の (1)）より $a \in U$、さらに $(a, A) = z \in S$ より $(A, a) \in G_c$ である。
-* **一意性（かつ任意の解が $A$ に属すること）:** $(A, a_1) \in G_c$ かつ $(A, a_2) \in G_c$（$a_1, a_2 \in U$）と仮定する。定義より $(a_1, A) \in S \subseteq \bigcup \mathcal{D}$ であるから、ある $B_1 \in \mathcal{F}$ が存在して $(a_1, A) \in \widetilde{B_1} = B_1 \times \{B_1\}$ となる。順序対の相等条件（@thm-02-03-ordered-pair-equality）より $A = B_1$ かつ $a_1 \in B_1 = A$ であり、したがって $(a_1, A) \in S \cap (A \times \{A\})$ を得る。まったく同様に $(a_2, A) \in S \cap (A \times \{A\})$ も成り立つ。よって @eq-06-01-tagged-unique の一意性より $(a_1, A) = (a_2, A)$ であり、再び順序対の相等条件より $a_1 = a_2$ を得る。
+* **一意性（かつ任意の解が $A$ に属すること）:** $(A, a_1) \in G_c$ かつ $(A, a_2) \in G_c$（$a_1, a_2 \in U$）と仮定する。定義より $(a_1, A) \in S \subseteq \bigcup \mathcal{D}$ であるから、ある $B_1 \in \mathcal{F}$ が存在して $(a_1, A) \in \widetilde{B_1} = B_1 \times \{B_1\}$ となる。@thm-02-03-ordered-pair-equality より $A = B_1$ かつ $a_1 \in B_1 = A$ であり、したがって $(a_1, A) \in S \cap (A \times \{A\})$ を得る。まったく同様に $(a_2, A) \in S \cap (A \times \{A\})$ も成り立つ。よって @eq-06-01-tagged-unique の一意性より $(a_1, A) = (a_2, A)$ であり、再び同じ定理より $a_1 = a_2$ を得る。
 
 以上より、$c = (\mathcal{F}, U, G_c): \mathcal{F} \to \bigcup \mathcal{F}$ は well-defined な写像（@def-03-01-map）であり、すべての $A \in \mathcal{F}$ に対し $c(A) \in A$ を満たす $\mathcal{F}$ の選択関数である。
 
-**【(AC1) $\Rightarrow$ (AC5)】** $X$ を任意の集合とし、$\mathcal{F} = \mathcal{P}(X) \setminus \{\emptyset\}$ とおく。明らかに $\emptyset \notin \mathcal{F}$ であり、3.4 節の @def-03-04-choice-function の (1) で確認したとおり $\bigcup \mathcal{F} = X$ である。よって (AC1) を $\mathcal{F}$ に適用すれば、$X$ 上の選択関数 $c: \mathcal{P}(X) \setminus \{\emptyset\} \to X$ が直ちに得られる。
+**【(AC1) $\Rightarrow$ (AC5)】** $X$ を任意の集合とし、$\mathcal{F} = \mathcal{P}(X) \setminus \{\emptyset\}$ とおく。明らかに $\emptyset \notin \mathcal{F}$ であり、@def-03-04-choice-function の (1) で確認したとおり $\bigcup \mathcal{F} = X$ である。よって (AC1) を $\mathcal{F}$ に適用すれば、$X$ 上の選択関数 $c: \mathcal{P}(X) \setminus \{\emptyset\} \to X$ が直ちに得られる。
 
 **【(AC5) $\Rightarrow$ (AC1)】** $\mathcal{F}$ を $\emptyset \notin \mathcal{F}$ なる任意の集合族とし、$X = \bigcup \mathcal{F}$ とおく。すべての $A \in \mathcal{F}$ に対して $A \subseteq X$（@prp-02-04-basic-properties の (1)）かつ $A \neq \emptyset$ であるから、$\mathcal{F} \subseteq \mathcal{P}(X) \setminus \{\emptyset\}$ が成り立つ。(AC5) を集合 $X$ に適用すると選択関数 $\tilde{c}: \mathcal{P}(X) \setminus \{\emptyset\} \to X$ が存在するから、その $\mathcal{F}$ への制限 $c = \tilde{c}\vert_{\mathcal{F}}: \mathcal{F} \to X = \bigcup \mathcal{F}$（@def-03-01-restriction-and-extension）をとれば、任意の $A \in \mathcal{F}$ に対して $c(A) = \tilde{c}(A) \in A$ を満たす $\mathcal{F}$ の選択関数を得る。
 :::
@@ -169,13 +169,13 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 :::
 
 ::: {.proof}
-**(1)** まず後半（任意の全射 $f: X \to Y \Rightarrow \lvert Y \rvert \le \lvert X \rvert$）を示す。$\mathrm{AC}$ の同値表現 (AC3)（@thm-06-01-ac-equivalences）より、全射 $f: X \to Y$ は右逆写像 $h: Y \to X$（$f \circ h = \mathrm{id}_Y$）をもつ。この等式は $f$ が $h$ の左逆写像であることを意味するから、@prp-03-03-one-sided-inverses の (1) により $h: Y \to X$ は**単射**である。よって濃度の大小比較の定義（@def-05-03-cardinal-comparison の (2)）より $\lvert Y \rvert \le \lvert X \rvert$ を得る。
+**(1)** まず後半（任意の全射 $f: X \to Y \Rightarrow \lvert Y \rvert \le \lvert X \rvert$）を示す。$\mathrm{AC}$ の同値表現 (AC3)（@thm-06-01-ac-equivalences）より、全射 $f: X \to Y$ は右逆写像 $h: Y \to X$（$f \circ h = \mathrm{id}_Y$）をもつ。この等式は $f$ が $h$ の左逆写像であることを意味するから、@prp-03-03-one-sided-inverses の (1) により $h: Y \to X$ は**単射**である。よって @def-05-03-cardinal-comparison の (2) より $\lvert Y \rvert \le \lvert X \rvert$ を得る。
 
-これにより前半 @eq-06-01-cardinal-surjection の ($\Leftarrow$) が得られた。一方 ($\Rightarrow$) は 5.3 節の @prp-05-03-comparison-basic-properties の (5) により選択公理なしで既に証明されている。
+これにより前半 @eq-06-01-cardinal-surjection の ($\Leftarrow$) が得られた。一方 ($\Rightarrow$) は @prp-05-03-comparison-basic-properties の (5) により選択公理なしで既に証明されている。
 
 **(2)** 標準射影 $\pi_R: X \to X / R$ はつねに全射であるから（@prp-04-03-canonical-projection-properties の (1)）、(AC3) により $\pi_R$ の右逆写像 $s: X / R \to X$ が存在する。すると @prp-04-03-canonical-projection-properties の (4) より $S = \operatorname{Im}(s) \subseteq X$ は $R$ の完全代表系である。さらに (1) の後半を全射 $\pi_R: X \to X / R$ に適用すれば、直ちに $\lvert X / R \rvert \le \lvert X \rvert$ を得る（あるいは右逆写像 $s: X / R \to X$ 自身が単射であることからも直接従う）。
 
-**(3)** @eq-06-01-product-empty-iff の ($\Leftarrow$) は 3.4 節の @prp-03-04-basic-properties の (3) により選択公理なしで既に証明されている。($\Rightarrow$) は対偶（@thm-01-02-contrapositive）と量化子の否定法則（@thm-01-03-quantifier-negation）をとると「$\bigl(\forall \lambda \in \Lambda,\; A_\lambda \neq \emptyset\bigr) \Rightarrow \prod_{\lambda \in \Lambda} A_\lambda \neq \emptyset$」であり、これは @thm-06-01-ac-equivalences の (AC2) そのものである。さらに、すべての $\lambda \in \Lambda$ で $A_\lambda \neq \emptyset$ ならば (AC2) より $P = \prod_{\lambda \in \Lambda} A_\lambda \neq \emptyset$ となるため、3.4 節の @prp-03-04-projection-surjectivity の (1) によりすべての $\mu \in \Lambda$ に対し第 $\mu$ 射影 $\pi_\mu: P \to A_\mu$ は全射である。
+**(3)** @eq-06-01-product-empty-iff の ($\Leftarrow$) は @prp-03-04-basic-properties の (3) により選択公理なしで既に証明されている。($\Rightarrow$) は @thm-01-02-contrapositive と @thm-01-03-quantifier-negation より「$\bigl(\forall \lambda \in \Lambda,\; A_\lambda \neq \emptyset\bigr) \Rightarrow \prod_{\lambda \in \Lambda} A_\lambda \neq \emptyset$」と同値であり、これは @thm-06-01-ac-equivalences の (AC2) そのものである。さらに、すべての $\lambda \in \Lambda$ で $A_\lambda \neq \emptyset$ ならば (AC2) より $P = \prod_{\lambda \in \Lambda} A_\lambda \neq \emptyset$ となるため、@prp-03-04-projection-surjectivity の (1) によりすべての $\mu \in \Lambda$ に対し第 $\mu$ 射影 $\pi_\mu: P \to A_\mu$ は全射である。
 
 **(4)** $P_A = \prod_{\lambda \in \Lambda} A_\lambda,\; P_B = \prod_{\lambda \in \Lambda} B_\lambda,\; U_A = \bigcup_{\lambda \in \Lambda} A_\lambda,\; g = \prod_{\lambda \in \Lambda} g_\lambda: P_A \to P_B$ とおく。
 
@@ -183,7 +183,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
   $$C_\lambda = g_\lambda^{-1}\bigl(\{y(\lambda)\}\bigr) \subseteq A_\lambda$$
   は空でない。よって添字付き集合族 $(C_\lambda)_{\lambda \in \Lambda}$ に (AC2) を適用すると、元 $x_0 \in \prod_{\lambda \in \Lambda} C_\lambda$ が存在する。$U_C = \bigcup_{\lambda \in \Lambda} C_\lambda$ とおくと、すべての $\lambda \in \Lambda$ で $C_\lambda \subseteq A_\lambda \subseteq U_A$ ゆえ $U_C \subseteq U_A$ である。そこで包含写像 $\iota: U_C \to U_A$（@def-03-01-basic-maps の (2)）との合成 $x = \iota \circ x_0: \Lambda \to U_A$ を考えると、$x \in U_A^\Lambda$ かつ任意の $\lambda \in \Lambda$ に対し $x(\lambda) = x_0(\lambda) \in C_\lambda \subseteq A_\lambda$ を満たすため $x \in P_A$ である。さらに任意の $\lambda \in \Lambda$ に対し、直積写像の定義（@eq-03-04-product-map）と $x(\lambda) \in g_\lambda^{-1}(\{y(\lambda)\})$ より
   $$\bigl(g(x)\bigr)(\lambda) = g_\lambda\bigl(x(\lambda)\bigr) = y(\lambda)$$
-  が成り立つから、直積の元の相等条件（@prp-03-04-basic-properties の (1)）より $g(x) = y$ を得る。よって $g = \prod_{\lambda \in \Lambda} g_\lambda$ は全射である（なお $P_B = \emptyset$ のときは空虚な真として成り立つ）。
+  が成り立つから、@prp-03-04-basic-properties の (1) より $g(x) = y$ を得る。よって $g = \prod_{\lambda \in \Lambda} g_\lambda$ は全射である（なお $P_B = \emptyset$ のときは空虚な真として成り立つ）。
 * **【全射保存則 $\Rightarrow \mathrm{AC}$】** 逆に、この全射保存則が任意の添字集合 $\Lambda$ と全射族に対して成り立つと仮定し、(AC2) を導く。$(A_\lambda)_{\lambda \in \Lambda}$ を空でない集合からなる任意の添字付き集合族とする。各 $\lambda \in \Lambda$ に対し単元集合 $B_\lambda = \{0\}$ と定値写像 $g_\lambda = c_0: A_\lambda \to \{0\}$（@def-03-01-basic-maps の (3)）を定める。すべての $\lambda \in \Lambda$ で $A_\lambda \neq \emptyset$ であるから、各 $g_\lambda$ は値 $0$ をとる元を必ずもち、したがって**全射**である。仮定より直積写像
   $$g = \prod_{\lambda \in \Lambda} g_\lambda: \prod_{\lambda \in \Lambda} A_\lambda \to \prod_{\lambda \in \Lambda} \{0\}$$
   も全射である。ここで終域 $\prod_{\lambda \in \Lambda} \{0\}$ が空でないことを確認する：$\Lambda = \emptyset$ ならば @prp-03-04-basic-properties の (2) より $\prod_{\lambda \in \emptyset} \{0\} = \{(\emptyset, \emptyset, \emptyset)\} \neq \emptyset$ であり、$\Lambda \neq \emptyset$ ならば @prp-03-04-basic-properties の (4) より $\prod_{\lambda \in \Lambda} \{0\} = \{0\}^\Lambda = \{c_0\} \neq \emptyset$ である。よって $\prod_{\lambda \in \Lambda} \{0\}$ は元 $y_0$ をもち、$g$ の全射性より $g(x) = y_0$ を満たす元 $x \in \prod_{\lambda \in \Lambda} A_\lambda$ が存在する。したがって $\prod_{\lambda \in \Lambda} A_\lambda \neq \emptyset$ であり、(AC2) すなわち @thm-06-01-ac-equivalences より $\mathrm{AC}$ が成り立つ。
@@ -224,11 +224,11 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 $\mathrm{AC} \Rightarrow \mathrm{AC}_\omega$ は @thm-06-01-ac-equivalences の (AC2) において添字集合を $\Lambda = \mathbb{N}$ ととることで直ちに従う。以下、(1)〜(4) の同値性を `(1) ⇔ (2)`、`(2) ⇔ (3)`、`(2) ⇔ (4)` によって示す。
 
 * **【(2) $\Rightarrow$ (1)】** $\mathbb{N}$ は可算集合であるから自明である。
-* **【(1) $\Rightarrow$ (2)】** $\Lambda$ を可算集合、$(A_\lambda)_{\lambda \in \Lambda}$ を空でない集合からなる添字付き集合族とし、$U = \bigcup_{\lambda \in \Lambda} A_\lambda$ とおく。可算集合の単射による特徴づけ（@thm-05-01-countable-characterizations の (1)）により、単射 $\alpha: \Lambda \to \mathbb{N}$ が存在する。各 $n \in \mathbb{N}$ に対し集合 $B_n$ を
+* **【(1) $\Rightarrow$ (2)】** $\Lambda$ を可算集合、$(A_\lambda)_{\lambda \in \Lambda}$ を空でない集合からなる添字付き集合族とし、$U = \bigcup_{\lambda \in \Lambda} A_\lambda$ とおく。@thm-05-01-countable-characterizations の (1) により、単射 $\alpha: \Lambda \to \mathbb{N}$ が存在する。各 $n \in \mathbb{N}$ に対し集合 $B_n$ を
   $$B_n = \begin{cases} A_\lambda & \bigl(n \in \operatorname{Im}(\alpha) \text{ かつ } \alpha(\lambda) = n \text{ のとき}\bigr) \\ \{0\} & \bigl(n \notin \operatorname{Im}(\alpha) \text{ のとき}\bigr) \end{cases}$$
   と定める（$n \in \operatorname{Im}(\alpha)$ のとき $\alpha(\lambda) = n$ を満たす $\lambda \in \Lambda$ は $\alpha$ の単射性よりただ一つ定まるため well-defined である）。すべての $n \in \mathbb{N}$ に対し $B_n \neq \emptyset$ であるから、(1) により元 $y \in \prod_{n \in \mathbb{N}} B_n$ が存在する。任意の $\lambda \in \Lambda$ に対し $y(\alpha(\lambda)) \in B_{\alpha(\lambda)} = A_\lambda \subseteq U$ がただ一つ定まるから、写像 $x: \Lambda \to U,\; x(\lambda) = y(\alpha(\lambda))$（$\Lambda = \emptyset$ のときは空写像 $(\emptyset, \emptyset, \emptyset)$）は $\prod_{\lambda \in \Lambda} A_\lambda$ に属する。よって $\prod_{\lambda \in \Lambda} A_\lambda \neq \emptyset$ である。
 * **【(2) $\Rightarrow$ (3)】** $\mathcal{F}$ を $\emptyset \notin \mathcal{F}$ なる可算集合族とする。$\Lambda = \mathcal{F}$ 上の添字付き集合族 $(A)_{A \in \mathcal{F}}$ に (2) を適用すると $\prod_{A \in \mathcal{F}} A \neq \emptyset$ であり、@prp-03-04-choice-function-and-sections の (1)（前半）よりこれは $\mathcal{F}$ の選択関数の存在と一致する。
-* **【(3) $\Rightarrow$ (2)】** $\Lambda$ を可算集合、$(A_\lambda)_{\lambda \in \Lambda}$ を空でない集合からなる添字付き集合族とする。値域の集合族 $\mathcal{F} = \{A_\lambda \mid \lambda \in \Lambda\}$ は、写像 $\Lambda \to \mathcal{F},\; \lambda \mapsto A_\lambda$ が全射であることから、全射像の継承性（@thm-05-01-countable-characterizations の (3)-(ii)）により**可算集合**であり、かつ $\emptyset \notin \mathcal{F}$ である。よって (3) により $\mathcal{F}$ の選択関数が存在し、@prp-03-04-choice-function-and-sections の (1)（後半）より $\prod_{\lambda \in \Lambda} A_\lambda \neq \emptyset$ を得る。
+* **【(3) $\Rightarrow$ (2)】** $\Lambda$ を可算集合、$(A_\lambda)_{\lambda \in \Lambda}$ を空でない集合からなる添字付き集合族とする。値域の集合族 $\mathcal{F} = \{A_\lambda \mid \lambda \in \Lambda\}$ は、写像 $\Lambda \to \mathcal{F},\; \lambda \mapsto A_\lambda$ が全射であることから、@thm-05-01-countable-characterizations の (3)-(ii) により**可算集合**であり、かつ $\emptyset \notin \mathcal{F}$ である。よって (3) により $\mathcal{F}$ の選択関数が存在し、@prp-03-04-choice-function-and-sections の (1)（後半）より $\prod_{\lambda \in \Lambda} A_\lambda \neq \emptyset$ を得る。
 * **【(2) $\Rightarrow$ (4)】** 終域 $Y$ が可算集合である全射 $f: X \to Y$ をとる。ファイバー族 $(f^{-1}(\{y\}))_{y \in Y}$ はすべて空でないから、(2) より $\prod_{y \in Y} f^{-1}(\{y\}) \neq \emptyset$ であり、@prp-03-04-choice-function-and-sections の (3) より $f$ の右逆写像が存在する。
 * **【(4) $\Rightarrow$ (2)】** $\Lambda$ を可算集合、$(A_\lambda)_{\lambda \in \Lambda}$ を空でない集合からなる添字付き集合族とし、$U = \bigcup_{\lambda \in \Lambda} A_\lambda$ とおく。直積集合 $\Lambda \times U$ の部分集合
   $$X = \bigl\{(\lambda, a) \in \Lambda \times U \;\big|\; a \in A_\lambda\bigr\}$$
@@ -245,11 +245,11 @@ $\mathrm{AC} \Rightarrow \mathrm{AC}_\omega$ は @thm-06-01-ac-equivalences の 
 ::: {.proof}
 各 $\lambda \in \Lambda$ に対し、$A_\lambda$ から $\mathbb{N}$ への単射全体の集合
 $$E_\lambda = \bigl\{f \in \mathbb{N}^{A_\lambda} \;\big|\; f \text{ は単射}\bigr\}$$
-を考える。仮定より各 $A_\lambda$ は可算集合であるから、可算集合の単射による特徴づけ（@thm-05-01-countable-characterizations の (1)）により、すべての $\lambda \in \Lambda$ に対して $E_\lambda \neq \emptyset$ である。
+を考える。仮定より各 $A_\lambda$ は可算集合であるから、@thm-05-01-countable-characterizations の (1) により、すべての $\lambda \in \Lambda$ に対して $E_\lambda \neq \emptyset$ である。
 
 ここで $\Lambda$ は可算集合であるから、可算選択公理 $\mathrm{AC}_\omega$（@prp-06-01-ac-omega-equivalences の (2)）を添字付き集合族 $(E_\lambda)_{\lambda \in \Lambda}$ に適用すると、一般の直積 $\prod_{\lambda \in \Lambda} E_\lambda$ は空でない。したがってある元 $(f_\lambda)_{\lambda \in \Lambda} \in \prod_{\lambda \in \Lambda} E_\lambda$ が存在し、すべての $\lambda \in \Lambda$ に対して $f_\lambda: A_\lambda \to \mathbb{N}$ は単射である。
 
-こうして単射族 $(f_\lambda: A_\lambda \to \mathbb{N})_{\lambda \in \Lambda}$ が得られたから、5.1 節の列挙族付き可算和の可算性（@thm-05-01-countable-union の (1)）をそのまま適用することにより、和集合 $\bigcup_{\lambda \in \Lambda} A_\lambda$ が可算集合であることが直ちに従う。
+こうして単射族 $(f_\lambda: A_\lambda \to \mathbb{N})_{\lambda \in \Lambda}$ が得られたから、@thm-05-01-countable-union の (1) をそのまま適用することにより、和集合 $\bigcup_{\lambda \in \Lambda} A_\lambda$ が可算集合であることが直ちに従う。
 :::
 
 続いて、5.1 節の補足で予告した**デデキント無限集合**を正式に定義し、第2の定理——**無限集合とデデキント無限集合の同値性**——を証明しよう。
@@ -279,27 +279,27 @@ $$E_\lambda = \bigl\{f \in \mathbb{N}^{A_\lambda} \;\big|\; f \text{ は単射}\
 ::: {.proof}
 **(1)（選択公理を用いない部分）**
 
-* **【(b) $\Rightarrow$ (c)】** 単射 $j: \mathbb{N} \to X$ が存在すると仮定し、$C = \operatorname{Im}(j) \subseteq X$ とおく。$j$ の終域を値域 $C$ に絞った写像 $j_0: \mathbb{N} \to C,\; n \mapsto j(n)$ は単射かつ全射（すなわち全単射）であるから、対等の対称律（@prp-05-01-equinumerosity-properties の (1)）より $C \approx \mathbb{N}$ を得る。よって $C$ は $X$ の可算無限部分集合である。
+* **【(b) $\Rightarrow$ (c)】** 単射 $j: \mathbb{N} \to X$ が存在すると仮定し、$C = \operatorname{Im}(j) \subseteq X$ とおく。$j$ の終域を値域 $C$ に絞った写像 $j_0: \mathbb{N} \to C,\; n \mapsto j(n)$ は単射かつ全射（すなわち全単射）であるから、@prp-05-01-equinumerosity-properties の (1) より $C \approx \mathbb{N}$ を得る。よって $C$ は $X$ の可算無限部分集合である。
 * **【(c) $\Rightarrow$ (b)】** $X$ が可算無限部分集合 $C \subseteq X$（$C \approx \mathbb{N}$）を含むとする。対等の対称律より全単射 $\beta: \mathbb{N} \to C$ が存在する。包含写像 $\iota: C \to X$（@def-03-01-basic-maps の (2)）は単射であるから、合成写像 $j = \iota \circ \beta: \mathbb{N} \to X$ も単射（@thm-03-03-composition-inj-surj の (1)）である。よって $\aleph_0 = \lvert \mathbb{N} \rvert \le \lvert X \rvert$ である。
 * **【(c) $\Rightarrow$ (d)】** 可算無限部分集合 $C \subseteq X$ と全単射 $\beta: \mathbb{N} \to C$ をとる。$x_0 = \beta(1) \in C \subseteq X$ とおき、$Y = X \setminus \{x_0\}$ とおくと $x_0 \in X \setminus Y$ ゆえ $Y \subsetneq X$（真部分集合）である。ここで5.1 節の @thm-05-01-finite-set-properties の (5) の証明で用いた全単射 $s: \mathbb{N} \to \mathbb{N} \setminus \{1\},\; s(n) = n + 1$ を考えると、$\beta$ の制限の終域を $C \setminus \{x_0\}$ に絞った写像 $\beta_1: \mathbb{N} \setminus \{1\} \to C \setminus \{x_0\},\; m \mapsto \beta(m)$ は全単射である（実際 $\beta(1) = x_0$ かつ $\beta$ は全単射ゆえ）。よって合成写像 $\beta_1 \circ s \circ \beta^{-1}: C \to C \setminus \{x_0\}$ は全単射（@thm-03-03-composition-inj-surj の (3)）であり、$C \approx C \setminus \{x_0\}$ が成り立つ。
 
-  さらに、補元法則（@thm-02-02-basic-laws の (8)）より $X = C \cup (X \setminus C)$ かつ $C \cap (X \setminus C) = \emptyset$ であり、また $x_0 \in C$ ゆえ $Y = X \setminus \{x_0\} = (C \setminus \{x_0\}) \cup (X \setminus C)$ かつ $(C \setminus \{x_0\}) \cap (X \setminus C) = \emptyset$ である。$C \approx C \setminus \{x_0\}$ および $X \setminus C \approx X \setminus C$（反射律）に対して互いに素な和集合と対等の整合性（@prp-05-01-equinumerosity-properties の (3)-(i)）を適用すると、
+  さらに、@thm-02-02-basic-laws の (8) より $X = C \cup (X \setminus C)$ かつ $C \cap (X \setminus C) = \emptyset$ であり、また $x_0 \in C$ ゆえ $Y = X \setminus \{x_0\} = (C \setminus \{x_0\}) \cup (X \setminus C)$ かつ $(C \setminus \{x_0\}) \cap (X \setminus C) = \emptyset$ である。$C \approx C \setminus \{x_0\}$ および $X \setminus C \approx X \setminus C$（反射律）に対して @prp-05-01-equinumerosity-properties の (3)-(i) を適用すると、
   $$X = C \cup (X \setminus C) \;\approx\; (C \setminus \{x_0\}) \cup (X \setminus C) = Y$$
   を得る。よって $Y \approx X$ かつ $Y \subsetneq X$ であり、$X$ はデデキント無限集合である。
-* **【(d) $\Rightarrow$ (a)】** 5.1 節の @thm-05-01-finite-set-properties の (2) により、任意の有限集合は自身のどの真部分集合とも対等にならない。その対偶（@thm-01-02-contrapositive）より、自身の真部分集合と対等な集合（デデキント無限集合）は有限集合ではない、すなわち無限集合である。
+* **【(d) $\Rightarrow$ (a)】** @thm-05-01-finite-set-properties の (2) により、任意の有限集合は自身のどの真部分集合とも対等にならない。@thm-01-02-contrapositive より、自身の真部分集合と対等な集合（デデキント無限集合）は有限集合ではない、すなわち無限集合である。
 
 **(2)（$\mathrm{AC}_\omega$ を用いた【(a) $\Rightarrow$ (b)】の証明）**
 
 可算選択公理 $\mathrm{AC}_\omega$ を仮定し、$X$ を無限集合とする。各自然数 $n \in \mathbb{N}$ に対し、標準有限集合 $I_n = \{1, \dots, n\}$（@def-05-01-finite-and-infinite）から $X$ への単射全体の集合
 $$E_n = \bigl\{f \in X^{I_n} \;\big|\; f \text{ は単射}\bigr\}$$
-を考える。5.3 節の @prp-05-03-comparison-basic-properties の (4)-(ii)（有限集合と無限集合の濃度比較：選択公理不要）より、すべての $n \in \mathbb{N}$ に対して $\lvert I_n \rvert < \lvert X \rvert$、とくに単射 $I_n \to X$ が存在するから、すべての $n \in \mathbb{N}$ に対し $E_n \neq \emptyset$ である。
+を考える。@prp-05-03-comparison-basic-properties の (4)-(ii)（選択公理不要）より、すべての $n \in \mathbb{N}$ に対して $\lvert I_n \rvert < \lvert X \rvert$、とくに単射 $I_n \to X$ が存在するから、すべての $n \in \mathbb{N}$ に対し $E_n \neq \emptyset$ である。
 
 ここで可算選択公理 $\mathrm{AC}_\omega$（@def-06-01-countable-choice）を列 $(E_n)_{n \in \mathbb{N}}$ に適用すると、直積の元 $(f_n)_{n \in \mathbb{N}} \in \prod_{n \in \mathbb{N}} E_n$ が存在する。すなわち、各 $n \in \mathbb{N}$ に対して単射 $f_n: I_n \to X$ が同時に1つずつ選ばれている。各 $n \in \mathbb{N}$ に対し値域 $A_n = \operatorname{Im}(f_n) \subseteq X$ とおき、その可算和
 $$C = \bigcup_{n \in \mathbb{N}} A_n \subseteq X$$
 を考える（@fig-06-01-choice-hierarchy-and-applications の (b)）。
 
-* **$C$ は可算集合である:** 各 $n \in \mathbb{N}$ に対し、$f_n$ の終域を値域 $A_n$ に絞った写像 $\tilde{f}_n: I_n \to A_n,\; k \mapsto f_n(k)$ は単射かつ全射（すなわち全単射）であるから、@thm-03-03-inverse-existence-uniqueness により逆写像 $\tilde{f}_n^{-1}: A_n \to I_n$ が存在する。包含写像 $\iota_n: I_n \to \mathbb{N}$ と合成した写像 $g_n = \iota_n \circ \tilde{f}_n^{-1}: A_n \to \mathbb{N}$ はすべての $n \in \mathbb{N}$ で単射である。こうして明示的な単射族 $(g_n: A_n \to \mathbb{N})_{n \in \mathbb{N}}$ が得られたから、5.1 節の @thm-05-01-countable-union の (1)（列挙族付き可算和の可算性：選択公理不要）により、$C = \bigcup_{n \in \mathbb{N}} A_n$ は**可算集合**である。
-* **$C$ は無限集合である:** 背理法（@thm-01-04-inference-laws の (4)）のため $C$ が有限集合であると仮定し、その元の個数を $m = \lvert C \rvert \in \mathbb{N}_0$ とおく。いま $A_{m+1} = \operatorname{Im}(f_{m+1}) \subseteq C$ であり、全単射 $\tilde{f}_{m+1}: I_{m+1} \to A_{m+1}$ より $A_{m+1} \approx I_{m+1}$、すなわち $A_{m+1}$ は元の個数が $\lvert A_{m+1} \rvert = m + 1$ の有限集合である。よって部分集合の元の個数の単調性（@thm-05-01-finite-set-properties の (2)）より
+* **$C$ は可算集合である:** 各 $n \in \mathbb{N}$ に対し、$f_n$ の終域を値域 $A_n$ に絞った写像 $\tilde{f}_n: I_n \to A_n,\; k \mapsto f_n(k)$ は単射かつ全射（すなわち全単射）であるから、@thm-03-03-inverse-existence-uniqueness により逆写像 $\tilde{f}_n^{-1}: A_n \to I_n$ が存在する。包含写像 $\iota_n: I_n \to \mathbb{N}$ と合成した写像 $g_n = \iota_n \circ \tilde{f}_n^{-1}: A_n \to \mathbb{N}$ はすべての $n \in \mathbb{N}$ で単射である。こうして明示的な単射族 $(g_n: A_n \to \mathbb{N})_{n \in \mathbb{N}}$ が得られたから、@thm-05-01-countable-union の (1)（選択公理不要）により、$C = \bigcup_{n \in \mathbb{N}} A_n$ は**可算集合**である。
+* **$C$ は無限集合である:** 背理法（@thm-01-04-inference-laws の (4)）のため $C$ が有限集合であると仮定し、その元の個数を $m = \lvert C \rvert \in \mathbb{N}_0$ とおく。いま $A_{m+1} = \operatorname{Im}(f_{m+1}) \subseteq C$ であり、全単射 $\tilde{f}_{m+1}: I_{m+1} \to A_{m+1}$ より $A_{m+1} \approx I_{m+1}$、すなわち $A_{m+1}$ は元の個数が $\lvert A_{m+1} \rvert = m + 1$ の有限集合である。よって @thm-05-01-finite-set-properties の (2) より
   $$m + 1 = \lvert A_{m+1} \rvert \le \lvert C \rvert = m$$
   となり矛盾する。したがって $C$ は無限集合である。
 
@@ -384,7 +384,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 
    まず「連続性 $\Rightarrow$ 点列連続性」は選択公理を一切使わずに証明できる（実際、任意の $\varepsilon > 0$ に対し連続性の $\delta > 0$ を1つとり、$\lim_{n \to \infty} x_n = a$ より $n \ge M$ で $\lvert x_n - a \rvert < \delta$ なる $M \in \mathbb{N}$ をとれば、$n \ge M$ で $\lvert f(x_n) - f(a) \rvert < \varepsilon$ を得る）。
 
-   では逆向き「点列連続性 $\Rightarrow$ 連続性」を対偶（@thm-01-02-contrapositive）で証明してみよう。$f$ が点 $a$ で連続でないと仮定すると、量化子の否定法則（@thm-01-03-quantifier-negation）より、ある $\varepsilon_0 > 0$ が存在して、すべての $\delta > 0$ に対し「$\lvert x - a \rvert < \delta$ かつ $\lvert f(x) - f(a) \rvert \ge \varepsilon_0$」を満たす $x \in \mathbb{R}$ が存在する。とくに各自然数 $n \in \mathbb{N}$ に対して $\delta = \frac{1}{n} > 0$ ととれば、集合
+   では逆向き「点列連続性 $\Rightarrow$ 連続性」を対偶（@thm-01-02-contrapositive）で証明してみよう。$f$ が点 $a$ で連続でないと仮定すると、@thm-01-03-quantifier-negation より、ある $\varepsilon_0 > 0$ が存在して、すべての $\delta > 0$ に対し「$\lvert x - a \rvert < \delta$ かつ $\lvert f(x) - f(a) \rvert \ge \varepsilon_0$」を満たす $x \in \mathbb{R}$ が存在する。とくに各自然数 $n \in \mathbb{N}$ に対して $\delta = \frac{1}{n} > 0$ ととれば、集合
    $$A_n = \left\{x \in \mathbb{R} \;\middle|\; \lvert x - a \rvert < \frac{1}{n} \;\land\; \lvert f(x) - f(a) \rvert \ge \varepsilon_0\right\}$$
    はすべての $n \in \mathbb{N}$ で空でない（$A_n \neq \emptyset$）。**まさにここで可算選択公理 $\mathrm{AC}_\omega$（@def-06-01-countable-choice）を列 $(A_n)_{n \in \mathbb{N}}$ に適用する**ことで一般の直積の元 $\tilde{x} \in \prod_{n \in \mathbb{N}} A_n$（終域は $U = \bigcup_{n \in \mathbb{N}} A_n \subseteq \mathbb{R}$）が得られ、包含写像 $\iota: U \to \mathbb{R}$ との合成 $x = \iota \circ \tilde{x} \in \mathbb{R}^{\mathbb{N}}$ をとり各成分を $x_n = x(n) = \tilde{x}(n)$ とおくことで、すべての $n \in \mathbb{N}$ で $x_n \in A_n$ を満たす実数列 $(x_n)_{n \in \mathbb{N}} \in \mathbb{R}^{\mathbb{N}}$ が1つ構成される。この数列は任意の $\delta > 0$ に対し $\frac{1}{N} < \delta$ なる $N \in \mathbb{N}$ をとれば $n \ge N$ で $\lvert x_n - a \rvert < \frac{1}{n} \le \frac{1}{N} < \delta$ を満たすため $a$ に収束する一方、すべての $n \in \mathbb{N}$ で $\lvert f(x_n) - f(a) \rvert \ge \varepsilon_0$ であるため $f(a)$ には収束しない。よって $f$ は点 $a$ で点列連続ではない。
 
@@ -442,8 +442,8 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 
 **問3**
 
-* **【$\mathrm{AC} \Rightarrow$ フォン・ノイマン正則性】** $X \neq \emptyset$ とし、任意の写像 $f: X \to Y$ の標準分解 $f = \iota \circ \tilde{f} \circ \pi_{R_f}$（@thm-04-03-canonical-decomposition）を考える。標準射影 $\pi_{R_f}: X \to X / R_f$ は全射であるから、(AC3) より右逆写像 $s: X / R_f \to X$（$\pi_{R_f} \circ s = \mathrm{id}_{X / R_f}$）が存在する。一方、合成写像 $j = \iota \circ \tilde{f}: X / R_f \to Y$ は全単射と単射の合成ゆえ単射（@thm-03-03-composition-inj-surj の (1)）であり、$X \neq \emptyset$ ゆえ $X / R_f \neq \emptyset$ である。よって片側逆写像の命題（@prp-03-03-one-sided-inverses の (1)）により、$j$ は左逆写像 $r: Y \to X / R_f$（$r \circ j = \mathrm{id}_{X / R_f}$）をもつ。
-  ここで $g = s \circ r: Y \to X$ とおくと、合成の結合法則と単位律（@prp-03-03-composition-basic の (2)・(3)）より、
+* **【$\mathrm{AC} \Rightarrow$ フォン・ノイマン正則性】** $X \neq \emptyset$ とし、任意の写像 $f: X \to Y$ の標準分解 $f = \iota \circ \tilde{f} \circ \pi_{R_f}$（@thm-04-03-canonical-decomposition）を考える。標準射影 $\pi_{R_f}: X \to X / R_f$ は全射であるから、(AC3) より右逆写像 $s: X / R_f \to X$（$\pi_{R_f} \circ s = \mathrm{id}_{X / R_f}$）が存在する。一方、合成写像 $j = \iota \circ \tilde{f}: X / R_f \to Y$ は全単射と単射の合成ゆえ単射（@thm-03-03-composition-inj-surj の (1)）であり、$X \neq \emptyset$ ゆえ $X / R_f \neq \emptyset$ である。よって @prp-03-03-one-sided-inverses の (1) により、$j$ は左逆写像 $r: Y \to X / R_f$（$r \circ j = \mathrm{id}_{X / R_f}$）をもつ。
+  ここで $g = s \circ r: Y \to X$ とおくと、@prp-03-03-composition-basic の (2)・(3) より、
   $$f \circ g \circ f = (j \circ \pi_{R_f}) \circ (s \circ r) \circ (j \circ \pi_{R_f}) = j \circ (\pi_{R_f} \circ s) \circ (r \circ j) \circ \pi_{R_f} = j \circ \mathrm{id}_{X / R_f} \circ \mathrm{id}_{X / R_f} \circ \pi_{R_f} = j \circ \pi_{R_f} = f$$
   を得る。
 * **【フォン・ノイマン正則性 $\Rightarrow$ (AC3)】** $f: X \to Y$ を任意の全射とする。$Y = \emptyset$ のときは、もし $X \neq \emptyset$ ならば @prp-03-01-boundary-maps の (2) より $\emptyset^X = \emptyset$ となって写像 $f: X \to \emptyset$ の存在に矛盾するため $X = \emptyset$ であり、空写像 $\mathrm{id}_\emptyset: \emptyset \to \emptyset$ が右逆写像となる。$Y \neq \emptyset$ のときは全射性より $X \neq \emptyset$ であるから、仮定より $f \circ g \circ f = f$ を満たす写像 $g: Y \to X$ が存在する。任意の $y \in Y$ に対し、$f$ の全射性よりある $x \in X$ で $f(x) = y$ と書けるから、
@@ -463,7 +463,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 **問5**
 
 * $\mathrm{AC}_\omega$ と @thm-06-01-infinite-iff-dedekind-infinite により、無限集合 $X$ は可算無限部分集合 $S \subseteq X$（$S \approx \mathbb{N}$）を含む（以下の議論ではこの $S \subseteq X$ の存在のみを用い、追加の選択公理は不要である）。
-* **(1)** $C' = C \setminus X$ とおくと、$C' \subseteq C$ は可算集合（@thm-05-01-countable-characterizations の (3)-(i)）であり、$X \cup C = X \cup C' = (X \setminus S) \cup (S \cup C')$ かつ $(X \setminus S) \cap (S \cup C') = \emptyset$ である。ここで $S \cup C'$ は2つの可算集合の和ゆえ可算集合（@thm-05-01-finite-ops-and-Q の (2)）であり、かつ無限部分集合 $S$ を含むから可算無限集合（@thm-05-01-countable-characterizations の (3)-(iii)）、したがって $S \cup C' \approx \mathbb{N} \approx S$ を得る。互いに素な和集合と対等の整合性（@prp-05-01-equinumerosity-properties の (3)-(i)）より、
+* **(1)** $C' = C \setminus X$ とおくと、$C' \subseteq C$ は可算集合（@thm-05-01-countable-characterizations の (3)-(i)）であり、$X \cup C = X \cup C' = (X \setminus S) \cup (S \cup C')$ かつ $(X \setminus S) \cap (S \cup C') = \emptyset$ である。ここで $S \cup C'$ は2つの可算集合の和ゆえ可算集合（@thm-05-01-finite-ops-and-Q の (2)）であり、かつ無限部分集合 $S$ を含むから可算無限集合（@thm-05-01-countable-characterizations の (3)-(iii)）、したがって $S \cup C' \approx \mathbb{N} \approx S$ を得る。@prp-05-01-equinumerosity-properties の (3)-(i) より、
   $$X \cup C = (X \setminus S) \cup (S \cup C') \;\approx\; (X \setminus S) \cup S = X$$
   である。有限集合 $F$ は可算集合ゆえ、とくに $X \cup F \approx X$ が成り立つ。
 * **(2)** $F \subseteq X$ を有限集合とし、$X' = X \setminus F$ とおく。まず $S' = S \setminus F \subseteq X'$ を考える。$S' \subseteq S$ は可算集合である一方、もし $S'$ が有限集合ならば $S = S' \cup (S \cap F)$ は2つの有限集合の和集合となって有限集合となり（@thm-05-01-finite-set-properties の (2)・(3)）、$S \approx \mathbb{N}$ が無限集合であることに矛盾する。したがって $S'$ は可算無限部分集合（$S' \approx \mathbb{N}$）であり、$X' = X \setminus F$ は可算無限部分集合 $S'$ を含む。そこで (1) を集合 $X'$ と有限集合 $F$ に適用すると、

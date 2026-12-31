@@ -1,6 +1,7 @@
 """Validate, render and publish each registered chapter as one offline HTML file."""
 import argparse
 import base64
+from collections import Counter
 from dataclasses import dataclass
 from functools import lru_cache
 import hashlib
@@ -20,6 +21,7 @@ from tempfile import NamedTemporaryFile, TemporaryDirectory
 from urllib.parse import unquote, urlsplit
 from urllib.request import urlopen
 
+import lookup
 import validate
 
 HERE = Path(__file__).resolve().parent
@@ -28,6 +30,7 @@ ROOT = HERE.parent
 BOOK = ROOT / "_book"
 EXPORT = HERE / "standalone_files" / "配布用"
 READER = HERE / "standalone_reader.html"
+XREF = HERE / "xref.lua"
 MATHJAX = "https://registry.npmjs.org/mathjax/-/mathjax-3.2.2.tgz"
 INTEGRITY = "Bt+SSVU8eBG27zChVewOicYs7Xsdt40qm4+UpHyX7k0/O9NliPc+x77k1/FEsPsjKPZGJvtRZM1vO+geW0OhGw=="
 
@@ -118,6 +121,44 @@ def math_markup(page, quarto):
     return MATH.sub(fallback, page)
 
 
+POPUP_ID = re.compile(r"^(?:def|thm|prp|lem|cor|exm|eq|fig|tbl)-")
+
+
+class Excerpts(HTMLParser):
+    """Slice complete Quarto elements, including nested divs and numbered formulas."""
+    def __init__(self, source):
+        super().__init__()
+        self.source = source
+        self.lines = [0] + [m.end() for m in re.finditer("\n", source)]
+        self.section = ""
+        self.stack = []
+        self.items = {}
+        self.feed(source)
+        self.close()
+
+    def position(self):
+        line, column = self.getpos()
+        return self.lines[line - 1] + column
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "section" and "level2" in a.get("class", "").split():
+            self.section = a.get("data-number", "")
+        if tag not in ("div", "span", "figure", "table"):
+            return
+        key = a.get("id", "")
+        if self.stack or POPUP_ID.match(key):
+            self.stack.append((tag, key, self.position()))
+
+    def handle_endtag(self, tag):
+        if not self.stack or self.stack[-1][0] != tag:
+            return
+        _, key, start = self.stack.pop()
+        if POPUP_ID.match(key):
+            end = self.source.index(">", self.position()) + 1
+            self.items[key] = {"section": self.section, "html": self.source[start:end]}
+
+
 @dataclass
 class Chapter:
     path: Path
@@ -125,6 +166,7 @@ class Chapter:
     ids: set[str]
     headings: dict[str, str]
     filename: str
+    excerpts: dict
 
 
 def plain(markup):
@@ -160,9 +202,10 @@ def chapters(quarto):
     lines = validate.read(ROOT / "_quarto.yml").splitlines()
     locations = [(next((i for i, line in enumerate(lines, 1) if name in line), "?"), name)
                  for name in entries]
-    if not validate.check(locations):
+    expected_refs = Counter()
+    if not validate.check(locations, expected_refs):
         raise ValueError("機械的整合性チェックに失敗しました。上記の ERROR を確認してください。")
-    return title, [BOOK / Path(name).with_suffix(".html") for name in entries]
+    return title, [BOOK / Path(name).with_suffix(".html") for name in entries], expected_refs
 
 
 def metadata(path, title):
@@ -177,11 +220,12 @@ def metadata(path, title):
             r'<h[1-6]\b[^>]*data-anchor-id="([^"]+)"[^>]*>(.*?)</h[1-6]>', main[0], re.S)
     }
     for key, label in re.findall(
-            r'<div id="([^"]+)" class="theorem [^"]+">\s*<p><span class="theorem-title">(.*?)</span>',
+            r'<div id="([^"]+)" class="theorem(?: [^"]+)?">\s*<p><span class="theorem-title">(.*?)</span>',
             main[0], re.S):
         headings[html.unescape(key)] = plain(label)
+    excerpts = Excerpts(main[0]).items
     if path == BOOK / "index.html":
-        return Chapter(path, "はじめに", ids, headings, "")
+        return Chapter(path, "はじめに", ids, headings, "", excerpts)
     heading = re.search(r"<h1\b[^>]*>(.*?)</h1>", main[0], re.S)
     if not heading:
         raise ValueError(f"章の見出しがありません {path}")
@@ -196,7 +240,7 @@ def metadata(path, title):
     def safe(value, length):
         return re.sub(r'[<>:"/\\|?*\x00-\x1f]', "＿", value)[:length].strip(" .") or "無題"
     filename = f"{safe(title, 48)}_{safe(label, 12)}_{safe(name, 55)}.html"
-    return Chapter(path, f"{label}「{name}」", ids, headings, filename)
+    return Chapter(path, f"{label}「{name}」", ids, headings, filename, excerpts)
 
 
 def local(name, base):
@@ -280,7 +324,7 @@ def navigation(page):
 
 
 def anchors(page, chapter, catalog):
-    notes = {}
+    excerpts = {}
     def convert(m):
         href = m[1]
         if href.startswith(("#", "data:", "https://", "http://", "mailto:", "tel:")):
@@ -299,20 +343,33 @@ def anchors(page, chapter, catalog):
             raise ValueError(f"{chapter.path.name} 参照先が見つかりません {href}")
         if target == chapter:
             return m[0].replace(href, "#" + (url.fragment or "quarto-document-content"))
-        key = (target.path, fragment)
-        if key not in notes:
-            ref = f"offline-ref-{len(notes)+1}"
-            detail = target.headings.get(fragment, "#" + fragment) if fragment else ""
-            location = f"{target.label} {detail}".strip()
-            notes[key] = (ref, f'<p id="{ref}"><strong>{html.escape(location)}</strong><br>'
-                          '参照先の本文は別の章にあります。</p>')
-        return m[0].replace('href="' + href + '"', f'href="#{notes[key][0]}"')
+        # Point to the shared dialog. Keep the target distinct from its DOM id.
+        ref = fragment if POPUP_ID.match(fragment) else f"{target.path.relative_to(BOOK).as_posix()}#{fragment}"
+        if ref not in excerpts:
+            if POPUP_ID.match(fragment):
+                if fragment not in target.excerpts:
+                    raise ValueError(f"{chapter.path.name} 参照本文が見つかりません {href}")
+                item = target.excerpts[fragment]
+                # Images are relative to the original chapter, not the referring one.
+                markup = re.sub(r'<img\b[^>]*?\ssrc="([^"]+)"[^>]*>',
+                                lambda img: img[0].replace(img[1], asset(img[1], target.path.parent)),
+                                item["html"])
+                excerpts[ref] = dict(item, html=markup, id=fragment)
+            else:
+                detail = target.headings.get(fragment, "#" + fragment) if fragment else ""
+                location = f"{target.label} {detail}".strip()
+                excerpts[ref] = {"section": "", "html": f"<p>{html.escape(location)}</p>"}
+        return m[0].replace(f'href="{href}"',
+                            f'href="#book-xref" data-offline-ref="{html.escape(ref)}"')
     page = re.sub(r'<a\b[^>]*?\shref="([^"]+)"[^>]*>', convert, page)
-    if notes:
-        block = '<aside class="offline-notes"><h2>他の章への参照</h2>'
-        block += "".join(note for _, note in notes.values()) + "</aside>"
-        page = page.replace("</main>", block + "</main>")
-    return page, len(notes)
+    return page, excerpts
+
+
+def embed_excerpts(page, entries):
+    # Keep excerpts out of chapter search, MathJax startup and Quarto's link processing.
+    data = json.dumps(entries, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
+    block = f'<script type="application/json" id="book-xref-data">{data}</script>'
+    return page.replace("</body>", block + "\n</body>")
 
 
 class Audit(HTMLParser):
@@ -321,6 +378,8 @@ class Audit(HTMLParser):
         super().__init__()
         self.ids = set()
         self.links = set()
+        self.popup_keys = set()
+        self.external_keys = Counter()
         self.math = self.fallback = self.images = self.tables = self.refs = 0
 
     def handle_starttag(self, tag, attrs):
@@ -334,6 +393,11 @@ class Audit(HTMLParser):
         self.images += tag == "img"
         self.tables += tag == "table"
         self.refs += tag == "a" and "quarto-xref" in classes
+        if tag == "a" and a.get("href") == "#book-xref":
+            if "data-book-ref" in a:
+                self.external_keys[a["data-book-ref"]] += 1
+            else:
+                self.popup_keys.add(a.get("data-offline-ref", ""))
         if "srcset" in a or tag in {"iframe", "object", "embed", "base"}:
             raise ValueError(f"単体配布に未対応の要素です <{tag}>")
         for key in ("src", "href", "poster", "xlink:href"):
@@ -352,16 +416,22 @@ class Audit(HTMLParser):
             raise ValueError(f"未埋め込みのリンク <{tag}> {url[:100]}")
 
 
-def package(chapter, catalog, dest, quarto):
+def package(chapter, catalog, dest, quarto, library):
     base = chapter.path.parent
     source = validate.read(chapter.path)
     # Preserve the figure description for readers without the lightbox.
     page = re.sub(r'(<a [^>]*class="lightbox"[^>]*title="([^"]*)"[^>]*>\s*<img )(?![^>]*\balt=)',
                   lambda m: m[1] + f'alt="{m[2]}" ', navigation(source))
-    page, notes = anchors(page, chapter, catalog)
+    page, excerpts = anchors(page, chapter, catalog)
+    for key in re.findall(r'<a href="#([^"]+)" class="quarto-xref"', page):
+        if POPUP_ID.match(key) and key not in chapter.excerpts:
+            raise ValueError(f"{chapter.label} ポップアップの参照先がありません #{key}")
     page = re.sub(r'<!--\s*(?:FIGURE_SPEC|CODE_CHECK)\b.*?-->', '', page, flags=re.S)
     page = math_markup(page, quarto)
-    has_math = 'data-tex="' in page
+    external = lookup.DATA.search(page)
+    embedded = json.loads(external[1]) if external else {}
+    has_math = ('data-tex="' in page or any(MATH.search(item["html"]) for item in excerpts.values())
+                or any(MATH.search(item["html"]) for item in embedded.values()))
 
     def picture(m):
         return m[0].replace('src="' + m[1] + '"', 'src="' + asset(m[1], base) + '"')
@@ -370,11 +440,14 @@ def package(chapter, catalog, dest, quarto):
                   lambda m: stylesheet(m, base), page)
     page = re.sub(r'<script [^>]*src="([^"]+)"[^>]*></script>',
                   lambda m: javascript(m, base, has_math), page)
+    if has_math and 'id="mathjax-license"' not in page:
+        page = page.replace("</head>", mathjax() + "\n</head>", 1)
     policy = ('<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; '
               'script-src data: \'unsafe-inline\'; style-src data: \'unsafe-inline\'; '
               'img-src data:; font-src data:; connect-src \'none\'; base-uri \'none\'; form-action \'none\'">')
     page = page.replace("<head>", "<head>\n" + policy, 1)
     page = page.replace("</body>", validate.read(READER) + "\n</body>")
+    page = embed_excerpts(page, excerpts)
     path = dest / chapter.filename
     path.write_bytes(page.encode("utf-8"))
     audit = Audit()
@@ -382,7 +455,13 @@ def package(chapter, catalog, dest, quarto):
     audit.close()
     if audit.links - audit.ids:
         raise ValueError(f"{chapter.label} 未解決のリンク {sorted(audit.links - audit.ids)}")
-    if (not {"chapter-find", "quarto-document-content", "chapter-menu"} <= audit.ids
+    if audit.popup_keys != excerpts.keys():
+        raise ValueError(f"{chapter.label} 他章参照とポップアップの内容が一致しません")
+    if embedded != {key: library.resolve(key) for key in audit.external_keys}:
+        raise ValueError(f"{chapter.label} 他書参照と索引の内容が一致しません")
+    if (not {"chapter-find", "quarto-document-content", "chapter-menu", "book-xref",
+             "book-xref-data"} <= audit.ids
+            or 'id="quarto-html-after-body"' not in page
             or not chapter.ids <= audit.ids or policy not in page
             or (has_math and "mathjax-license" not in audit.ids)
             or audit.math != audit.fallback or audit.math < len(MATH.findall(source))
@@ -393,7 +472,12 @@ def package(chapter, catalog, dest, quarto):
                          f"数式 {audit.math}/{audit.fallback} 画像 {audit.images} "
                          f"表 {audit.tables} 参照 {audit.refs} ID差分 {chapter.ids - audit.ids}")
     print(f"  OK {path.name}  数式 {audit.math} 画像 {audit.images} 表 {audit.tables} "
-          f"相互参照 {audit.refs} 他章参照先 {notes} ({path.stat().st_size:,} bytes)")
+          f"相互参照 {audit.refs} 他章参照先 {len(excerpts)} 他書参照先 {len(embedded)} ({path.stat().st_size:,} bytes)")
+    # file:// cannot fetch a neighboring chapter. Keep the actual Quarto links for navigation.
+    indexed = {key: item for key, item in excerpts.items() if "id" in item}
+    if indexed:
+        chapter.path.write_bytes(embed_excerpts(source, indexed).encode("utf-8"))
+    return audit.external_keys
 
 
 def publish(stage):
@@ -425,9 +509,12 @@ def build(quarto):
     if not READER.is_file():
         raise FileNotFoundError(READER)
     print("[2/4] 章一覧の取得・機械的整合性チェック")
-    title, paths = chapters(quarto)
+    title, paths, expected_refs = chapters(quarto)
+    code = lookup.registration(ROOT)
+    revision = lookup.fingerprint(ROOT) if code else None
     print("[3/4] quarto render")
-    subprocess.run([quarto, "render"], check=True)
+    subprocess.run([quarto, "render", f"--lua-filter={XREF}"], check=True,
+                   env=dict(os.environ, BOOK_PYTHON=sys.executable))
     if not (BOOK / "index.html").stat().st_size:
         raise ValueError("_book/index.html が空です。")
     catalog = {path: metadata(path, title) for path in paths}
@@ -437,15 +524,25 @@ def build(quarto):
     with TemporaryDirectory(dir=CACHE) as work:
         stage = Path(work) / "html"
         stage.mkdir()
+        library = lookup.Library()
+        rendered_refs = Counter()
         for chapter in catalog.values():
             if not chapter.filename:
                 continue
             if (stage / chapter.filename).exists():
                 raise ValueError(f"出力名が重複しています {chapter.filename}")
-            package(chapter, catalog, stage, quarto)
+            rendered_refs.update(package(chapter, catalog, stage, quarto, library))
+        if rendered_refs != expected_refs:
+            raise ValueError(f"他書参照の件数が原稿と一致しません。欠落 {expected_refs - rendered_refs} "
+                             f"追加 {rendered_refs - expected_refs}")
         if not any(stage.iterdir()):
             raise ValueError("配布用の章がありません。")
+        if code:
+            staged_index = Path(work) / "book-index.json"
+            lookup.export_index(staged_index, code, title, catalog.values(), asset, revision)
         publish(stage)
+        if code:
+            staged_index.replace(ROOT / lookup.INDEX)
     print(f"生成完了 {EXPORT}")
 
 

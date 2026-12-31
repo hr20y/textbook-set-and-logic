@@ -82,11 +82,11 @@
 :::
 
 ::: {.proof}
-**(1)** 任意の対象 $x$ に対し、@eq-02-04-general-union より $x \in \bigcup_{\lambda \in \emptyset} A_\lambda \Leftrightarrow \exists \lambda \in \emptyset,\; x \in A_\lambda$ である。@prp-02-01-vacuous-quantifiers の (2) により右辺の命題は任意の対象 $x$ に対してつねに偽であるから、$\forall x,\; x \notin \bigcup_{\lambda \in \emptyset} A_\lambda$ が成り立つ。よって空集合の定義と一意性（@def-02-01-empty-set、@prp-02-01-empty-set-properties の (2)）により $\bigcup_{\lambda \in \emptyset} A_\lambda = \emptyset$ である。
+**(1)** 任意の対象 $x$ に対し、@eq-02-04-general-union より $x \in \bigcup_{\lambda \in \emptyset} A_\lambda \Leftrightarrow \exists \lambda \in \emptyset,\; x \in A_\lambda$ である。@prp-02-01-vacuous-quantifiers の (2) により右辺の命題は任意の対象 $x$ に対してつねに偽であるから、$\forall x,\; x \notin \bigcup_{\lambda \in \emptyset} A_\lambda$ が成り立つ。よって @def-02-01-empty-set および @prp-02-01-empty-set-properties の (2) により $\bigcup_{\lambda \in \emptyset} A_\lambda = \emptyset$ である。
 
 **(2)** 任意の対象 $x$ に対し、@eq-02-04-general-ops-in-u および内包的記法（@eq-02-01-set-builder）より
 $$x \in \bigcap_{\lambda \in \emptyset} A_\lambda \;\Leftrightarrow\; \bigl(x \in U \land (\forall \lambda \in \emptyset,\; x \in A_\lambda)\bigr)$$
-が成り立つ。@prp-02-01-vacuous-quantifiers の (1)（空虚な真）により $\forall \lambda \in \emptyset,\; x \in A_\lambda$ はつねに真（$\top$）であるから、同一律（@thm-01-02-basic-laws の (8)）によって右辺は $x \in U$ と同値である。したがって外延性の原理（@def-02-01-set-equality）により $\bigcap_{\lambda \in \emptyset} A_\lambda = U$ である。
+が成り立つ。@prp-02-01-vacuous-quantifiers の (1) により $\forall \lambda \in \emptyset,\; x \in A_\lambda$ はつねに真（$\top$）であるから、@thm-01-02-basic-laws の (8) によって右辺は $x \in U$ と同値である。したがって @def-02-01-set-equality により $\bigcap_{\lambda \in \emptyset} A_\lambda = U$ である。
 :::
 
 ::: {.callout-note}
@@ -119,9 +119,9 @@ $$\lambda \neq \mu \;\Rightarrow\; A_\lambda \cap A_\mu = \emptyset$$ {#eq-02-04
 :::
 
 ::: {.proof}
-**(1)** $\Lambda$ に属する相異なる2つの元 $\lambda_1, \lambda_2 \in \Lambda$（$\lambda_1 \neq \lambda_2$）を1組選ぶ（特に $\Lambda \neq \emptyset$ であるため $\bigcap_{\lambda \in \Lambda} A_\lambda$ が定義される）。条件（P）を仮定すると、$\lambda_1 \neq \lambda_2$ と @eq-02-04-pairwise-disjoint より $A_{\lambda_1} \cap A_{\lambda_2} = \emptyset$ である。ここで任意の対象 $x$ をとり、背理法のため $x \in \bigcap_{\lambda \in \Lambda} A_\lambda$ と仮定する。@eq-02-04-general-intersection よりすべての $\lambda \in \Lambda$ に対して $x \in A_\lambda$、特に $x \in A_{\lambda_1}$ かつ $x \in A_{\lambda_2}$ であるから $x \in A_{\lambda_1} \cap A_{\lambda_2} = \emptyset$ となり、@def-02-01-empty-set に矛盾する。したがって背理法（@eq-01-04-reductio）により $x \notin \bigcap_{\lambda \in \Lambda} A_\lambda$ である。$x$ は任意であったから、空集合の定義と一意性（@def-02-01-empty-set、@prp-02-01-empty-set-properties の (2)）より $\bigcap_{\lambda \in \Lambda} A_\lambda = \emptyset$ を得る。
+**(1)** $\Lambda$ に属する相異なる2つの元 $\lambda_1, \lambda_2 \in \Lambda$（$\lambda_1 \neq \lambda_2$）を1組選ぶ（特に $\Lambda \neq \emptyset$ であるため $\bigcap_{\lambda \in \Lambda} A_\lambda$ が定義される）。条件（P）を仮定すると、$\lambda_1 \neq \lambda_2$ と @eq-02-04-pairwise-disjoint より $A_{\lambda_1} \cap A_{\lambda_2} = \emptyset$ である。ここで任意の対象 $x$ をとり、背理法のため $x \in \bigcap_{\lambda \in \Lambda} A_\lambda$ と仮定する。@eq-02-04-general-intersection よりすべての $\lambda \in \Lambda$ に対して $x \in A_\lambda$、特に $x \in A_{\lambda_1}$ かつ $x \in A_{\lambda_2}$ であるから $x \in A_{\lambda_1} \cap A_{\lambda_2} = \emptyset$ となり、@def-02-01-empty-set に矛盾する。したがって背理法（@eq-01-04-reductio）により $x \notin \bigcap_{\lambda \in \Lambda} A_\lambda$ である。$x$ は任意であったから、@def-02-01-empty-set および @prp-02-01-empty-set-properties の (2) より $\bigcap_{\lambda \in \Lambda} A_\lambda = \emptyset$ を得る。
 
-**(2)** $\Lambda = \{\lambda_1, \lambda_2\}$（$\lambda_1 \neq \lambda_2$）とする。このとき（Q）は $\bigcap_{\lambda \in \{\lambda_1, \lambda_2\}} A_\lambda = A_{\lambda_1} \cap A_{\lambda_2} = \emptyset$ である。一方、（P）の条件 $\forall \lambda, \mu \in \Lambda,\; (\lambda \neq \mu \Rightarrow A_\lambda \cap A_\mu = \emptyset)$ において前件 $\lambda \neq \mu$ が真となる組 $(\lambda, \mu)$ は $(\lambda_1, \lambda_2)$ と $(\lambda_2, \lambda_1)$ の2通りのみであり、交換法則（@thm-02-02-basic-laws の (2)）により $A_{\lambda_1} \cap A_{\lambda_2} = A_{\lambda_2} \cap A_{\lambda_1}$ であるから、（P）もまた $A_{\lambda_1} \cap A_{\lambda_2} = \emptyset$ と同値である。よって（P）$\Leftrightarrow$（Q）が成り立つ。
+**(2)** $\Lambda = \{\lambda_1, \lambda_2\}$（$\lambda_1 \neq \lambda_2$）とする。このとき（Q）は $\bigcap_{\lambda \in \{\lambda_1, \lambda_2\}} A_\lambda = A_{\lambda_1} \cap A_{\lambda_2} = \emptyset$ である。一方、（P）の条件 $\forall \lambda, \mu \in \Lambda,\; (\lambda \neq \mu \Rightarrow A_\lambda \cap A_\mu = \emptyset)$ において前件 $\lambda \neq \mu$ が真となる組 $(\lambda, \mu)$ は $(\lambda_1, \lambda_2)$ と $(\lambda_2, \lambda_1)$ の2通りのみであり、@thm-02-02-basic-laws の (2) により $A_{\lambda_1} \cap A_{\lambda_2} = A_{\lambda_2} \cap A_{\lambda_1}$ であるから、（P）もまた $A_{\lambda_1} \cap A_{\lambda_2} = \emptyset$ と同値である。よって（P）$\Leftrightarrow$（Q）が成り立つ。
 :::
 
 添字集合 $\Lambda$ の元の個数ごとの（P）と（Q）の振る舞いをすべてまとめると @tbl-02-04-pairwise-disjoint-cases のようになる。
@@ -258,12 +258,12 @@ style_notes: "白背景、クリーンな学術図表スタイル。開区間端
 
 **(2)** @prp-01-01-biconditional-decomposition に従い両方向を示す。
 
-* （$\Rightarrow$）$\bigcup_{\lambda \in \Lambda} A_\lambda \subseteq B$ と仮定する。任意の $\mu \in \Lambda$ に対し、(1) より $A_\mu \subseteq \bigcup_{\lambda \in \Lambda} A_\lambda$ であるから、包含関係の推移律（@prp-02-01-inclusion-properties の (3)）より $A_\mu \subseteq B$ を得る。
-* （$\Leftarrow$）$\forall \lambda \in \Lambda,\; A_\lambda \subseteq B$ と仮定する。任意の $x \in \bigcup_{\lambda \in \Lambda} A_\lambda$ をとると、@eq-02-04-general-union よりある $\lambda_0 \in \Lambda$ が存在して $x \in A_{\lambda_0}$ である。仮定より $A_{\lambda_0} \subseteq B$ であるから、肯定前件（@thm-01-04-inference-laws の (1)）より $x \in B$ を得る。よって $\bigcup_{\lambda \in \Lambda} A_\lambda \subseteq B$ である。
+* （$\Rightarrow$）$\bigcup_{\lambda \in \Lambda} A_\lambda \subseteq B$ と仮定する。任意の $\mu \in \Lambda$ に対し、(1) より $A_\mu \subseteq \bigcup_{\lambda \in \Lambda} A_\lambda$ であるから、@prp-02-01-inclusion-properties の (3) より $A_\mu \subseteq B$ を得る。
+* （$\Leftarrow$）$\forall \lambda \in \Lambda,\; A_\lambda \subseteq B$ と仮定する。任意の $x \in \bigcup_{\lambda \in \Lambda} A_\lambda$ をとると、@eq-02-04-general-union よりある $\lambda_0 \in \Lambda$ が存在して $x \in A_{\lambda_0}$ である。仮定より $A_{\lambda_0} \subseteq B$ であるから、@thm-01-04-inference-laws の (1) より $x \in B$ を得る。よって $\bigcup_{\lambda \in \Lambda} A_\lambda \subseteq B$ である。
 
 **(3)** まず $\Lambda \neq \emptyset$ の場合を示す。
 
-* （$\Rightarrow$）$B \subseteq \bigcap_{\lambda \in \Lambda} A_\lambda$ と仮定する。任意の $\mu \in \Lambda$ に対し、(1) より $\bigcap_{\lambda \in \Lambda} A_\lambda \subseteq A_\mu$ であるから、推移律（@prp-02-01-inclusion-properties の (3)）より $B \subseteq A_\mu$ を得る。
+* （$\Rightarrow$）$B \subseteq \bigcap_{\lambda \in \Lambda} A_\lambda$ と仮定する。任意の $\mu \in \Lambda$ に対し、(1) より $\bigcap_{\lambda \in \Lambda} A_\lambda \subseteq A_\mu$ であるから、@prp-02-01-inclusion-properties の (3) より $B \subseteq A_\mu$ を得る。
 * （$\Leftarrow$）$\forall \lambda \in \Lambda,\; B \subseteq A_\lambda$ と仮定する。任意の $x \in B$ をとる。任意の $\lambda \in \Lambda$ に対し $B \subseteq A_\lambda$ より $x \in A_\lambda$ が成り立つため、@eq-02-04-general-intersection より $x \in \bigcap_{\lambda \in \Lambda} A_\lambda$ を得る。よって $B \subseteq \bigcap_{\lambda \in \Lambda} A_\lambda$ である。
 
 全体集合 $U$ を固定し $B \subseteq U$ かつ $\Lambda = \emptyset$ のときは、@prp-02-04-empty-index の (2) より左辺は $B \subseteq U$ で真、右辺は @prp-02-01-vacuous-quantifiers の (1) より空虚な真となるため、両辺はともに真で同値である。
@@ -301,14 +301,14 @@ style_notes: "白背景、クリーンな学術図表スタイル。開区間端
 
 **(2)** まず $\Lambda \neq \emptyset$ とする。
 
-* **（$\subseteq$）:** 任意の $x \in B \cup \left(\bigcap_{\lambda \in \Lambda} A_\lambda\right)$ をとると、$x \in B \lor x \in \bigcap_{\lambda \in \Lambda} A_\lambda$ である。場合分けの原理（@thm-01-04-inference-laws の (3)）を用いる。
+* **（$\subseteq$）:** 任意の $x \in B \cup \left(\bigcap_{\lambda \in \Lambda} A_\lambda\right)$ をとると、$x \in B \lor x \in \bigcap_{\lambda \in \Lambda} A_\lambda$ である。@thm-01-04-inference-laws の (3) を用いる。
   * $x \in B$ のとき：任意の $\lambda \in \Lambda$ に対し @def-01-01-disjunction より $x \in B \cup A_\lambda$ であるから、@eq-02-04-general-intersection より $x \in \bigcap_{\lambda \in \Lambda} (B \cup A_\lambda)$ である。
   * $x \in \bigcap_{\lambda \in \Lambda} A_\lambda$ のとき：任意の $\lambda \in \Lambda$ に対し $x \in A_\lambda$ ゆえ $x \in B \cup A_\lambda$ であるから、やはり $x \in \bigcap_{\lambda \in \Lambda} (B \cup A_\lambda)$ である。
 * **（$\supseteq$）:** 任意の $x \in \bigcap_{\lambda \in \Lambda} (B \cup A_\lambda)$ をとる。排中律（@thm-01-02-basic-laws の (7)）と場合分けの原理により、$x \in B$ の場合と $x \notin B$ の場合に分ける。
   * $x \in B$ のとき：直ちに $x \in B \cup \left(\bigcap_{\lambda \in \Lambda} A_\lambda\right)$ である。
-  * $x \notin B$ のとき：任意の $\lambda \in \Lambda$ をとる。仮定より $x \in B \cup A_\lambda$、すなわち $x \in B \lor x \in A_\lambda$ である。いま $x \in B$ は偽であるから、選言の定義（@def-01-01-disjunction）より $x \in A_\lambda$ を得る。$\lambda \in \Lambda$ は任意であったから $x \in \bigcap_{\lambda \in \Lambda} A_\lambda$ であり、したがって $x \in B \cup \left(\bigcap_{\lambda \in \Lambda} A_\lambda\right)$ である。
+  * $x \notin B$ のとき：任意の $\lambda \in \Lambda$ をとる。仮定より $x \in B \cup A_\lambda$、すなわち $x \in B \lor x \in A_\lambda$ である。いま $x \in B$ は偽であるから、@def-01-01-disjunction より $x \in A_\lambda$ を得る。$\lambda \in \Lambda$ は任意であったから $x \in \bigcap_{\lambda \in \Lambda} A_\lambda$ であり、したがって $x \in B \cup \left(\bigcap_{\lambda \in \Lambda} A_\lambda\right)$ である。
 
-最後に、全体集合 $U$ を固定し $B \subseteq U$ かつ $\Lambda = \emptyset$ のときは、@prp-02-04-empty-index の (2) と支配律（@thm-02-02-basic-laws の (7)）より左辺は $B \cup U = U$、右辺も $U$ となり等式が成り立つ。
+最後に、全体集合 $U$ を固定し $B \subseteq U$ かつ $\Lambda = \emptyset$ のときは、@prp-02-04-empty-index の (2) と @thm-02-02-basic-laws の (7) より左辺は $B \cup U = U$、右辺も $U$ となり等式が成り立つ。
 :::
 
 @thm-02-04-general-distributive を2回適用し、2.3 節の直積集合 $\Lambda \times M$ を添字集合として用いると、2つの添字付き集合族の間の分配法則が直ちに得られる。
@@ -323,9 +323,9 @@ style_notes: "白背景、クリーンな学術図表スタイル。開区間端
 :::
 
 ::: {.proof}
-**(1)** まず、任意の $p \in \Lambda \times M$ に対して $p = (\lambda, \mu)$ を満たす $\lambda \in \Lambda$ と $\mu \in M$ は順序対の相等条件（@thm-02-03-ordered-pair-equality）によりただ一つ定まるため、各 $p = (\lambda, \mu) \in \Lambda \times M$ に集合 $A_\lambda \cap B_\mu$ を対応づけたものは $\Lambda \times M$ を添字集合とする添字付き集合族をなす（(2) の $A_\lambda \cup B_\mu$ についても同様である）。
+**(1)** まず、任意の $p \in \Lambda \times M$ に対して $p = (\lambda, \mu)$ を満たす $\lambda \in \Lambda$ と $\mu \in M$ は @thm-02-03-ordered-pair-equality によりただ一つ定まるため、各 $p = (\lambda, \mu) \in \Lambda \times M$ に集合 $A_\lambda \cap B_\mu$ を対応づけたものは $\Lambda \times M$ を添字集合とする添字付き集合族をなす（(2) の $A_\lambda \cup B_\mu$ についても同様である）。
 
-交換法則（@thm-02-02-basic-laws の (2)）と @thm-02-04-general-distributive の (1) を2回適用すると、
+@thm-02-02-basic-laws の (2) と @thm-02-04-general-distributive の (1) を2回適用すると、
 $$\left(\bigcup_{\lambda \in \Lambda} A_\lambda\right) \cap \left(\bigcup_{\mu \in M} B_\mu\right) = \bigcup_{\lambda \in \Lambda} \left(A_\lambda \cap \bigcup_{\mu \in M} B_\mu\right) = \bigcup_{\lambda \in \Lambda} \left(\bigcup_{\mu \in M} (A_\lambda \cap B_\mu)\right)$$
 を得る。ここで任意の対象 $x$ に対し、@eq-02-04-general-union と直積集合の定義（@eq-02-03-cartesian-product、@eq-02-03-pair-membership）を用いると、
 $$\begin{aligned}
@@ -334,9 +334,9 @@ x \in \bigcup_{\lambda \in \Lambda} \left(\bigcup_{\mu \in M} (A_\lambda \cap B_
 &\Leftrightarrow \exists p \in \Lambda \times M,\; \exists \lambda \in \Lambda,\; \exists \mu \in M,\; \bigl(p = (\lambda, \mu) \land x \in A_\lambda \cap B_\mu\bigr) \\
 &\Leftrightarrow x \in \bigcup_{(\lambda, \mu) \in \Lambda \times M} (A_\lambda \cap B_\mu)
 \end{aligned}$$
-が成り立つ（$\Lambda = \emptyset$ または $M = \emptyset$ のときも @prp-02-03-cartesian-product-empty-and-subset の (1) より $\Lambda \times M = \emptyset$ であり両辺とも $\emptyset$ となる）。よって外延性の原理（@def-02-01-set-equality）より (1) を得る。
+が成り立つ（$\Lambda = \emptyset$ または $M = \emptyset$ のときも @prp-02-03-cartesian-product-empty-and-subset の (1) より $\Lambda \times M = \emptyset$ であり両辺とも $\emptyset$ となる）。よって @def-02-01-set-equality より (1) を得る。
 
-**(2)** $\Lambda \neq \emptyset$ かつ $M \neq \emptyset$ のとき、@prp-02-03-cartesian-product-empty-and-subset の (1) より $\Lambda \times M \neq \emptyset$ である。交換法則（@thm-02-02-basic-laws の (2)）と @thm-02-04-general-distributive の (2) を2回適用して
+**(2)** $\Lambda \neq \emptyset$ かつ $M \neq \emptyset$ のとき、@prp-02-03-cartesian-product-empty-and-subset の (1) より $\Lambda \times M \neq \emptyset$ である。@thm-02-02-basic-laws の (2) と @thm-02-04-general-distributive の (2) を2回適用して
 $$\left(\bigcap_{\lambda \in \Lambda} A_\lambda\right) \cup \left(\bigcap_{\mu \in M} B_\mu\right) = \bigcap_{\lambda \in \Lambda} \left(A_\lambda \cup \bigcap_{\mu \in M} B_\mu\right) = \bigcap_{\lambda \in \Lambda} \left(\bigcap_{\mu \in M} (A_\lambda \cup B_\mu)\right)$$
 とし、任意の対象 $x$ に対し @eq-02-04-general-intersection および @eq-02-03-cartesian-product・@eq-02-03-pair-membership より
 $$x \in \bigcap_{\lambda \in \Lambda} \left(\bigcap_{\mu \in M} (A_\lambda \cup B_\mu)\right) \;\Leftrightarrow\; \forall \lambda \in \Lambda,\; \forall \mu \in M,\; x \in A_\lambda \cup B_\mu \;\Leftrightarrow\; x \in \bigcap_{(\lambda, \mu) \in \Lambda \times M} (A_\lambda \cup B_\mu)$$
@@ -357,7 +357,7 @@ $$x \in \bigcap_{\lambda \in \Lambda} \left(\bigcap_{\mu \in M} (A_\lambda \cup 
 **(1)** $\Lambda \neq \emptyset$ とし、双方向包含（@prp-02-01-inclusion-properties の (2)）を用いる。
 
 * **前半 $X \setminus \left(\bigcup_{\lambda \in \Lambda} A_\lambda\right) = \bigcap_{\lambda \in \Lambda} (X \setminus A_\lambda)$:**
-  * （$\subseteq$）任意の $x \in X \setminus \left(\bigcup_{\lambda \in \Lambda} A_\lambda\right)$ をとる。@def-02-02-difference と @eq-02-04-general-union、および量化子の否定法則（@thm-01-03-quantifier-negation の (2)）より、
+  * （$\subseteq$）任意の $x \in X \setminus \left(\bigcup_{\lambda \in \Lambda} A_\lambda\right)$ をとる。@def-02-02-difference と @eq-02-04-general-union、および @thm-01-03-quantifier-negation の (2) より、
     $$x \in X \;\land\; \neg\bigl(\exists \lambda \in \Lambda,\; x \in A_\lambda\bigr) \;\Leftrightarrow\; x \in X \;\land\; \bigl(\forall \lambda \in \Lambda,\; x \notin A_\lambda\bigr)$$
     が成り立つ。よって任意の $\lambda \in \Lambda$ に対して $x \in X \land x \notin A_\lambda$、すなわち $x \in X \setminus A_\lambda$ であるから、@eq-02-04-general-intersection より $x \in \bigcap_{\lambda \in \Lambda} (X \setminus A_\lambda)$ を得る。
   * （$\supseteq$）任意の $x \in \bigcap_{\lambda \in \Lambda} (X \setminus A_\lambda)$ をとる。@eq-02-04-general-intersection と @def-02-02-difference より $\forall \lambda \in \Lambda,\; (x \in X \land x \notin A_\lambda)$ である。仮定 $\Lambda \neq \emptyset$ より元 $\lambda_0 \in \Lambda$ を1つ選ぶことができるから、$\lambda = \lambda_0$ を適用して $x \in X$ を得る。さらに任意の $\lambda \in \Lambda$ に対して $x \notin A_\lambda$ が成り立つから、@thm-01-03-quantifier-negation の (2) より $\neg(\exists \lambda \in \Lambda,\; x \in A_\lambda)$、すなわち $x \notin \bigcup_{\lambda \in \Lambda} A_\lambda$ である。以上より $x \in X \setminus \left(\bigcup_{\lambda \in \Lambda} A_\lambda\right)$ を得る。
@@ -369,7 +369,7 @@ $$x \in \bigcap_{\lambda \in \Lambda} \left(\bigcap_{\mu \in M} (A_\lambda \cup 
 
 **(2)** $\Lambda = \emptyset$ の場合と $\Lambda \neq \emptyset$ の場合に分ける。
 
-* **$\Lambda = \emptyset$ のとき:** @prp-02-04-empty-index と補元法則（@thm-02-02-basic-laws の (8)）より、
+* **$\Lambda = \emptyset$ のとき:** @prp-02-04-empty-index と @thm-02-02-basic-laws の (8) より、
   $$\left(\bigcup_{\lambda \in \emptyset} A_\lambda\right)^c = \emptyset^c = U = \bigcap_{\lambda \in \emptyset} A_\lambda^c, \qquad \left(\bigcap_{\lambda \in \emptyset} A_\lambda\right)^c = U^c = \emptyset = \bigcup_{\lambda \in \emptyset} A_\lambda^c$$
   となり、@eq-02-04-general-demorgan-comp の2式はともに成り立つ。
 * **$\Lambda \neq \emptyset$ のとき:** すべての $\lambda \in \Lambda$ で $A_\lambda \subseteq U$ であるから、@prp-02-04-basic-properties の (2) より $\bigcup_{\lambda \in \Lambda} A_\lambda \subseteq U$ である。また元 $\lambda_0 \in \Lambda$ を1つとれば @prp-02-04-basic-properties の (1) と推移律より $\bigcap_{\lambda \in \Lambda} A_\lambda \subseteq A_{\lambda_0} \subseteq U$ である。よって両辺の補集合はすべて @def-02-02-universal-and-complement により定義され、(1) の @eq-02-04-general-demorgan-diff において $X = U$ とおけば、
@@ -402,7 +402,7 @@ x \in \bigcup_{\lambda \in \Lambda} (A_\lambda \cup B_\lambda)
 &\Leftrightarrow (\exists \lambda \in \Lambda,\; x \in A_\lambda) \lor (\exists \lambda \in \Lambda,\; x \in B_\lambda) \\
 &\Leftrightarrow x \in \left(\bigcup_{\lambda \in \Lambda} A_\lambda\right) \cup \left(\bigcup_{\lambda \in \Lambda} B_\lambda\right)
 \end{aligned}$$
-を得る。よって外延性の原理（@def-02-01-set-equality）より (1) が成り立つ。
+を得る。よって @def-02-01-set-equality より (1) が成り立つ。
 
 **(2)** $\Lambda \neq \emptyset$ とし、任意の対象 $x$ に対し @eq-02-04-general-intersection、@def-02-02-union-intersection、および @thm-01-03-quantifier-distribution の (1) により、
 $$\begin{aligned}
@@ -415,9 +415,9 @@ x \in \bigcap_{\lambda \in \Lambda} (A_\lambda \cap B_\lambda)
 
 **(3)** 任意の $x \in \bigcup_{\lambda \in \Lambda} (A_\lambda \cap B_\lambda)$ をとると、ある $\lambda_0 \in \Lambda$ が存在して $x \in A_{\lambda_0} \cap B_{\lambda_0}$、すなわち $x \in A_{\lambda_0}$ かつ $x \in B_{\lambda_0}$ である。よって同じ $\lambda_0$ により $x \in \bigcup_{\lambda \in \Lambda} A_\lambda$ かつ $x \in \bigcup_{\lambda \in \Lambda} B_\lambda$ が成り立つため、$x \in \left(\bigcup_{\lambda \in \Lambda} A_\lambda\right) \cap \left(\bigcup_{\lambda \in \Lambda} B_\lambda\right)$ を得る。
 
-**(4)** $\Lambda \neq \emptyset$ とし、任意の $x \in \left(\bigcap_{\lambda \in \Lambda} A_\lambda\right) \cup \left(\bigcap_{\lambda \in \Lambda} B_\lambda\right)$ をとる。場合分けの原理（@thm-01-04-inference-laws の (3)）を用いる。$x \in \bigcap_{\lambda \in \Lambda} A_\lambda$ のときは任意の $\lambda \in \Lambda$ で $x \in A_\lambda \subseteq A_\lambda \cup B_\lambda$ であり、$x \in \bigcap_{\lambda \in \Lambda} B_\lambda$ のときは任意の $\lambda \in \Lambda$ で $x \in B_\lambda \subseteq A_\lambda \cup B_\lambda$ である。いずれの場合も $\forall \lambda \in \Lambda,\; x \in A_\lambda \cup B_\lambda$ すなわち $x \in \bigcap_{\lambda \in \Lambda} (A_\lambda \cup B_\lambda)$ を得る。
+**(4)** $\Lambda \neq \emptyset$ とし、任意の $x \in \left(\bigcap_{\lambda \in \Lambda} A_\lambda\right) \cup \left(\bigcap_{\lambda \in \Lambda} B_\lambda\right)$ をとる。@thm-01-04-inference-laws の (3) を用いる。$x \in \bigcap_{\lambda \in \Lambda} A_\lambda$ のときは任意の $\lambda \in \Lambda$ で $x \in A_\lambda \subseteq A_\lambda \cup B_\lambda$ であり、$x \in \bigcap_{\lambda \in \Lambda} B_\lambda$ のときは任意の $\lambda \in \Lambda$ で $x \in B_\lambda \subseteq A_\lambda \cup B_\lambda$ である。いずれの場合も $\forall \lambda \in \Lambda,\; x \in A_\lambda \cup B_\lambda$ すなわち $x \in \bigcap_{\lambda \in \Lambda} (A_\lambda \cup B_\lambda)$ を得る。
 
-（全体集合 $U$ を固定しすべての $\lambda \in \Lambda$ で $A_\lambda, B_\lambda \subseteq U$ かつ $\Lambda = \emptyset$ のときは、@prp-02-04-empty-index の (2) とべき等律 @thm-02-02-basic-laws の (1) より、(2)・(4) ともに両辺が $U$ となり成り立つ。）
+（全体集合 $U$ を固定しすべての $\lambda \in \Lambda$ で $A_\lambda, B_\lambda \subseteq U$ かつ $\Lambda = \emptyset$ のときは、@prp-02-04-empty-index の (2) と @thm-02-02-basic-laws の (1) より、(2)・(4) ともに両辺が $U$ となり成り立つ。）
 :::
 
 @prp-02-04-same-index-operations の (3) および (4) では、@thm-01-03-quantifier-distribution の (3) に対応して**一般には等号は成り立たない**。次の反例で確認しよう。
@@ -545,14 +545,14 @@ $$H_0 = \bigcap \mathcal{H} = \bigcap_{H \in \mathcal{H}} H$$
 
 * (1) 任意の $m, n \in \mathbb{N}$ をとり $m \neq n$ と仮定する。対称性により $m < n$ と仮定して一般性を失わない（$n < m$ の場合は $m, n$ を入れ替えて交換法則 $B_m \cap B_n = B_n \cap B_m$ を用いればよい）。$m < n$ より $m \le n - 1$ であるから $m \in \{1, \dots, n - 1\}$ であり、$n \ge 2$ である。まず定義より $B_m \subseteq A_m$（$m = 1$ のときは $B_1 = A_1$、$m \ge 2$ のときは @prp-02-02-inclusion-and-operations の (2)）であり、さらに @prp-02-04-basic-properties の (1) より $A_m \subseteq \bigcup_{k=1}^{n-1} A_k$ である。よって任意の $x \in B_m$ は $x \in \bigcup_{k=1}^{n-1} A_k$ を満たすため、$B_n = A_n \setminus \left(\bigcup_{k=1}^{n-1} A_k\right)$ の定義より $x \notin B_n$ である。したがって $B_m \cap B_n$ に属する元は存在せず、$B_m \cap B_n = \emptyset$ を得る。よって $(B_n)_{n=1}^{\infty}$ は対ごとに互いに素である。
 * (2) 双方向包含で示す。
-  * **$\bigcup_{n=1}^{\infty} B_n \subseteq \bigcup_{n=1}^{\infty} A_n$:** 任意の $n \in \mathbb{N}$ で $B_n \subseteq A_n$（$n = 1$ では $B_1 = A_1$、$n \ge 2$ では @prp-02-02-inclusion-and-operations の (2)）が成り立つため、単調性（@prp-02-04-basic-properties の (4)）より直ちに成り立つ。
+  * **$\bigcup_{n=1}^{\infty} B_n \subseteq \bigcup_{n=1}^{\infty} A_n$:** 任意の $n \in \mathbb{N}$ で $B_n \subseteq A_n$（$n = 1$ では $B_1 = A_1$、$n \ge 2$ では @prp-02-02-inclusion-and-operations の (2)）が成り立つため、@prp-02-04-basic-properties の (4) より直ちに成り立つ。
   * **$\bigcup_{n=1}^{\infty} A_n \subseteq \bigcup_{n=1}^{\infty} B_n$:** 任意の対象 $x$ を1つ固定し、$n \in \mathbb{N}$ に関する述語 $P(n)$ を「$x \in A_n \Rightarrow x \in \bigcup_{m=1}^{n} B_m$」とおき、累積帰納法（@thm-01-04-strong-induction）で $\forall n \in \mathbb{N},\; P(n)$ を示す。
     * **基底段階（$n = 1$）:** $B_1 = A_1$ であるから、$x \in A_1$ ならば $x \in B_1 = \bigcup_{m=1}^{1} B_m$ であり、$P(1)$ は真である。
     * **累積帰納段階:** $k \in \mathbb{N}$ を固定し、$1 \le j \le k$ なるすべての $j$ で $P(j)$ が真であると仮定する。$x \in A_{k+1}$ と仮定し、排中律と場合分けの原理により $x \in \bigcup_{j=1}^{k} A_j$ か $x \notin \bigcup_{j=1}^{k} A_j$ かで分ける。
-      * $x \in \bigcup_{j=1}^{k} A_j$ のとき：ある $j_0 \in \{1, \dots, k\}$ が存在して $x \in A_{j_0}$ である。累積帰納法の仮定 $P(j_0)$ より $x \in \bigcup_{m=1}^{j_0} B_m$ を得て、$j_0 \le k < k + 1$ と単調性（@prp-02-04-basic-properties の (4)）より $x \in \bigcup_{m=1}^{k+1} B_m$ である。
+      * $x \in \bigcup_{j=1}^{k} A_j$ のとき：ある $j_0 \in \{1, \dots, k\}$ が存在して $x \in A_{j_0}$ である。累積帰納法の仮定 $P(j_0)$ より $x \in \bigcup_{m=1}^{j_0} B_m$ を得て、$j_0 \le k < k + 1$ と @prp-02-04-basic-properties の (4) より $x \in \bigcup_{m=1}^{k+1} B_m$ である。
       * $x \notin \bigcup_{j=1}^{k} A_j$ のとき：$x \in A_{k+1}$ とあわせて $x \in A_{k+1} \setminus \left(\bigcup_{j=1}^{k} A_j\right) = B_{k+1}$ であるから、@prp-02-04-basic-properties の (1) より $x \in \bigcup_{m=1}^{k+1} B_m$ である。
       いずれの場合も $x \in \bigcup_{m=1}^{k+1} B_m$ となるため $P(k + 1)$ が真である。
     * よって @thm-01-04-strong-induction によりすべての $n \in \mathbb{N}$ で $P(n)$ が成り立つ。
 
-    ここで任意の $x \in \bigcup_{n=1}^{\infty} A_n$ をとると、ある $n_0 \in \mathbb{N}$ が存在して $x \in A_{n_0}$ である。$P(n_0)$ より $x \in \bigcup_{m=1}^{n_0} B_m$ であり、$\{1, \dots, n_0\} \subseteq \mathbb{N}$ と単調性（@prp-02-04-basic-properties の (4)）より $x \in \bigcup_{m=1}^{\infty} B_m$ を得る。よって $\bigcup_{n=1}^{\infty} A_n \subseteq \bigcup_{n=1}^{\infty} B_n$ が成り立ち、等式が証明された。
+    ここで任意の $x \in \bigcup_{n=1}^{\infty} A_n$ をとると、ある $n_0 \in \mathbb{N}$ が存在して $x \in A_{n_0}$ である。$P(n_0)$ より $x \in \bigcup_{m=1}^{n_0} B_m$ であり、$\{1, \dots, n_0\} \subseteq \mathbb{N}$ と @prp-02-04-basic-properties の (4) より $x \in \bigcup_{m=1}^{\infty} B_m$ を得る。よって $\bigcup_{n=1}^{\infty} A_n \subseteq \bigcup_{n=1}^{\infty} B_n$ が成り立ち、等式が証明された。
 :::

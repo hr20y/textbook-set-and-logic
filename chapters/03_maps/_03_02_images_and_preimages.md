@@ -126,23 +126,23 @@ style_notes: "白背景、クリーンな学術図表スタイル。像関連は
 :::
 
 ::: {.proof}
-**(1)** それぞれ外延性の原理（@def-02-01-set-equality）および空集合の一意性（@prp-02-01-empty-set-properties の (2)）によって示す。
+**(1)** それぞれ @def-02-01-set-equality および @prp-02-01-empty-set-properties の (2) によって示す。
 
 * **$f(\emptyset) = \emptyset$:** 任意の対象 $y$ に対し、@eq-03-02-image-membership より $y \in f(\emptyset) \Leftrightarrow \exists x \in \emptyset,\; y = f(x)$ である。右辺は空集合上の存在命題であるから @prp-02-01-vacuous-quantifiers の (2) によりつねに偽である。よって $\forall y,\; y \notin f(\emptyset)$ となり、$f(\emptyset) = \emptyset$ を得る。
 * **$f(X) = \operatorname{Im}(f)$:** @eq-03-02-image に $A = X$ を代入すると $f(X) = \{y \in Y \mid \exists x \in X,\; y = f(x)\}$ となり、値域の定義（@eq-03-01-image）と完全に一致する。
-* **$f^{-1}(\emptyset) = \emptyset$:** 背理法（@eq-01-04-reductio）により示す。$f^{-1}(\emptyset) \neq \emptyset$ と仮定すると、空集合の定義（@def-02-01-empty-set）よりある元 $x \in f^{-1}(\emptyset)$ が存在する。@def-03-02-image-and-preimage より $x \in X$ であり、@eq-03-02-preimage-membership より $f(x) \in \emptyset$ となるが、これは @def-02-01-empty-set に矛盾する。したがって $f^{-1}(\emptyset) = \emptyset$ を得る。
-* **$f^{-1}(Y) = f^{-1}(\operatorname{Im}(f)) = X$:** 双方向包含（@prp-02-01-inclusion-properties の (2)）によって示す。まず定義（@eq-03-02-preimage）より $f^{-1}(Y) \subseteq X$ および $f^{-1}(\operatorname{Im}(f)) \subseteq X$ である。逆に任意の $x \in X$ をとると、@def-03-01-map より $f(x) \in Y$ かつ $f(x) \in \operatorname{Im}(f)$ が成り立つ（実際 $y = f(x)$ に対し $x \in X$ が存在して $y = f(x)$）。よって @eq-03-02-preimage-membership により $x \in f^{-1}(Y)$ かつ $x \in f^{-1}(\operatorname{Im}(f))$ を得るため、$X \subseteq f^{-1}(Y)$ かつ $X \subseteq f^{-1}(\operatorname{Im}(f))$ である。したがって反対称律（@prp-02-01-inclusion-properties の (2)）により $f^{-1}(Y) = f^{-1}(\operatorname{Im}(f)) = X$ である。
+* **$f^{-1}(\emptyset) = \emptyset$:** 背理法（@eq-01-04-reductio）により示す。$f^{-1}(\emptyset) \neq \emptyset$ と仮定すると、@def-02-01-empty-set よりある元 $x \in f^{-1}(\emptyset)$ が存在する。@def-03-02-image-and-preimage より $x \in X$ であり、@eq-03-02-preimage-membership より $f(x) \in \emptyset$ となるが、これは @def-02-01-empty-set に矛盾する。したがって $f^{-1}(\emptyset) = \emptyset$ を得る。
+* **$f^{-1}(Y) = f^{-1}(\operatorname{Im}(f)) = X$:** 双方向包含（@prp-02-01-inclusion-properties の (2)）によって示す。まず定義（@eq-03-02-preimage）より $f^{-1}(Y) \subseteq X$ および $f^{-1}(\operatorname{Im}(f)) \subseteq X$ である。逆に任意の $x \in X$ をとると、@def-03-01-map より $f(x) \in Y$ かつ $f(x) \in \operatorname{Im}(f)$ が成り立つ（実際 $y = f(x)$ に対し $x \in X$ が存在して $y = f(x)$）。よって @eq-03-02-preimage-membership により $x \in f^{-1}(Y)$ かつ $x \in f^{-1}(\operatorname{Im}(f))$ を得るため、$X \subseteq f^{-1}(Y)$ かつ $X \subseteq f^{-1}(\operatorname{Im}(f))$ である。したがって @prp-02-01-inclusion-properties の (2) により $f^{-1}(Y) = f^{-1}(\operatorname{Im}(f)) = X$ である。
 
 **(2)** $a \in X$ とする。任意の対象 $y$ に対し、@eq-03-02-image-membership および単元集合の定義より
 $$y \in f(\{a\}) \;\Leftrightarrow\; \exists x \in \{a\},\; y = f(x) \;\Leftrightarrow\; y = f(a) \;\Leftrightarrow\; y \in \{f(a)\}$$
 である（第2同値について：$\exists x \in \{a\},\; y = f(x)$ ならばその $x$ は $x = a$ を満たすので $y = f(a)$ であり、逆に $y = f(a)$ ならば $x = a \in \{a\}$ を選べばよい）。よって外延性の原理より $f(\{a\}) = \{f(a)\}$ である。
 
 **(3)**
-* **像の単調性:** $A_1 \subseteq A_2 \subseteq X$ と仮定する。任意の $y \in f(A_1)$ をとると、@eq-03-02-image-membership よりある $x \in A_1$ が存在して $y = f(x)$ である。仮定 $A_1 \subseteq A_2$ と肯定前件（@thm-01-04-inference-laws の (1)）より $x \in A_2$ であるから、再び @eq-03-02-image-membership より $y \in f(A_2)$ を得る。よって $f(A_1) \subseteq f(A_2)$ である。
+* **像の単調性:** $A_1 \subseteq A_2 \subseteq X$ と仮定する。任意の $y \in f(A_1)$ をとると、@eq-03-02-image-membership よりある $x \in A_1$ が存在して $y = f(x)$ である。仮定 $A_1 \subseteq A_2$ と @thm-01-04-inference-laws の (1) より $x \in A_2$ であるから、再び @eq-03-02-image-membership より $y \in f(A_2)$ を得る。よって $f(A_1) \subseteq f(A_2)$ である。
 * **逆像の単調性:** $B_1 \subseteq B_2 \subseteq Y$ と仮定する。任意の $x \in f^{-1}(B_1)$ をとると、@def-03-02-image-and-preimage より $x \in X$ であり、@eq-03-02-preimage-membership より $f(x) \in B_1$ である。仮定 $B_1 \subseteq B_2$ と肯定前件より $f(x) \in B_2$ であるから、再び @eq-03-02-preimage-membership より $x \in f^{-1}(B_2)$ を得る。よって $f^{-1}(B_1) \subseteq f^{-1}(B_2)$ である。
 
 **(4)**
-* **$f(A) = \emptyset \Leftrightarrow A = \emptyset$:** @prp-01-01-biconditional-decomposition により両方向を示す。（$\Leftarrow$）$A = \emptyset$ ならば (1) より $f(A) = f(\emptyset) = \emptyset$ である。（$\Rightarrow$）対偶（@thm-01-02-contrapositive）$A \neq \emptyset \Rightarrow f(A) \neq \emptyset$ を示す。$A \neq \emptyset$ と仮定すると、空集合の定義（@def-02-01-empty-set）よりある元 $a \in A$ が存在する。すると $y = f(a)$ は @eq-03-02-image-membership を満たすため $f(a) \in f(A)$ であり、したがって $f(A) \neq \emptyset$ である。
+* **$f(A) = \emptyset \Leftrightarrow A = \emptyset$:** @prp-01-01-biconditional-decomposition により両方向を示す。（$\Leftarrow$）$A = \emptyset$ ならば (1) より $f(A) = f(\emptyset) = \emptyset$ である。（$\Rightarrow$）対偶（@thm-01-02-contrapositive）$A \neq \emptyset \Rightarrow f(A) \neq \emptyset$ を示す。$A \neq \emptyset$ と仮定すると、@def-02-01-empty-set よりある元 $a \in A$ が存在する。すると $y = f(a)$ は @eq-03-02-image-membership を満たすため $f(a) \in f(A)$ であり、したがって $f(A) \neq \emptyset$ である。
 * **$f^{-1}(B) = \emptyset \Leftrightarrow B \cap \operatorname{Im}(f) = \emptyset$:** 両辺の否定をとった同値 $f^{-1}(B) \neq \emptyset \Leftrightarrow B \cap \operatorname{Im}(f) \neq \emptyset$ を示せば十分である（対偶の双方向適用）。
   * （$\Rightarrow$）$f^{-1}(B) \neq \emptyset$ と仮定すると、ある元 $x \in f^{-1}(B)$ が存在する。@def-03-02-image-and-preimage と @eq-03-02-preimage-membership より $x \in X$ かつ $f(x) \in B$ である。$y = f(x)$ とおくと、$y \in B$ かつ $y \in \operatorname{Im}(f)$（@eq-03-01-image）であるから $y \in B \cap \operatorname{Im}(f)$ となり、$B \cap \operatorname{Im}(f) \neq \emptyset$ を得る。
   * （$\Leftarrow$）$B \cap \operatorname{Im}(f) \neq \emptyset$ と仮定すると、ある元 $y \in B \cap \operatorname{Im}(f)$ が存在する。@def-02-02-union-intersection より $y \in B$ かつ $y \in \operatorname{Im}(f)$ である。$y \in \operatorname{Im}(f)$ と @eq-03-01-image より、ある $x \in X$ が存在して $y = f(x)$ を満たす。このとき $f(x) = y \in B$ であるから @eq-03-02-preimage-membership より $x \in f^{-1}(B)$ となり、$f^{-1}(B) \neq \emptyset$ を得る。
@@ -234,9 +234,9 @@ $$f(A_1 \cup A_2) = f(A_1) \cup f(A_2), \qquad f(A_1 \cap A_2) \subseteq f(A_1) 
 
 なお $\Lambda = \emptyset$ のときも両辺ともに $\emptyset$ となり一致する（@prp-02-04-empty-index の (1) および @prp-03-02-basic-properties の (1)）。以上より @eq-03-02-image-union が成り立つ。
 
-**(2)** $\Lambda \neq \emptyset$ とする。任意の $\mu \in \Lambda$ に対し、@prp-02-04-basic-properties の (1) より $\bigcap_{\lambda \in \Lambda} A_\lambda \subseteq A_\mu$ である（特に $\bigcap_{\lambda \in \Lambda} A_\lambda \subseteq X$ ゆえ左辺は定義される）。像の単調性（@prp-03-02-basic-properties の (3)）を適用すると、
+**(2)** $\Lambda \neq \emptyset$ とする。任意の $\mu \in \Lambda$ に対し、@prp-02-04-basic-properties の (1) より $\bigcap_{\lambda \in \Lambda} A_\lambda \subseteq A_\mu$ である（特に $\bigcap_{\lambda \in \Lambda} A_\lambda \subseteq X$ ゆえ左辺は定義される）。@prp-03-02-basic-properties の (3) を適用すると、
 $$\forall \mu \in \Lambda,\; f\!\left(\bigcap_{\lambda \in \Lambda} A_\lambda\right) \subseteq f(A_\mu)$$
-を得る。したがって共通部分の最大性（@prp-02-04-basic-properties の (3)、@eq-02-04-intersection-bound）により、$f\!\left(\bigcap_{\lambda \in \Lambda} A_\lambda\right) \subseteq \bigcap_{\lambda \in \Lambda} f(A_\lambda)$ が成り立つ。また全体集合 $X, Y$ を固定し $\Lambda = \emptyset$ の場合も、@prp-02-04-empty-index の (2) と @prp-03-02-basic-properties の (1) より左辺は $f(X) = \operatorname{Im}(f)$、右辺は $Y$ であり、$\operatorname{Im}(f) \subseteq Y$ ゆえ同じ向きの包含が成り立つ。
+を得る。したがって @prp-02-04-basic-properties の (3)（@eq-02-04-intersection-bound）により、$f\!\left(\bigcap_{\lambda \in \Lambda} A_\lambda\right) \subseteq \bigcap_{\lambda \in \Lambda} f(A_\lambda)$ が成り立つ。また全体集合 $X, Y$ を固定し $\Lambda = \emptyset$ の場合も、@prp-02-04-empty-index の (2) と @prp-03-02-basic-properties の (1) より左辺は $f(X) = \operatorname{Im}(f)$、右辺は $Y$ であり、$\operatorname{Im}(f) \subseteq Y$ ゆえ同じ向きの包含が成り立つ。
 
 **(3)** 任意の $y \in f(A_1) \setminus f(A_2)$ をとる。@def-02-02-difference より $y \in f(A_1)$ かつ $y \notin f(A_2)$ である。$y \in f(A_1)$ と @eq-03-02-image-membership より、ある $x \in A_1$ が存在して $y = f(x)$ を満たす。ここで背理法のため $x \in A_2$ と仮定すると、@eq-03-02-image-membership より $y = f(x) \in f(A_2)$ となり $y \notin f(A_2)$ に矛盾する。したがって背理法（@eq-01-04-reductio）により $x \notin A_2$ である。以上より $x \in A_1 \land x \notin A_2$ すなわち $x \in A_1 \setminus A_2$（@def-02-02-difference）かつ $y = f(x)$ であるから、@eq-03-02-image-membership より $y \in f(A_1 \setminus A_2)$ を得る。よって $f(A_1) \setminus f(A_2) \subseteq f(A_1 \setminus A_2)$ である。
 :::
@@ -341,8 +341,8 @@ style_notes: "白背景、クリーンな学術図表スタイル。A_1 は青�
 
 **(3)** @prp-01-01-biconditional-decomposition に従い両方向を示す。
 
-* **（$\Rightarrow$）:** $f(A) \subseteq B$ と仮定する。逆像の単調性（@prp-03-02-basic-properties の (3)）より $f^{-1}(f(A)) \subseteq f^{-1}(B)$ である。これと (1) の $A \subseteq f^{-1}(f(A))$ に包含関係の推移律（@prp-02-01-inclusion-properties の (3)）を適用して、$A \subseteq f^{-1}(B)$ を得る。
-* **（$\Leftarrow$）:** $A \subseteq f^{-1}(B)$ と仮定する。像の単調性（@prp-03-02-basic-properties の (3)）より $f(A) \subseteq f(f^{-1}(B))$ である。これと (2) の $f(f^{-1}(B)) \subseteq B$ に包含関係の推移律を適用して、$f(A) \subseteq B$ を得る。
+* **（$\Rightarrow$）:** $f(A) \subseteq B$ と仮定する。@prp-03-02-basic-properties の (3) より $f^{-1}(f(A)) \subseteq f^{-1}(B)$ である。これと (1) の $A \subseteq f^{-1}(f(A))$ に @prp-02-01-inclusion-properties の (3) を適用して、$A \subseteq f^{-1}(B)$ を得る。
+* **（$\Leftarrow$）:** $A \subseteq f^{-1}(B)$ と仮定する。@prp-03-02-basic-properties の (3) より $f(A) \subseteq f(f^{-1}(B))$ である。これと (2) の $f(f^{-1}(B)) \subseteq B$ に包含関係の推移律を適用して、$f(A) \subseteq B$ を得る。
 :::
 
 @prp-03-02-round-trip の (1)・(2) と単調性を組み合わせると、像と逆像を交互に3回適用したとき3回目の結果が1回目の結果と一致すること、および像の共通部分に関して「一方の集合が逆像の形をしている場合には例外的に等号が成り立つ」という極めて実用的な公式（**射影公式**）が直ちに系として従う。
@@ -357,13 +357,13 @@ style_notes: "白背景、クリーンな学術図表スタイル。A_1 は青�
 :::
 
 ::: {.proof}
-**(1)** まず @prp-03-02-round-trip の (1) より $A \subseteq f^{-1}(f(A))$ であるから、像の単調性（@prp-03-02-basic-properties の (3)）により $f(A) \subseteq f(f^{-1}(f(A)))$ を得る。一方、@prp-03-02-round-trip の (2) を部分集合 $f(A) \subseteq Y$ に適用すると $f(f^{-1}(f(A))) \subseteq f(A)$ を得る。したがって反対称律（@prp-02-01-inclusion-properties の (2)）により $f(f^{-1}(f(A))) = f(A)$ である。
+**(1)** まず @prp-03-02-round-trip の (1) より $A \subseteq f^{-1}(f(A))$ であるから、@prp-03-02-basic-properties の (3) により $f(A) \subseteq f(f^{-1}(f(A)))$ を得る。一方、@prp-03-02-round-trip の (2) を部分集合 $f(A) \subseteq Y$ に適用すると $f(f^{-1}(f(A))) \subseteq f(A)$ を得る。したがって @prp-02-01-inclusion-properties の (2) により $f(f^{-1}(f(A))) = f(A)$ である。
 
-**(2)** まず @prp-03-02-round-trip の (1) を部分集合 $f^{-1}(B) \subseteq X$ に適用すると $f^{-1}(B) \subseteq f^{-1}(f(f^{-1}(B)))$ を得る。一方、@prp-03-02-round-trip の (2) より $f(f^{-1}(B)) \subseteq B$ であるから、逆像の単調性（@prp-03-02-basic-properties の (3)）により $f^{-1}(f(f^{-1}(B))) \subseteq f^{-1}(B)$ を得る。したがって反対称律により $f^{-1}(f(f^{-1}(B))) = f^{-1}(B)$ である。
+**(2)** まず @prp-03-02-round-trip の (1) を部分集合 $f^{-1}(B) \subseteq X$ に適用すると $f^{-1}(B) \subseteq f^{-1}(f(f^{-1}(B)))$ を得る。一方、@prp-03-02-round-trip の (2) より $f(f^{-1}(B)) \subseteq B$ であるから、@prp-03-02-basic-properties の (3) により $f^{-1}(f(f^{-1}(B))) \subseteq f^{-1}(B)$ を得る。したがって反対称律により $f^{-1}(f(f^{-1}(B))) = f^{-1}(B)$ である。
 
 **(3)** 双方向包含（@prp-02-01-inclusion-properties の (2)）によって示す。
 
-* **（$\subseteq$）:** @thm-03-02-image-operations の (2)（2集合版）より $f(A \cap f^{-1}(B)) \subseteq f(A) \cap f(f^{-1}(B))$ である。さらに @prp-03-02-round-trip の (2) より $f(f^{-1}(B)) \subseteq B$ であるから、共通部分の単調性（@prp-02-02-inclusion-and-operations の (3)）および包含関係の推移律（@prp-02-01-inclusion-properties の (3)）により、
+* **（$\subseteq$）:** @thm-03-02-image-operations の (2)（2集合版）より $f(A \cap f^{-1}(B)) \subseteq f(A) \cap f(f^{-1}(B))$ である。さらに @prp-03-02-round-trip の (2) より $f(f^{-1}(B)) \subseteq B$ であるから、@prp-02-02-inclusion-and-operations の (3) および @prp-02-01-inclusion-properties の (3) により、
   $$f\bigl(A \cap f^{-1}(B)\bigr) \subseteq f(A) \cap f\bigl(f^{-1}(B)\bigr) \subseteq f(A) \cap B$$
   を得る。
 * **（$\supseteq$）:** 任意の $y \in f(A) \cap B$ をとる。@def-02-02-union-intersection より $y \in f(A)$ かつ $y \in B$ である。$y \in f(A)$ と @eq-03-02-image-membership より、ある $x \in A$ が存在して $y = f(x)$ を満たす。ここで $A \subseteq X$ より $x \in X$ であり、かつ $f(x) = y \in B$ であるから、@eq-03-02-preimage-membership より $x \in f^{-1}(B)$ である。したがって $x \in A \cap f^{-1}(B)$ かつ $y = f(x)$ となり、@eq-03-02-image-membership より $y \in f(A \cap f^{-1}(B))$ を得る。
@@ -482,7 +482,7 @@ $$f\!\left(\bigcup_{\lambda \in \Lambda} A_\lambda\right) \subseteq B \;\Leftrig
   &= f^{-1}(B_1) \triangle f^{-1}(B_2)
   \end{aligned}$$
   を得る。
-* (2) @thm-03-02-image-operations の (3) より $f(A_1) \setminus f(A_2) \subseteq f(A_1 \setminus A_2)$ かつ $f(A_2) \setminus f(A_1) \subseteq f(A_2 \setminus A_1)$ である。和集合の単調性（@prp-02-02-inclusion-and-operations の (3) と推移律）および @thm-03-02-image-operations の (1) より
+* (2) @thm-03-02-image-operations の (3) より $f(A_1) \setminus f(A_2) \subseteq f(A_1 \setminus A_2)$ かつ $f(A_2) \setminus f(A_1) \subseteq f(A_2 \setminus A_1)$ である。@prp-02-02-inclusion-and-operations の (3) と推移律、および @thm-03-02-image-operations の (1) より
   $$\begin{aligned}
   f(A_1) \triangle f(A_2)
   &= \bigl(f(A_1) \setminus f(A_2)\bigr) \cup \bigl(f(A_2) \setminus f(A_1)\bigr) \\
@@ -494,15 +494,15 @@ $$f\!\left(\bigcup_{\lambda \in \Lambda} A_\lambda\right) \subseteq B \;\Leftrig
 
 **問6**
 
-* (1) まず定義より $\iota^{-1}(C) \subseteq A$ かつ $A \cap C \subseteq A$ であるから、$x \notin A$ のときは両辺のいずれにも属さない。そこで任意の $x \in A$ をとると、@eq-03-02-preimage-membership および包含写像の定義（@def-03-01-basic-maps の (2)：$\operatorname{dom}(\iota) = A$ かつ $\iota(x) = x$）より
+* (1) まず定義より $\iota^{-1}(C) \subseteq A$ かつ $A \cap C \subseteq A$ であるから、$x \notin A$ のときは両辺のいずれにも属さない。そこで任意の $x \in A$ をとると、@eq-03-02-preimage-membership および @def-03-01-basic-maps の (2)（$\operatorname{dom}(\iota) = A$ かつ $\iota(x) = x$）より
   $$x \in \iota^{-1}(C) \;\Leftrightarrow\; \iota(x) \in C \;\Leftrightarrow\; x \in C \;\Leftrightarrow\; x \in A \cap C$$
-  が成り立つ。よって外延性の原理（@def-02-01-set-equality）より $\iota^{-1}(C) = A \cap C$ である。
+  が成り立つ。よって @def-02-01-set-equality より $\iota^{-1}(C) = A \cap C$ である。
 * (2)
   * 任意の $C \subseteq A$ に対し、@prp-03-01-restriction-properties の (1) よりすべての $x \in C \subseteq A$ で $(f|_A)(x) = f(x)$ である。したがって任意の対象 $y$ に対し $y \in (f|_A)(C) \Leftrightarrow \exists x \in C,\; y = (f|_A)(x) \Leftrightarrow \exists x \in C,\; y = f(x) \Leftrightarrow y \in f(C)$ となり $(f|_A)(C) = f(C)$。
   * 任意の $B \subseteq Y$ に対し、定義より $(f|_A)^{-1}(B) \subseteq A$ かつ $A \cap f^{-1}(B) \subseteq A$ であるから、$x \notin A$ のときは両辺のいずれにも属さない。そこで任意の $x \in A$ をとると、$A \subseteq X$ より $x \in X$ でもあり、@prp-03-01-restriction-properties の (1) より $(f|_A)(x) = f(x)$ であるから、@eq-03-02-preimage-membership を $f|_A$ と $f$ に適用して
     $$x \in (f|_A)^{-1}(B) \;\Leftrightarrow\; (f|_A)(x) \in B \;\Leftrightarrow\; f(x) \in B \;\Leftrightarrow\; x \in f^{-1}(B) \;\Leftrightarrow\; x \in A \cap f^{-1}(B)$$
     を得る。よって外延性の原理より $(f|_A)^{-1}(B) = A \cap f^{-1}(B)$ である。
-* (3) まず定義より $\pi_1^{-1}(C) \subseteq X \times Y$ であり、$C \subseteq X$ と直積の単調性（@prp-02-03-cartesian-product-empty-and-subset の (2)）より $C \times Y \subseteq X \times Y$ であるから、$p \notin X \times Y$ のときは両辺のいずれにも属さない。そこで任意の $p \in X \times Y$ をとると、@eq-02-03-cartesian-product よりある $x \in X,\; y \in Y$ を用いて $p = (x, y)$ と表せ、第1射影の定義（@def-03-01-basic-maps の (4)）より $\pi_1(p) = x$ である。よって @eq-03-02-preimage-membership、@eq-02-03-pair-membership、および $y \in Y$ であることから、
+* (3) まず定義より $\pi_1^{-1}(C) \subseteq X \times Y$ であり、$C \subseteq X$ と @prp-02-03-cartesian-product-empty-and-subset の (2) より $C \times Y \subseteq X \times Y$ であるから、$p \notin X \times Y$ のときは両辺のいずれにも属さない。そこで任意の $p \in X \times Y$ をとると、@eq-02-03-cartesian-product よりある $x \in X,\; y \in Y$ を用いて $p = (x, y)$ と表せ、@def-03-01-basic-maps の (4) より $\pi_1(p) = x$ である。よって @eq-03-02-preimage-membership、@eq-02-03-pair-membership、および $y \in Y$ であることから、
   $$p \in \pi_1^{-1}(C) \;\Leftrightarrow\; \pi_1(p) \in C \;\Leftrightarrow\; x \in C \;\Leftrightarrow\; (x, y) \in C \times Y \;\Leftrightarrow\; p \in C \times Y$$
   を得る。したがって外延性の原理より $\pi_1^{-1}(C) = C \times Y$ である。次に $Y \neq \emptyset$ のとき、ある $y_0 \in Y$ が存在する。任意の $x \in \pi_1(C \times Y)$ に対してはある $(c, y) \in C \times Y$ で $x = \pi_1(c, y) = c \in C$ ゆえ $\pi_1(C \times Y) \subseteq C$。逆に任意の $c \in C$ に対し $(c, y_0) \in C \times Y$ ゆえ $c = \pi_1(c, y_0) \in \pi_1(C \times Y)$ となり $C \subseteq \pi_1(C \times Y)$。よって $\pi_1(C \times Y) = C$ である（なお @prp-03-02-round-trip の (2) と $\pi_1^{-1}(C) = C \times Y$ から $\pi_1(C \times Y) = C \cap \operatorname{Im}(\pi_1)$ であり、$Y \neq \emptyset$ のとき $\operatorname{Im}(\pi_1) = X$ となることからも直ちに導ける）。一方 $Y = \emptyset$ かつ $C \neq \emptyset$ のときは、@prp-02-03-cartesian-product-empty-and-subset の (1) より $C \times \emptyset = \emptyset$ であり、@prp-03-02-basic-properties の (1) より $\pi_1(C \times \emptyset) = \pi_1(\emptyset) = \emptyset \neq C$ となって等号は成り立たない。
 :::

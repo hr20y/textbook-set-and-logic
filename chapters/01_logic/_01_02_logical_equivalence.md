@@ -285,7 +285,7 @@ $$(P \Rightarrow Q) \equiv (\neg Q \Rightarrow \neg P), \qquad (Q \Rightarrow P)
 :::
 
 ::: {.proof}
-前半は @thm-01-02-implication-laws の (1)（含意の書き換え）、@thm-01-02-basic-laws（二重否定の法則・交換法則）、および @prp-01-02-equivalence-properties を用いて次のように示される。
+前半は @thm-01-02-implication-laws の (1)、@thm-01-02-basic-laws（二重否定の法則・交換法則）、および @prp-01-02-equivalence-properties を用いて次のように示される。
 $$\begin{aligned}
 \neg Q \Rightarrow \neg P
 &\equiv \neg(\neg Q) \lor \neg P && \text{（含意の書き換え）} \\
@@ -428,7 +428,7 @@ $(P, Q) = (T, T), (T, F), (F, T), (F, F)$ の順に真理値を調べる。
 * (2) 左辺に含意の書き換えを2回適用すると、
   $$P \Rightarrow (Q \Rightarrow R) \equiv \neg P \lor (\neg Q \lor R) \equiv (\neg P \lor \neg Q) \lor R \equiv \neg(P \land Q) \lor R \equiv (P \land Q) \Rightarrow R$$
   （順に、含意の書き換え、結合法則、ド・モルガンの法則、含意の書き換え）。
-* (3) @prp-01-01-biconditional-decomposition より $P \Leftrightarrow Q \equiv (P \Rightarrow Q) \land (Q \Rightarrow P)$ であるから、ド・モルガンの法則と @thm-01-02-implication-laws (2)（含意の否定）により
+* (3) @prp-01-01-biconditional-decomposition より $P \Leftrightarrow Q \equiv (P \Rightarrow Q) \land (Q \Rightarrow P)$ であるから、ド・モルガンの法則と @thm-01-02-implication-laws (2) により
   $$\neg(P \Leftrightarrow Q) \equiv \neg\bigl((P \Rightarrow Q) \land (Q \Rightarrow P)\bigr) \equiv \neg(P \Rightarrow Q) \lor \neg(Q \Rightarrow P) \equiv (P \land \neg Q) \lor (Q \land \neg P) \equiv (P \land \neg Q) \lor (\neg P \land Q)$$
   （最後は交換法則）。
 

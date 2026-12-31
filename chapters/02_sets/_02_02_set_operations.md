@@ -185,7 +185,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。各パネル
 :::
 
 ::: {.proof}
-任意の対象 $x$ を固定し、外延性の原理（@def-02-01-set-equality）および双方向包含（@prp-02-01-inclusion-properties の (2)）と、@thm-01-02-basic-laws（命題論理の基本法則）・@prp-01-02-equivalence-properties を用いて各法則を順に証明する。
+任意の対象 $x$ を固定し、外延性の原理（@def-02-01-set-equality）および双方向包含（@prp-02-01-inclusion-properties の (2)）と、@thm-01-02-basic-laws・@prp-01-02-equivalence-properties を用いて各法則を順に証明する。
 
 **(1) べき等律:** 任意の対象 $x$ に対し、@def-02-02-union-intersection および @thm-01-02-basic-laws の (2)（べき等律）より
 $$\begin{aligned}
@@ -259,8 +259,8 @@ x \in A \cap \emptyset &\Leftrightarrow (x \in A \land x \in \emptyset) \Leftrig
 
 **(6) 同一律・(7) 支配律の $U$ に関する等式:** 双方向包含（@prp-02-01-inclusion-properties の (2)）を用いる。
 
-* **$A \cap U = A$:** 任意の $x \in A \cap U$ をとると @def-02-02-union-intersection より $x \in A \land x \in U$、特に $x \in A$ であるから $A \cap U \subseteq A$。逆に任意の $x \in A$ をとると、仮定 $A \subseteq U$（@def-02-01-subset）と肯定前件（@thm-01-04-inference-laws の (1)）より $x \in U$ も成り立つ。よって $x \in A \land x \in U$ すなわち $x \in A \cap U$ であり、$A \subseteq A \cap U$。したがって $A \cap U = A$ である。
-* **$A \cup U = U$:** 任意の $x \in A \cup U$ をとると $x \in A \lor x \in U$ である。$x \in A$ のときは $A \subseteq U$ より $x \in U$ であり、$x \in U$ のときはそのまま $x \in U$ であるから、場合分けの原理（@thm-01-04-inference-laws の (3)）より $x \in U$。よって $A \cup U \subseteq U$。逆に任意の $x \in U$ に対しては @def-01-01-disjunction より $x \in A \lor x \in U$ すなわち $x \in A \cup U$ が成り立つため $U \subseteq A \cup U$。したがって $A \cup U = U$ である。
+* **$A \cap U = A$:** 任意の $x \in A \cap U$ をとると @def-02-02-union-intersection より $x \in A \land x \in U$、特に $x \in A$ であるから $A \cap U \subseteq A$。逆に任意の $x \in A$ をとると、仮定 $A \subseteq U$（@def-02-01-subset）と @thm-01-04-inference-laws の (1) より $x \in U$ も成り立つ。よって $x \in A \land x \in U$ すなわち $x \in A \cap U$ であり、$A \subseteq A \cap U$。したがって $A \cap U = A$ である。
+* **$A \cup U = U$:** 任意の $x \in A \cup U$ をとると $x \in A \lor x \in U$ である。$x \in A$ のときは $A \subseteq U$ より $x \in U$ であり、$x \in U$ のときはそのまま $x \in U$ であるから、@thm-01-04-inference-laws の (3) より $x \in U$。よって $A \cup U \subseteq U$。逆に任意の $x \in U$ に対しては @def-01-01-disjunction より $x \in A \lor x \in U$ すなわち $x \in A \cup U$ が成り立つため $U \subseteq A \cup U$。したがって $A \cup U = U$ である。
 
 **(8) 補元法則:** 任意の対象 $x$ に対し、@def-02-02-union-intersection・@def-02-02-universal-and-complement および @thm-01-02-basic-laws を適用する。
 
@@ -282,7 +282,7 @@ x \in A \cap \emptyset &\Leftrightarrow (x \in A \land x \in \emptyset) \Leftrig
   &\Leftrightarrow \bot \land x \in U && \text{（無矛盾律）} \\
   &\Leftrightarrow \bot && \text{（交換法則・支配律）}
   \end{aligned}$$
-  よってすべての対象 $x$ に対して $x \notin A \cap A^c$ が成り立つから、@def-02-01-empty-set および空集合の一意性（@prp-02-01-empty-set-properties の (2)）により $A \cap A^c = \emptyset$ である。
+  よってすべての対象 $x$ に対して $x \notin A \cap A^c$ が成り立つから、@def-02-01-empty-set および @prp-02-01-empty-set-properties の (2) により $A \cap A^c = \emptyset$ である。
 * **$\emptyset^c = U$ および $U^c = \emptyset$:** @prp-02-01-empty-set-properties の (1) より $\emptyset \subseteq U$、@prp-02-01-inclusion-properties の (1) より $U \subseteq U$ なので $\emptyset^c, U^c$ はともに定義される。任意の対象 $x$ に対し、$x \notin \emptyset$ はつねに真（$\top$）であるから
   $$x \in \emptyset^c \;\Leftrightarrow\; (x \in U \land x \notin \emptyset) \;\Leftrightarrow\; (x \in U \land \top) \;\Leftrightarrow\; x \in U$$
   （同一律）より $\emptyset^c = U$ である。また、
@@ -322,16 +322,16 @@ x \in (A^c)^c
 :::
 
 ::: {.proof}
-**(1)** 任意の対象 $x$ をとる。$x \in A \cap B$ と仮定すると @def-02-02-union-intersection より $x \in A \land x \in B$ であるから、@def-01-01-conjunction により $x \in A$ が成り立つ。よって $A \cap B \subseteq A$ である。また $x \in A$ と仮定すると @def-01-01-disjunction により $x \in A \lor x \in B$ が成り立つから、@def-02-02-union-intersection より $x \in A \cup B$ である。よって $A \subseteq A \cup B$ である。後半 $A \cap B \subseteq B \subseteq A \cup B$ も、$A$ と $B$ の役割を入れ替えて（あるいは @thm-02-02-basic-laws の (2) 交換法則により）同様に成り立つ。
+**(1)** 任意の対象 $x$ をとる。$x \in A \cap B$ と仮定すると @def-02-02-union-intersection より $x \in A \land x \in B$ であるから、@def-01-01-conjunction により $x \in A$ が成り立つ。よって $A \cap B \subseteq A$ である。また $x \in A$ と仮定すると @def-01-01-disjunction により $x \in A \lor x \in B$ が成り立つから、@def-02-02-union-intersection より $x \in A \cup B$ である。よって $A \subseteq A \cup B$ である。後半 $A \cap B \subseteq B \subseteq A \cup B$ も、$A$ と $B$ の役割を入れ替えて（あるいは @thm-02-02-basic-laws の (2) により）同様に成り立つ。
 
 **(2)** 任意の $x \in A \setminus B$ をとると @def-02-02-difference より $x \in A \land x \notin B$、特に $x \in A$ である。よって $A \setminus B \subseteq A$ である。
 
 **(3)** $A \subseteq B$ と仮定する。任意の対象 $x$ を固定する。
 
-* **$A \cup C \subseteq B \cup C$:** $x \in A \cup C$ と仮定すると $x \in A \lor x \in C$ である。$x \in A$ のときは仮定 $A \subseteq B$ と肯定前件（@thm-01-04-inference-laws の (1)）より $x \in B$ ゆえ $x \in B \cup C$ であり、$x \in C$ のときはそのまま $x \in B \cup C$ である。場合分けの原理（@thm-01-04-inference-laws の (3)）より $x \in B \cup C$ を得る。
+* **$A \cup C \subseteq B \cup C$:** $x \in A \cup C$ と仮定すると $x \in A \lor x \in C$ である。$x \in A$ のときは仮定 $A \subseteq B$ と @thm-01-04-inference-laws の (1) より $x \in B$ ゆえ $x \in B \cup C$ であり、$x \in C$ のときはそのまま $x \in B \cup C$ である。@thm-01-04-inference-laws の (3) より $x \in B \cup C$ を得る。
 * **$A \cap C \subseteq B \cap C$:** $x \in A \cap C$ と仮定すると $x \in A$ かつ $x \in C$ である。仮定 $A \subseteq B$ より $x \in B$ を得るから、$x \in B \land x \in C$ すなわち $x \in B \cap C$ である。
 * **$A \setminus C \subseteq B \setminus C$:** $x \in A \setminus C$ と仮定すると $x \in A$ かつ $x \notin C$ である。仮定 $A \subseteq B$ より $x \in B$ を得るから、$x \in B \land x \notin C$ すなわち $x \in B \setminus C$ である。
-* **$C \setminus B \subseteq C \setminus A$:** $x \in C \setminus B$ と仮定すると $x \in C$ かつ $x \notin B$ である。仮定 $A \subseteq B$ より $x \in A \Rightarrow x \in B$ が成り立ち、その対偶（@thm-01-02-contrapositive）より $x \notin B \Rightarrow x \notin A$ が成り立つ。$x \notin B$ と肯定前件から $x \notin A$ を得るから、$x \in C \land x \notin A$ すなわち $x \in C \setminus A$ である。
+* **$C \setminus B \subseteq C \setminus A$:** $x \in C \setminus B$ と仮定すると $x \in C$ かつ $x \notin B$ である。仮定 $A \subseteq B$ より $x \in A \Rightarrow x \in B$ が成り立ち、@thm-01-02-contrapositive より $x \notin B \Rightarrow x \notin A$ が成り立つ。$x \notin B$ と肯定前件から $x \notin A$ を得るから、$x \in C \land x \notin A$ すなわち $x \in C \setminus A$ である。
 
 **(4)** 全体集合 $U$ に対し $A, B \subseteq U$ と仮定する。任意の対象 $x$ に対し、@def-02-02-union-intersection・@def-02-02-universal-and-complement・@thm-01-02-basic-laws の (4)（結合法則）を用いると、
 $$x \in A \cap B^c \;\Leftrightarrow\; x \in A \land (x \in U \land x \notin B) \;\Leftrightarrow\; (x \in A \land x \in U) \land x \notin B \;\Leftrightarrow\; x \in (A \cap U) \land x \notin B$$
@@ -354,13 +354,13 @@ $$x \in A \cap B^c \;\Leftrightarrow\; x \in A \land (x \in U \land x \notin B) 
 :::
 
 ::: {.proof}
-条件 (1) が (2)〜(5) のそれぞれと同値であることを示す（論理的同値の対称律と推移律 @prp-01-02-equivalence-properties の (2)・(3) により、これにより (1)〜(5) がすべて互いに同値となる）。
+条件 (1) が (2)〜(5) のそれぞれと同値であることを示す（@prp-01-02-equivalence-properties の (2)・(3) により、これにより (1)〜(5) がすべて互いに同値となる）。
 
 * **(1) $\Leftrightarrow$ (2):**
-  * （$\Rightarrow$）$A \subseteq B$ と仮定する。@prp-02-02-inclusion-and-operations の (1) より $A \cap B \subseteq A$ はつねに成り立つ。一方、任意の $x \in A$ をとると、仮定 $A \subseteq B$ と肯定前件（@thm-01-04-inference-laws の (1)）より $x \in B$ であるから $x \in A \cap B$ となり、$A \subseteq A \cap B$ を得る。したがって双方向包含（@prp-02-01-inclusion-properties の (2)）により $A \cap B = A$ である。
+  * （$\Rightarrow$）$A \subseteq B$ と仮定する。@prp-02-02-inclusion-and-operations の (1) より $A \cap B \subseteq A$ はつねに成り立つ。一方、任意の $x \in A$ をとると、仮定 $A \subseteq B$ と @thm-01-04-inference-laws の (1) より $x \in B$ であるから $x \in A \cap B$ となり、$A \subseteq A \cap B$ を得る。したがって @prp-02-01-inclusion-properties の (2) により $A \cap B = A$ である。
   * （$\Leftarrow$）$A \cap B = A$ と仮定する。@prp-02-02-inclusion-and-operations の (1) より $A \cap B \subseteq B$ が成り立つから、$A \cap B = A$ を代入して $A \subseteq B$ を得る。
 * **(1) $\Leftrightarrow$ (3):**
-  * （$\Rightarrow$）$A \subseteq B$ と仮定する。@prp-02-02-inclusion-and-operations の (1) より $B \subseteq A \cup B$ はつねに成り立つ。一方、任意の $x \in A \cup B$ をとると $x \in A \lor x \in B$ である。$x \in A$ のときは仮定 $A \subseteq B$ より $x \in B$ であり、$x \in B$ のときはそのまま $x \in B$ であるから、場合分けの原理（@thm-01-04-inference-laws の (3)）より $x \in B$ を得る。よって $A \cup B \subseteq B$ であり、双方向包含により $A \cup B = B$ である。
+  * （$\Rightarrow$）$A \subseteq B$ と仮定する。@prp-02-02-inclusion-and-operations の (1) より $B \subseteq A \cup B$ はつねに成り立つ。一方、任意の $x \in A \cup B$ をとると $x \in A \lor x \in B$ である。$x \in A$ のときは仮定 $A \subseteq B$ より $x \in B$ であり、$x \in B$ のときはそのまま $x \in B$ であるから、@thm-01-04-inference-laws の (3) より $x \in B$ を得る。よって $A \cup B \subseteq B$ であり、双方向包含により $A \cup B = B$ である。
   * （$\Leftarrow$）$A \cup B = B$ と仮定する。@prp-02-02-inclusion-and-operations の (1) より $A \subseteq A \cup B = B$ である。
 * **(1) $\Leftrightarrow$ (4):** @def-02-01-empty-set、@prp-02-01-empty-set-properties の (2)（空集合の一意性）、@def-02-02-difference、@thm-01-02-implication-laws の (2)（含意の否定）、@thm-01-02-basic-laws の (1)（二重否定の法則）、および @def-02-01-subset を順に用いると、
   $$\begin{aligned}
@@ -396,7 +396,7 @@ $$x \in A \cap B^c \;\Leftrightarrow\; x \in A \land (x \in U \land x \notin B) 
 ::: {.proof}
 **(1)** 任意の対象 $x$ を固定する。
 
-前半の等式については、@def-02-02-difference、@def-02-02-union-intersection、および @thm-01-02-basic-laws（(10) ド・モルガンの法則、(2) べき等律、(3) 交換法則、(4) 結合法則）を順に適用すると、
+前半の等式については、@def-02-02-difference、@def-02-02-union-intersection、および @thm-01-02-basic-laws の (10)・(2)・(3)・(4) を順に適用すると、
 $$\begin{aligned}
 x \in X \setminus (A \cup B)
 &\Leftrightarrow x \in X \land \neg(x \in A \cup B) && \text{（差集合の定義）} \\
@@ -407,7 +407,7 @@ x \in X \setminus (A \cup B)
 &\Leftrightarrow x \in (X \setminus A) \land x \in (X \setminus B) && \text{（差集合の定義）} \\
 &\Leftrightarrow x \in (X \setminus A) \cap (X \setminus B) && \text{（共通部分の定義）}
 \end{aligned}$$
-が成り立つ。よって外延性の原理（@def-02-01-set-equality）により $X \setminus (A \cup B) = (X \setminus A) \cap (X \setminus B)$ を得る。
+が成り立つ。よって @def-02-01-set-equality により $X \setminus (A \cup B) = (X \setminus A) \cap (X \setminus B)$ を得る。
 
 後半の等式についても同様に、@def-02-02-difference、@def-02-02-union-intersection、および @thm-01-02-basic-laws の (10)（ド・モルガンの法則）と (5)（分配法則）を用いると、
 $$\begin{aligned}
@@ -421,7 +421,7 @@ x \in X \setminus (A \cap B)
 \end{aligned}$$
 が成り立つ。よって @def-02-01-set-equality により $X \setminus (A \cap B) = (X \setminus A) \cup (X \setminus B)$ を得る。
 
-**(2)** 全体集合 $U$ に対し $A, B \subseteq U$ と仮定する。まず、任意の $x \in A \cup B$（すなわち $x \in A \lor x \in B$）に対し、$A \subseteq U$ と $B \subseteq U$ および場合分けの原理（@thm-01-04-inference-laws の (3)）から $x \in U$ であるから $A \cup B \subseteq U$ である。また @prp-02-02-inclusion-and-operations の (1) より $A \cap B \subseteq A$ であり、$A \subseteq U$ と推移律（@prp-02-01-inclusion-properties の (3)）より $A \cap B \subseteq U$ である。したがって @def-02-02-universal-and-complement により $(A \cup B)^c = U \setminus (A \cup B)$ および $(A \cap B)^c = U \setminus (A \cap B)$ が定義される。
+**(2)** 全体集合 $U$ に対し $A, B \subseteq U$ と仮定する。まず、任意の $x \in A \cup B$（すなわち $x \in A \lor x \in B$）に対し、$A \subseteq U$ と $B \subseteq U$ および @thm-01-04-inference-laws の (3) から $x \in U$ であるから $A \cup B \subseteq U$ である。また @prp-02-02-inclusion-and-operations の (1) より $A \cap B \subseteq A$ であり、$A \subseteq U$ と @prp-02-01-inclusion-properties の (3) より $A \cap B \subseteq U$ である。したがって @def-02-02-universal-and-complement により $(A \cup B)^c = U \setminus (A \cup B)$ および $(A \cap B)^c = U \setminus (A \cap B)$ が定義される。
 
 そこで (1) の @eq-02-02-demorgan-diff において $X = U$ とおくと、
 $$\begin{aligned}
@@ -485,7 +485,7 @@ $$A \setminus (A \setminus B) = A \cap B$$
 
 * **$A \setminus (A \setminus B) \subseteq A \cap B$:** 任意の $x \in A \setminus (A \setminus B)$ をとる。@def-02-02-difference より $x \in A$ かつ $x \notin A \setminus B$ である。後者に対し、@def-02-02-difference、@thm-01-02-basic-laws の (10)（ド・モルガンの法則）、および (1)（二重否定の法則）を適用すると、
   $$x \notin A \setminus B \;\Leftrightarrow\; \neg(x \in A \land x \notin B) \;\Leftrightarrow\; x \notin A \lor x \in B$$
-  となる。いま $x \in A$ が成り立っているため $x \notin A$ は偽であり、選言の定義（@def-01-01-disjunction）から $x \in B$ が成り立つ。よって $x \in A \land x \in B$、すなわち $x \in A \cap B$ である。
+  となる。いま $x \in A$ が成り立っているため $x \notin A$ は偽であり、@def-01-01-disjunction から $x \in B$ が成り立つ。よって $x \in A \land x \in B$、すなわち $x \in A \cap B$ である。
 * **$A \cap B \subseteq A \setminus (A \setminus B)$:** 任意の $x \in A \cap B$ をとる。@def-02-02-union-intersection より $x \in A$ かつ $x \in B$ である。$x \in B$ であるから $x \notin B$ は偽であり、連言 $x \in A \land x \notin B$ も偽となる。したがって @def-02-02-difference より $x \notin A \setminus B$ である。$x \in A$ とあわせて $x \in A \setminus (A \setminus B)$ を得る。
 
 以上より、双方向包含によって $A \setminus (A \setminus B) = A \cap B$ が成り立つ。
@@ -536,7 +536,7 @@ A \setminus (A \setminus B)
    1. $A \setminus (B \setminus C) = (A \setminus B) \cup (A \cap C)$
    2. $(A \cup B) \setminus C = (A \setminus C) \cup (B \setminus C)$
 
-3. 任意の集合 $A, B, C$ に対し、$A \cup B = A \cup C$ かつ $A \cap B = A \cap C$ がともに成り立つならば $B = C$ であることを、元の帰属に戻らずに @thm-02-02-basic-laws（集合演算の基本法則）のみを用いて証明せよ。各ステップで用いた法則を明記すること。
+3. 任意の集合 $A, B, C$ に対し、$A \cup B = A \cup C$ かつ $A \cap B = A \cap C$ がともに成り立つならば $B = C$ であることを、元の帰属に戻らずに @thm-02-02-basic-laws のみを用いて証明せよ。各ステップで用いた法則を明記すること。
 
 4. 互いに素・差集合・補集合に関する次の2つの同値性を証明せよ。
    1. 任意の集合 $A, B$ に対し、$A \setminus B = A \;\Leftrightarrow\; A \cap B = \emptyset$
@@ -618,7 +618,7 @@ B
   \end{aligned}$$
   となるため、外延性の原理より $(A \setminus B) \setminus C = A \setminus (B \cup C)$ が成り立つ。
 * (2) **偽。** 反例として $A = \{1\}$、$B = \emptyset$、$C = \{1\}$ をとる。すると左辺は $A \cup (B \setminus C) = \{1\} \cup \emptyset = \{1\}$ であるのに対し、右辺は $(A \cup B) \setminus C = \{1\} \setminus \{1\} = \emptyset$ となり一致しない（問1の (1) で得た $(A \cup B) \setminus C = \{1, 3, 5\}$ と $A \cup (B \setminus C) = \{1, 2, 3, 4, 5\}$ も反例になっている）。
-* (3) **真。** 任意の対象 $x$ に対し、@def-02-02-union-intersection、@def-02-02-difference、および結合法則（@thm-01-02-basic-laws の (4)）より
+* (3) **真。** 任意の対象 $x$ に対し、@def-02-02-union-intersection、@def-02-02-difference、および @thm-01-02-basic-laws の (4) より
   $$\begin{aligned}
   x \in A \cap (B \setminus C)
   &\Leftrightarrow x \in A \land (x \in B \land x \notin C) \\

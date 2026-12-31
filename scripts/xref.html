@@ -1,0 +1,196 @@
+<!-- Shared by Quarto preview and the single-chapter offline reader. -->
+<style>
+#book-xref {
+  color: var(--bs-body-color); background: var(--bs-body-bg);
+  width: min(43rem, 94vw); max-width: 94vw; padding: 0;
+  max-height: 84vh; max-height: 84dvh; margin: auto;
+  border: 1px solid var(--bs-border-color); border-radius: .9rem;
+  box-shadow: 0 16px 64px #0004; overflow: hidden;
+}
+#book-xref[open] { display: flex; flex-direction: column; }
+#book-xref::backdrop { background: #0c1b3080; }
+html:has(#book-xref[open]) { overflow: hidden; }
+#book-xref .ref-bar {
+  display: flex; align-items: center; gap: .7rem; flex: none;
+  padding: .65rem 1rem; font-size: .9rem;
+  border-bottom: 1px solid var(--bs-border-color);
+  background: rgba(var(--bs-primary-rgb), .055);
+}
+#book-xref-label { font-weight: 700; margin-right: auto; overflow-wrap: anywhere; }
+#book-xref .ref-bar a, #book-xref button { white-space: nowrap; }
+#book-xref button {
+  color: inherit; background: var(--bs-body-bg); padding: .45rem .75rem;
+  border: 1px solid var(--bs-border-color); border-radius: .5rem; min-height: 42px;
+}
+#book-xref button:hover { color: var(--bs-link-color); }
+#book-xref :focus-visible { outline: 2px solid var(--bs-link-color); outline-offset: -2px; }
+#book-xref-body {
+  padding: 1.1rem clamp(.9rem, 3vw, 1.5rem); line-height: 1.85;
+  overflow: auto; overscroll-behavior: contain; overflow-wrap: anywhere;
+}
+#book-xref-body :last-child { margin-bottom: 0; }
+#book-xref-body .theorem-title { display: block; margin-bottom: .6rem; }
+#book-xref-body .math.display, #book-xref-body figure > div {
+  display: block; overflow-x: auto; max-width: 100%;
+}
+#book-xref-body mjx-container[display="true"] { width: max-content !important; min-width: 100%; }
+#book-xref-body .math.inline:has(mjx-container) {
+  display: inline-block; vertical-align: middle; max-width: 100%; overflow-x: auto;
+}
+#book-xref-body mjx-container > svg { max-width: none; }
+#book-xref-body img { max-width: 100%; height: auto; }
+#book-xref-hint {
+  color: var(--bs-secondary-color); font-size: .8rem; text-align: center;
+  border-top: 1px solid var(--bs-border-color); padding: .4rem;
+}
+#book-xref-body .math.display { padding-bottom: .35rem; }
+#book-xref-body .math.display mjx-container { margin: .6rem 0 !important; }
+@media (max-width: 480px) {
+  #book-xref .ref-bar { padding: .5rem .65rem; gap: .45rem; font-size: .83rem; }
+  #book-xref-body ol, #book-xref-body ul { padding-left: 1.4rem; }
+}
+</style>
+<dialog id="book-xref" aria-labelledby="book-xref-label">
+  <div class="ref-bar">
+    <span id="book-xref-label"></span>
+    <a hidden></a>
+    <button type="button" autofocus></button>
+  </div>
+  <div id="book-xref-body" tabindex="0" aria-live="polite"></div>
+  <div id="book-xref-hint" hidden></div>
+</dialog>
+<script>
+(() => {
+  const dialog = document.getElementById('book-xref');
+  if (!dialog.showModal) return;
+  document.body.append(dialog);
+  const hint = dialog.querySelector('#book-xref-hint');
+  const label = dialog.querySelector('#book-xref-label');
+  const body = dialog.querySelector('#book-xref-body');
+  const jump = dialog.querySelector('a');
+  // Keep the controls out of Quarto's full-text index.
+  jump.textContent = '本文へ移動';
+  dialog.querySelector('button').textContent = '閉じる';
+  hint.textContent = '長い数式や表は横にスクロールできます';
+  const selector = 'main a:is(.quarto-xref,[data-offline-ref],[data-book-ref])';
+  const supported = /^#(?:def|thm|prp|lem|cor|exm|eq|fig|tbl)-/;
+  let current, pending, entries, external;
+
+  function checkWidth() {
+    const rows = body.querySelectorAll('.math, figure > div');
+    hint.hidden = !Array.from([body, ...rows]).some(el => el.scrollWidth > el.clientWidth + 2);
+  }
+  new ResizeObserver(checkWidth).observe(body);
+
+  // Only replace Quarto's hover hint for references handled by the dialog.
+  window.addEventListener('DOMContentLoaded', () => {
+    const data = document.getElementById('book-xref-data');
+    entries = data ? JSON.parse(data.textContent) : {};
+    const otherBooks = document.getElementById('book-external-data');
+    external = otherBooks ? JSON.parse(otherBooks.textContent) : {};
+    for (const a of document.querySelectorAll(selector)) {
+      if (!supported.test(a.hash) && !Object.hasOwn(entries, a.dataset.offlineRef) &&
+          !Object.hasOwn(external, a.dataset.bookRef)) continue;
+      a.setAttribute('aria-haspopup', 'dialog');
+      a.setAttribute('aria-controls', dialog.id);
+    }
+    // Quarto initializes Tippy in another DOMContentLoaded listener.
+    setTimeout(() => {
+      for (const a of document.querySelectorAll(selector + '[aria-controls="book-xref"]'))
+        a._tippy?.destroy();
+    }, 0);
+  });
+
+  function showTarget(node, section, name) {
+    label.textContent = section ? '§' + section + '　' + name : name;
+    // The original anchors belong to the chapter. The excerpt is read-only.
+    for (const el of [node, ...node.querySelectorAll('[id]')]) el.removeAttribute('id');
+    for (const el of node.querySelectorAll('script, .anchorjs-link, .code-copy-button')) el.remove();
+    for (const a of node.querySelectorAll('a')) a.replaceWith(...a.childNodes);
+    body.replaceChildren(node);
+    body.scrollTop = 0;
+    body.scrollLeft = 0;
+  }
+
+  async function open(a) {
+    const offlineRef = a.dataset.offlineRef;
+    const key = offlineRef || a.hash.slice(1);
+    const name = a.textContent.trim();
+    const embedded = a.dataset.bookRef ? external[a.dataset.bookRef] :
+      ((location.protocol === 'file:' || offlineRef) && Object.hasOwn(entries, key) ? entries[key] : null);
+    const local = a.getAttribute('href').startsWith('#') && !embedded;
+    const job = current = new AbortController();
+    label.textContent = name;
+    jump.hidden = !!(offlineRef || a.dataset.bookRef);
+    jump.href = a.href;
+    hint.hidden = true;
+    body.textContent = '参照先を読み込み中…';
+    dialog.showModal();
+    try {
+      let node, section;
+      if (embedded) {
+        const template = document.createElement('template');
+        template.innerHTML = embedded.html;
+        node = template.content.firstElementChild;
+        section = embedded.section;
+      } else {
+        let doc = document;
+        if (!local) {
+          const url = new URL(a.href);
+          if (url.origin !== location.origin || !/^https?:$/.test(url.protocol)) throw Error();
+          const response = await fetch(url, {signal: job.signal});
+          if (!response.ok) throw Error();
+          doc = new DOMParser().parseFromString(await response.text(), 'text/html');
+        }
+        const target = doc.getElementById(key);
+        section = target.closest('section.level2')?.dataset.number;
+        node = target.cloneNode(true);
+        if (!local) for (const img of node.querySelectorAll('img'))
+          img.src = new URL(img.getAttribute('src'), a.href).href;
+      }
+      if (job.signal.aborted) return;
+      showTarget(node, section, name);
+      // Local copies already contain the chapter's rendered formulas.
+      if (node.querySelector('.math:not(:has(mjx-container))')) {
+        await window.MathJax?.startup?.promise;
+        if (job.signal.aborted || !window.MathJax?.typesetPromise) return;
+        pending = node;
+        await window.MathJax.typesetPromise([node]);
+        if (job.signal.aborted) window.MathJax.typesetClear?.([node]);
+      }
+      if (!job.signal.aborted) checkWidth();
+    } catch (e) {
+      if (job.signal.aborted) return;
+      if (!body.firstElementChild) body.textContent = '参照先を表示できませんでした。';
+      else console.warn('参照先の数式を描画できませんでした。', e);
+    }
+  }
+
+  document.addEventListener('click', event => {
+    const a = event.target.closest(selector + '[aria-controls="book-xref"]');
+    if (!a || event.defaultPrevented || event.button || event.ctrlKey || event.metaKey ||
+        event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    open(a);
+  });
+  dialog.querySelector('button').onclick = () => dialog.close();
+  dialog.addEventListener('click', event => {
+    if (event.target !== dialog) return;
+    const r = dialog.getBoundingClientRect();
+    if (event.clientX < r.left || event.clientX > r.right ||
+        event.clientY < r.top || event.clientY > r.bottom) dialog.close();
+  });
+  jump.onclick = () => {
+    dialog.close();
+    const fold = document.getElementById(jump.hash.slice(1))?.closest('.collapse:not(.show)');
+    if (fold) window.bootstrap?.Collapse.getOrCreateInstance(fold, {toggle:false}).show();
+  };
+  dialog.addEventListener('close', () => {
+    if (dialog.open) return;
+    current?.abort();
+    if (pending) window.MathJax?.typesetClear?.([pending]);
+    pending = null;
+    body.replaceChildren();
+  });
+})();
+</script>

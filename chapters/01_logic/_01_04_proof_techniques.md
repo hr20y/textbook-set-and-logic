@@ -279,7 +279,7 @@ $$Q(n) \colon \forall m \in \mathbb{N},\; \bigl(m \le n \Rightarrow P(m)\bigr)$$
 と定める（直感的には $Q(n)$ は「$P(1) \land P(2) \land \dots \land P(n)$ がすべて真である」ことを意味する）。この $Q(n)$ に対して通常の数学的帰納法の原理（@prp-01-04-mathematical-induction）を適用する。
 
 * **基底段階（$Q(1)$）:** 任意の $m \in \mathbb{N}$ に対して $m \le 1$ ならば、$\mathbb{N} = \{1, 2, 3, \dots\}$ より $m = 1$ である。仮定の (1) より $P(1)$ は真であるから、$\forall m \in \mathbb{N},\; \bigl(m \le 1 \Rightarrow P(m)\bigr)$ すなわち $Q(1)$ が真である。
-* **帰納段階（$Q(k) \Rightarrow Q(k + 1)$）:** 任意の $k \in \mathbb{N}$ を固定し、$Q(k)$ すなわち $\forall m \in \mathbb{N},\; \bigl(m \le k \Rightarrow P(m)\bigr)$ が真であると仮定する。すると仮定の (2)（累積帰納段階）と肯定前件（@thm-01-04-inference-laws の (1)）により、$P(k + 1)$ が真である。
+* **帰納段階（$Q(k) \Rightarrow Q(k + 1)$）:** 任意の $k \in \mathbb{N}$ を固定し、$Q(k)$ すなわち $\forall m \in \mathbb{N},\; \bigl(m \le k \Rightarrow P(m)\bigr)$ が真であると仮定する。すると仮定の (2)（累積帰納段階）と @thm-01-04-inference-laws の (1) により、$P(k + 1)$ が真である。
 
   ここで任意の $m \in \mathbb{N}$ をとり、$m \le k + 1$ と仮定する。$m$ は整数であるから、$m \le k$ であるか、または $m = k + 1$ であるかのいずれかである（場合分け）。
   * $m \le k$ のとき、仮定 $Q(k)$ より $P(m)$ が真である。

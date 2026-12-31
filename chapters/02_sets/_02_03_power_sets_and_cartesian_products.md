@@ -33,7 +33,7 @@ $$X \in \mathcal{P}(A) \;\Leftrightarrow\; X \subseteq A$$ {#eq-02-03-power-set}
 
 ::: {#exm-02-03-power-sets}
 ## べき集合の具体例
-1. **空集合のべき集合:** 空集合 $\emptyset$ の部分集合は $\emptyset$ ただ1つである（実際、$X \subseteq \emptyset$ と仮定すると、@prp-02-01-empty-set-properties の (1) より $\emptyset \subseteq X$ も成り立つため、反対称律 @prp-02-01-inclusion-properties の (2) により $X = \emptyset$ を得る。逆に $X = \emptyset$ ならば反射律 @prp-02-01-inclusion-properties の (1) より $X \subseteq \emptyset$ である）。よって
+1. **空集合のべき集合:** 空集合 $\emptyset$ の部分集合は $\emptyset$ ただ1つである（実際、$X \subseteq \emptyset$ と仮定すると、@prp-02-01-empty-set-properties の (1) より $\emptyset \subseteq X$ も成り立つため、@prp-02-01-inclusion-properties の (2) により $X = \emptyset$ を得る。逆に $X = \emptyset$ ならば @prp-02-01-inclusion-properties の (1) より $X \subseteq \emptyset$ である）。よって
    $$\mathcal{P}(\emptyset) = \{\emptyset\}$$
    である。$\mathcal{P}(\emptyset)$ は空集合ではなく、$\emptyset$ という1つの元をもつ単元集合である。
 2. **単元集合と入れ子のべき集合:** $A = \{a\}$ の部分集合は $\emptyset$ と $\{a\}$ の2つであるから、$\mathcal{P}(\{a\}) = \{\emptyset, \{a\}\}$ である。特に $a = \emptyset$ とすれば、
@@ -112,12 +112,12 @@ style_notes: "白背景、クリーンな学術図表スタイル。各ノード
 :::
 
 ::: {.proof}
-**(1)** @prp-02-01-empty-set-properties の (1) より $\emptyset \subseteq A$ であり、@prp-02-01-inclusion-properties の (1)（反射律）より $A \subseteq A$ である。したがって @def-02-03-power-set（@eq-02-03-power-set）により $\emptyset \in \mathcal{P}(A)$ かつ $A \in \mathcal{P}(A)$ である。特に $\mathcal{P}(A)$ は少なくとも $\emptyset$ を元にもつため、@def-02-01-empty-set および @def-02-01-set-equality より $\mathcal{P}(A) \neq \emptyset$ である。
+**(1)** @prp-02-01-empty-set-properties の (1) より $\emptyset \subseteq A$ であり、@prp-02-01-inclusion-properties の (1) より $A \subseteq A$ である。したがって @def-02-03-power-set（@eq-02-03-power-set）により $\emptyset \in \mathcal{P}(A)$ かつ $A \in \mathcal{P}(A)$ である。特に $\mathcal{P}(A)$ は少なくとも $\emptyset$ を元にもつため、@def-02-01-empty-set および @def-02-01-set-equality より $\mathcal{P}(A) \neq \emptyset$ である。
 
 **(2)** @prp-01-01-biconditional-decomposition に従い両方向の含意を示す。
 
-* （$\Rightarrow$）$A \subseteq B$ と仮定する。任意の $X \in \mathcal{P}(A)$ をとると、@def-02-03-power-set より $X \subseteq A$ である。$X \subseteq A$ と $A \subseteq B$ に包含関係の推移律（@prp-02-01-inclusion-properties の (3)）を適用すると $X \subseteq B$ を得る。再び @def-02-03-power-set より $X \in \mathcal{P}(B)$ である。$X \in \mathcal{P}(A)$ は任意であったから、@def-02-01-subset より $\mathcal{P}(A) \subseteq \mathcal{P}(B)$ を得る。
-* （$\Leftarrow$）$\mathcal{P}(A) \subseteq \mathcal{P}(B)$ と仮定する。(1) より $A \in \mathcal{P}(A)$ である。仮定 $\mathcal{P}(A) \subseteq \mathcal{P}(B)$（@def-02-01-subset）と肯定前件（@thm-01-04-inference-laws の (1)）により $A \in \mathcal{P}(B)$ を得る。したがって @def-02-03-power-set より $A \subseteq B$ である。
+* （$\Rightarrow$）$A \subseteq B$ と仮定する。任意の $X \in \mathcal{P}(A)$ をとると、@def-02-03-power-set より $X \subseteq A$ である。$X \subseteq A$ と $A \subseteq B$ に @prp-02-01-inclusion-properties の (3) を適用すると $X \subseteq B$ を得る。再び @def-02-03-power-set より $X \in \mathcal{P}(B)$ である。$X \in \mathcal{P}(A)$ は任意であったから、@def-02-01-subset より $\mathcal{P}(A) \subseteq \mathcal{P}(B)$ を得る。
+* （$\Leftarrow$）$\mathcal{P}(A) \subseteq \mathcal{P}(B)$ と仮定する。(1) より $A \in \mathcal{P}(A)$ である。仮定 $\mathcal{P}(A) \subseteq \mathcal{P}(B)$（@def-02-01-subset）と @thm-01-04-inference-laws の (1) により $A \in \mathcal{P}(B)$ を得る。したがって @def-02-03-power-set より $A \subseteq B$ である。
 
 **(3)** @prp-02-01-inclusion-properties の (2)（反対称律）および上で示した (2) を順に適用すると、
 $$\begin{aligned}
@@ -142,12 +142,12 @@ A = B
 ::: {.proof}
 **(1)** 双方向包含（@prp-02-01-inclusion-properties の (2)）を用いる。
 
-* **$\mathcal{P}(A \cap B) \subseteq \mathcal{P}(A) \cap \mathcal{P}(B)$:** 任意の $X \in \mathcal{P}(A \cap B)$ をとると、@def-02-03-power-set より $X \subseteq A \cap B$ である。@prp-02-02-inclusion-and-operations の (1) より $A \cap B \subseteq A$ かつ $A \cap B \subseteq B$ であるから、包含関係の推移律（@prp-02-01-inclusion-properties の (3)）より $X \subseteq A$ かつ $X \subseteq B$ を得る。よって @def-02-03-power-set より $X \in \mathcal{P}(A)$ かつ $X \in \mathcal{P}(B)$ であり、@def-02-02-union-intersection より $X \in \mathcal{P}(A) \cap \mathcal{P}(B)$ である。
-* **$\mathcal{P}(A) \cap \mathcal{P}(B) \subseteq \mathcal{P}(A \cap B)$:** 任意の $X \in \mathcal{P}(A) \cap \mathcal{P}(B)$ をとると、@def-02-02-union-intersection および @def-02-03-power-set より $X \subseteq A$ かつ $X \subseteq B$ である。ここで任意の $x \in X$ をとると、$X \subseteq A$ と $X \subseteq B$ および肯定前件（@thm-01-04-inference-laws の (1)）より $x \in A$ かつ $x \in B$、すなわち $x \in A \cap B$ を得る。$x \in X$ は任意であったから $X \subseteq A \cap B$ であり、@def-02-03-power-set より $X \in \mathcal{P}(A \cap B)$ である。
+* **$\mathcal{P}(A \cap B) \subseteq \mathcal{P}(A) \cap \mathcal{P}(B)$:** 任意の $X \in \mathcal{P}(A \cap B)$ をとると、@def-02-03-power-set より $X \subseteq A \cap B$ である。@prp-02-02-inclusion-and-operations の (1) より $A \cap B \subseteq A$ かつ $A \cap B \subseteq B$ であるから、@prp-02-01-inclusion-properties の (3) より $X \subseteq A$ かつ $X \subseteq B$ を得る。よって @def-02-03-power-set より $X \in \mathcal{P}(A)$ かつ $X \in \mathcal{P}(B)$ であり、@def-02-02-union-intersection より $X \in \mathcal{P}(A) \cap \mathcal{P}(B)$ である。
+* **$\mathcal{P}(A) \cap \mathcal{P}(B) \subseteq \mathcal{P}(A \cap B)$:** 任意の $X \in \mathcal{P}(A) \cap \mathcal{P}(B)$ をとると、@def-02-02-union-intersection および @def-02-03-power-set より $X \subseteq A$ かつ $X \subseteq B$ である。ここで任意の $x \in X$ をとると、$X \subseteq A$ と $X \subseteq B$ および @thm-01-04-inference-laws の (1) より $x \in A$ かつ $x \in B$、すなわち $x \in A \cap B$ を得る。$x \in X$ は任意であったから $X \subseteq A \cap B$ であり、@def-02-03-power-set より $X \in \mathcal{P}(A \cap B)$ である。
 
 以上より $\mathcal{P}(A \cap B) = \mathcal{P}(A) \cap \mathcal{P}(B)$ が成り立つ。
 
-**(2)** @prp-02-02-inclusion-and-operations の (1) より $A \subseteq A \cup B$ かつ $B \subseteq A \cup B$ であるから、@prp-02-03-power-set-basic の (2) より $\mathcal{P}(A) \subseteq \mathcal{P}(A \cup B)$ かつ $\mathcal{P}(B) \subseteq \mathcal{P}(A \cup B)$ が成り立つ。ここで任意の $X \in \mathcal{P}(A) \cup \mathcal{P}(B)$ をとると、@def-02-02-union-intersection より $X \in \mathcal{P}(A) \lor X \in \mathcal{P}(B)$ である。$X \in \mathcal{P}(A)$ のときは $\mathcal{P}(A) \subseteq \mathcal{P}(A \cup B)$ より $X \in \mathcal{P}(A \cup B)$、$X \in \mathcal{P}(B)$ のときは $\mathcal{P}(B) \subseteq \mathcal{P}(A \cup B)$ より $X \in \mathcal{P}(A \cup B)$ であるから、場合分けの原理（@thm-01-04-inference-laws の (3)）より $X \in \mathcal{P}(A \cup B)$ を得る。よって $\mathcal{P}(A) \cup \mathcal{P}(B) \subseteq \mathcal{P}(A \cup B)$ である。
+**(2)** @prp-02-02-inclusion-and-operations の (1) より $A \subseteq A \cup B$ かつ $B \subseteq A \cup B$ であるから、@prp-02-03-power-set-basic の (2) より $\mathcal{P}(A) \subseteq \mathcal{P}(A \cup B)$ かつ $\mathcal{P}(B) \subseteq \mathcal{P}(A \cup B)$ が成り立つ。ここで任意の $X \in \mathcal{P}(A) \cup \mathcal{P}(B)$ をとると、@def-02-02-union-intersection より $X \in \mathcal{P}(A) \lor X \in \mathcal{P}(B)$ である。$X \in \mathcal{P}(A)$ のときは $\mathcal{P}(A) \subseteq \mathcal{P}(A \cup B)$ より $X \in \mathcal{P}(A \cup B)$、$X \in \mathcal{P}(B)$ のときは $\mathcal{P}(B) \subseteq \mathcal{P}(A \cup B)$ より $X \in \mathcal{P}(A \cup B)$ であるから、@thm-01-04-inference-laws の (3) より $X \in \mathcal{P}(A \cup B)$ を得る。よって $\mathcal{P}(A) \cup \mathcal{P}(B) \subseteq \mathcal{P}(A \cup B)$ である。
 :::
 
 @prp-02-03-power-set-operations の (1) では等号が成り立つが、(2) については**一般には等号 $\mathcal{P}(A \cup B) = \mathcal{P}(A) \cup \mathcal{P}(B)$ は成り立たない**（等号が成り立たない集合の組 $A, B$ が存在する）。次の反例で確かめよう。
@@ -169,7 +169,7 @@ $$\begin{aligned}
 
 ### 順序対
 
-平面上の点の座標 $(1, 2)$ と $(2, 1)$ を区別したいときや、2つの元の間に順序をもたせた組 $(a, b)$ を考えたいとき、通常の集合 $\{a, b\}$ をそのまま使うことはできない。なぜなら、外延性の原理（@def-02-01-set-equality）により
+平面上の点の座標 $(1, 2)$ と $(2, 1)$ を区別したいときや、2つの元の間に順序をもたせた組 $(a, b)$ を考えたいとき、通常の集合 $\{a, b\}$ をそのまま使うことはできない。なぜなら、@def-02-01-set-equality により
 $$\{1, 2\} = \{2, 1\}, \qquad \{1, 1\} = \{1\}$$
 が成り立ち、集合は元の**順序**も**重複**も区別しないからである。
 
@@ -193,7 +193,7 @@ $$(a, b) = (c, d) \;\Leftrightarrow\; (a = c \land b = d)$$ {#eq-02-03-ordered-p
 :::
 
 ::: {.proof}
-まず、準備として任意の対象 $x, y, z$ に対する次の2つの事実を外延性の原理（@def-02-01-set-equality）から確認しておく。
+まず、準備として任意の対象 $x, y, z$ に対する次の2つの事実を @def-02-01-set-equality から確認しておく。
 
 * $\{x\} = \{y\} \Rightarrow x = y$: 実際、$x \in \{x\} = \{y\}$ であるから $x = y$ である。
 * $\{x\} = \{y, z\} \Rightarrow (x = y \land x = z)$: 実際、$y \in \{y, z\} = \{x\}$ より $y = x$、かつ $z \in \{y, z\} = \{x\}$ より $z = x$ である。
@@ -205,7 +205,7 @@ $$(a, b) = (c, d) \;\Leftrightarrow\; (a = c \land b = d)$$ {#eq-02-03-ordered-p
   を得る。
 * **（$\Rightarrow$）:** $(a, b) = (c, d)$、すなわち
   $$\bigl\{\{a\}, \{a, b\}\bigr\} = \bigl\{\{c\}, \{c, d\}\bigr\}$$
-  が成り立つと仮定する。排中律（@thm-01-02-basic-laws の (7)）と場合分けの原理（@thm-01-04-inference-laws の (3)）により、$a = b$ の場合と $a \neq b$ の場合に分けて証明する。
+  が成り立つと仮定する。@thm-01-02-basic-laws の (7) と @thm-01-04-inference-laws の (3) により、$a = b$ の場合と $a \neq b$ の場合に分けて証明する。
 
   * **場合1（$a = b$ のとき）:** $\{a, b\} = \{a, a\} = \{a\}$ であるから、$(a, b) = \{\{a\}, \{a\}\} = \{\{a\}\}$ である。よって仮定より
     $$\{\{a\}\} = \bigl\{\{c\}, \{c, d\}\bigr\}$$
@@ -240,7 +240,7 @@ $$(a, b) = (c, d) \;\Leftrightarrow\; (a = c \land b = d)$$ {#eq-02-03-ordered-p
 :::
 
 ::: {.proof}
-任意の $a \in A$ と $b \in B$ をとる。@prp-02-02-inclusion-and-operations の (1) より $A \subseteq A \cup B$ かつ $B \subseteq A \cup B$ であるから、$a \in A \cup B$ かつ $b \in A \cup B$ が成り立つ。したがって $\{a\} \subseteq A \cup B$ および $\{a, b\} \subseteq A \cup B$ であるから、べき集合の定義（@def-02-03-power-set）より $\{a\} \in \mathcal{P}(A \cup B)$ かつ $\{a, b\} \in \mathcal{P}(A \cup B)$ を得る。よってクラトフスキーの定義（@def-02-03-ordered-pair）による順序対 $(a, b) = \{\{a\}, \{a, b\}\}$ の元はすべて $\mathcal{P}(A \cup B)$ に属するため、$(a, b) \subseteq \mathcal{P}(A \cup B)$ である。再び @def-02-03-power-set を適用すると、$(a, b) \in \mathcal{P}\bigl(\mathcal{P}(A \cup B)\bigr)$ を得る。
+任意の $a \in A$ と $b \in B$ をとる。@prp-02-02-inclusion-and-operations の (1) より $A \subseteq A \cup B$ かつ $B \subseteq A \cup B$ であるから、$a \in A \cup B$ かつ $b \in A \cup B$ が成り立つ。したがって $\{a\} \subseteq A \cup B$ および $\{a, b\} \subseteq A \cup B$ であるから、@def-02-03-power-set より $\{a\} \in \mathcal{P}(A \cup B)$ かつ $\{a, b\} \in \mathcal{P}(A \cup B)$ を得る。よって @def-02-03-ordered-pair による順序対 $(a, b) = \{\{a\}, \{a, b\}\}$ の元はすべて $\mathcal{P}(A \cup B)$ に属するため、$(a, b) \subseteq \mathcal{P}(A \cup B)$ である。再び @def-02-03-power-set を適用すると、$(a, b) \in \mathcal{P}\bigl(\mathcal{P}(A \cup B)\bigr)$ を得る。
 :::
 
 @lem-02-03-ordered-pair-in-double-power-set により、$a \in A, b \in B$ から作られる順序対 $(a, b)$ はすべて既知の集合 $\mathcal{P}\bigl(\mathcal{P}(A \cup B)\bigr)$ に収まることが保証される。これを用いて直積集合を厳密に定義する。
@@ -289,14 +289,14 @@ $$(a, b) \in A \times B \;\Leftrightarrow\; (a \in A \land b \in B)$$ {#eq-02-03
 :::
 
 ::: {.proof}
-**(1)** 対偶の同値性（@thm-01-02-contrapositive）およびド・モルガンの法則（@thm-01-02-basic-laws の (10)）により、主張は
+**(1)** @thm-01-02-contrapositive および @thm-01-02-basic-laws の (10) により、主張は
 $$A \times B \neq \emptyset \;\Leftrightarrow\; (A \neq \emptyset \land B \neq \emptyset)$$
 と同値である。これを両方向の含意に分けて示す。
 
 * （$\Rightarrow$）$A \times B \neq \emptyset$ と仮定すると、@def-02-01-empty-set よりある元 $p \in A \times B$ が存在する。@eq-02-03-cartesian-product より、ある $a \in A$ と $b \in B$ が存在して $p = (a, b)$ と書ける。特に $A$ は元 $a$ をもち、$B$ は元 $b$ をもつため、$A \neq \emptyset$ かつ $B \neq \emptyset$ である。
 * （$\Leftarrow$）$A \neq \emptyset$ かつ $B \neq \emptyset$ と仮定すると、ある元 $a \in A$ および $b \in B$ が存在する。このとき @eq-02-03-pair-membership より $(a, b) \in A \times B$ であるから、$A \times B$ は少なくとも1つの元をもち、$A \times B \neq \emptyset$ である。
 
-**(2)** $A \subseteq C$ かつ $B \subseteq D$ と仮定する。任意の $p \in A \times B$ をとると、@eq-02-03-cartesian-product よりある $a \in A$ と $b \in B$ が存在して $p = (a, b)$ と書ける。仮定 $A \subseteq C$、$B \subseteq D$ と肯定前件（@thm-01-04-inference-laws の (1)）により $a \in C$ かつ $b \in D$ であるから、@eq-02-03-pair-membership より $p = (a, b) \in C \times D$ を得る。$p \in A \times B$ は任意であったから $A \times B \subseteq C \times D$ である。
+**(2)** $A \subseteq C$ かつ $B \subseteq D$ と仮定する。任意の $p \in A \times B$ をとると、@eq-02-03-cartesian-product よりある $a \in A$ と $b \in B$ が存在して $p = (a, b)$ と書ける。仮定 $A \subseteq C$、$B \subseteq D$ と @thm-01-04-inference-laws の (1) により $a \in C$ かつ $b \in D$ であるから、@eq-02-03-pair-membership より $p = (a, b) \in C \times D$ を得る。$p \in A \times B$ は任意であったから $A \times B \subseteq C \times D$ である。
 
 **(3)** $A \neq \emptyset$ かつ $B \neq \emptyset$ と仮定する。
 
@@ -305,7 +305,7 @@ $$A \times B \neq \emptyset \;\Leftrightarrow\; (A \neq \emptyset \land B \neq \
 * **$A \subseteq C$:** 任意の $a \in A$ をとる。仮定 $B \neq \emptyset$ より元 $b_0 \in B$ を1つとることができる。すると @eq-02-03-pair-membership より $(a, b_0) \in A \times B$ であり、仮定 $A \times B \subseteq C \times D$ から $(a, b_0) \in C \times D$ を得る。再び @eq-02-03-pair-membership を適用すると $a \in C \land b_0 \in D$、特に $a \in C$ を得る。$a \in A$ は任意であったから $A \subseteq C$ である。
 * **$B \subseteq D$:** 同様に、仮定 $A \neq \emptyset$ より元 $a_0 \in A$ を1つ固定する。任意の $b \in B$ をとると $(a_0, b) \in A \times B \subseteq C \times D$ であるから、@eq-02-03-pair-membership より $b \in D$ を得る。よって $B \subseteq D$ である。
 
-次に後半の同値性 $A \times B = C \times D \Leftrightarrow (A = C \land B = D)$ を示す。（$\Leftarrow$）は $A = C$ かつ $B = D$ ならば (2) を両方向に適用して双方向包含（@prp-02-01-inclusion-properties の (2)）から直ちに成り立つ。（$\Rightarrow$）を示すため $A \times B = C \times D$ と仮定する。仮定 $A \neq \emptyset \land B \neq \emptyset$ と (1) の対偶により $C \times D = A \times B \neq \emptyset$ であり、再び (1) の対偶を $C \times D \neq \emptyset$ に適用して $C \neq \emptyset \land D \neq \emptyset$ を得る。したがって双方向包含 $A \times B \subseteq C \times D$ と $C \times D \subseteq A \times B$ の双方に前半の同値性を適用でき、
+次に後半の同値性 $A \times B = C \times D \Leftrightarrow (A = C \land B = D)$ を示す。（$\Leftarrow$）は $A = C$ かつ $B = D$ ならば (2) を両方向に適用して @prp-02-01-inclusion-properties の (2) から直ちに成り立つ。（$\Rightarrow$）を示すため $A \times B = C \times D$ と仮定する。仮定 $A \neq \emptyset \land B \neq \emptyset$ と (1) の対偶により $C \times D = A \times B \neq \emptyset$ であり、再び (1) の対偶を $C \times D \neq \emptyset$ に適用して $C \neq \emptyset \land D \neq \emptyset$ を得る。したがって双方向包含 $A \times B \subseteq C \times D$ と $C \times D \subseteq A \times B$ の双方に前半の同値性を適用でき、
 $$(A \subseteq C \land B \subseteq D) \;\land\; (C \subseteq A \land D \subseteq B)$$
 を得る。よって @prp-02-01-inclusion-properties の (2)（反対称律）により $A = C \land B = D$ である。
 :::
@@ -331,14 +331,14 @@ $$(A \subseteq C \land B \subseteq D) \;\land\; (C \subseteq A \land D \subseteq
 
 **(1)** $A \times (B \cup C) = (A \times B) \cup (A \times C)$ を双方向包含で示す。
 
-* **$A \times (B \cup C) \subseteq (A \times B) \cup (A \times C)$:** 任意の $p \in A \times (B \cup C)$ をとると、@eq-02-03-cartesian-product よりある $a \in A$ と $y \in B \cup C$ が存在して $p = (a, y)$ である。@def-02-02-union-intersection より $y \in B \lor y \in C$ であるから、場合分けの原理（@thm-01-04-inference-laws の (3)）を用いる。$y \in B$ のときは $p = (a, y) \in A \times B$ ゆえ $p \in (A \times B) \cup (A \times C)$ であり、$y \in C$ のときは $p = (a, y) \in A \times C$ ゆえやはり $p \in (A \times B) \cup (A \times C)$ である。
+* **$A \times (B \cup C) \subseteq (A \times B) \cup (A \times C)$:** 任意の $p \in A \times (B \cup C)$ をとると、@eq-02-03-cartesian-product よりある $a \in A$ と $y \in B \cup C$ が存在して $p = (a, y)$ である。@def-02-02-union-intersection より $y \in B \lor y \in C$ であるから、@thm-01-04-inference-laws の (3) を用いる。$y \in B$ のときは $p = (a, y) \in A \times B$ ゆえ $p \in (A \times B) \cup (A \times C)$ であり、$y \in C$ のときは $p = (a, y) \in A \times C$ ゆえやはり $p \in (A \times B) \cup (A \times C)$ である。
 * **$(A \times B) \cup (A \times C) \subseteq A \times (B \cup C)$:** 任意の $p \in (A \times B) \cup (A \times C)$ をとると、$p \in A \times B$ または $p \in A \times C$ である。$p \in A \times B$ のときは、ある $a \in A, b \in B$ が存在して $p = (a, b)$ であり、$b \in B \subseteq B \cup C$ より $p = (a, b) \in A \times (B \cup C)$ である。$p \in A \times C$ のときも同様に、ある $a \in A, c \in C$ が存在して $p = (a, c)$ であり、$c \in C \subseteq B \cup C$ より $p = (a, c) \in A \times (B \cup C)$ である。場合分けの原理より $p \in A \times (B \cup C)$ を得る。
 
 後半 $(A \cup B) \times C = (A \times C) \cup (B \times C)$ も、第1成分 $x \in A \cup B$ について場合分けすることでまったく同様に示される。
 
 **(2)** まず (4) を示せば、(4) の $(A, B, C, D)$ に対して $(A, B, A, C)$ を適用して
 $$(A \times B) \cap (A \times C) = (A \cap A) \times (B \cap C) = A \times (B \cap C)$$
-（べき等律 @thm-02-02-basic-laws の (1)）を得ることで前半が、また $(A, C, B, C)$ を適用して
+（@thm-02-02-basic-laws の (1)）を得ることで前半が、また $(A, C, B, C)$ を適用して
 $$(A \times C) \cap (B \times C) = (A \cap B) \times (C \cap C) = (A \cap B) \times C$$
 を得ることで後半が直ちに従う。そこで (4) を先に証明する。
 
@@ -351,10 +351,10 @@ $$(A \times C) \cap (B \times C) = (A \cap B) \times (C \cap C) = (A \cap B) \ti
 
 **(3)** $A \times (B \setminus C) = (A \times B) \setminus (A \times C)$ を双方向包含で示す。
 
-* **$A \times (B \setminus C) \subseteq (A \times B) \setminus (A \times C)$:** 任意の $p \in A \times (B \setminus C)$ をとると、ある $a \in A$ と $b \in B \setminus C$ が存在して $p = (a, b)$ である。@def-02-02-difference より $b \in B$ かつ $b \notin C$ であるから、まず @eq-02-03-pair-membership より $p = (a, b) \in A \times B$ を得る。また、@eq-02-03-pair-membership の否定とド・モルガンの法則（@thm-01-02-basic-laws の (10)）より
+* **$A \times (B \setminus C) \subseteq (A \times B) \setminus (A \times C)$:** 任意の $p \in A \times (B \setminus C)$ をとると、ある $a \in A$ と $b \in B \setminus C$ が存在して $p = (a, b)$ である。@def-02-02-difference より $b \in B$ かつ $b \notin C$ であるから、まず @eq-02-03-pair-membership より $p = (a, b) \in A \times B$ を得る。また、@eq-02-03-pair-membership の否定と @thm-01-02-basic-laws の (10) より
   $$(a, b) \notin A \times C \;\Leftrightarrow\; \neg(a \in A \land b \in C) \;\Leftrightarrow\; (a \notin A \lor b \notin C)$$
   であり、いま $b \notin C$ が成り立つため $(a, b) \notin A \times C$ である。したがって $p \in (A \times B) \setminus (A \times C)$ を得る。
-* **$(A \times B) \setminus (A \times C) \subseteq A \times (B \setminus C)$:** 任意の $p \in (A \times B) \setminus (A \times C)$ をとると、@def-02-02-difference より $p \in A \times B$ かつ $p \notin A \times C$ である。$p \in A \times B$ よりある $a \in A$ と $b \in B$ が存在して $p = (a, b)$ と書ける。ここで $p = (a, b) \notin A \times C$ より上と同じく $a \notin A \lor b \notin C$ が成り立つが、$a \in A$ であるから $a \notin A$ は偽であり、選言の定義（@def-01-01-disjunction）より $b \notin C$ を得る。よって $b \in B \setminus C$ であり、@eq-02-03-pair-membership より $p = (a, b) \in A \times (B \setminus C)$ である。
+* **$(A \times B) \setminus (A \times C) \subseteq A \times (B \setminus C)$:** 任意の $p \in (A \times B) \setminus (A \times C)$ をとると、@def-02-02-difference より $p \in A \times B$ かつ $p \notin A \times C$ である。$p \in A \times B$ よりある $a \in A$ と $b \in B$ が存在して $p = (a, b)$ と書ける。ここで $p = (a, b) \notin A \times C$ より上と同じく $a \notin A \lor b \notin C$ が成り立つが、$a \in A$ であるから $a \notin A$ は偽であり、@def-01-01-disjunction より $b \notin C$ を得る。よって $b \in B \setminus C$ であり、@eq-02-03-pair-membership より $p = (a, b) \in A \times (B \setminus C)$ である。
 
 後半 $(A \setminus B) \times C = (A \times C) \setminus (B \times C)$ も、第1成分と第2成分の役割を入れ替えてまったく同様に証明できる。
 :::
@@ -489,7 +489,7 @@ $$A_1 \times \dots \times A_n = \emptyset \;\Leftrightarrow\; \exists i \in \{1,
   \end{aligned}$$
   が成り立つ。よって $n = k + 1$ でも成り立つ。
 
-以上より、すべての $n \in \mathbb{N}$ に対して @eq-02-03-finite-product-empty が成り立つ。また後半の主張は、@thm-01-02-contrapositive（対偶の同値性）と @thm-01-03-quantifier-negation（量化子の否定法則）により @eq-02-03-finite-product-empty と同値である。
+以上より、すべての $n \in \mathbb{N}$ に対して @eq-02-03-finite-product-empty が成り立つ。また後半の主張は、@thm-01-02-contrapositive と @thm-01-03-quantifier-negation により @eq-02-03-finite-product-empty と同値である。
 :::
 
 ::: {.callout-note}
@@ -596,7 +596,7 @@ $$A_1 \times \dots \times A_n = \emptyset \;\Leftrightarrow\; \exists i \in \{1,
 
 * (1) @prp-02-02-inclusion-and-operations の (1) より $A \subseteq A \cup C$、$B \subseteq B \cup D$、$C \subseteq A \cup C$、$D \subseteq B \cup D$ が成り立つ。したがって @prp-02-03-cartesian-product-empty-and-subset の (2) より
   $$A \times B \subseteq (A \cup C) \times (B \cup D), \qquad C \times D \subseteq (A \cup C) \times (B \cup D)$$
-  を得る。よって任意の $p \in (A \times B) \cup (C \times D)$ に対し、場合分けの原理（@thm-01-04-inference-laws の (3)）から $p \in (A \cup C) \times (B \cup D)$ となり、包含が成り立つ。
+  を得る。よって任意の $p \in (A \times B) \cup (C \times D)$ に対し、@thm-01-04-inference-laws の (3) から $p \in (A \cup C) \times (B \cup D)$ となり、包含が成り立つ。
 * (2) 双方向包含（@prp-02-01-inclusion-properties の (2)）を用いる。
   * **（$\subseteq$）:** 任意の $p \in (A \times B) \setminus (C \times D)$ をとる。$p \in A \times B$ よりある $a \in A, b \in B$ が存在して $p = (a, b)$ であり、さらに $(a, b) \notin C \times D$ である。@eq-02-03-pair-membership の否定とド・モルガンの法則より $a \notin C \lor b \notin D$ を得る。場合分けを行う。
     * $a \notin C$ のとき：$a \in A \setminus C$ かつ $b \in B$ より $p = (a, b) \in (A \setminus C) \times B$。
@@ -605,7 +605,7 @@ $$A_1 \times \dots \times A_n = \emptyset \;\Leftrightarrow\; \exists i \in \{1,
   * **（$\supseteq$）:** 任意の $p \in \bigl((A \setminus C) \times B\bigr) \cup \bigl(A \times (B \setminus D)\bigr)$ をとり場合分けする。
     * $p \in (A \setminus C) \times B$ のとき：ある $a \in A \setminus C$ と $b \in B$ で $p = (a, b)$ と書ける。$a \in A, b \in B$ より $p \in A \times B$ であり、$a \notin C$ より @eq-02-03-pair-membership から $p \notin C \times D$ である。よって $p \in (A \times B) \setminus (C \times D)$。
     * $p \in A \times (B \setminus D)$ のとき：ある $a \in A$ と $b \in B \setminus D$ で $p = (a, b)$ と書ける。$a \in A, b \in B$ より $p \in A \times B$ であり、$b \notin D$ より $p \notin C \times D$ である。よって $p \in (A \times B) \setminus (C \times D)$。
-  * （別解：任意の集合 $X, Y$ で成り立つ $X \setminus Y = X \setminus (X \cap Y)$、@thm-02-03-cartesian-product-operations の (4) および交換法則による $(A \times B) \cap (C \times D) = (A \cap C) \times (B \cap D) = (C \times B) \cap (A \times D)$、ド・モルガンの法則（@thm-02-02-demorgan の (1)）、および @thm-02-03-cartesian-product-operations の (3) を順に適用すれば、
+  * （別解：任意の集合 $X, Y$ で成り立つ $X \setminus Y = X \setminus (X \cap Y)$、@thm-02-03-cartesian-product-operations の (4) および交換法則による $(A \times B) \cap (C \times D) = (A \cap C) \times (B \cap D) = (C \times B) \cap (A \times D)$、@thm-02-02-demorgan の (1)、および @thm-02-03-cartesian-product-operations の (3) を順に適用すれば、
     $$\begin{aligned}
     (A \times B) \setminus (C \times D)
     &= (A \times B) \setminus \bigl((A \times B) \cap (C \times D)\bigr) \\
@@ -622,7 +622,7 @@ $$A_1 \times \dots \times A_n = \emptyset \;\Leftrightarrow\; \exists i \in \{1,
   * **帰納段階:** ある $k \in \mathbb{N}$ で主張が成り立つと仮定する。$A_1, \dots, A_{k+1}$ および $B_1, \dots, B_{k+1}$ が $\forall i \in \{1, \dots, k + 1\},\; A_i \subseteq B_i$ を満たすとする。特に $\forall i \in \{1, \dots, k\},\; A_i \subseteq B_i$ であるから、帰納法の仮定より $A_1 \times \dots \times A_k \subseteq B_1 \times \dots \times B_k$ を得る。これと $A_{k+1} \subseteq B_{k+1}$ に @prp-02-03-cartesian-product-empty-and-subset の (2) を適用し、@eq-02-03-finite-product を用いると、
     $$A_1 \times \dots \times A_{k+1} = (A_1 \times \dots \times A_k) \times A_{k+1} \subseteq (B_1 \times \dots \times B_k) \times B_{k+1} = B_1 \times \dots \times B_{k+1}$$
     を得る。よって $n = k + 1$ でも成り立ち、すべての $n \in \mathbb{N}$ で証明された。
-* (2) 反例として $a = \{2\}$、$b = 1$、$c = \{1\}$、$d = 2$ をとる。すると外延性の原理（@def-02-01-set-equality）より
+* (2) 反例として $a = \{2\}$、$b = 1$、$c = \{1\}$、$d = 2$ をとる。すると @def-02-01-set-equality より
   $$\langle a, b \rangle = \bigl\{\{2\},\; \{1\}\bigr\} = \bigl\{\{1\},\; \{2\}\bigr\} = \langle c, d \rangle$$
   が成り立つ。一方、$2 \in \{2\} = a$ かつ $2 \notin \{1\} = c$ であるから $a \neq c$（また $1 \neq 2$ より $b \neq d$）である。したがって $\langle a, b \rangle = \langle c, d \rangle$ であっても $a = c \land b = d$ は成り立たない。
 :::

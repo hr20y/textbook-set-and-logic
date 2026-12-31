@@ -64,13 +64,13 @@ $$g \circ f = (X, Z, G_{g \circ f})$$
 
 **(2)** $h \circ (g \circ f)$ と $(h \circ g) \circ f$ は、いずれも定義域が $X$、終域が $W$ の写像である。任意の $x \in X$ をとると、(1)（@eq-03-03-composition-value）を繰り返し適用して、
 $$\bigl(h \circ (g \circ f)\bigr)(x) = h\bigl((g \circ f)(x)\bigr) = h\bigl(g(f(x))\bigr) = (h \circ g)\bigl(f(x)\bigr) = \bigl((h \circ g) \circ f\bigr)(x)$$
-を得る。したがって写像の相等条件（@prp-03-01-map-equality）により $h \circ (g \circ f) = (h \circ g) \circ f$ である。
+を得る。したがって @prp-03-01-map-equality により $h \circ (g \circ f) = (h \circ g) \circ f$ である。
 
-**(3)** $f \circ \mathrm{id}_X$、$\mathrm{id}_Y \circ f$、$f$ はいずれも定義域が $X$、終域が $Y$ の写像である。任意の $x \in X$ に対し、(1) と恒等写像の定義（@def-03-01-basic-maps の (1)）より、
+**(3)** $f \circ \mathrm{id}_X$、$\mathrm{id}_Y \circ f$、$f$ はいずれも定義域が $X$、終域が $Y$ の写像である。任意の $x \in X$ に対し、(1) と @def-03-01-basic-maps の (1) より、
 $$(f \circ \mathrm{id}_X)(x) = f\bigl(\mathrm{id}_X(x)\bigr) = f(x), \qquad (\mathrm{id}_Y \circ f)(x) = \mathrm{id}_Y\bigl(f(x)\bigr) = f(x)$$
 である。したがって @prp-03-01-map-equality により $f \circ \mathrm{id}_X = f$ かつ $\mathrm{id}_Y \circ f = f$ を得る。
 
-**(4)** $f|_A$ と $f \circ \iota$ はいずれも定義域が $A$、終域が $Y$ の写像である。任意の $a \in A$ に対し、(1)、包含写像の定義（@def-03-01-basic-maps の (2)）、および @prp-03-01-restriction-properties の (1) より、
+**(4)** $f|_A$ と $f \circ \iota$ はいずれも定義域が $A$、終域が $Y$ の写像である。任意の $a \in A$ に対し、(1)、@def-03-01-basic-maps の (2)、および @prp-03-01-restriction-properties の (1) より、
 $$(f \circ \iota)(a) = f\bigl(\iota(a)\bigr) = f(a) = (f|_A)(a)$$
 である。したがって @prp-03-01-map-equality により $f|_A = f \circ \iota$ を得る。
 :::
@@ -95,9 +95,9 @@ $$(f \circ \iota)(a) = f\bigl(\iota(a)\bigr) = f(a) = (f|_A)(a)$$
 * **（$\subseteq$）:** 任意の $z \in (g \circ f)(A)$ をとる。@eq-03-02-image-membership および @eq-03-03-composition-value より、ある $x \in A$ が存在して $z = (g \circ f)(x) = g(f(x))$ を満たす。$y = f(x)$ とおくと、$x \in A$ より @eq-03-02-image-membership から $y \in f(A)$ であり、さらに $z = g(y)$ であるから再び @eq-03-02-image-membership より $z \in g(f(A))$ を得る。
 * **（$\supseteq$）:** 任意の $z \in g(f(A))$ をとる。@eq-03-02-image-membership より、ある $y \in f(A)$ が存在して $z = g(y)$ を満たす。さらに $y \in f(A)$ と @eq-03-02-image-membership より、ある $x \in A$ が存在して $y = f(x)$ を満たす。したがって $x \in A$ かつ $z = g(f(x)) = (g \circ f)(x)$ であるから、@eq-03-02-image-membership より $z \in (g \circ f)(A)$ を得る。
 
-以上より @eq-03-03-composition-image が成り立つ。特に $A = X$ とおくと、@prp-03-02-basic-properties の (1) より $\operatorname{Im}(g \circ f) = (g \circ f)(X) = g(f(X)) = g(\operatorname{Im}(f))$ であり、$\operatorname{Im}(f) \subseteq Y$ と像の単調性（@prp-03-02-basic-properties の (3)）により $g(\operatorname{Im}(f)) \subseteq g(Y) = \operatorname{Im}(g)$ を得る。
+以上より @eq-03-03-composition-image が成り立つ。特に $A = X$ とおくと、@prp-03-02-basic-properties の (1) より $\operatorname{Im}(g \circ f) = (g \circ f)(X) = g(f(X)) = g(\operatorname{Im}(f))$ であり、$\operatorname{Im}(f) \subseteq Y$ と @prp-03-02-basic-properties の (3) により $g(\operatorname{Im}(f)) \subseteq g(Y) = \operatorname{Im}(g)$ を得る。
 
-**(2)** $C \subseteq Z$ とする。逆像の定義（@def-03-02-image-and-preimage）より $(g \circ f)^{-1}(C) \subseteq X$ かつ $f^{-1}(g^{-1}(C)) \subseteq X$ であるから、$x \notin X$ のときは両辺のいずれにも属さない。そこで任意の $x \in X$ をとる。$f(x) \in Y$ であるから、@eq-03-02-preimage-membership（$g \circ f$、$g$、$f$ に対してそれぞれ適用）および @eq-03-03-composition-value により、
+**(2)** $C \subseteq Z$ とする。@def-03-02-image-and-preimage より $(g \circ f)^{-1}(C) \subseteq X$ かつ $f^{-1}(g^{-1}(C)) \subseteq X$ であるから、$x \notin X$ のときは両辺のいずれにも属さない。そこで任意の $x \in X$ をとる。$f(x) \in Y$ であるから、@eq-03-02-preimage-membership（$g \circ f$、$g$、$f$ に対してそれぞれ適用）および @eq-03-03-composition-value により、
 $$\begin{aligned}
 x \in (g \circ f)^{-1}(C)
 &\;\Leftrightarrow\; (g \circ f)(x) \in C \\
@@ -105,7 +105,7 @@ x \in (g \circ f)^{-1}(C)
 &\;\Leftrightarrow\; f(x) \in g^{-1}(C) \\
 &\;\Leftrightarrow\; x \in f^{-1}\bigl(g^{-1}(C)\bigr)
 \end{aligned}$$
-が成り立つ。したがって外延性の原理（@def-02-01-set-equality）により @eq-03-03-composition-preimage を得る。
+が成り立つ。したがって @def-02-01-set-equality により @eq-03-03-composition-preimage を得る。
 :::
 
 合成写像の具体例と、結合法則は成り立つ一方で**交換法則（$g \circ f = f \circ g$）は一般には成り立たない**ことを確認しよう。
@@ -167,7 +167,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 
 1. **単射（injective / injection）:** 任意の $x_1, x_2 \in X$ に対し、
    $$f(x_1) = f(x_2) \;\Rightarrow\; x_1 = x_2$$ {#eq-03-03-injective}
-   が成り立つとき、$f$ は**単射**であるという。対偶の同値性（@thm-01-02-contrapositive）により、条件 @eq-03-03-injective は
+   が成り立つとき、$f$ は**単射**であるという。@thm-01-02-contrapositive により、条件 @eq-03-03-injective は
    $$\forall x_1, x_2 \in X,\; \bigl(x_1 \neq x_2 \Rightarrow f(x_1) \neq f(x_2)\bigr)$$
    （「異なる元は必ず異なる値へ送られる」）と論理的に同値である。
 2. **全射（surjective / surjection）:** すべての $y \in Y$ に対し、ある $x \in X$ が存在して $f(x) = y$ が成り立つとき、すなわち
@@ -178,7 +178,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 
 ::: {.callout-note}
 ## 定義の運用に関する3つの注意
-1. **否定の表現（反例の示し方）:** 1.3 節の量化子の否定法則（@thm-01-03-quantifier-negation）および @cor-01-03-universal-implication-negation を適用すると、
+1. **否定の表現（反例の示し方）:** @thm-01-03-quantifier-negation および @cor-01-03-universal-implication-negation を適用すると、
    * $f$ が**単射でない** $\;\Leftrightarrow\; \exists x_1, x_2 \in X,\; \bigl(x_1 \neq x_2 \land f(x_1) = f(x_2)\bigr)$
    * $f$ が**全射でない** $\;\Leftrightarrow\; \exists y \in Y,\; \forall x \in X,\; f(x) \neq y$
    となる。単射性を証明するときは @eq-03-03-injective（$f(x_1) = f(x_2)$ を仮定して $x_1 = x_2$ を導く）を使うのが扱いやすいことが多く、単射でないことを示すには同じ値に移る相異なる2元 $x_1 \neq x_2$ を1組挙げればよい。
@@ -215,8 +215,8 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 
 **(2)** **(i) $\Rightarrow$ (ii) $\Rightarrow$ (iii) $\Rightarrow$ (i)** の循環で示す。
 
-* **(i) $\Rightarrow$ (ii):** $f$ が全射であると仮定する。定義（@eq-03-01-image）より $\operatorname{Im}(f) \subseteq Y$ はつねに成り立つ。逆に任意の $y \in Y$ をとると、全射性（@eq-03-03-surjective）よりある $x \in X$ が存在して $f(x) = y$ を満たすから、@eq-03-01-image より $y \in \operatorname{Im}(f)$ である。よって $Y \subseteq \operatorname{Im}(f)$ であり、反対称律（@prp-02-01-inclusion-properties の (2)）より $\operatorname{Im}(f) = Y$ を得る。
-* **(ii) $\Rightarrow$ (iii):** $\operatorname{Im}(f) = Y$ と仮定する。任意の $y \in Y$ をとると $y \in \operatorname{Im}(f)$ であるから、@eq-03-01-image よりある $x \in X$ が存在して $y = f(x)$ を満たす。すると @eq-03-02-fiber より $x \in f^{-1}(\{y\})$ であるから、空集合の定義（@def-02-01-empty-set）により $f^{-1}(\{y\}) \neq \emptyset$ である。
+* **(i) $\Rightarrow$ (ii):** $f$ が全射であると仮定する。定義（@eq-03-01-image）より $\operatorname{Im}(f) \subseteq Y$ はつねに成り立つ。逆に任意の $y \in Y$ をとると、全射性（@eq-03-03-surjective）よりある $x \in X$ が存在して $f(x) = y$ を満たすから、@eq-03-01-image より $y \in \operatorname{Im}(f)$ である。よって $Y \subseteq \operatorname{Im}(f)$ であり、@prp-02-01-inclusion-properties の (2) より $\operatorname{Im}(f) = Y$ を得る。
+* **(ii) $\Rightarrow$ (iii):** $\operatorname{Im}(f) = Y$ と仮定する。任意の $y \in Y$ をとると $y \in \operatorname{Im}(f)$ であるから、@eq-03-01-image よりある $x \in X$ が存在して $y = f(x)$ を満たす。すると @eq-03-02-fiber より $x \in f^{-1}(\{y\})$ であるから、@def-02-01-empty-set により $f^{-1}(\{y\}) \neq \emptyset$ である。
 * **(iii) $\Rightarrow$ (i):** 任意の $y \in Y$ に対し $f^{-1}(\{y\}) \neq \emptyset$ と仮定する。すると空集合の定義よりある元 $x \in f^{-1}(\{y\})$ が存在し、@eq-03-02-fiber より $x \in X$ かつ $f(x) = y$ が成り立つ。よって $f$ は全射である。
 
 **(3)** **(i) $\Rightarrow$ (ii) $\Rightarrow$ (iii) $\Rightarrow$ (i)** の循環で示す。
@@ -224,7 +224,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 * **(i) $\Rightarrow$ (ii):** $f$ が単射かつ全射であると仮定し、任意の $y \in Y$ をとる。まず全射性より、ある $x \in X$ が存在して $f(x) = y$ が成り立つ（存在性）。次に任意の $x_1, x_2 \in X$ が $f(x_1) = y$ かつ $f(x_2) = y$ を満たすとすると、$f(x_1) = f(x_2)$ であるから単射性より $x_1 = x_2$ を得る（一意性）。したがって @def-01-03-unique-existence（@eq-01-03-unique-existence）により $\exists! x \in X,\; f(x) = y$ が成り立つ。
 * **(ii) $\Rightarrow$ (iii):** (ii) を仮定し、任意の $y \in Y$ をとる。@eq-01-03-unique-existence より、$f(x_0) = y$ を満たす $x_0 \in X$ が存在し、かつ $f(x) = y$ を満たす任意の $x \in X$ は $x = x_0$ を満たす。ここでファイバーの定義（@eq-03-02-fiber）より $f^{-1}(\{y\}) \subseteq X$ であり、$x_0 \in X$ より $\{x_0\} \subseteq X$ であるから、$x \notin X$ のときは両辺のいずれにも属さない。そこで任意の $x \in X$ をとると、@eq-03-02-fiber および上記の一意性により
   $$x \in f^{-1}(\{y\}) \;\Leftrightarrow\; f(x) = y \;\Leftrightarrow\; x = x_0 \;\Leftrightarrow\; x \in \{x_0\}$$
-  が成り立つ。したがって外延性の原理（@def-02-01-set-equality）より $f^{-1}(\{y\}) = \{x_0\}$ を得る。
+  が成り立つ。したがって @def-02-01-set-equality より $f^{-1}(\{y\}) = \{x_0\}$ を得る。
 * **(iii) $\Rightarrow$ (i):** (iii) を仮定し、任意の $y \in Y$ をとる。ある $x_0 \in X$ が存在して $f^{-1}(\{y\}) = \{x_0\}$ である。まず $x_0 \in f^{-1}(\{y\})$ ゆえ $f^{-1}(\{y\}) \neq \emptyset$ であり、(2) より $f$ は全射である。さらに任意の $x_1, x_2 \in f^{-1}(\{y\}) = \{x_0\}$ に対しては $x_1 = x_0$ かつ $x_2 = x_0$ より $x_1 = x_2$ であるから、(1) より $f$ は単射である。以上より $f$ は全単射である。
 :::
 
@@ -354,18 +354,18 @@ $$(g \circ f)(x) = g\bigl(f(x)\bigr) = g(y) = z$$
 ::: {.proof}
 **(1)** まず **(a) $\Rightarrow$ (b) $\Rightarrow$ (c) $\Rightarrow$ (d) $\Rightarrow$ (a)** の循環を示し、続けて **(a) $\Leftrightarrow$ (e)** を示す。
 
-* **(a) $\Rightarrow$ (b):** $f$ が単射であると仮定し、任意の $A \subseteq X$ をとる。@prp-03-02-round-trip の (1) より $A \subseteq f^{-1}(f(A))$ はつねに成り立つ。逆に任意の $x \in f^{-1}(f(A))$ をとると、@def-03-02-image-and-preimage と @eq-03-02-preimage-membership より $x \in X$ かつ $f(x) \in f(A)$ である。@eq-03-02-image-membership より、ある $a \in A$ が存在して $f(x) = f(a)$ を満たす。$a \in A \subseteq X$ であるから $f$ の単射性より $x = a$ であり、したがって $x \in A$ を得る。よって $f^{-1}(f(A)) \subseteq A$ であり、反対称律（@prp-02-01-inclusion-properties の (2)）より $f^{-1}(f(A)) = A$ である。
-* **(b) $\Rightarrow$ (c):** (b) を仮定し、$\Lambda \neq \emptyset$ および $X$ の部分集合族 $(A_\lambda)_{\lambda \in \Lambda}$ を任意にとる。@thm-03-02-image-operations の (2) より $f(\bigcap_{\lambda \in \Lambda} A_\lambda) \subseteq \bigcap_{\lambda \in \Lambda} f(A_\lambda)$ はつねに成り立つ。逆に任意の $y \in \bigcap_{\lambda \in \Lambda} f(A_\lambda)$ をとる。$\Lambda \neq \emptyset$ よりある添字 $\lambda_0 \in \Lambda$ が存在し、一般の共通部分の定義（@def-02-04-general-union-intersection）より $y \in f(A_{\lambda_0})$ である。@eq-03-02-image-membership より、ある $x_0 \in A_{\lambda_0}$ が存在して $y = f(x_0)$ を満たす（$A_{\lambda_0} \subseteq X$ より $x_0 \in X$）。このとき任意の $\lambda \in \Lambda$ に対し $f(x_0) = y \in f(A_\lambda)$ であるから、@eq-03-02-preimage-membership と仮定 (b) により
+* **(a) $\Rightarrow$ (b):** $f$ が単射であると仮定し、任意の $A \subseteq X$ をとる。@prp-03-02-round-trip の (1) より $A \subseteq f^{-1}(f(A))$ はつねに成り立つ。逆に任意の $x \in f^{-1}(f(A))$ をとると、@def-03-02-image-and-preimage と @eq-03-02-preimage-membership より $x \in X$ かつ $f(x) \in f(A)$ である。@eq-03-02-image-membership より、ある $a \in A$ が存在して $f(x) = f(a)$ を満たす。$a \in A \subseteq X$ であるから $f$ の単射性より $x = a$ であり、したがって $x \in A$ を得る。よって $f^{-1}(f(A)) \subseteq A$ であり、@prp-02-01-inclusion-properties の (2) より $f^{-1}(f(A)) = A$ である。
+* **(b) $\Rightarrow$ (c):** (b) を仮定し、$\Lambda \neq \emptyset$ および $X$ の部分集合族 $(A_\lambda)_{\lambda \in \Lambda}$ を任意にとる。@thm-03-02-image-operations の (2) より $f(\bigcap_{\lambda \in \Lambda} A_\lambda) \subseteq \bigcap_{\lambda \in \Lambda} f(A_\lambda)$ はつねに成り立つ。逆に任意の $y \in \bigcap_{\lambda \in \Lambda} f(A_\lambda)$ をとる。$\Lambda \neq \emptyset$ よりある添字 $\lambda_0 \in \Lambda$ が存在し、@def-02-04-general-union-intersection より $y \in f(A_{\lambda_0})$ である。@eq-03-02-image-membership より、ある $x_0 \in A_{\lambda_0}$ が存在して $y = f(x_0)$ を満たす（$A_{\lambda_0} \subseteq X$ より $x_0 \in X$）。このとき任意の $\lambda \in \Lambda$ に対し $f(x_0) = y \in f(A_\lambda)$ であるから、@eq-03-02-preimage-membership と仮定 (b) により
   $$x_0 \in f^{-1}\bigl(f(A_\lambda)\bigr) = A_\lambda$$
   を得る。したがってすべての $\lambda \in \Lambda$ に対して $x_0 \in A_\lambda$ であるから、@def-02-04-general-union-intersection より $x_0 \in \bigcap_{\lambda \in \Lambda} A_\lambda$ かつ $y = f(x_0)$ となり、@eq-03-02-image-membership より $y \in f(\bigcap_{\lambda \in \Lambda} A_\lambda)$ を得る。よって反対称律より等号が成り立つ。
 * **(c) $\Rightarrow$ (d):** (c) において $\Lambda = \{1, 2\} \neq \emptyset$ とおけば直ちに (d) を得る。
-* **(d) $\Rightarrow$ (a):** (d) を仮定し、任意の $x_1, x_2 \in X$ が $f(x_1) = f(x_2)$ を満たすと仮定する。$A_1 = \{x_1\}$、$A_2 = \{x_2\}$ に対し (d) と単元集合の像（@prp-03-02-basic-properties の (2)）を適用すると、
+* **(d) $\Rightarrow$ (a):** (d) を仮定し、任意の $x_1, x_2 \in X$ が $f(x_1) = f(x_2)$ を満たすと仮定する。$A_1 = \{x_1\}$、$A_2 = \{x_2\}$ に対し (d) と @prp-03-02-basic-properties の (2) を適用すると、
   $$f(\{x_1\} \cap \{x_2\}) = f(\{x_1\}) \cap f(\{x_2\}) = \{f(x_1)\} \cap \{f(x_2)\} = \{f(x_1)\} \neq \emptyset$$
   を得る。したがって @prp-03-02-basic-properties の (4) より $\{x_1\} \cap \{x_2\} \neq \emptyset$ であるから、ある元 $z \in \{x_1\} \cap \{x_2\}$ が存在する。すると $z \in \{x_1\}$ かつ $z \in \{x_2\}$ より $x_1 = z = x_2$ である。よって $f$ は単射である。
 * **(a) $\Rightarrow$ (e):** $f$ が単射であると仮定し、任意の $A_1, A_2 \subseteq X$ をとる。@thm-03-02-image-operations の (3) より $f(A_1) \setminus f(A_2) \subseteq f(A_1 \setminus A_2)$ はつねに成り立つ。逆に任意の $y \in f(A_1 \setminus A_2)$ をとると、@eq-03-02-image-membership と @def-02-02-difference より、ある $x \in A_1$ が存在して $x \notin A_2$ かつ $y = f(x)$ を満たす。よって $y \in f(A_1)$ である。ここで背理法のため $y \in f(A_2)$ と仮定すると、ある $a \in A_2$ が存在して $y = f(a)$ であるから $f(x) = f(a)$ となり、単射性より $x = a \in A_2$ を得て $x \notin A_2$ に矛盾する。したがって背理法（@eq-01-04-reductio）により $y \notin f(A_2)$ であり、$y \in f(A_1) \setminus f(A_2)$ を得る。よって反対称律より $f(A_1 \setminus A_2) = f(A_1) \setminus f(A_2)$ である。
 * **(e) $\Rightarrow$ (a):** (e) を仮定し、任意の $x_1, x_2 \in X$ が $f(x_1) = f(x_2)$ を満たすと仮定する。背理法のため $x_1 \neq x_2$ と仮定し、$A_1 = \{x_1\}$、$A_2 = \{x_2\}$ とおく。$x_1 \neq x_2$ より $A_1 \setminus A_2 = \{x_1\}$ であるから、@prp-03-02-basic-properties の (2) と (e) より
   $$\{f(x_1)\} = f(\{x_1\}) = f(A_1 \setminus A_2) = f(A_1) \setminus f(A_2) = \{f(x_1)\} \setminus \{f(x_2)\} = \{f(x_1)\} \setminus \{f(x_1)\} = \emptyset$$
-  となり、$f(x_1) \in \emptyset$ となって空集合の定義（@def-02-01-empty-set）に矛盾する。よって $x_1 = x_2$ であり、$f$ は単射である。
+  となり、$f(x_1) \in \emptyset$ となって @def-02-01-empty-set に矛盾する。よって $x_1 = x_2$ であり、$f$ は単射である。
 
 **(2)**
 * **(a) $\Rightarrow$ (b):** $f$ が全射であると仮定すると、@prp-03-03-fiber-characterization の (2) より $\operatorname{Im}(f) = Y$ である。したがって任意の $B \subseteq Y$ に対し、@prp-03-02-round-trip の (2) および @thm-02-02-basic-laws の (6)（$B \cap Y = B$）により、
@@ -376,7 +376,7 @@ $$(g \circ f)(x) = g\bigl(f(x)\bigr) = g(y) = z$$
   を得る。よって @prp-03-03-fiber-characterization の (2) より $f$ は全射である。
 
 **(3)**
-* **(a) $\Rightarrow$ (b):** $f$ が全単射であると仮定し、任意の $A \subseteq X$ をとる。全射性より $f(X) = \operatorname{Im}(f) = Y$ であり、単射性より (1) の (e) を $A_1 = X, A_2 = A$ に適用できるから、補集合の定義（@def-02-02-universal-and-complement）より
+* **(a) $\Rightarrow$ (b):** $f$ が全単射であると仮定し、任意の $A \subseteq X$ をとる。全射性より $f(X) = \operatorname{Im}(f) = Y$ であり、単射性より (1) の (e) を $A_1 = X, A_2 = A$ に適用できるから、@def-02-02-universal-and-complement より
   $$f(A^c) = f(X \setminus A) = f(X) \setminus f(A) = Y \setminus f(A) = f(A)^c$$
   を得る。
 * **(b) $\Rightarrow$ (a):** 任意の $A \subseteq X$ に対し $f(A^c) = f(A)^c$ と仮定する。
@@ -427,19 +427,19 @@ $$(g \circ f)(x) = g\bigl(f(x)\bigr) = g(y) = z$$
 ::: {.proof}
 **(1)**
 * **（左逆写像の存在 $\Rightarrow$ 単射）:** $g: Y \to X$ が $g \circ f = \mathrm{id}_X$ を満たすと仮定する。任意の $x_1, x_2 \in X$ に対し $\mathrm{id}_X(x_1) = \mathrm{id}_X(x_2) \Rightarrow x_1 = x_2$ より $\mathrm{id}_X$ は単射であるから、@thm-03-03-composition-inj-surj の (4) により $f$ は単射である。
-* **（$X \neq \emptyset$ かつ単射 $\Rightarrow$ 左逆写像の存在）:** $X \neq \emptyset$ かつ $f$ が単射であると仮定する。$X \neq \emptyset$ より、空集合の定義（@def-02-01-empty-set）から元 $x_0 \in X$ を1つ固定する。$B_1 = \operatorname{Im}(f)$、$B_2 = Y \setminus \operatorname{Im}(f)$ とおくと、全体集合 $Y$ における補元法則（@thm-02-02-basic-laws の (8)）より $Y = B_1 \cup B_2$ かつ $B_1 \cap B_2 = \emptyset$ である。
+* **（$X \neq \emptyset$ かつ単射 $\Rightarrow$ 左逆写像の存在）:** $X \neq \emptyset$ かつ $f$ が単射であると仮定する。$X \neq \emptyset$ より、@def-02-01-empty-set から元 $x_0 \in X$ を1つ固定する。$B_1 = \operatorname{Im}(f)$、$B_2 = Y \setminus \operatorname{Im}(f)$ とおくと、全体集合 $Y$ における @thm-02-02-basic-laws の (8) より $Y = B_1 \cup B_2$ かつ $B_1 \cap B_2 = \emptyset$ である。
   まず、部分集合 $G_1 = \{(y, x) \in B_1 \times X \mid (x, y) \in G_f\} \subseteq B_1 \times X$ に対し、対応 $g_1 = (B_1, X, G_1)$ が $B_1$ から $X$ への写像であることを確かめる。
   * **存在性:** 任意の $y \in B_1 = \operatorname{Im}(f)$ に対し、@eq-03-01-image よりある $x \in X$ が存在して $y = f(x)$ すなわち $(x, y) \in G_f$（@eq-03-01-graph-value）を満たす。よって $(y, x) \in G_1$ である。
   * **一意性:** 任意の $y \in B_1$ と $x_1, x_2 \in X$ が $(y, x_1) \in G_1$ かつ $(y, x_2) \in G_1$ を満たすとすると、$(x_1, y) \in G_f$ かつ $(x_2, y) \in G_f$ であるから @eq-03-01-graph-value より $f(x_1) = y = f(x_2)$ であり、$f$ の単射性により $x_1 = x_2$ を得る。
   したがって $g_1: B_1 \to X$ は写像であり、任意の $x \in X$ に対し $f(x) \in B_1$ かつ $(f(x), x) \in G_1$ であるから @eq-03-01-graph-value より $g_1(f(x)) = x$ である。
-  次に、$B_2$ 上の定値写像 $g_2 = c_{x_0}: B_2 \to X$（@def-03-01-basic-maps の (3)）をとる。$Y = B_1 \cup B_2$ かつ $B_1 \cap B_2 = \emptyset$ であるから、写像の貼り合わせ（@prp-03-01-gluing-maps）により、$g|_{B_1} = g_1$ かつ $g|_{B_2} = g_2$ を満たす写像 $g: Y \to X$ がただ一つ存在する。
+  次に、$B_2$ 上の定値写像 $g_2 = c_{x_0}: B_2 \to X$（@def-03-01-basic-maps の (3)）をとる。$Y = B_1 \cup B_2$ かつ $B_1 \cap B_2 = \emptyset$ であるから、@prp-03-01-gluing-maps により、$g|_{B_1} = g_1$ かつ $g|_{B_2} = g_2$ を満たす写像 $g: Y \to X$ がただ一つ存在する。
   このとき $g \circ f$ と $\mathrm{id}_X$ はともに定義域・終域が $X$ であり、任意の $x \in X$ に対し $f(x) \in \operatorname{Im}(f) = B_1$ であるから、@eq-03-03-composition-value および @prp-03-01-restriction-properties の (1) より
   $$(g \circ f)(x) = g\bigl(f(x)\bigr) = (g|_{B_1})\bigl(f(x)\bigr) = g_1\bigl(f(x)\bigr) = x = \mathrm{id}_X(x)$$
   を得る。よって @prp-03-01-map-equality により $g \circ f = \mathrm{id}_X$ であり、$g$ は $f$ の左逆写像である。
 
 **(2)** $h: Y \to X$ が $f \circ h = \mathrm{id}_Y$ を満たすと仮定する。任意の $y \in Y$ に対し $x = y \in Y$ が $\mathrm{id}_Y(x) = y$ を満たすため $\mathrm{id}_Y$ は全射であるから、@thm-03-03-composition-inj-surj の (5) により $f$ は全射である。
 
-**(3)** $g: Y \to X$ が左逆写像（$g \circ f = \mathrm{id}_X$）、$h: Y \to X$ が右逆写像（$f \circ h = \mathrm{id}_Y$）であると仮定する。結合法則および単位律（@prp-03-03-composition-basic の (2)・(3)）を順に適用すると、
+**(3)** $g: Y \to X$ が左逆写像（$g \circ f = \mathrm{id}_X$）、$h: Y \to X$ が右逆写像（$f \circ h = \mathrm{id}_Y$）であると仮定する。@prp-03-03-composition-basic の (2)・(3) を順に適用すると、
 $$g = g \circ \mathrm{id}_Y = g \circ (f \circ h) = (g \circ f) \circ h = \mathrm{id}_X \circ h = h$$
 を得る。したがって $g = h$ であり、$g \circ f = \mathrm{id}_X$ かつ $f \circ g = f \circ h = \mathrm{id}_Y$ となるから $g$ は $f$ の逆写像である。さらに $f$ の任意の逆写像 $k: Y \to X$ は特に右逆写像（$f \circ k = \mathrm{id}_Y$）でもあるから、上の等式で $h$ を $k$ に置き換えることで $g = k$ を得る。よって $f$ の逆写像は $g$ ただ一つである。
 :::
@@ -503,11 +503,11 @@ $$y = f(x) \;\Leftrightarrow\; x = f^{-1}(y)$$ {#eq-03-03-inverse-equivalence}
 :::
 
 ::: {.proof}
-**(1)** 単位律（@prp-03-03-composition-basic の (3)）より $\mathrm{id}_X \circ \mathrm{id}_X = \mathrm{id}_X$ であるから、$\mathrm{id}_X$ は自分自身を逆写像にもつ。したがって @thm-03-03-inverse-existence-uniqueness の存在と一意性により、$\mathrm{id}_X$ は全単射かつ $(\mathrm{id}_X)^{-1} = \mathrm{id}_X$ である。
+**(1)** @prp-03-03-composition-basic の (3) より $\mathrm{id}_X \circ \mathrm{id}_X = \mathrm{id}_X$ であるから、$\mathrm{id}_X$ は自分自身を逆写像にもつ。したがって @thm-03-03-inverse-existence-uniqueness の存在と一意性により、$\mathrm{id}_X$ は全単射かつ $(\mathrm{id}_X)^{-1} = \mathrm{id}_X$ である。
 
 **(2)** $f: X \to Y$ が全単射であるから、逆写像 $f^{-1}: Y \to X$ が存在して $f^{-1} \circ f = \mathrm{id}_X$ かつ $f \circ f^{-1} = \mathrm{id}_Y$ を満たす。これを写像 $f^{-1}: Y \to X$ の立場から見れば、$f: X \to Y$ は $f^{-1}$ に対する条件 @eq-03-03-inverse-condition を満たす逆写像である。よって @thm-03-03-inverse-existence-uniqueness により $f^{-1}$ は全単射であり、かつ $(f^{-1})^{-1} = f$ を得る。
 
-**(3)** $f: X \to Y$、$g: Y \to Z$ がともに全単射であるから、逆写像 $f^{-1}: Y \to X$ および $g^{-1}: Z \to Y$ が存在する。合成写像 $h = f^{-1} \circ g^{-1}: Z \to X$ を考える。結合法則および単位律（@prp-03-03-composition-basic の (2)・(3)）を用いると、
+**(3)** $f: X \to Y$、$g: Y \to Z$ がともに全単射であるから、逆写像 $f^{-1}: Y \to X$ および $g^{-1}: Z \to Y$ が存在する。合成写像 $h = f^{-1} \circ g^{-1}: Z \to X$ を考える。@prp-03-03-composition-basic の (2)・(3) を用いると、
 $$\begin{aligned}
 h \circ (g \circ f)
 &= (f^{-1} \circ g^{-1}) \circ (g \circ f)
@@ -525,7 +525,7 @@ h \circ (g \circ f)
 **(4)** 記法の混同を避けるため、逆写像 $f^{-1}: Y \to X$ を一時的に $g$ と書く。任意の部分集合 $B \subseteq Y$ に対し、$g$ による $B$ の像 $g(B)$ と、$f$ による $B$ の逆像 $f^{-1}(B)$ が集合として等しいことを示す。
 定義より $g(B) \subseteq X$ かつ $f^{-1}(B) \subseteq X$ であるから、$x \notin X$ のときは両辺のいずれにも属さない。そこで任意の $x \in X$ をとる。@eq-03-02-image-membership、@eq-03-03-inverse-equivalence（任意の $y \in Y$ に対し $x = g(y) \Leftrightarrow y = f(x)$）、および @eq-03-02-preimage-membership により、
 $$x \in g(B) \;\Leftrightarrow\; \exists y \in B,\; x = g(y) \;\Leftrightarrow\; \exists y \in B,\; y = f(x) \;\Leftrightarrow\; f(x) \in B \;\Leftrightarrow\; x \in f^{-1}(B)$$
-が成り立つ（第3同値について：$y \in B$ かつ $y = f(x)$ ならば $f(x) \in B$ であり、逆に $f(x) \in B$ ならば $y = f(x) \in B$ を選べばよい）。したがって外延性の原理（@def-02-01-set-equality）により $g(B) = f^{-1}(B)$ である。特に任意の $y \in Y$ に対し $B = \{y\}$ とおけば、@prp-03-02-basic-properties の (2) より $f^{-1}(\{y\}) = g(\{y\}) = \{g(y)\} = \{f^{-1}(y)\}$ を得る。
+が成り立つ（第3同値について：$y \in B$ かつ $y = f(x)$ ならば $f(x) \in B$ であり、逆に $f(x) \in B$ ならば $y = f(x) \in B$ を選べばよい）。したがって @def-02-01-set-equality により $g(B) = f^{-1}(B)$ である。特に任意の $y \in Y$ に対し $B = \{y\}$ とおけば、@prp-03-02-basic-properties の (2) より $f^{-1}(\{y\}) = g(\{y\}) = \{g(y)\} = \{f^{-1}(y)\}$ を得る。
 :::
 
 @prp-03-03-inverse-properties の (3) における $(g \circ f)^{-1} = f^{-1} \circ g^{-1}$ は、「靴下（$f$）を履いてから靴（$g$）を履いた状態を元に戻すには、まず靴（$g^{-1}$）を脱いでから靴下（$f^{-1}$）を脱ぐ必要がある」という直感から、しばしば**靴下と靴の法則**と呼ばれる。また (4) により、全単射 $f$ に対して記号 $f^{-1}(B)$ を「$f$ による $B$ の逆像」と読んでも「逆写像 $f^{-1}$ による $B$ の像」と読んでも同一の集合を指すことが保証された。
@@ -571,7 +571,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 2. **左逆写像が無限に存在し、右逆写像は存在しない例:**
    写像 $f: \mathbb{N} \to \mathbb{N},\; n \mapsto n + 1$ は単射だが $1 \notin \operatorname{Im}(f)$ より全射ではない。したがって @prp-03-03-one-sided-inverses の (2) の対偶により、$f$ には右逆写像が存在しない。一方、任意の固定された $k \in \mathbb{N}$ に対し、写像 $g_k: \mathbb{N} \to \mathbb{N}$ を
    $$g_k(m) = \begin{cases} k & (m = 1 \text{ のとき}) \\ m - 1 & (m \ge 2 \text{ のとき}) \end{cases}$$
-   と定めると（貼り合わせ @prp-03-01-gluing-maps による正当な写像）、任意の $n \in \mathbb{N}$ で $n + 1 \ge 2$ であるから $(g_k \circ f)(n) = g_k(n + 1) = (n + 1) - 1 = n$ となり、すべての $g_k$ が $f$ の左逆写像になる（$k_1 \neq k_2$ のとき $g_{k_1}(1) \neq g_{k_2}(1)$ ゆえ相異なる左逆写像が無数に存在する）。
+   と定めると（@prp-03-01-gluing-maps による正当な写像）、任意の $n \in \mathbb{N}$ で $n + 1 \ge 2$ であるから $(g_k \circ f)(n) = g_k(n + 1) = (n + 1) - 1 = n$ となり、すべての $g_k$ が $f$ の左逆写像になる（$k_1 \neq k_2$ のとき $g_{k_1}(1) \neq g_{k_2}(1)$ ゆえ相異なる左逆写像が無数に存在する）。
 3. **右逆写像が複数存在し、左逆写像は存在しない例:**
    写像 $f: \mathbb{Z} \to \mathbb{N}_0,\; n \mapsto |n|$ は全射だが $f(-1) = 1 = f(1)$ より単射ではない。したがって @prp-03-03-one-sided-inverses の (1) の対偶により、$f$ には左逆写像が存在しない。一方、2つの写像 $h_+, h_-: \mathbb{N}_0 \to \mathbb{Z}$ をそれぞれ $h_+(k) = k$ および $h_-(k) = -k$ と定めると、任意の $k \in \mathbb{N}_0$ に対し $(f \circ h_+)(k) = |k| = k$ かつ $(f \circ h_-)(k) = |-k| = k$ であるから、$h_+$ と $h_-$ はともに $f$ の右逆写像であり、$h_+(1) = 1 \neq -1 = h_-(1)$ より相異なる。このように、片側逆写像は一般には一意ではない。
 :::

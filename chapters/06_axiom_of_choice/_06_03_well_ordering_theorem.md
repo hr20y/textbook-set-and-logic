@@ -83,19 +83,19 @@ $(X, \le_X)$ および $(Y, \le_Y)$ を半順序集合（@def-04-04-partial-orde
 **(1)**
 
 * **同値律:** $\mathrm{id}_X$ は全単射かつ $x_1 \le_X x_2 \Leftrightarrow \mathrm{id}_X(x_1) \le_X \mathrm{id}_X(x_2)$ を満たすから順序同型である。$f: X \to Y$ が順序同型なら、@thm-03-03-inverse-existence-uniqueness より $f^{-1}: Y \to X$ は全単射であり、任意の $y_1, y_2 \in Y$ に対し $x_1 = f^{-1}(y_1),\; x_2 = f^{-1}(y_2)$ とおけば $y_1 \le_Y y_2 \Leftrightarrow f(x_1) \le_Y f(x_2) \Leftrightarrow x_1 \le_X x_2 \Leftrightarrow f^{-1}(y_1) \le_X f^{-1}(y_2)$ が成り立つから $f^{-1}$ も順序同型である。$f: X \to Y$ と $g: Y \to Z$ が順序同型なら、合成写像 $g \circ f: X \to Z$ は全単射（@thm-03-03-composition-inj-surj の (3)）かつ $x_1 \le_X x_2 \Leftrightarrow f(x_1) \le_Y f(x_2) \Leftrightarrow g(f(x_1)) \le_Z g(f(x_2))$ を満たすから順序同型である。
-* **全順序上の特徴づけ:** まず $(X, \le_X)$ が全順序集合、$f: X \to Y$ が狭義順序保存写像とする。$x_1 \neq x_2$ ならば全順序性（@def-04-04-total-order-and-chain の (2)）より $x_1 <_X x_2$ または $x_2 <_X x_1$ であり、それぞれ $f(x_1) <_Y f(x_2)$ または $f(x_2) <_Y f(x_1)$、いずれにせよ $f(x_1) \neq f(x_2)$ を得るから、対偶（@thm-01-02-contrapositive）より $f$ は単射である。
+* **全順序上の特徴づけ:** まず $(X, \le_X)$ が全順序集合、$f: X \to Y$ が狭義順序保存写像とする。$x_1 \neq x_2$ ならば @def-04-04-total-order-and-chain の (2) より $x_1 <_X x_2$ または $x_2 <_X x_1$ であり、それぞれ $f(x_1) <_Y f(x_2)$ または $f(x_2) <_Y f(x_1)$、いずれにせよ $f(x_1) \neq f(x_2)$ を得るから、@thm-01-02-contrapositive より $f$ は単射である。
   次に同値性を示す。($\Rightarrow$) $f$ が順序同型ならば全単射であり、$x_1 <_X x_2$（すなわち $x_1 \le_X x_2 \land x_1 \neq x_2$）に対し @eq-06-03-order-isomorphism と単射性から $f(x_1) \le_Y f(x_2) \land f(x_1) \neq f(x_2)$ すなわち $f(x_1) <_Y f(x_2)$ を得る。($\Leftarrow$) $f$ が全単射かつ狭義順序保存であると仮定する。任意の $x_1, x_2 \in X$ に対し、$x_1 \le_X x_2$ なら $x_1 = x_2$ または $x_1 <_X x_2$ より $f(x_1) = f(x_2)$ または $f(x_1) <_Y f(x_2)$、よって $f(x_1) \le_Y f(x_2)$ である。逆向き $f(x_1) \le_Y f(x_2) \Rightarrow x_1 \le_X x_2$ は背理法（@thm-01-04-inference-laws の (4)）で示す：$f(x_1) \le_Y f(x_2)$ かつ $x_1 \not\le_X x_2$ と仮定すると、$(X, \le_X)$ の全順序性より $x_2 <_X x_1$ となるから狭義順序保存性より $f(x_2) <_Y f(x_1)$ を得るが、これは $f(x_1) \le_Y f(x_2)$ と反対称律に矛盾する。よって @eq-06-03-order-isomorphism が成り立ち $f$ は順序同型である。
 * **真始切片の保存:** $f: X \to Y$ が順序同型のとき、$f$ の全単射性と @eq-06-03-order-isomorphism より、任意の $x \in X$ に対し $x <_X a \Leftrightarrow f(x) <_Y f(a)$ が成り立つ。したがって任意の $y \in Y$ に対し、$y = f(x)$ なる唯一の $x = f^{-1}(y) \in X$ について
   $$y \in f(X_{< a}) \;\Longleftrightarrow\; x \in X_{< a} \;\Longleftrightarrow\; x <_X a \;\Longleftrightarrow\; f(x) <_Y f(a) \;\Longleftrightarrow\; y \in Y_{< f(a)}$$
-  が成り立ち、外延性の原理（@def-02-01-set-equality）より $f(X_{< a}) = Y_{< f(a)}$ を得る。このとき $f$ の定義域を $X_{< a}$・終域を $Y_{< f(a)}$ に絞った写像は単射かつ全射（全単射）であり、誘導順序に関しても @eq-06-03-order-isomorphism をそのまま満たすから順序同型である。
+  が成り立ち、@def-02-01-set-equality より $f(X_{< a}) = Y_{< f(a)}$ を得る。このとき $f$ の定義域を $X_{< a}$・終域を $Y_{< f(a)}$ に絞った写像は単射かつ全射（全単射）であり、誘導順序に関しても @eq-06-03-order-isomorphism をそのまま満たすから順序同型である。
 
 **(2)**
 
 * **($\Leftarrow$):** 任意の $a \in X$ に対し $S = X_{< a}$ とおく。非反射律より $a \not< a$ すなわち $a \notin X_{< a}$ であるから $X_{< a} \subsetneq X$ である。また任意の $x \in X_{< a}$ と $y \in X$ に対し $y \le x$ と仮定すると、$y \le x$ と $x < a$ から混合推移律（@eq-04-04-mixed-transitivity）より $y < a$、すなわち $y \in X_{< a}$ を得る。よって $X_{< a}$ は $(X, \le)$ の真の始切片である。
 * **($\Rightarrow$):** $S \subsetneq X$ を $(X, \le)$ の真の始切片とする。$S \subsetneq X$ より差集合 $X \setminus S$ は空でない。$(X, \le)$ は整列集合であるから、$X \setminus S$ は最小元 $a = \min(X \setminus S) \in X \setminus S$ をもつ。$S = X_{< a}$ を双方向包含（@prp-02-01-inclusion-properties の (2)）で示す。
   * **$X_{< a} \subseteq S$:** 任意の $y \in X_{< a}$ をとると $y < a$ である。もし $y \in X \setminus S$ ならば $a = \min(X \setminus S)$ より $a \le y$ となり、$y < a$ と反対称律から矛盾する。よって $y \notin X \setminus S$ すなわち $y \in S$ である。
-  * **$S \subseteq X_{< a}$:** 任意の $x \in S$ をとる。もし $a \le x$ であると仮定すると、$S$ が始切片であることから @eq-06-03-initial-segment より $a \in S$ となり $a \in X \setminus S$ に矛盾する。整列集合の全順序性（@prp-04-04-well-ordered-basic の (1)）より $a \not\le x$ から $x < a$ すなわち $x \in X_{< a}$ を得る。
-  よって $S = X_{< a}$ である。さらに、もし $b \in X$ も $S = X_{< b}$ を満たすとすると、任意の $x \in X$ に対し $x \in X \setminus S \Leftrightarrow x \notin X_{< b} \Leftrightarrow b \le x$（全順序性より）が成り立つため $b = \min(X \setminus S) = a$ である（最小元の一意性 @thm-04-04-max-and-maximal-properties の (2)）。
+  * **$S \subseteq X_{< a}$:** 任意の $x \in S$ をとる。もし $a \le x$ であると仮定すると、$S$ が始切片であることから @eq-06-03-initial-segment より $a \in S$ となり $a \in X \setminus S$ に矛盾する。@prp-04-04-well-ordered-basic の (1) より $a \not\le x$ から $x < a$ すなわち $x \in X_{< a}$ を得る。
+  よって $S = X_{< a}$ である。さらに、もし $b \in X$ も $S = X_{< b}$ を満たすとすると、任意の $x \in X$ に対し $x \in X \setminus S \Leftrightarrow x \notin X_{< b} \Leftrightarrow b \le x$（全順序性より）が成り立つため $b = \min(X \setminus S) = a$ である（@thm-04-04-max-and-maximal-properties の (2)）。
 
 **(3)** まず $(X, \le_X)$ が半順序集合であることを検証する。反射律と推移律は $(Y, \le_Y)$ の反射律・推移律から @eq-06-03-pullback-order により直ちに従う。反対称律は、$x_1 \le_X x_2 \land x_2 \le_X x_1$ ならば $f(x_1) \le_Y f(x_2) \land f(x_2) \le_Y f(x_1)$ より $(Y, \le_Y)$ の反対称律から $f(x_1) = f(x_2)$ を得、$f$ の単射性から $x_1 = x_2$ を得ることで成立する。また定義より $\tilde{f}: X \to \operatorname{Im}(f)$ は全単射であり、任意の $x_1, x_2 \in X$ で $x_1 \le_X x_2 \Leftrightarrow \tilde{f}(x_1) \le_Y \tilde{f}(x_2)$ を満たすから順序同型である。
 
@@ -110,10 +110,10 @@ $$f\bigl(f(m)\bigr) < f(m)$$
 **(5)**
 
 * **真始切片との非同型性:** 背理法のため、ある $a \in X$ に対し順序同型 $f: (X, \le_X) \to (X_{< a}, \le_X\vert_{X_{< a}})$ が存在すると仮定する。包含写像 $\iota: X_{< a} \to X$ との合成 $\tilde{f} = \iota \circ f: X \to X$ は (1) より狭義順序保存写像であるから、(4) によりすべての $x \in X$ で $x \le_X \tilde{f}(x) = f(x)$ が成り立つ。特に $x = a$ とおくと $a \le_X f(a)$ を得る。ところが $f(a) \in X_{< a}$ であるから $f(a) <_X a$ であり、反対称律に矛盾する。よって $(X, \le_X) \not\cong (X_{< a}, \le_X\vert_{X_{< a}})$ である。
-* **相異なる真始切片の非同型性:** $a, b \in X$ かつ $a \neq b$ とする。整列集合の全順序性より一般性を失わず $a <_X b$ としてよい。部分集合への遺伝（@prp-04-04-well-ordered-basic の (2)）より $(X_{< b}, \le_X\vert_{X_{< b}})$ は整列集合であり、$a \in X_{< b}$ である。また混合推移律より任意の $x \in X$ に対し $(x <_X a \land x <_X b) \Leftrightarrow x <_X a$ であるから、$X_{< a}$ は整列集合 $X_{< b}$ における元 $a$ の真始切片 $(X_{< b})_{< a}$ に一致する。したがって直前の結果を整列集合 $X_{< b}$ と元 $a \in X_{< b}$ に適用すれば、$(X_{< b}, \le_X\vert_{X_{< b}}) \not\cong (X_{< a}, \le_X\vert_{X_{< a}})$ を得る。
+* **相異なる真始切片の非同型性:** $a, b \in X$ かつ $a \neq b$ とする。整列集合の全順序性より一般性を失わず $a <_X b$ としてよい。@prp-04-04-well-ordered-basic の (2) より $(X_{< b}, \le_X\vert_{X_{< b}})$ は整列集合であり、$a \in X_{< b}$ である。また混合推移律より任意の $x \in X$ に対し $(x <_X a \land x <_X b) \Leftrightarrow x <_X a$ であるから、$X_{< a}$ は整列集合 $X_{< b}$ における元 $a$ の真始切片 $(X_{< b})_{< a}$ に一致する。したがって直前の結果を整列集合 $X_{< b}$ と元 $a \in X_{< b}$ に適用すれば、$(X_{< b}, \le_X\vert_{X_{< b}}) \not\cong (X_{< a}, \le_X\vert_{X_{< a}})$ を得る。
 * **順序同型の一意性:** $f, g: (X, \le_X) \to (Y, \le_Y)$ がともに順序同型であると仮定する。(1) の同値律より、合成写像 $g^{-1} \circ f: X \to X$ および $f^{-1} \circ g: X \to X$ はともに $(X, \le_X)$ から自身への順序同型であり、とくに狭義順序保存写像である。よって (4) をそれぞれに適用すると、任意の $x \in X$ に対して
   $$x \le_X g^{-1}\bigl(f(x)\bigr) \quad\text{かつ}\quad x \le_X f^{-1}\bigl(g(x)\bigr)$$
-  が成り立つ。前者に順序同型 $g$ を適用して $g(x) \le_Y g(g^{-1}(f(x))) = f(x)$、後者に順序同型 $f$ を適用して $f(x) \le_Y f(f^{-1}(g(x))) = g(x)$ を得る。よって $(Y, \le_Y)$ の反対称律よりすべての $x \in X$ で $f(x) = g(x)$ であり、写像の相等条件（@prp-03-01-map-equality）より $f = g$ を得る。
+  が成り立つ。前者に順序同型 $g$ を適用して $g(x) \le_Y g(g^{-1}(f(x))) = f(x)$、後者に順序同型 $f$ を適用して $f(x) \le_Y f(f^{-1}(g(x))) = g(x)$ を得る。よって $(Y, \le_Y)$ の反対称律よりすべての $x \in X$ で $f(x) = g(x)$ であり、@prp-03-01-map-equality より $f = g$ を得る。
 :::
 
 ---
@@ -143,10 +143,10 @@ $$(A, R_A) \preceq (B, R_B) \;\overset{\text{def}}{\Longleftrightarrow}\; A \sub
 
 * **反射律:** 任意の $(A, R_A) \in \mathcal{W}(X)$ に対し $A \subseteq A$、$R_A\vert_A = R_A$（@prp-04-01-relation-operation-properties の (5)）、かつ $A$ は $(A, R_A)$ の始切片であるから $(A, R_A) \preceq (A, R_A)$。
 * **反対称律:** $(A, R_A) \preceq (B, R_B)$ かつ $(B, R_B) \preceq (A, R_A)$ と仮定すると、$A \subseteq B$ かつ $B \subseteq A$ より $A = B$ であり、したがって $R_A = R_B\vert_A = R_B\vert_B = R_B$ を得る。よって $(A, R_A) = (B, R_B)$。
-* **推移律:** $(A, R_A) \preceq (B, R_B)$ かつ $(B, R_B) \preceq (C, R_C)$ と仮定する。包含関係の推移律より $A \subseteq C$ であり、関係の制限の結合性（@prp-04-01-relation-operation-properties の (5)）より $R_C\vert_A = (R_C\vert_B)\vert_A = R_B\vert_A = R_A$ である。さらに任意の $a \in A$ と $c \in C$ に対し $(c, a) \in R_C$ と仮定すると、$a \in A \subseteq B$ かつ $B$ は $(C, R_C)$ の始切片ゆえ $c \in B$ であり、よって $(c, a) \in R_C \cap (B \times B) = R_C\vert_B = R_B$ となる。すると $A$ が $(B, R_B)$ の始切片であることから $c \in A$ を得る。したがって $A$ は $(C, R_C)$ の始切片であり、$(A, R_A) \preceq (C, R_C)$ が成り立つ。
+* **推移律:** $(A, R_A) \preceq (B, R_B)$ かつ $(B, R_B) \preceq (C, R_C)$ と仮定する。包含関係の推移律より $A \subseteq C$ であり、@prp-04-01-relation-operation-properties の (5) より $R_C\vert_A = (R_C\vert_B)\vert_A = R_B\vert_A = R_A$ である。さらに任意の $a \in A$ と $c \in C$ に対し $(c, a) \in R_C$ と仮定すると、$a \in A \subseteq B$ かつ $B$ は $(C, R_C)$ の始切片ゆえ $c \in B$ であり、よって $(c, a) \in R_C \cap (B \times B) = R_C\vert_B = R_B$ となる。すると $A$ が $(B, R_B)$ の始切片であることから $c \in A$ を得る。したがって $A$ は $(C, R_C)$ の始切片であり、$(A, R_A) \preceq (C, R_C)$ が成り立つ。
 
 **【ステップ 2：$(\mathcal{W}(X), \preceq)$ の帰納性の検証】**
-6.2 節の @prp-06-02-inductive-characterization-and-chains の (1) により、非空性と任意の空でない鎖の上界の存在を示す。
+@prp-06-02-inductive-characterization-and-chains の (1) により、非空性と任意の空でない鎖の上界の存在を示す。
 
 * **非空性:** 空集合 $(\emptyset, \emptyset)$ は整列集合であるから（@prp-04-04-well-ordered-basic の (3)）、$(\emptyset, \emptyset) \in \mathcal{W}(X)$ であり、$\mathcal{W}(X) \neq \emptyset$ である。
 * **空でない鎖の上界:** $\mathcal{K} \subseteq \mathcal{W}(X)$ を任意の空でない鎖とし、台集合の和集合および関係の和集合をそれぞれ
@@ -202,10 +202,10 @@ $$M' = M \cup \{x_0\} \subseteq X, \qquad R' = R_M \cup \bigl(M' \times \{x_0\}\
 ::: {.proof}
 循環 $\mathrm{AC} \Rightarrow \mathrm{ZL} \Rightarrow \mathrm{WO} \Rightarrow \mathrm{AC}$ を完成させる。
 
-* **【$\mathrm{AC} \Rightarrow \mathrm{ZL}$】** 6.2 節の @thm-06-02-ac-implies-zorn で証明済みである。
+* **【$\mathrm{AC} \Rightarrow \mathrm{ZL}$】** @thm-06-02-ac-implies-zorn で証明済みである。
 * **【$\mathrm{ZL} \Rightarrow \mathrm{WO}$】** 直前の @thm-06-03-zorn-implies-well-ordering で証明済みである。
 * **【$\mathrm{WO} \Rightarrow \mathrm{AC}$】** 整列可能定理（$\mathrm{WO}$）を仮定する。空集合を元にもたない任意の集合族 $\mathcal{F}$（$\emptyset \notin \mathcal{F}$）をとり、和集合 $U = \bigcup \mathcal{F}$ を考える。$\mathrm{WO}$ より、集合 $U$ 上に整列順序 $\le$ が存在する。
-  任意の $A \in \mathcal{F}$ に対して、一般の和集合の基本性質（@prp-02-04-basic-properties の (1)）より $A \subseteq U$ であり、かつ仮定より $A \neq \emptyset$ である。したがって整列集合 $(U, \le)$ の定義（@def-04-04-well-ordered-set）と最小元の一意性（@thm-04-04-max-and-maximal-properties の (2)）より、$A$ の最小元 $\min A \in A \subseteq U$ が**ただ一つ**存在する。
+  任意の $A \in \mathcal{F}$ に対して、@prp-02-04-basic-properties の (1) より $A \subseteq U$ であり、かつ仮定より $A \neq \emptyset$ である。したがって @def-04-04-well-ordered-set と @thm-04-04-max-and-maximal-properties の (2) より、$A$ の最小元 $\min A \in A \subseteq U$ が**ただ一つ**存在する。
   そこで写像 $c: \mathcal{F} \to \bigcup \mathcal{F}$ を
   $$c(A) = \min A \qquad (A \in \mathcal{F})$$
   によって定める（$\mathcal{F} = \emptyset$ のときは空写像 $c = (\emptyset, \emptyset, \emptyset)$）。すると $c$ は well-defined な写像であり、すべての $A \in \mathcal{F}$ に対して $c(A) = \min A \in A$ を満たす $\mathcal{F}$ の選択関数である。よって @def-06-01-axiom-of-choice（選択公理 $\mathrm{AC}$）が成り立つ。
@@ -286,7 +286,7 @@ $$A = \bigl\{x \in X \;\big|\; \exists y \in Y,\; (x, y) \in F\bigr\} \subseteq 
 をおく。以下、5つのステップで証明を完成させる（@fig-06-03-wo-comparison-and-hartogs の (a)）。
 
 **【ステップ 1：$F$ の一価性と単射性】**
-$(x, y_1) \in F$ かつ $(x, y_2) \in F$ と仮定する。定義より $X_{< x} \cong Y_{< y_1}$ かつ $X_{< x} \cong Y_{< y_2}$ であるから、順序同型の対称律と推移律（@lem-06-03-well-ordered-basic-tools の (1)）により $Y_{< y_1} \cong Y_{< y_2}$ を得る。よって整列集合における相異なる真始切片の非同型性（@lem-06-03-well-ordered-basic-tools の (5)）より **$y_1 = y_2$** である。まったく対称に、$(x_1, y) \in F$ かつ $(x_2, y) \in F$ ならば $X_{< x_1} \cong Y_{< y} \cong X_{< x_2}$ より **$x_1 = x_2$** を得る。
+$(x, y_1) \in F$ かつ $(x, y_2) \in F$ と仮定する。定義より $X_{< x} \cong Y_{< y_1}$ かつ $X_{< x} \cong Y_{< y_2}$ であるから、@lem-06-03-well-ordered-basic-tools の (1) により $Y_{< y_1} \cong Y_{< y_2}$ を得る。よって @lem-06-03-well-ordered-basic-tools の (5) より **$y_1 = y_2$** である。まったく対称に、$(x_1, y) \in F$ かつ $(x_2, y) \in F$ ならば $X_{< x_1} \cong Y_{< y} \cong X_{< x_2}$ より **$x_1 = x_2$** を得る。
 
 これにより、$A$ の各元 $x \in A$ に対して $(x, y) \in F$ を満たす $y \in B$ がただ一つ存在し、かつ逆に $B$ の各元 $y \in B$ に対して $(x, y) \in F$ を満たす $x \in A$ もただ一つ存在するから、三つ組 $f = (A, B, F)$ は**全単射** $f: A \to B$（@def-03-01-map・@prp-03-03-fiber-characterization）を定める（$F = \emptyset$ のときは $A = B = \emptyset$ ゆえ空写像となる）。
 
@@ -312,7 +312,7 @@ $$A = X_{< a}, \qquad B = Y_{< b}$$
 * $A = X$ かつ $B \subsetneq Y$ のとき：ステップ 2 と @lem-06-03-well-ordered-basic-tools の (2) よりある $b \in Y$ で $B = Y_{< b}$ となり、ステップ 3 より $(X, \le_X) \cong (Y_{< b}, \le_Y\vert_{Y_{< b}})$ すなわち **(ii)** が成り立つ。
 * $A \subsetneq X$ かつ $B = Y$ のとき：同様に、ある $a \in X$ で $A = X_{< a}$ となり、$(X_{< a}, \le_X\vert_{X_{< a}}) \cong (Y, \le_Y)$ すなわち **(iii)** が成り立つ。
 
-最後に排他性と $a, b$ の一意性を確認する。(ii) における $b$ の一意性（および (iii) の $a$ の一意性）は、$Y_{< b_1} \cong X \cong Y_{< b_2} \Rightarrow b_1 = b_2$（@lem-06-03-well-ordered-basic-tools の (5)）から直ちに従う。また (i) と (ii) が同時に成り立つと $Y \cong X \cong Y_{< b}$ となって真始切片との非同型性（@lem-06-03-well-ordered-basic-tools の (5)）に矛盾する。(i) と (iii) も対称に両立しない。さらに (ii) と (iii) が同時に成り立つと、順序同型 $g: Y \to X_{< a}$ に @lem-06-03-well-ordered-basic-tools の (1)（真始切片の保存）を適用して得られる順序同型 $\tilde{g}: Y_{< b} \to (X_{< a})_{< g(b)} = X_{< g(b)}$ と、順序同型 $f: X \to Y_{< b}$ との合成 $\tilde{g} \circ f: X \to X_{< g(b)}$ が $X$ と自身の真始切片 $X_{< g(b)}$ の順序同型を与えてしまい、やはり真始切片との非同型性に矛盾する。したがって (i)〜(iii) のうち**ちょうど1つ**が成り立つ。
+最後に排他性と $a, b$ の一意性を確認する。(ii) における $b$ の一意性（および (iii) の $a$ の一意性）は、$Y_{< b_1} \cong X \cong Y_{< b_2} \Rightarrow b_1 = b_2$（@lem-06-03-well-ordered-basic-tools の (5)）から直ちに従う。また (i) と (ii) が同時に成り立つと $Y \cong X \cong Y_{< b}$ となって @lem-06-03-well-ordered-basic-tools の (5) に矛盾する。(i) と (iii) も対称に両立しない。さらに (ii) と (iii) が同時に成り立つと、順序同型 $g: Y \to X_{< a}$ に @lem-06-03-well-ordered-basic-tools の (1)（真始切片の保存）を適用して得られる順序同型 $\tilde{g}: Y_{< b} \to (X_{< a})_{< g(b)} = X_{< g(b)}$ と、順序同型 $f: X \to Y_{< b}$ との合成 $\tilde{g} \circ f: X \to X_{< g(b)}$ が $X$ と自身の真始切片 $X_{< g(b)}$ の順序同型を与えてしまい、やはり真始切片との非同型性に矛盾する。したがって (i)〜(iii) のうち**ちょうど1つ**が成り立つ。
 :::
 
 続いて第2の鍵となる**ハルトークスの定理**（1915 年）を証明しよう。5.2 節のカントールの定理は「任意の集合 $A$ に対し $\lvert A \rvert < \lvert \mathcal{P}(A) \rvert$」を保証したが、一般のべき集合 $\mathcal{P}(A)$ に整列順序が入るかどうかは選択公理なしには分からない。これに対してハルトークスの定理は、**選択公理を一切使わずに**、与えられた任意の集合 $A$ に対して「$A$ へ単射で埋め込めない**整列集合** $H(A)$」を、4.2 節の商集合の構成だけから直接作り出す驚くべき定理である。
@@ -341,11 +341,11 @@ $$\bigl[(B_1, R_1)\bigr] \le_H \bigl[(B_2, R_2)\bigr] \;\overset{\text{def}}{\Lo
 
 * **well-defined 性:** $(B_1, R_1) \cong (B'_1, R'_1)$ かつ $(B_2, R_2) \cong (B'_2, R'_2)$ と仮定し、順序同型 $\phi: (B_2, R_2) \to (B'_2, R'_2)$ をとる。@lem-06-03-well-ordered-basic-tools の (1)（同値律と真始切片の保存）より、$(B_1, R_1) \cong (B_2, R_2) \Leftrightarrow (B'_1, R'_1) \cong (B'_2, R'_2)$ であり、また任意の $b \in B_2$ に対し $(B_2)_{< b} \cong (B'_2)_{< \phi(b)}$ であるから、$\exists b \in B_2,\; (B_1, R_1) \cong (B_2)_{< b} \Leftrightarrow \exists b' \in B'_2,\; (B'_1, R'_1) \cong (B'_2)_{< b'}$ も成り立つ。よって @eq-06-03-hartogs-order の右辺は代表元の選び方に依存せず、$\le_H$ は well-defined である。
 * **反射律:** $(B, R) \cong (B, R)$ より $[(B, R)] \le_H [(B, R)]$。
-* **反対称律:** $[(B_1, R_1)] \le_H [(B_2, R_2)]$ かつ $[(B_2, R_2)] \le_H [(B_1, R_1)]$ と仮定する。もし $(B_1, R_1) \not\cong (B_2, R_2)$ ならば、@eq-06-03-hartogs-order よりある $b \in B_2$ で $(B_1, R_1) \cong (B_2)_{< b}$、かつある $a \in B_1$ で $(B_2, R_2) \cong (B_1)_{< a}$ となるが、これは @thm-06-03-well-ordered-comparison における (ii) と (iii) の排他性に矛盾する。したがって $(B_1, R_1) \cong (B_2, R_2)$、すなわち同値類の基本定理（@thm-04-02-equivalence-class-properties の (2)）より $[(B_1, R_1)] = [(B_2, R_2)]$ である。
+* **反対称律:** $[(B_1, R_1)] \le_H [(B_2, R_2)]$ かつ $[(B_2, R_2)] \le_H [(B_1, R_1)]$ と仮定する。もし $(B_1, R_1) \not\cong (B_2, R_2)$ ならば、@eq-06-03-hartogs-order よりある $b \in B_2$ で $(B_1, R_1) \cong (B_2)_{< b}$、かつある $a \in B_1$ で $(B_2, R_2) \cong (B_1)_{< a}$ となるが、これは @thm-06-03-well-ordered-comparison における (ii) と (iii) の排他性に矛盾する。したがって $(B_1, R_1) \cong (B_2, R_2)$、すなわち @thm-04-02-equivalence-class-properties の (2) より $[(B_1, R_1)] = [(B_2, R_2)]$ である。
 * **推移律:** $[(B_1, R_1)] \le_H [(B_2, R_2)]$ かつ $[(B_2, R_2)] \le_H [(B_3, R_3)]$ とする。どちらか一方が順序同型（相等）であれば順序同型の推移律から直ちに従う。両方とも真始切片との同型——すなわち $(B_1, R_1) \cong (B_2)_{< b}$（$b \in B_2$）かつ順序同型 $\psi: (B_2, R_2) \to (B_3)_{< c}$（$c \in B_3$）が存在する——場合は、真始切片の保存（@lem-06-03-well-ordered-basic-tools の (1)）より
   $$(B_1, R_1) \cong (B_2)_{< b} \cong \bigl((B_3)_{< c}\bigr)_{< \psi(b)} = (B_3)_{< \psi(b)}$$
   （$\psi(b) \in (B_3)_{< c} \subseteq B_3$）を得るため、$[(B_1, R_1)] \le_H [(B_3, R_3)]$ が成り立つ。
-* **全順序性と狭義順序の特徴づけ:** 任意の $[(B_1, R_1)], [(B_2, R_2)] \in H(A)$ に対し、整列集合の比較定理（@thm-06-03-well-ordered-comparison）より (i)〜(iii) のいずれかが成り立つから、$[(B_1, R_1)] \le_H [(B_2, R_2)]$ または $[(B_2, R_2)] \le_H [(B_1, R_1)]$ である。よって $(H(A), \le_H)$ は全順序集合である。また、真始切片との非同型性（@lem-06-03-well-ordered-basic-tools の (5)）より、付随する狭義順序 $<_H$ は
+* **全順序性と狭義順序の特徴づけ:** 任意の $[(B_1, R_1)], [(B_2, R_2)] \in H(A)$ に対し、@thm-06-03-well-ordered-comparison より (i)〜(iii) のいずれかが成り立つから、$[(B_1, R_1)] \le_H [(B_2, R_2)]$ または $[(B_2, R_2)] \le_H [(B_1, R_1)]$ である。よって $(H(A), \le_H)$ は全順序集合である。また、@lem-06-03-well-ordered-basic-tools の (5) より、付随する狭義順序 $<_H$ は
   $$\bigl[(B_1, R_1)\bigr] <_H \bigl[(B_2, R_2)\bigr] \;\Longleftrightarrow\; \exists b \in B_2,\; (B_1, R_1) \cong \bigl((B_2)_{< b},\; R_2\vert_{(B_2)_{< b}}\bigr)$$ {#eq-06-03-hartogs-strict}
   によって厳密に特徴づけられる。
 
@@ -408,10 +408,10 @@ $$\bigl(H(A)_{< \alpha^*},\; \le_H\vert_{H(A)_{< \alpha^*}}\bigr) \;\cong\; (B, 
 
 **【$\mathrm{CT} \Rightarrow \mathrm{CC}$】** 任意の集合 $A, B$ に対し、$\mathrm{CT}$ より $\lvert A \rvert < \lvert B \rvert$、$\lvert A \rvert = \lvert B \rvert$、$\lvert B \rvert < \lvert A \rvert$ のいずれかが成り立つ。第1・第2の場合は $\lvert A \rvert \le \lvert B \rvert$（@def-05-03-cardinal-comparison・@prp-05-03-comparison-basic-properties の (1)・(2)）であり、第3の場合は $\lvert B \rvert \le \lvert A \rvert$ である。よって $\mathrm{CC}$ が成り立つ。
 
-**【$\mathrm{CC} \Rightarrow \mathrm{CT}$】** 任意の集合 $A, B$ をとる。まず3条件 $\lvert A \rvert < \lvert B \rvert$、$\lvert A \rvert = \lvert B \rvert$、$\lvert B \rvert < \lvert A \rvert$ が互いに排反である（2つ以上が同時には成り立たない）ことは、定義（@def-05-03-cardinal-comparison の (3)）およびシュレーダー＝ベルンシュタインの定理の帰結（@cor-05-03-bernstein-consequences の (2) の非対称律）により選択公理なしで既に成り立っている。
-さらに $\mathrm{CC}$ より $\lvert A \rvert \le \lvert B \rvert$ または $\lvert B \rvert \le \lvert A \rvert$ である。排中律（@thm-01-02-basic-laws の (7)）により $\lvert A \rvert = \lvert B \rvert$ か $\lvert A \rvert \neq \lvert B \rvert$ かで分けると、$\lvert A \rvert = \lvert B \rvert$ なら中央が成り立ち、$\lvert A \rvert \neq \lvert B \rvert$ なら $\lvert A \rvert \le \lvert B \rvert$ のとき $\lvert A \rvert < \lvert B \rvert$、$\lvert B \rvert \le \lvert A \rvert$ のとき $\lvert B \rvert < \lvert A \rvert$ が成り立つ。よって3条件のうちちょうど1つが成り立ち、$\mathrm{CT}$ を得る。
+**【$\mathrm{CC} \Rightarrow \mathrm{CT}$】** 任意の集合 $A, B$ をとる。まず3条件 $\lvert A \rvert < \lvert B \rvert$、$\lvert A \rvert = \lvert B \rvert$、$\lvert B \rvert < \lvert A \rvert$ が互いに排反である（2つ以上が同時には成り立たない）ことは、@def-05-03-cardinal-comparison の (3) および @cor-05-03-bernstein-consequences の (2) により選択公理なしで既に成り立っている。
+さらに $\mathrm{CC}$ より $\lvert A \rvert \le \lvert B \rvert$ または $\lvert B \rvert \le \lvert A \rvert$ である。@thm-01-02-basic-laws の (7) により $\lvert A \rvert = \lvert B \rvert$ か $\lvert A \rvert \neq \lvert B \rvert$ かで分けると、$\lvert A \rvert = \lvert B \rvert$ なら中央が成り立ち、$\lvert A \rvert \neq \lvert B \rvert$ なら $\lvert A \rvert \le \lvert B \rvert$ のとき $\lvert A \rvert < \lvert B \rvert$、$\lvert B \rvert \le \lvert A \rvert$ のとき $\lvert B \rvert < \lvert A \rvert$ が成り立つ。よって3条件のうちちょうど1つが成り立ち、$\mathrm{CT}$ を得る。
 
-**【$\mathrm{WO} \Rightarrow \mathrm{CC}$】** 整列可能定理（$\mathrm{WO}$）を仮定し、任意の集合 $A, B$ をとる。$\mathrm{WO}$ より、$A$ 上に整列順序 $\le_A$ が、$B$ 上に整列順序 $\le_B$ がそれぞれ存在する。整列集合の比較定理（@thm-06-03-well-ordered-comparison）を $(A, \le_A)$ と $(B, \le_B)$ に適用すると、次の3通りのいずれかが成り立つ。
+**【$\mathrm{WO} \Rightarrow \mathrm{CC}$】** 整列可能定理（$\mathrm{WO}$）を仮定し、任意の集合 $A, B$ をとる。$\mathrm{WO}$ より、$A$ 上に整列順序 $\le_A$ が、$B$ 上に整列順序 $\le_B$ がそれぞれ存在する。@thm-06-03-well-ordered-comparison を $(A, \le_A)$ と $(B, \le_B)$ に適用すると、次の3通りのいずれかが成り立つ。
 
 * **(i) $(A, \le_A) \cong (B, \le_B)$ のとき:** 順序同型 $f: A \to B$ は全単射（とくに単射）であるから $\lvert A \rvert \le \lvert B \rvert$（かつ $\lvert B \rvert \le \lvert A \rvert$）。
 * **(ii) ある $b \in B$ で $(A, \le_A) \cong (B_{< b}, \le_B\vert_{B_{< b}})$ のとき:** 順序同型 $f: A \to B_{< b}$ と包含写像 $\iota: B_{< b} \to B$（@def-03-01-basic-maps の (2)）の合成 $\iota \circ f: A \to B$ は単射（@thm-03-03-composition-inj-surj の (1)）であるから $\lvert A \rvert \le \lvert B \rvert$。
@@ -419,13 +419,13 @@ $$\bigl(H(A)_{< \alpha^*},\; \le_H\vert_{H(A)_{< \alpha^*}}\bigr) \;\cong\; (B, 
 
 よっていずれの場合も $\lvert A \rvert \le \lvert B \rvert$ または $\lvert B \rvert \le \lvert A \rvert$ が成り立ち、$\mathrm{CC}$ を得る。
 
-**【$\mathrm{CC} \Rightarrow \mathrm{WO}$】** 濃度の比較可能性（$\mathrm{CC}$）を仮定し、任意の集合 $A$ をとる。ハルトークスの定理（@thm-06-03-hartogs、選択公理不要）により、ある整列集合 $(H(A), \le_H)$ が存在して
+**【$\mathrm{CC} \Rightarrow \mathrm{WO}$】** 濃度の比較可能性（$\mathrm{CC}$）を仮定し、任意の集合 $A$ をとる。@thm-06-03-hartogs（選択公理不要）により、ある整列集合 $(H(A), \le_H)$ が存在して
 $$\bigl\lvert H(A) \bigr\rvert \;\not\le\; \lvert A \rvert$$
 が成り立つ。ここで仮定 $\mathrm{CC}$ を2つの集合 $A$ と $H(A)$ に適用すると、
 $$\lvert A \rvert \le \bigl\lvert H(A) \bigr\rvert \quad\text{または}\quad \bigl\lvert H(A) \bigr\rvert \le \lvert A \rvert$$
 が成り立つ。後者はハルトークスの定理の結論 $\lvert H(A) \rvert \not\le \lvert A \rvert$ に矛盾するから、必ず **$\lvert A \rvert \le \lvert H(A) \rvert$** でなければならない。
 
-すなわち、単射 $f: A \to H(A)$ が存在する。したがって単射による整列順序の引き戻し（@lem-06-03-well-ordered-basic-tools の (3)）により、関係 $a_1 \le_A a_2 \overset{\text{def}}{\Leftrightarrow} f(a_1) \le_H f(a_2)$ は $A$ 上の**整列順序**を与える。集合 $A$ は任意であったから、整列可能定理（$\mathrm{WO}$）が成り立つ。
+すなわち、単射 $f: A \to H(A)$ が存在する。したがって @lem-06-03-well-ordered-basic-tools の (3) により、関係 $a_1 \le_A a_2 \overset{\text{def}}{\Leftrightarrow} f(a_1) \le_H f(a_2)$ は $A$ 上の**整列順序**を与える。集合 $A$ は任意であったから、整列可能定理（$\mathrm{WO}$）が成り立つ。
 :::
 
 5.3 節の @cor-05-03-bernstein-consequences の (3) で「半順序集合」まで確立していた固定集合族上の濃度の商集合が、選択公理のもとで一気に**全順序集合**になることも系として回収しておこう（さらに、この商集合は実は**整列集合**にもなる：演習問題 4）。
@@ -436,7 +436,7 @@ $$\lvert A \rvert \le \bigl\lvert H(A) \bigr\rvert \quad\text{または}\quad \b
 :::
 
 ::: {.proof}
-@cor-05-03-bernstein-consequences の (3) より $(\mathcal{U} / {\approx},\; \le)$ は半順序集合である。さらに任意の $[A]_\approx, [B]_\approx \in \mathcal{U} / {\approx}$（$A, B \in \mathcal{U}$）に対して、$\mathrm{AC}$ と @thm-06-03-cardinal-comparability（濃度の比較可能性 $\mathrm{CC}$）より $\lvert A \rvert \le \lvert B \rvert$ または $\lvert B \rvert \le \lvert A \rvert$、すなわち $[A]_\approx \le [B]_\approx$ または $[B]_\approx \le [A]_\approx$ が成り立つ。よって $(\mathcal{U} / {\approx},\; \le)$ は全順序集合である。
+@cor-05-03-bernstein-consequences の (3) より $(\mathcal{U} / {\approx},\; \le)$ は半順序集合である。さらに任意の $[A]_\approx, [B]_\approx \in \mathcal{U} / {\approx}$（$A, B \in \mathcal{U}$）に対して、$\mathrm{AC}$ と @thm-06-03-cardinal-comparability より $\lvert A \rvert \le \lvert B \rvert$ または $\lvert B \rvert \le \lvert A \rvert$、すなわち $[A]_\approx \le [B]_\approx$ または $[B]_\approx \le [A]_\approx$ が成り立つ。よって $(\mathcal{U} / {\approx},\; \le)$ は全順序集合である。
 :::
 
 整列集合の比較定理（@thm-06-03-well-ordered-comparison）の対応構造、およびハルトークスの定理（@thm-06-03-hartogs）から $\mathrm{CC} \Rightarrow \mathrm{WO}$ が導かれる流れを @fig-06-03-wo-comparison-and-hartogs に示す。
@@ -486,12 +486,12 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 ## 整列可能定理・ハルトークス集合・始切片条件の具体例と反例
 
 1. **明示的に整列化できる集合 vs ZF のみでは整列可能性を証明できない集合（4.4 節の回収）:**
-   * **可算集合（$\mathbb{Z}, \mathbb{Q}, \mathcal{P}_{\mathrm{fin}}(\mathbb{N})$ など）:** 任意の可算集合 $A$ に対しては単射 $g: A \to \mathbb{N}$ が存在する（5.1 節 @thm-05-01-countable-characterizations の (1)）。したがって、単射による整列順序の引き戻し（@lem-06-03-well-ordered-basic-tools の (3)）により、$a_1 \preceq a_2 \Leftrightarrow g(a_1) \le g(a_2)$ と定めれば**選択公理を一切使わずに**具体的な整列順序を書き下せる（4.4 節演習問題 6 の $\mathbb{Z}$ の整列化 $0 \prec 1 \prec -1 \prec 2 \prec -2 \prec \cdots$ はまさにこの一般原理の特殊例である）。
+   * **可算集合（$\mathbb{Z}, \mathbb{Q}, \mathcal{P}_{\mathrm{fin}}(\mathbb{N})$ など）:** 任意の可算集合 $A$ に対しては単射 $g: A \to \mathbb{N}$ が存在する（@thm-05-01-countable-characterizations の (1)）。したがって、@lem-06-03-well-ordered-basic-tools の (3) により、$a_1 \preceq a_2 \Leftrightarrow g(a_1) \le g(a_2)$ と定めれば**選択公理を一切使わずに**具体的な整列順序を書き下せる（4.4 節演習問題 6 の $\mathbb{Z}$ の整列化 $0 \prec 1 \prec -1 \prec 2 \prec -2 \prec \cdots$ はまさにこの一般原理の特殊例である）。
    * **実数集合 $\mathbb{R}$:** 整列可能定理（$\mathrm{WO}$）を仮定すれば、実数集合 $\mathbb{R}$ にも整列順序 $\preceq$ が存在する。しかし、この $\preceq$ は通常の大小関係 $\le$ とはまったく異なる順序になる（実際、通常の $\le$ に関しては開区間 $(0, 1)$ が最小元をもたないため整列順序ではない）。しかも、公理的集合論においては、ZF が無矛盾ならば「$\mathbb{R}$ 上に整列順序が存在しないモデル（ZF + $\neg\mathrm{AC}$）」が存在することが知られている。すなわち、**ZF のみでは $\mathbb{R}$ の整列順序の存在を証明できず**（なお、$\mathbb{R}$ の整列可能性自体は一般の選択公理 $\mathrm{AC}$ より真に弱いことも知られており、$\mathrm{AC}$ は任意の集合に整列順序を保証する十分条件として働く）、具体的な計算規則によって明示的に書き下す方法も知られていない（純粋な存在定理である点が 6.1 節のヴィタリ集合と共通している）。
 
 2. **ハルトークス集合 $H(\mathbb{N})$：選択公理なしで存在する最小の非可算整列集合（6.2 節演習 1-(5) への接続）:**
    @thm-06-03-hartogs の構成を自然数全体の集合 $A = \mathbb{N}$ に適用して得られる整列集合 $\bigl(H(\mathbb{N}), \le_H\bigr)$ を考えてみよう。
-   * ハルトークスの定理より $\lvert H(\mathbb{N}) \rvert \not\le \lvert \mathbb{N} \rvert$ であるから、可算集合の特徴づけ（@prp-05-03-comparison-basic-properties の (4)-(iii)）により **$H(\mathbb{N})$ は非可算集合である**。
+   * ハルトークスの定理より $\lvert H(\mathbb{N}) \rvert \not\le \lvert \mathbb{N} \rvert$ であるから、@prp-05-03-comparison-basic-properties の (4)-(iii) により **$H(\mathbb{N})$ は非可算集合である**。
    * 一方、$H(\mathbb{N})$ の任意の元 $\alpha = [(B, R)]_{\cong} \in H(\mathbb{N})$ に対し、ステップ 2（@eq-06-03-hartogs-segment-iso）より真始切片 $H(\mathbb{N})_{< \alpha}$ は $(B, R)$ と順序同型（とくに $H(\mathbb{N})_{< \alpha} \approx B$）であり、$B \subseteq \mathbb{N}$ は可算集合（@thm-05-01-countable-characterizations の (3)-(i)）であるから、**$H(\mathbb{N})$ のすべての真始切片は可算集合である**！
    * すなわち $H(\mathbb{N})$ は、「自身は非可算だが、どの元よりも手前を切り取ってもつねに可算しか並ばない」という驚異的な整列集合（公理的集合論で**第1非可算順序数 $\omega_1$** と呼ばれる対象の順序型に相当）であり、しかもその存在は**選択公理を一切使わずに**保証される。さらに選択公理（$\mathrm{AC}$）のもとでは、任意の非可算集合 $X$ に対して $\lvert H(\mathbb{N}) \rvert \le \lvert X \rvert$ が成り立つ（演習問題 3：すなわち $\aleph_1 = \lvert H(\mathbb{N}) \rvert$ は $\aleph_0$ のすぐ次の最小の非可算濃度であり、$\aleph_0 < \lvert H(\mathbb{N}) \rvert \le \mathfrak{c}$ が成り立つ。5.3 節コラムで述べた連続体仮説 CH はまさに $\lvert H(\mathbb{N}) \rvert = \mathfrak{c}$ と同値である）。
 
@@ -574,7 +574,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 
 **問3**
 
-* **(1)** 選択公理（$\mathrm{AC}$）より整列可能定理（$\mathrm{WO}$：@thm-06-03-three-equivalences）が成り立つから、任意の非可算集合 $X$ 上に整列順序 $\le_X$ が存在する。整列集合の比較定理（@thm-06-03-well-ordered-comparison）を $(H(\mathbb{N}), \le_H)$ と $(X, \le_X)$ に適用する。
+* **(1)** 選択公理（$\mathrm{AC}$）より整列可能定理（$\mathrm{WO}$：@thm-06-03-three-equivalences）が成り立つから、任意の非可算集合 $X$ 上に整列順序 $\le_X$ が存在する。@thm-06-03-well-ordered-comparison を $(H(\mathbb{N}), \le_H)$ と $(X, \le_X)$ に適用する。
   * もしケース (iii)（ある $\alpha \in H(\mathbb{N})$ で $(H(\mathbb{N})_{< \alpha}, \le_H\vert_{H(\mathbb{N})_{< \alpha}}) \cong (X, \le_X)$）が成り立つとすると、@exm-06-03-well-ordering-examples-and-pitfalls の (2) で確認したとおり $H(\mathbb{N})_{< \alpha}$ は可算集合であるから $X \approx H(\mathbb{N})_{< \alpha}$ も可算集合となり、$X$ の非可算性に矛盾する。
   * したがってケース (i)（$H(\mathbb{N}) \cong X$）またはケース (ii)（ある $x \in X$ で $H(\mathbb{N}) \cong X_{< x}$）が成り立つ。いずれの場合も単射 $H(\mathbb{N}) \to X$ が存在するから **$\lvert H(\mathbb{N}) \rvert \le \lvert X \rvert$** を得る。
   特に $X = \mathbb{R}$ は非可算集合（@thm-05-02-reals-uncountable）ゆえ $\lvert H(\mathbb{N}) \rvert \le \mathfrak{c}$ であり、また $H(\mathbb{N})$ は非可算集合かつ $\mathrm{CC}$（または $\mathrm{AC}_\omega$ と @thm-06-01-infinite-iff-dedekind-infinite）より $\aleph_0 < \lvert H(\mathbb{N}) \rvert$ である。
@@ -582,7 +582,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
   $$A_\alpha = j\bigl(H(\mathbb{N})_{< \alpha}\bigr) \subseteq \mathbb{R}$$
   を定め、集合族 $\mathcal{K} = \{A_\alpha \mid \alpha \in H(\mathbb{N})\}$ を考える。
   * **$\mathcal{K} \subseteq \mathcal{F}_5$:** 任意の $\alpha \in H(\mathbb{N})$ に対し $H(\mathbb{N})_{< \alpha}$ は可算集合であるから、その全射像（とくに単射像）$A_\alpha = j(H(\mathbb{N})_{< \alpha})$ も可算集合（@thm-05-01-countable-characterizations の (3)-(ii)）であり、$A_\alpha \in \mathcal{F}_5$ である。
-  * **$\mathcal{K}$ は $(\mathcal{F}_5, \subseteq)$ の鎖である:** 任意の $\alpha, \beta \in H(\mathbb{N})$ に対し、$\alpha \le_H \beta$ ならば $H(\mathbb{N})_{< \alpha} \subseteq H(\mathbb{N})_{< \beta}$ ゆえ像の単調性（@prp-03-02-basic-properties の (3)）より $A_\alpha \subseteq A_\beta$、$\beta \le_H \alpha$ ならば同様に $A_\beta \subseteq A_\alpha$ である。
+  * **$\mathcal{K}$ は $(\mathcal{F}_5, \subseteq)$ の鎖である:** 任意の $\alpha, \beta \in H(\mathbb{N})$ に対し、$\alpha \le_H \beta$ ならば $H(\mathbb{N})_{< \alpha} \subseteq H(\mathbb{N})_{< \beta}$ ゆえ @prp-03-02-basic-properties の (3) より $A_\alpha \subseteq A_\beta$、$\beta \le_H \alpha$ ならば同様に $A_\beta \subseteq A_\alpha$ である。
   * **$\mathcal{K}$ は $\mathcal{F}_5$ 内に上界をもたない:** まず $\bigcup \mathcal{K} = j(H(\mathbb{N}))$ を確認する。任意の $\alpha \in H(\mathbb{N})$ に対し、$H(\mathbb{N})$ には最大元が存在しない（もし最大元 $\mu \in H(\mathbb{N})$ があれば $H(\mathbb{N}) = H(\mathbb{N})_{< \mu} \cup \{\mu\}$ は可算集合と1点集合の和ゆえ可算集合となり $H(\mathbb{N})$ の非可算性に矛盾する）。よって任意の $\alpha \in H(\mathbb{N})$ に対し $\alpha <_H \beta$ なる $\beta \in H(\mathbb{N})$ が存在し $\alpha \in H(\mathbb{N})_{< \beta}$、すなわち $j(\alpha) \in A_\beta \subseteq \bigcup \mathcal{K}$ である。逆の包含 $\bigcup \mathcal{K} \subseteq j(H(\mathbb{N}))$ は明らかゆえ $\bigcup \mathcal{K} = j(H(\mathbb{N}))$ を得る。
   もしある $B \in \mathcal{F}_5$ が $\mathcal{K}$ の上界であると仮定すると、$j(H(\mathbb{N})) = \bigcup \mathcal{K} \subseteq B$ となる。$B \in \mathcal{F}_5$ は可算集合であるからその部分集合 $j(H(\mathbb{N}))$ も可算集合であり、$j$ は単射ゆえ $H(\mathbb{N}) \approx j(H(\mathbb{N}))$ も可算集合となって矛盾する。したがって $\mathcal{K}$ は $\mathcal{F}_5$ 内に上界をもたず、$(\mathcal{F}_5, \subseteq)$ は帰納的順序集合ではない。
 
@@ -592,31 +592,31 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 * もし $\mathcal{C}$ のすべての元 $[A]_\approx \in \mathcal{C}$ が $[A_0]_\approx \le [A]_\approx$ を満たすならば、$[A_0]_\approx = \min \mathcal{C}$ である。
 * そうでない場合、ある $[A]_\approx \in \mathcal{C}$ が存在して $[A]_\approx < [A_0]_\approx$（すなわち $\lvert A \rvert < \lvert A_0 \rvert$）となる。整列可能定理（$\mathrm{WO}$）により $A_0$ 上に整列順序 $\le_0$ を1つ固定する。ここで部分集合
   $$T = \bigl\{a \in A_0 \;\big|\; \exists [A]_\approx \in \mathcal{C},\; A \approx (A_0)_{< a}\bigr\} \subseteq A_0$$
-  を考える。まず $T \neq \emptyset$ を確認する：$[A]_\approx < [A_0]_\approx$ なる $[A]_\approx \in \mathcal{C}$ について、単射 $f: A \to A_0$ が存在するから、像 $B = \operatorname{Im}(f) \subseteq A_0$ は $B \approx A$ かつ誘導順序 $\le_0\vert_B$ に関して整列集合（@prp-04-04-well-ordered-basic の (2)）である。整列集合の比較定理（@thm-06-03-well-ordered-comparison）を $(B, \le_0\vert_B)$ と $(A_0, \le_0)$ に適用すると、もし $B \cong A_0$ または $B_{< b} \cong A_0$ ならば $\lvert A_0 \rvert \le \lvert B \rvert = \lvert A \rvert$ となって $\lvert A \rvert < \lvert A_0 \rvert$（@cor-05-03-bernstein-consequences の (2)）に矛盾する。よって必ずある $a \in A_0$ が存在して $B \cong (A_0)_{< a}$、したがって $A \approx B \approx (A_0)_{< a}$ となり $a \in T$ を得る。
+  を考える。まず $T \neq \emptyset$ を確認する：$[A]_\approx < [A_0]_\approx$ なる $[A]_\approx \in \mathcal{C}$ について、単射 $f: A \to A_0$ が存在するから、像 $B = \operatorname{Im}(f) \subseteq A_0$ は $B \approx A$ かつ誘導順序 $\le_0\vert_B$ に関して整列集合（@prp-04-04-well-ordered-basic の (2)）である。@thm-06-03-well-ordered-comparison を $(B, \le_0\vert_B)$ と $(A_0, \le_0)$ に適用すると、もし $B \cong A_0$ または $B_{< b} \cong A_0$ ならば $\lvert A_0 \rvert \le \lvert B \rvert = \lvert A \rvert$ となって $\lvert A \rvert < \lvert A_0 \rvert$（@cor-05-03-bernstein-consequences の (2)）に矛盾する。よって必ずある $a \in A_0$ が存在して $B \cong (A_0)_{< a}$、したがって $A \approx B \approx (A_0)_{< a}$ となり $a \in T$ を得る。
 * $(A_0, \le_0)$ は整列集合であるから、空でない部分集合 $T \subseteq A_0$ は最小元 $a^* = \min T \in T$ をもつ。$a^* \in T$ より、ある $[A^*]_\approx \in \mathcal{C}$ が存在して $A^* \approx (A_0)_{< a^*}$ が成り立つ。
-* この $[A^*]_\approx$ が $\mathcal{C}$ の最小元であることを背理法で示す：ある $[A]_\approx \in \mathcal{C}$ が $[A]_\approx < [A^*]_\approx$ を満たすと仮定する。いま $(A_0)_{< a^*} \subseteq A_0$ ゆえ $[A^*]_\approx \le [A_0]_\approx$ であり、推移律（@cor-05-03-bernstein-consequences の (2)）より $[A]_\approx < [A_0]_\approx$ である。したがって直前の議論により、ある $a \in T$ が存在して $A \approx (A_0)_{< a}$ となる。ところが $a^* = \min T$ より $a^* \le_0 a$ であるから $(A_0)_{< a^*} \subseteq (A_0)_{< a}$、したがって $\lvert A^* \rvert = \lvert (A_0)_{< a^*} \rvert \le \lvert (A_0)_{< a} \rvert = \lvert A \rvert$ となり、$[A]_\approx < [A^*]_\approx$（@cor-05-03-bernstein-consequences の (2)）に矛盾する。よって全順序性よりすべての $[A]_\approx \in \mathcal{C}$ で $[A^*]_\approx \le [A]_\approx$、すなわち $[A^*]_\approx = \min \mathcal{C}$ である。
+* この $[A^*]_\approx$ が $\mathcal{C}$ の最小元であることを背理法で示す：ある $[A]_\approx \in \mathcal{C}$ が $[A]_\approx < [A^*]_\approx$ を満たすと仮定する。いま $(A_0)_{< a^*} \subseteq A_0$ ゆえ $[A^*]_\approx \le [A_0]_\approx$ であり、@cor-05-03-bernstein-consequences の (2) より $[A]_\approx < [A_0]_\approx$ である。したがって直前の議論により、ある $a \in T$ が存在して $A \approx (A_0)_{< a}$ となる。ところが $a^* = \min T$ より $a^* \le_0 a$ であるから $(A_0)_{< a^*} \subseteq (A_0)_{< a}$、したがって $\lvert A^* \rvert = \lvert (A_0)_{< a^*} \rvert \le \lvert (A_0)_{< a} \rvert = \lvert A \rvert$ となり、$[A]_\approx < [A^*]_\approx$（@cor-05-03-bernstein-consequences の (2)）に矛盾する。よって全順序性よりすべての $[A]_\approx \in \mathcal{C}$ で $[A^*]_\approx \le [A]_\approx$、すなわち $[A^*]_\approx = \min \mathcal{C}$ である。
 
 **問5**
 
-* **(1)** 半順序性：反射律・推移律は明らか。反対称律は $A_1 = A_2$ かつ $\forall (x, y) \in A_1 \times A_1,\; f_2(x, y) = f_1(x, y)$ より写像の相等条件（@prp-03-01-map-equality）から $f_1 = f_2$ を得る。
-  * **非空性:** $\mathrm{AC}$ より $\mathrm{AC}_\omega$ が成り立つ（@prp-06-01-ac-omega-equivalences）から、@thm-06-01-infinite-iff-dedekind-infinite により無限集合 $X$ は可算無限部分集合 $C \subseteq X$（$C \approx \mathbb{N}$）を含む。5.1 節の @prp-05-01-Z-and-NxN-countable の (2) より $\mathbb{N} \times \mathbb{N} \approx \mathbb{N}$ であるから、対等の直積整合性（@prp-05-01-equinumerosity-properties の (3)-(ii)）より $C \times C \approx \mathbb{N} \times \mathbb{N} \approx \mathbb{N} \approx C$ であり、全単射 $f_0: C \times C \to C$ が存在する。よって $(C, f_0) \in \mathcal{F}$ ゆえ $\mathcal{F} \neq \emptyset$。
+* **(1)** 半順序性：反射律・推移律は明らか。反対称律は $A_1 = A_2$ かつ $\forall (x, y) \in A_1 \times A_1,\; f_2(x, y) = f_1(x, y)$ より @prp-03-01-map-equality から $f_1 = f_2$ を得る。
+  * **非空性:** $\mathrm{AC}$ より $\mathrm{AC}_\omega$ が成り立つ（@prp-06-01-ac-omega-equivalences）から、@thm-06-01-infinite-iff-dedekind-infinite により無限集合 $X$ は可算無限部分集合 $C \subseteq X$（$C \approx \mathbb{N}$）を含む。@prp-05-01-Z-and-NxN-countable の (2) より $\mathbb{N} \times \mathbb{N} \approx \mathbb{N}$ であるから、@prp-05-01-equinumerosity-properties の (3)-(ii) より $C \times C \approx \mathbb{N} \times \mathbb{N} \approx \mathbb{N} \approx C$ であり、全単射 $f_0: C \times C \to C$ が存在する。よって $(C, f_0) \in \mathcal{F}$ ゆえ $\mathcal{F} \neq \emptyset$。
   * **空でない鎖の上界:** $\mathcal{K} \subseteq \mathcal{F}$ を任意の空でない鎖とし、$U = \bigcup \bigl\{A \in \mathcal{P}(X) \;\big|\; \exists (A', f) \in \mathcal{K},\; A = A'\bigr\} \subseteq X$、およびグラフ $G = \bigcup \bigl\{S \in \mathcal{P}((X \times X) \times X) \;\big|\; \exists (A, f) \in \mathcal{K},\; S = G_f\bigr\} \subseteq (U \times U) \times U$ を考える。なお、順序 $\preceq$ の定義より $(A_1, f_1) \preceq (A_2, f_2)$ ならば $A_1 \subseteq A_2$ かつ $\forall (x, y) \in A_1 \times A_1,\; f_2(x, y) = f_1(x, y)$ であるため、グラフの包含 $G_{f_1} \subseteq G_{f_2}$ が成り立つ。
     * **全域性:** 任意の $(x, y) \in U \times U$ に対し、ある $(A_1, f_1), (A_2, f_2) \in \mathcal{K}$ で $x \in A_1,\; y \in A_2$ である。$\mathcal{K}$ の鎖性より大きい方を $(A^*, f^*) \in \mathcal{K}$ とおけば $x, y \in A^*$ であり、$((x, y), f^*(x, y)) \in G_{f^*} \subseteq G$ を得る。
     * **一価性:** $((x, y), z_1) \in G$ かつ $((x, y), z_2) \in G$ とすると、ある $(A_1, f_1), (A_2, f_2) \in \mathcal{K}$ で $((x, y), z_1) \in G_{f_1}$ かつ $((x, y), z_2) \in G_{f_2}$ である。$\mathcal{K}$ の鎖性と上のグラフ包含 $G_{f_i} \subseteq G_{f^*}$ より、大きい方 $(A^*, f^*) \in \mathcal{K}$ において $((x, y), z_1), ((x, y), z_2) \in G_{f^*}$ となるため、$f^*$ の一価性から $z_1 = f^*(x, y) = z_2$ を得る。よって $h = (U \times U, U, G): U \times U \to U$ は写像を定める。
     * **単射性:** $h(x_1, y_1) = h(x_2, y_2) = z$ とすると、ある $(A_1, f_1), (A_2, f_2) \in \mathcal{K}$ で $((x_1, y_1), z) \in G_{f_1}$ かつ $((x_2, y_2), z) \in G_{f_2}$ である。同様に鎖性とグラフ包含より大きい方 $(A^*, f^*) \in \mathcal{K}$ において $f^*(x_1, y_1) = z = f^*(x_2, y_2)$ となるため、$f^*$ の単射性から $(x_1, y_1) = (x_2, y_2)$ を得る。
     * **全射性:** 任意の $z \in U$ に対し、$U$ の定義よりある $(A, f) \in \mathcal{K}$ が存在して $z \in A$ である。$f: A \times A \to A$ は全射であるから、ある $(x, y) \in A \times A \subseteq U \times U$ が存在して $f(x, y) = z$、すなわち $((x, y), z) \in G_f \subseteq G$（よって $h(x, y) = z$）を満たす。
     以上より $h: U \times U \to U$ は全単射であり、任意の $(A, f) \in \mathcal{K}$ に対し $A \subseteq U$ かつ $G_f \subseteq G$ より $\forall (x, y) \in A \times A,\; h(x, y) = f(x, y)$ すなわち $(A, f) \preceq (U, h)$ が成り立つ。また $\mathcal{K} \neq \emptyset$ よりある無限集合 $A_0 \subseteq U$ を含むから $U$ も無限集合（@thm-05-01-finite-set-properties の (2) の対偶）である。よって $(U, h) \in \mathcal{F}$ が $\mathcal{K}$ の上界となり、$(\mathcal{F}, \preceq)$ は帰納的順序集合である。
-* **(2)** 極大元 $(M, f) \in \mathcal{F}$ をとる。$M$ は無限集合かつ $M \times M \approx M$ である。まず 5.3 節 @prp-05-03-comparison-basic-properties の (4)-(ii) より $\lvert \{1\} \rvert \le \lvert I_2 \rvert \le \lvert I_3 \rvert < \lvert M \rvert$ であるから、直積の単調性（@prp-05-03-cardinal-monotonicity-and-laws の (1)-(ii)）より
+* **(2)** 極大元 $(M, f) \in \mathcal{F}$ をとる。$M$ は無限集合かつ $M \times M \approx M$ である。まず @prp-05-03-comparison-basic-properties の (4)-(ii) より $\lvert \{1\} \rvert \le \lvert I_2 \rvert \le \lvert I_3 \rvert < \lvert M \rvert$ であるから、@prp-05-03-cardinal-monotonicity-and-laws の (1)-(ii) より
   $$\lvert M \rvert = \lvert \{1\} \times M \rvert \le \lvert I_2 \times M \rvert \le \lvert I_3 \times M \rvert \le \lvert M \times M \rvert = \lvert M \rvert$$
-  が成り立ち、挟み撃ちの原理（@cor-05-03-bernstein-consequences の (1)）より **$M \approx I_2 \times M \approx I_3 \times M$** を得る。
-  ここで背理法のため $\lvert X \setminus M \rvert \not\le \lvert M \rvert$ と仮定すると、濃度の比較可能性（@thm-06-03-cardinal-comparability）より $\lvert M \rvert < \lvert X \setminus M \rvert$、とくに単射 $k: M \to X \setminus M$ が存在する。$B = \operatorname{Im}(k) \subseteq X \setminus M$ とおくと、$B \approx M$（とくに $B \neq \emptyset$）かつ $M \cap B = \emptyset$ である。直積集合 $(M \cup B) \times (M \cup B)$ は、互いに素な4つの集合の和
+  が成り立ち、@cor-05-03-bernstein-consequences の (1) より **$M \approx I_2 \times M \approx I_3 \times M$** を得る。
+  ここで背理法のため $\lvert X \setminus M \rvert \not\le \lvert M \rvert$ と仮定すると、@thm-06-03-cardinal-comparability より $\lvert M \rvert < \lvert X \setminus M \rvert$、とくに単射 $k: M \to X \setminus M$ が存在する。$B = \operatorname{Im}(k) \subseteq X \setminus M$ とおくと、$B \approx M$（とくに $B \neq \emptyset$）かつ $M \cap B = \emptyset$ である。直積集合 $(M \cup B) \times (M \cup B)$ は、互いに素な4つの集合の和
   $$(M \cup B) \times (M \cup B) = (M \times M) \cup D, \qquad D = (M \times B) \cup (B \times M) \cup (B \times B)$$
-  に分解される（$(M \times M) \cap D = \emptyset$）。$D$ をなす3つの集合はいずれも $M \times M \approx M$ と対等かつ対ごとに互いに素であるから、互いに素な和集合と対等の整合性（@prp-05-01-equinumerosity-properties の (3)-(i)）を2回適用すると
+  に分解される（$(M \times M) \cap D = \emptyset$）。$D$ をなす3つの集合はいずれも $M \times M \approx M$ と対等かつ対ごとに互いに素であるから、@prp-05-01-equinumerosity-properties の (3)-(i) を2回適用すると
   $$D \approx (\{1\} \times M) \cup (\{2\} \times M) \cup (\{3\} \times M) = I_3 \times M \approx M \approx B$$
   を得る。よって全単射 $g: D \to B$ が存在する。包含写像 $\iota_M: M \to M \cup B,\; \iota_B: B \to M \cup B$ と合成した $\iota_M \circ f: M \times M \to M \cup B$ および $\iota_B \circ g: D \to M \cup B$ を貼り合わせた写像 $f': (M \cup B) \times (M \cup B) \to M \cup B$（@prp-03-01-gluing-maps）は全単射であり、$M \cup B$ は無限集合ゆえ $(M \cup B, f') \in \mathcal{F}$、しかも $(M, f) \preceq (M \cup B, f')$ かつ $M \subsetneq M \cup B$ となって $(M, f)$ の極大性に矛盾する。したがって背理法により **$\lvert X \setminus M \rvert \le \lvert M \rvert$** を得る。
 * **(3)** $X = M \cup (X \setminus M)$（互いに素な和）であり、$\lvert X \setminus M \rvert \le \lvert M \rvert$ より単射 $r: X \setminus M \to M$ が存在するから、$M \subseteq X$ および単射 $X \to I_2 \times M$（$x \in M \mapsto (1, x),\; x \in X \setminus M \mapsto (2, r(x))$）により
   $$\lvert M \rvert \le \lvert X \rvert \le \lvert I_2 \times M \rvert = \lvert M \rvert$$
-  を得る。シュレーダー＝ベルンシュタインの定理（@thm-05-03-schroder-bernstein）より $X \approx M$ であり、したがって $X \times X \approx M \times M \approx M \approx X$ である。
+  を得る。@thm-05-03-schroder-bernstein より $X \approx M$ であり、したがって $X \times X \approx M \times M \approx M \approx X$ である。
 
 **問6**
 

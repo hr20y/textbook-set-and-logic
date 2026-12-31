@@ -58,7 +58,7 @@ $$\forall x,\; (x \in A \Leftrightarrow x \in B)$$ {#eq-02-01-extensionality}
 
 集合は「どのような条件で記述したか」ではなく「どの元が属するか」のみによって一意に定まる。この原則を**外延性の原理**（principle of extensionality、公理的集合論では外延性の公理）という。
 
-なお、$A \neq B$ の条件を論理記号で書き換えておくと、2つの集合が異なることを示す際に役立つ。@def-02-01-set-equality に @thm-01-03-quantifier-negation、@prp-01-01-biconditional-decomposition、ド・モルガンの法則（@thm-01-02-basic-laws）、および含意の否定（@thm-01-02-implication-laws の (2)）を順に適用すれば、
+なお、$A \neq B$ の条件を論理記号で書き換えておくと、2つの集合が異なることを示す際に役立つ。@def-02-01-set-equality に @thm-01-03-quantifier-negation、@prp-01-01-biconditional-decomposition、ド・モルガンの法則（@thm-01-02-basic-laws）、および @thm-01-02-implication-laws の (2) を順に適用すれば、
 $$\begin{aligned}
 A \neq B
 &\Leftrightarrow \neg\bigl(\forall x,\; (x \in A \Leftrightarrow x \in B)\bigr) \\
@@ -137,7 +137,7 @@ $$A \subsetneq B$$
 
 **(1)** 任意の対象 $x$ をとる。命題 $x \in A \Rightarrow x \in A$ は、@def-01-01-implication により $x \in A$ が真ならば後件も真、$x \in A$ が偽ならば前件が偽であるため、いずれにせよ真である。$x$ は任意であったから $\forall x,\; (x \in A \Rightarrow x \in A)$ が成り立ち、@def-02-01-subset より $A \subseteq A$ である。
 
-**(2)** @def-02-01-set-equality（@eq-02-01-extensionality）、@prp-01-01-biconditional-decomposition、@thm-01-03-quantifier-distribution の (1)（$\forall$ と $\land$ の分配）、および @def-02-01-subset（@eq-02-01-subset）を順に用いると、
+**(2)** @def-02-01-set-equality（@eq-02-01-extensionality）、@prp-01-01-biconditional-decomposition、@thm-01-03-quantifier-distribution の (1)、および @def-02-01-subset（@eq-02-01-subset）を順に用いると、
 $$\begin{aligned}
 A = B
 &\Leftrightarrow \forall x,\; (x \in A \Leftrightarrow x \in B) \\
@@ -147,7 +147,7 @@ A = B
 \end{aligned}$$
 が成り立つ。よって @eq-02-01-double-inclusion を得る。
 
-**(3)** $A \subseteq B$ かつ $B \subseteq C$ であると仮定する。任意の対象 $x$ をとり、$x \in A$ と仮定する。$A \subseteq B$（@def-02-01-subset）より $x \in A \Rightarrow x \in B$ が成り立つから、肯定前件（@thm-01-04-inference-laws の (1)）によって $x \in B$ を得る。さらに $B \subseteq C$ より $x \in B \Rightarrow x \in C$ が成り立つから、再び肯定前件によって $x \in C$ を得る。したがって $\forall x,\; (x \in A \Rightarrow x \in C)$ が成り立ち、@def-02-01-subset により $A \subseteq C$ である。
+**(3)** $A \subseteq B$ かつ $B \subseteq C$ であると仮定する。任意の対象 $x$ をとり、$x \in A$ と仮定する。$A \subseteq B$（@def-02-01-subset）より $x \in A \Rightarrow x \in B$ が成り立つから、@thm-01-04-inference-laws の (1) によって $x \in B$ を得る。さらに $B \subseteq C$ より $x \in B \Rightarrow x \in C$ が成り立つから、再び同じ推論規則によって $x \in C$ を得る。したがって $\forall x,\; (x \in A \Rightarrow x \in C)$ が成り立ち、@def-02-01-subset により $A \subseteq C$ である。
 :::
 
 @prp-02-01-inclusion-properties の (2)（@eq-02-01-double-inclusion）は、数学の証明において極めて重要な実用的意味をもつ。2つの集合の相等 $A = B$ を証明するときは、直接 $x \in A \Leftrightarrow x \in B$ を追う代わりに、**「$A \subseteq B$（任意の $x \in A$ が $x \in B$ を満たすこと）」と「$B \subseteq A$（任意の $x \in B$ が $x \in A$ を満たすこと）」の2段階に分けて証明する（双方向包含の手法）**のが最も標準的である。なお、「反射律・反対称律・推移律」という性質の一般的な枠組み（順序関係）については、第4章（4.4 節）で体系的に扱う。
@@ -167,7 +167,7 @@ $$A = \{x \in U \mid P(x)\}, \qquad B = \{x \in U \mid Q(x)\}$$
 ::: {.proof}
 **(1)** @prp-01-01-biconditional-decomposition に従い両方向の含意を示す。
 
-* （$\Rightarrow$）$A \subseteq B$ と仮定する。任意の $a \in U$ をとり、$P(a)$ が真であると仮定する。このとき $a \in U \land P(a)$ が真であるから、内包的記法の定義（@eq-02-01-set-builder）により $a \in A$ を得る。仮定 $A \subseteq B$（@def-02-01-subset）と肯定前件（@thm-01-04-inference-laws の (1)）より $a \in B$ である。再び @eq-02-01-set-builder を用いると $a \in U \land Q(a)$、特に $Q(a)$ が真である。$a \in U$ は任意であったから、$\forall x \in U,\; \bigl(P(x) \Rightarrow Q(x)\bigr)$ が成り立つ。
+* （$\Rightarrow$）$A \subseteq B$ と仮定する。任意の $a \in U$ をとり、$P(a)$ が真であると仮定する。このとき $a \in U \land P(a)$ が真であるから、内包的記法の定義（@eq-02-01-set-builder）により $a \in A$ を得る。仮定 $A \subseteq B$（@def-02-01-subset）と @thm-01-04-inference-laws の (1) より $a \in B$ である。再び @eq-02-01-set-builder を用いると $a \in U \land Q(a)$、特に $Q(a)$ が真である。$a \in U$ は任意であったから、$\forall x \in U,\; \bigl(P(x) \Rightarrow Q(x)\bigr)$ が成り立つ。
 * （$\Leftarrow$）$\forall x \in U,\; \bigl(P(x) \Rightarrow Q(x)\bigr)$ と仮定する。任意の対象 $a$ をとり、$a \in A$ と仮定する。@eq-02-01-set-builder により $a \in U$ かつ $P(a)$ が真である。仮定より $P(a) \Rightarrow Q(a)$ が真であるから、肯定前件により $Q(a)$ も真である。よって $a \in U \land Q(a)$ が真となり、@eq-02-01-set-builder により $a \in B$ である。$a$ は任意であったから、@def-02-01-subset より $A \subseteq B$ が成り立つ。
 
 **(2)** @prp-02-01-inclusion-properties の (2)、上で示した (1)（および $P, Q$ を入れ替えた主張）、@thm-01-03-quantifier-distribution の (1)、ならびに @prp-01-01-biconditional-decomposition を順に適用すると、
@@ -219,14 +219,14 @@ $$\forall x,\; x \notin E$$
 :::
 
 ::: {.proof}
-**(1)** 元をもたない任意の集合 $E$ と任意の集合 $A$、および任意の対象 $x$ をとる。@def-02-01-empty-set により命題 $x \in E$ の真理値は偽（$F$）である。含意の定義（@def-01-01-implication）によれば、前件が偽である含意は後件の真偽にかかわらず真（$T$）であるから、$x \in E \Rightarrow x \in A$ は真である。$x$ は任意であったから $\forall x,\; (x \in E \Rightarrow x \in A)$ が成り立ち、@def-02-01-subset により $E \subseteq A$ を得る。
+**(1)** 元をもたない任意の集合 $E$ と任意の集合 $A$、および任意の対象 $x$ をとる。@def-02-01-empty-set により命題 $x \in E$ の真理値は偽（$F$）である。@def-01-01-implication によれば、前件が偽である含意は後件の真偽にかかわらず真（$T$）であるから、$x \in E \Rightarrow x \in A$ は真である。$x$ は任意であったから $\forall x,\; (x \in E \Rightarrow x \in A)$ が成り立ち、@def-02-01-subset により $E \subseteq A$ を得る。
 
 （同じ結論は背理法でも確かめられる。もし $E \nsubseteq A$ であると仮定すると、@eq-02-01-not-subset より $x \in E \land x \notin A$ を満たす対象 $x$ が存在するが、特に $x \in E$ となり @def-02-01-empty-set に矛盾する。よって @eq-01-04-reductio により $E \subseteq A$ である。）
 
 **(2)** 一意存在の証明手順（1.4 節）に従い、存在と一意性の2段階に分けて示す。
 
 * **存在:** 既知の集合 $\mathbb{R}$ と述語 $x^2 + 1 = 0$ を用い、内包的記法（@eq-02-01-set-builder）によって集合 $E = \{x \in \mathbb{R} \mid x^2 + 1 = 0\}$ を定める。任意の対象 $x$ に対し、$x \notin \mathbb{R}$ ならば $x \notin E$ であり、$x \in \mathbb{R}$ ならば $x^2 + 1 \ge 1 > 0$ より $x^2 + 1 = 0$ は偽であるためやはり $x \notin E$ である。したがって $\forall x,\; x \notin E$ が成り立ち、元をもたない集合は少なくとも1つ存在する。
-* **一意性:** $E_1, E_2$ がともに元をもたない集合であると仮定する。(1) を $E = E_1, A = E_2$ に適用すると $E_1 \subseteq E_2$ を得、同様に $E = E_2, A = E_1$ に適用すると $E_2 \subseteq E_1$ を得る。したがって、包含関係の反対称律（@prp-02-01-inclusion-properties の (2)）により $E_1 = E_2$ である。
+* **一意性:** $E_1, E_2$ がともに元をもたない集合であると仮定する。(1) を $E = E_1, A = E_2$ に適用すると $E_1 \subseteq E_2$ を得、同様に $E = E_2, A = E_1$ に適用すると $E_2 \subseteq E_1$ を得る。したがって、@prp-02-01-inclusion-properties の (2) により $E_1 = E_2$ である。
 :::
 
 ここで、1.3 節で保留していた「空集合を変域とする量化子」の扱いを厳密に回収しよう。1.3 節（@def-01-03-quantifiers）では変域 $X$ を空でない集まりに限定して全称命題 $\forall x \in X,\; P(x)$ と存在命題 $\exists x \in X,\; P(x)$ を定義した。集合と帰属記号 $\in$ が導入された今、**任意の集合 $X$（空集合 $X = \emptyset$ を含む）**に対し、変域を制限した量化子（限定量化子）を次のように定義する。
@@ -277,7 +277,7 @@ $$a \in A \;\Leftrightarrow\; \{a\} \subseteq A$$ {#eq-02-01-singleton-subset}
 
 * $\emptyset$ は元を $0$ 個もつ集合（空集合）である。したがって $\emptyset \notin \emptyset$ である。
 * $\{\emptyset\}$ は「空集合 $\emptyset$」という対象を $1$ 個だけ元としてもつ集合である。したがって $\emptyset \in \{\emptyset\}$ である。
-* 外延性の原理（@def-02-01-set-equality）により、$\emptyset$ には属さず $\{\emptyset\}$ にのみ属する元（すなわち $\emptyset$ 自身）が存在するため、**$\emptyset \neq \{\emptyset\}$** である。
+* @def-02-01-set-equality により、$\emptyset$ には属さず $\{\emptyset\}$ にのみ属する元（すなわち $\emptyset$ 自身）が存在するため、**$\emptyset \neq \{\emptyset\}$** である。
 * 一方、@prp-02-01-empty-set-properties の (1) により $\emptyset \subseteq \{\emptyset\}$ も成り立つ。よって $\emptyset$ と $\{\emptyset\}$ の間には、**$\emptyset \in \{\emptyset\}$** と **$\emptyset \subsetneq \{\emptyset\}$** の両方が同時に成り立っている。
 
 包含関係（$\subseteq, \subsetneq$）と帰属関係（$\in$）の役割の違い、および集合を元とする集合の階層構造を @fig-02-01-subset-and-membership に示す。
@@ -397,14 +397,14 @@ $X$ の元は $\emptyset$、$\{\emptyset\}$、$\{1, 2\}$ の3つである。
 
 **問4**
 
-* (1) $A \subsetneq B$ より $A \subseteq B$ かつ $A \neq B$。$A \subseteq B$ と $B \subseteq C$ から推移律（@prp-02-01-inclusion-properties の (3)）により $A \subseteq C$ を得る。さらに $A \neq C$ を背理法で示す。もし $A = C$ と仮定すると $B \subseteq C = A$ となるから、$A \subseteq B$ とあわせて反対称律（@prp-02-01-inclusion-properties の (2)）により $A = B$ を得るが、これは $A \neq B$ に矛盾する。よって $A \neq C$ であり、$A \subsetneq C$ である。
+* (1) $A \subsetneq B$ より $A \subseteq B$ かつ $A \neq B$。$A \subseteq B$ と $B \subseteq C$ から @prp-02-01-inclusion-properties の (3) により $A \subseteq C$ を得る。さらに $A \neq C$ を背理法で示す。もし $A = C$ と仮定すると $B \subseteq C = A$ となるから、$A \subseteq B$ とあわせて @prp-02-01-inclusion-properties の (2) により $A = B$ を得るが、これは $A \neq B$ に矛盾する。よって $A \neq C$ であり、$A \subsetneq C$ である。
 * (2) (1) と同様に推移律より $A \subseteq C$。もし $A = C$ と仮定すると $C = A \subseteq B$ となり、$B \subseteq C$ とあわせて反対称律により $B = C$ となるが、$B \neq C$ に矛盾する。よって $A \neq C$ であり、$A \subsetneq C$ である。
 * (3) $B \subsetneq C$ より特に $B \subseteq C$ であるから、(1) を適用すれば直ちに $A \subsetneq C$ を得る。
 
 **問5**
 
 * (1) 任意の $n \in \mathbb{Z}$ をとり、$n$ が $12$ の倍数であると仮定する。ある $k \in \mathbb{Z}$ が存在して $n = 12k = 4(3k)$ と書け、$3k \in \mathbb{Z}$ より $n$ は $4$ の倍数である。すなわち $\forall n \in \mathbb{Z},\; (n \text{ は } 12 \text{ の倍数} \Rightarrow n \text{ は } 4 \text{ の倍数})$ が成り立つため、@prp-02-01-predicate-and-subset の (1) より $A \subseteq B$ である。さらに $4 \in B$ かつ $4 \notin A$ であるから $A \neq B$ となり、$A \subsetneq B$ を得る。
-* (2) （$\Rightarrow$）$A \subseteq \emptyset$ と仮定する。@prp-02-01-empty-set-properties の (1) より $\emptyset \subseteq A$ は常に成り立つから、反対称律（@prp-02-01-inclusion-properties の (2)）より $A = \emptyset$ である。（$\Leftarrow$）$A = \emptyset$ と仮定すると、反射律（@prp-02-01-inclusion-properties の (1)）より $A \subseteq A = \emptyset$ である。
+* (2) （$\Rightarrow$）$A \subseteq \emptyset$ と仮定する。@prp-02-01-empty-set-properties の (1) より $\emptyset \subseteq A$ は常に成り立つから、@prp-02-01-inclusion-properties の (2) より $A = \emptyset$ である。（$\Leftarrow$）$A = \emptyset$ と仮定すると、@prp-02-01-inclusion-properties の (1) より $A \subseteq A = \emptyset$ である。
 
 **問6**
 
@@ -412,6 +412,6 @@ $X$ の元は $\emptyset$、$\{\emptyset\}$、$\{1, 2\}$ の3つである。
 * $U$ はすべての集合を元として含むから、特に集合 $R$ についても $R \in U$ である。
 * 内包的記法の定義（@eq-02-01-set-builder）に $a = R$ を適用すると、
   $$R \in R \;\Leftrightarrow\; (R \in U \land R \notin R)$$
-  となる。ここで $R \in U$ は真（$T$）であるから、交換法則と同一律（@thm-01-02-basic-laws の (3)・(8)）により右辺は $R \notin R$ と同値であり、$R \in R \Leftrightarrow R \notin R$ を得る。
+  となる。ここで $R \in U$ は真（$T$）であるから、@thm-01-02-basic-laws の (3)・(8) により右辺は $R \notin R$ と同値であり、$R \in R \Leftrightarrow R \notin R$ を得る。
 * これは矛盾 $\bot$ である（@def-01-01-negation、@def-01-01-biconditional）。よって背理法（@eq-01-04-reductio）により、すべての集合を元として含む集合 $U$ は存在しない。
 :::

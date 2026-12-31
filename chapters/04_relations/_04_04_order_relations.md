@@ -73,13 +73,13 @@
 **(2)** まず $\Phi$ と $\Psi$ がそれぞれ終域に入る（well-defined である）ことを示す。
 
 * **$\Phi(R) = R \setminus \Delta_X \in \operatorname{SPO}(X)$ の検証:** 任意の $R \in \operatorname{PO}(X)$ をとる。
-  * **非反射律:** 差集合の定義（@def-02-02-difference）より $(R \setminus \Delta_X) \cap \Delta_X = \emptyset$ であるから、@thm-04-01-set-theoretic-characterization の (5) により $R \setminus \Delta_X$ は非反射的である。
+  * **非反射律:** @def-02-02-difference より $(R \setminus \Delta_X) \cap \Delta_X = \emptyset$ であるから、@thm-04-01-set-theoretic-characterization の (5) により $R \setminus \Delta_X$ は非反射的である。
   * **推移律:** 任意の $x, y, z \in X$ に対し $(x, y) \in R \setminus \Delta_X$ かつ $(y, z) \in R \setminus \Delta_X$ と仮定する。すなわち $x \mathrel{R} y \land x \neq y$ かつ $y \mathrel{R} z \land y \neq z$ である。$R$ の推移律より $x \mathrel{R} z$ が成り立つ。ここで背理法のため $x = z$ と仮定すると、$y \mathrel{R} z$ は $y \mathrel{R} x$ となるから、$x \mathrel{R} y \land y \mathrel{R} x$ に $R$ の反対称律を適用して $x = y$ を得るが、これは $x \neq y$ に矛盾する。よって $x \neq z$、すなわち $(x, z) \notin \Delta_X$ であり、$(x, z) \in R \setminus \Delta_X$ を得る。したがって $R \setminus \Delta_X$ は推移的である。
   以上より $\Phi(R) \in \operatorname{SPO}(X)$ である。
 * **$\Psi(S) = S \cup \Delta_X \in \operatorname{PO}(X)$ の検証:** 任意の $S \in \operatorname{SPO}(X)$ をとり、$R' = S \cup \Delta_X$ とおく。
   * **反射律:** $\Delta_X \subseteq S \cup \Delta_X = R'$（@prp-02-02-inclusion-and-operations の (1)）であるから、@thm-04-01-set-theoretic-characterization の (1) より $R'$ は反射的である。
   * **反対称律:** 任意の $x, y \in X$ に対し $(x, y) \in R'$ かつ $(y, x) \in R'$ と仮定する。背理法のため $x \neq y$ と仮定すると $(x, y) \notin \Delta_X$ かつ $(y, x) \notin \Delta_X$ であるから、$R' = S \cup \Delta_X$ より $(x, y) \in S$ かつ $(y, x) \in S$ を得る。しかし (1) より $S$ は非対称的（$x \mathrel{S} y \Rightarrow y \not S x$）であるから矛盾する。よって $x = y$ であり、$R'$ は反対称的である。
-  * **推移律:** 任意の $x, y, z \in X$ に対し $(x, y) \in S \cup \Delta_X$ かつ $(y, z) \in S \cup \Delta_X$ と仮定する。場合分けの原理（@thm-01-04-inference-laws の (3)）により3つの場合に分ける。
+  * **推移律:** 任意の $x, y, z \in X$ に対し $(x, y) \in S \cup \Delta_X$ かつ $(y, z) \in S \cup \Delta_X$ と仮定する。@thm-01-04-inference-laws の (3) により3つの場合に分ける。
     * $x = y$ のとき：$(x, z) = (y, z) \in S \cup \Delta_X$。
     * $y = z$ のとき：$(x, z) = (x, y) \in S \cup \Delta_X$。
     * $x \neq y$ かつ $y \neq z$ のとき：$(x, y) \in S$ かつ $(y, z) \in S$ となるから、$S$ の推移律より $(x, z) \in S \subseteq S \cup \Delta_X$。
@@ -93,9 +93,9 @@
   が成り立つ（実際、任意の $p \in X \times X$ について $p \in (R \setminus \Delta_X) \cup \Delta_X \Leftrightarrow (p \in R \land p \notin \Delta_X) \lor p \in \Delta_X \Leftrightarrow (p \in R \lor p \in \Delta_X) \land (p \notin \Delta_X \lor p \in \Delta_X) \Leftrightarrow p \in R \cup \Delta_X = R$ である）。
 * 任意の $S \in \operatorname{SPO}(X)$ に対し、非反射律より $S \cap \Delta_X = \emptyset$（@thm-04-01-set-theoretic-characterization の (5)）であるから、任意の $p \in X \times X$ について
   $$p \in (\Phi \circ \Psi)(S) \;\Leftrightarrow\; (p \in S \lor p \in \Delta_X) \land p \notin \Delta_X \;\Leftrightarrow\; p \in S \land p \notin \Delta_X \;\Leftrightarrow\; p \in S$$
-  が成り立ち（最後の同値の $\Leftarrow$ は $S \cap \Delta_X = \emptyset$ による）、外延性の原理（@def-02-01-set-equality）より $(\Phi \circ \Psi)(S) = S$ である。
+  が成り立ち（最後の同値の $\Leftarrow$ は $S \cap \Delta_X = \emptyset$ による）、@def-02-01-set-equality より $(\Phi \circ \Psi)(S) = S$ である。
 
-よって @prp-03-01-map-equality より $\Psi \circ \Phi = \mathrm{id}_{\operatorname{PO}(X)}$ かつ $\Phi \circ \Psi = \mathrm{id}_{\operatorname{SPO}(X)}$ であり、逆写像の存在と一意性の定理（@thm-03-03-inverse-existence-uniqueness）により $\Phi, \Psi$ は互いに逆写像をなす全単射である。
+よって @prp-03-01-map-equality より $\Psi \circ \Phi = \mathrm{id}_{\operatorname{PO}(X)}$ かつ $\Phi \circ \Psi = \mathrm{id}_{\operatorname{SPO}(X)}$ であり、@thm-03-03-inverse-existence-uniqueness により $\Phi, \Psi$ は互いに逆写像をなす全単射である。
 :::
 
 @prp-04-04-weak-strict-correspondence により、半順序集合 $(X, \le)$ において @eq-04-04-strict-from-weak で定まる関係 $<$ はつねに狭義半順序であり、逆に任意の狭義半順序 $<$ から $x \le y \Leftrightarrow (x < y \lor x = y)$ によって元の半順序が一意に復元される。さらに、半順序集合 $(X, \le)$ の任意の元 $x, y, z \in X$ に対し、次の混合推移律が直ちに成り立つ（背理法と反対称律による確認は容易である）：
@@ -145,14 +145,14 @@ $(X, \le_X)$ および $(Y, \le_Y)$ を半順序集合、$A \subseteq X$ を部�
 :::
 
 ::: {.proof}
-**(1)** 反射律・反対称律・推移律が制限 $\le_X\vert_A$ によって保存されることは、4.1 節の保存則（@prp-04-01-preservation-of-properties の (2)）より直ちに従う。さらに $(X, \le_X)$ が全順序集合ならば、任意の $a, b \in A$ は $A \subseteq X$ より $a, b \in X$ であるから $a \le_X b \lor b \le_X a$ を満たし、制限の定義より $a \mathrel{(\le_X\vert_A)} b \lor b \mathrel{(\le_X\vert_A)} a$ が成り立つ。よって $(A, \le_X\vert_A)$ も全順序集合である。
+**(1)** 反射律・反対称律・推移律が制限 $\le_X\vert_A$ によって保存されることは、@prp-04-01-preservation-of-properties の (2) より直ちに従う。さらに $(X, \le_X)$ が全順序集合ならば、任意の $a, b \in A$ は $A \subseteq X$ より $a, b \in X$ であるから $a \le_X b \lor b \le_X a$ を満たし、制限の定義より $a \mathrel{(\le_X\vert_A)} b \lor b \mathrel{(\le_X\vert_A)} a$ が成り立つ。よって $(A, \le_X\vert_A)$ も全順序集合である。
 
-**(2)** 反射律・反対称律・推移律が逆関係 $\ge_X = (\le_X)^{-1}$ によって保存されることは、@prp-04-01-preservation-of-properties の (1) より直ちに従う。さらに $(X, \le_X)$ が全順序集合のとき、任意の $x, y \in X$ に対し $x \le_X y \lor y \le_X x$ すなわち $y \ge_X x \lor x \ge_X y$（選言の交換法則 @thm-01-02-basic-laws の (3) より $x \ge_X y \lor y \ge_X x$）が成り立つため、$(X, \ge_X)$ も全順序集合である。
+**(2)** 反射律・反対称律・推移律が逆関係 $\ge_X = (\le_X)^{-1}$ によって保存されることは、@prp-04-01-preservation-of-properties の (1) より直ちに従う。さらに $(X, \le_X)$ が全順序集合のとき、任意の $x, y \in X$ に対し $x \le_X y \lor y \le_X x$ すなわち $y \ge_X x \lor x \ge_X y$（@thm-01-02-basic-laws の (3) より $x \ge_X y \lor y \ge_X x$）が成り立つため、$(X, \ge_X)$ も全順序集合である。
 
 **(3)** $\le_{\mathrm{prod}}$ が反射律・反対称律・推移律を満たすことを直接検証する。
 
 * **反射律:** 任意の $(x, y) \in X \times Y$ に対し、$\le_X, \le_Y$ の反射律より $x \le_X x \land y \le_Y y$ であるから $(x, y) \le_{\mathrm{prod}} (x, y)$。
-* **反対称律:** $(x_1, y_1) \le_{\mathrm{prod}} (x_2, y_2)$ かつ $(x_2, y_2) \le_{\mathrm{prod}} (x_1, y_1)$ と仮定すると、$x_1 \le_X x_2 \land x_2 \le_X x_1$ および $y_1 \le_Y y_2 \land y_2 \le_Y y_1$ を得る。$\le_X, \le_Y$ の反対称律より $x_1 = x_2$ かつ $y_1 = y_2$ であり、順序対の相等条件（@thm-02-03-ordered-pair-equality）より $(x_1, y_1) = (x_2, y_2)$ である。
+* **反対称律:** $(x_1, y_1) \le_{\mathrm{prod}} (x_2, y_2)$ かつ $(x_2, y_2) \le_{\mathrm{prod}} (x_1, y_1)$ と仮定すると、$x_1 \le_X x_2 \land x_2 \le_X x_1$ および $y_1 \le_Y y_2 \land y_2 \le_Y y_1$ を得る。$\le_X, \le_Y$ の反対称律より $x_1 = x_2$ かつ $y_1 = y_2$ であり、@thm-02-03-ordered-pair-equality より $(x_1, y_1) = (x_2, y_2)$ である。
 * **推移律:** $(x_1, y_1) \le_{\mathrm{prod}} (x_2, y_2)$ かつ $(x_2, y_2) \le_{\mathrm{prod}} (x_3, y_3)$ と仮定すると、$x_1 \le_X x_2 \land x_2 \le_X x_3$ および $y_1 \le_Y y_2 \land y_2 \le_Y y_3$ となるから、$\le_X, \le_Y$ の推移律より $x_1 \le_X x_3 \land y_1 \le_Y y_3$、すなわち $(x_1, y_1) \le_{\mathrm{prod}} (x_3, y_3)$ を得る。
 
 **(4)** まず $\le_{\mathrm{lex}}$ が半順序であることを示す。
@@ -292,7 +292,7 @@ $$a \in A \land \forall x \in A,\; (x \le a \Rightarrow x = a) \;\Longleftrighta
 
 最小元と極小元の主張も (1) の双対原理より従う。
 
-**(4)** $A$ が鎖であると仮定し、任意の $a \in A$ をとる。「最大元 $\Rightarrow$ 極大元」は (3) で（鎖の仮定なしで）既に示した。逆向き「極大元 $\Rightarrow$ 最大元」を示すため、$a \in A$ が $A$ の極大元であると仮定する。任意の $x \in A$ をとると、$A$ は鎖であるから @eq-04-04-chain より $x \le a \lor a \le x$ が成り立つ。場合分けの原理（@thm-01-04-inference-laws の (3)）を用いる。
+**(4)** $A$ が鎖であると仮定し、任意の $a \in A$ をとる。「最大元 $\Rightarrow$ 極大元」は (3) で（鎖の仮定なしで）既に示した。逆向き「極大元 $\Rightarrow$ 最大元」を示すため、$a \in A$ が $A$ の極大元であると仮定する。任意の $x \in A$ をとると、$A$ は鎖であるから @eq-04-04-chain より $x \le a \lor a \le x$ が成り立つ。@thm-01-04-inference-laws の (3) を用いる。
 
 * $x \le a$ のとき：求める不等式 $x \le a$ がそのまま成り立つ。
 * $a \le x$ のとき：$a$ の極大性（@eq-04-04-maximal）より $x = a$ を得、反射律より $x \le a$ が成り立つ。
@@ -302,7 +302,7 @@ $$a \in A \land \forall x \in A,\; (x \le a \Rightarrow x = a) \;\Longleftrighta
 **(5)** 自然数 $n \in \mathbb{N}$ に関する述語 $P(n)$ を「任意の $a_1, \dots, a_n \in X$ に対し、部分集合 $A = \{a_1, \dots, a_n\}$ は少なくとも1つの極大元をもつ」とおき、数学的帰納法（@prp-01-04-mathematical-induction）で証明する（なお $a_1, \dots, a_n$ に重複があってもそのまま成り立つ）。
 
 * **基底段階（$n = 1$）:** $A = \{a_1\}$ のとき、任意の $x \in A$ は $x = a_1$ であるから $a_1 \le x \Rightarrow x = a_1$ が成り立つ。よって $a_1$ は $A$ の極大元である。
-* **帰納段階:** $k \in \mathbb{N}$ を任意に固定し、$P(k)$ が成り立つと仮定する。任意の $a_1, \dots, a_k, a_{k+1} \in X$ に対し、$A' = \{a_1, \dots, a_k\}$ および $A = \{a_1, \dots, a_k, a_{k+1}\} = A' \cup \{a_{k+1}\}$ とおく。帰納法の仮定より、$A'$ は少なくとも1つの極大元 $m' \in A'$ をもつ。ここで排中律（@thm-01-02-basic-laws の (7)）により、$m' \le a_{k+1}$ か $m' \not\le a_{k+1}$ かで場合分けする。
+* **帰納段階:** $k \in \mathbb{N}$ を任意に固定し、$P(k)$ が成り立つと仮定する。任意の $a_1, \dots, a_k, a_{k+1} \in X$ に対し、$A' = \{a_1, \dots, a_k\}$ および $A = \{a_1, \dots, a_k, a_{k+1}\} = A' \cup \{a_{k+1}\}$ とおく。帰納法の仮定より、$A'$ は少なくとも1つの極大元 $m' \in A'$ をもつ。ここで @thm-01-02-basic-laws の (7) により、$m' \le a_{k+1}$ か $m' \not\le a_{k+1}$ かで場合分けする。
   * **場合1（$m' \le a_{k+1}$ のとき）:** $a_{k+1}$ が $A$ の極大元であることを示す。任意の $x \in A$ に対し $a_{k+1} \le x$ と仮定する。$x \in A = A' \cup \{a_{k+1}\}$ より $x = a_{k+1}$ または $x \in A'$ である。$x = a_{k+1}$ なら主張は成り立つ。$x \in A'$ のときは、$m' \le a_{k+1}$ かつ $a_{k+1} \le x$ より推移律から $m' \le x$ を得、$m'$ の $A'$ における極大性により $x = m'$ である。すると $m' \le a_{k+1}$ かつ $a_{k+1} \le x = m'$ となるから、反対称律により $a_{k+1} = m' = x$ を得る。よっていずれにせよ $x = a_{k+1}$ であり、$a_{k+1}$ は $A$ の極大元である。
   * **場合2（$m' \not\le a_{k+1}$ のとき）:** $m'$ 自身が $A$ の極大元であることを示す。任意の $x \in A$ に対し $m' \le x$ と仮定する。仮定 $m' \not\le a_{k+1}$ より $x \neq a_{k+1}$ であるから、$x \in A'$ でなければならない。したがって $m'$ の $A'$ における極大性より $x = m'$ を得る。よって $m'$ は $A$ の極大元である。
 
@@ -386,16 +386,16 @@ $$a \in A \land \forall x \in A,\; (x \le a \Rightarrow x = a) \;\Longleftrighta
 * **前半:** $m = \max A$ と仮定する。$m \in A$ かつ $\forall a \in A,\; a \le m$ より、まず $m \in \operatorname{UB}_X(A)$ である。さらに任意の $u \in \operatorname{UB}_X(A)$ をとると、$m \in A$ に対して上界条件 @eq-04-04-upper-bound を適用すれば $m \le u$ を得る。よって $m = \min(\operatorname{UB}_X(A)) = \sup A$ である。
 * **後半:** $s = \sup A$ が存在すると仮定する。（$\Rightarrow$）$s \in A$ ならば、$s \in \operatorname{UB}_X(A)$ より $\forall a \in A,\; a \le s$ であるため、定義 @eq-04-04-maximum より $s = \max A$ である。（$\Leftarrow$）$A$ が最大元 $\max A$ をもち $\max A = s$ ならば、最大元の定義より $s = \max A \in A$ である。
 
-**(3)** $A \subseteq B$ と仮定する。任意の $u \in \operatorname{UB}_X(B)$ をとると、任意の $a \in A$ は $A \subseteq B$ より $a \in B$ となるから $a \le u$ を満たす。よって $u \in \operatorname{UB}_X(A)$ であり、$\operatorname{UB}_X(B) \subseteq \operatorname{UB}_X(A)$ を得る。ここで $\sup A, \sup B$ がともに存在すれば、$\sup B \in \operatorname{UB}_X(B) \subseteq \operatorname{UB}_X(A)$ であるから、$\sup A$ の上界の中の最小性（@def-04-04-bounds-and-sup-inf の (3)-(ii)）により $\sup A \le \sup B$ を得る。下界と下限の主張は (1) の双対性より従う（逆順序 $(X, \ge)$ での上限の単調性より $\inf A \ge \inf B$、すなわち元の順序で $\inf B \le \inf A$）。
+**(3)** $A \subseteq B$ と仮定する。任意の $u \in \operatorname{UB}_X(B)$ をとると、任意の $a \in A$ は $A \subseteq B$ より $a \in B$ となるから $a \le u$ を満たす。よって $u \in \operatorname{UB}_X(A)$ であり、$\operatorname{UB}_X(B) \subseteq \operatorname{UB}_X(A)$ を得る。ここで $\sup A, \sup B$ がともに存在すれば、$\sup B \in \operatorname{UB}_X(B) \subseteq \operatorname{UB}_X(A)$ であるから、@def-04-04-bounds-and-sup-inf の (3)-(ii) により $\sup A \le \sup B$ を得る。下界と下限の主張は (1) の双対性より従う（逆順序 $(X, \ge)$ での上限の単調性より $\inf A \ge \inf B$、すなわち元の順序で $\inf B \le \inf A$）。
 
 **(4)** 任意の $x \in X$ に対し、空集合 $\emptyset$ 上の全称命題 $\forall a \in \emptyset,\; a \le x$ および $\forall a \in \emptyset,\; x \le a$ はともに空虚な真（@prp-02-01-vacuous-quantifiers の (1)）として成り立つ。よって $\operatorname{UB}_X(\emptyset) = X$ かつ $\operatorname{LB}_X(\emptyset) = X$ である。したがって、上限の定義より $\sup \emptyset = \min(\operatorname{UB}_X(\emptyset)) = \min X$（存在も一致）、下限の定義より $\inf \emptyset = \max(\operatorname{LB}_X(\emptyset)) = \max X$（存在も一致）である。
 
 **(5)** 集合族 $\mathcal{F} \subseteq \mathcal{P}(U)$ を考える（$\mathcal{F}$ 自身を添字集合とする添字付き集合族 $(A)_{A \in \mathcal{F}}$ とみなす）。
 
-* **上限 $\sup_{\mathcal{P}(U)} \mathcal{F} = \bigcup \mathcal{F}$:** まず任意の $A \in \mathcal{F}$ は $A \subseteq U$ を満たすから、2.4 節の和集合の最小性（@prp-02-04-basic-properties の (2), @eq-02-04-union-bound）より $\bigcup \mathcal{F} \subseteq U$、すなわち $\bigcup \mathcal{F} \in \mathcal{P}(U)$ である。さらに任意の $B \in \mathcal{P}(U)$ に対し、再び @eq-02-04-union-bound より
+* **上限 $\sup_{\mathcal{P}(U)} \mathcal{F} = \bigcup \mathcal{F}$:** まず任意の $A \in \mathcal{F}$ は $A \subseteq U$ を満たすから、@prp-02-04-basic-properties の (2)（@eq-02-04-union-bound）より $\bigcup \mathcal{F} \subseteq U$、すなわち $\bigcup \mathcal{F} \in \mathcal{P}(U)$ である。さらに任意の $B \in \mathcal{P}(U)$ に対し、再び @eq-02-04-union-bound より
   $$B \in \operatorname{UB}_{\mathcal{P}(U)}(\mathcal{F}) \;\Longleftrightarrow\; \bigl(\forall A \in \mathcal{F},\; A \subseteq B\bigr) \;\Longleftrightarrow\; \bigcup \mathcal{F} \subseteq B$$
   が成り立つ。特に $B = \bigcup \mathcal{F}$ で $\bigcup \mathcal{F} \in \operatorname{UB}_{\mathcal{P}(U)}(\mathcal{F})$ であり、かつ任意の上界 $B$ に対し $\bigcup \mathcal{F} \subseteq B$ となるから、$\sup_{\mathcal{P}(U)} \mathcal{F} = \bigcup \mathcal{F}$ である（$\mathcal{F} = \emptyset$ のときも $\bigcup \emptyset = \emptyset = \min \mathcal{P}(U)$ となり (4) と整合する）。
-* **下限 $\inf_{\mathcal{P}(U)} \mathcal{F} = \bigcap_{A \in \mathcal{F}} A$:** 全体集合 $U$ を固定した共通部分 $I = \bigcap_{A \in \mathcal{F}} A$（$\mathcal{F} = \emptyset$ では $I = U$）はつねに $I \subseteq U$ すなわち $I \in \mathcal{P}(U)$ を満たす。さらに任意の $B \in \mathcal{P}(U)$ に対し、2.4 節の共通部分の最大性（@prp-02-04-basic-properties の (3), @eq-02-04-intersection-bound）より
+* **下限 $\inf_{\mathcal{P}(U)} \mathcal{F} = \bigcap_{A \in \mathcal{F}} A$:** 全体集合 $U$ を固定した共通部分 $I = \bigcap_{A \in \mathcal{F}} A$（$\mathcal{F} = \emptyset$ では $I = U$）はつねに $I \subseteq U$ すなわち $I \in \mathcal{P}(U)$ を満たす。さらに任意の $B \in \mathcal{P}(U)$ に対し、@prp-02-04-basic-properties の (3)（@eq-02-04-intersection-bound）より
   $$B \in \operatorname{LB}_{\mathcal{P}(U)}(\mathcal{F}) \;\Longleftrightarrow\; \bigl(\forall A \in \mathcal{F},\; B \subseteq A\bigr) \;\Longleftrightarrow\; B \subseteq I$$
   が成り立つ（全体集合 $U$ 固定ゆえ $\mathcal{F} = \emptyset$ でも成立）。特に $B = I$ で $I \in \operatorname{LB}_{\mathcal{P}(U)}(\mathcal{F})$ であり、かつ任意の下界 $B$ に対し $B \subseteq I$ となるから、$\inf_{\mathcal{P}(U)} \mathcal{F} = I$ である（$\mathcal{F} = \emptyset$ では $I = U = \max \mathcal{P}(U)$ となり (4) と整合する）。
 :::
@@ -469,7 +469,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。最小元＝
 ::: {.proof}
 **(1)** $(X, \le)$ を整列集合とし、任意の $x, y \in X$ をとる。2元以下からなる部分集合 $A = \{x, y\} \subseteq X$ は $x \in A$ ゆえ空でない（$A \neq \emptyset$）。したがって整列性 @eq-04-04-well-ordered により $A$ は最小元 $m \in \{x, y\}$ をもつ。$m = x$ のとき $y \in A$ に対し $x = m \le y$ が成り立ち、$m = y$ のとき $x \in A$ に対し $y = m \le x$ が成り立つ。よっていずれにせよ $x \le y \lor y \le x$ であり、$(X, \le)$ は全順序集合である。
 
-**(2)** $(X, \le)$ を整列集合、$B \subseteq X$ を任意の部分集合とする。@prp-04-04-induced-dual-product-orders の (1) より $(B, \le\vert_B)$ は半順序集合である。ここで $B$ の任意の空でない部分集合 $A \subseteq B$（$A \neq \emptyset$）をとると、包含関係の推移律（@prp-02-01-inclusion-properties の (3)）より $A \subseteq X$ でもある。$(X, \le)$ の整列性より $A$ は $(X, \le)$ における最小元 $m \in A$（$\forall a \in A,\; m \le a$）をもつ。$m \in A \subseteq B$ かつすべての $a \in A \subseteq B$ について $m \mathrel{(\le\vert_B)} a$ であるから、$m$ は $(B, \le\vert_B)$ における $A$ の最小元である。よって $(B, \le\vert_B)$ は整列集合である。
+**(2)** $(X, \le)$ を整列集合、$B \subseteq X$ を任意の部分集合とする。@prp-04-04-induced-dual-product-orders の (1) より $(B, \le\vert_B)$ は半順序集合である。ここで $B$ の任意の空でない部分集合 $A \subseteq B$（$A \neq \emptyset$）をとると、@prp-02-01-inclusion-properties の (3) より $A \subseteq X$ でもある。$(X, \le)$ の整列性より $A$ は $(X, \le)$ における最小元 $m \in A$（$\forall a \in A,\; m \le a$）をもつ。$m \in A \subseteq B$ かつすべての $a \in A \subseteq B$ について $m \mathrel{(\le\vert_B)} a$ であるから、$m$ は $(B, \le\vert_B)$ における $A$ の最小元である。よって $(B, \le\vert_B)$ は整列集合である。
 
 **(3)** $X = \emptyset$ のとき、空でない部分集合 $A \subseteq \emptyset$ は存在しないため @eq-04-04-well-ordered は空虚な真として成り立つ。次に $X = \{x_1, \dots, x_n\}$（$n \in \mathbb{N}$）が有限全順序集合のとき、任意の空でない部分集合 $A \subseteq X$ も $k$ 個（$1 \le k \le n$）の元からなる有限な全順序部分集合である（実際、$x_1, \dots, x_n$ のうち $A$ に属するものだけを順に抜き出せば有限列で列挙できる）。したがって @thm-04-04-max-and-maximal-properties の (5) により $A$ は必ず最小元 $\min A$ をもつ。よって $(X, \le)$ は整列集合である。
 :::
@@ -488,7 +488,7 @@ $$\Bigl(\forall y \in X,\; (y < x \Rightarrow y \in A)\Bigr) \;\Longrightarrow\;
 
 $(X, \le)$ は整列集合であるから、空でない部分集合 $B = X \setminus A$ は最小元 $m = \min B \in B$ をもつ。ここで任意の $y \in X$ をとり、$y < m$ と仮定する。もし $y \in B$ ならば $m = \min B$ より $m \le y$ となり $y < m$（すなわち $y \le m \land y \neq m$）と反対称律から矛盾が生じる。よって $y \notin B = X \setminus A$、すなわち $y \in A$ である。
 
-したがって $m \in X$ に対して前件 $\forall y \in X,\; (y < m \Rightarrow y \in A)$ が真となるから、仮定 @eq-04-04-transfinite-step と肯定前件（@thm-01-04-inference-laws の (1)）により **$m \in A$** を得る。しかしこれは $m \in B = X \setminus A$（すなわち $m \notin A$）に矛盾する。ゆえに背理法により $A = X$ である。
+したがって $m \in X$ に対して前件 $\forall y \in X,\; (y < m \Rightarrow y \in A)$ が真となるから、仮定 @eq-04-04-transfinite-step と @thm-01-04-inference-laws の (1) により **$m \in A$** を得る。しかしこれは $m \in B = X \setminus A$（すなわち $m \notin A$）に矛盾する。ゆえに背理法により $A = X$ である。
 :::
 
 ::: {.callout-note}
@@ -510,7 +510,7 @@ $(X, \le)$ は整列集合であるから、空でない部分集合 $B = X \set
 ::: {.proof}
 (1) $\Rightarrow$ (2) $\Rightarrow$ (3) $\Rightarrow$ (1) の循環で同値性を示す。なお本書では (1) を自然数 $\mathbb{N}$ の基本原理として採用しているため、これにより (2)・(3) の成立も保証される。
 
-* **【(1) $\Rightarrow$ (2)】** 1.4 節の @thm-01-04-strong-induction の証明そのものである。
+* **【(1) $\Rightarrow$ (2)】** @thm-01-04-strong-induction の証明そのものである。
 * **【(2) $\Rightarrow$ (3)】** 累積帰納法の原理 (2) を仮定する。任意の空でない部分集合 $S \subseteq \mathbb{N}$（$S \neq \emptyset$）をとり、背理法のため「$S$ は最小元をもたない」と仮定する。$\mathbb{N}$ 上の述語 $P(n)$ を
   $$P(n) \;\colon\; n \notin S$$
   と定め、(2) を適用する。

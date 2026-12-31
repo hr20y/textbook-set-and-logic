@@ -15,7 +15,7 @@
 * `scripts/**`（図表生成スクリプト、および `scripts/preview.cmd`, `scripts/standalone.cmd`, `scripts/standalone.py`, `scripts/standalone_reader.html`, `scripts/validate.py` の実装・保守）
 * `_book/**`（`quarto render` による通常のビルド成果物・Git管理外）
 * `scripts/standalone_files/**`（配布用の自己完結型HTML出力先・Git管理外）
-* `scripts/standalone_cache/**`（MathJax 等の依存ファイルおよび直前配布版のキャッシュ・Git管理外）
+* `scripts/standalone_cache/**`（MathJax 等の依存ファイル、直前配布版、他書参照用索引 `book-index.json`・Git管理外）
 
 ### 編集を禁止するパス（読み取り専用）
 * `chapters/**/*.md`
@@ -67,6 +67,7 @@
    * すべての `FIGURE_SPEC` の `output` パスにファイルが存在し、直前の画像リンク先と一致していること。
 2. **相互参照の解決チェック**
    * 本文中の `@def-...`, `@thm-...`, `@prp-...`, `@lem-...`, `@cor-...`, `@exm-...`, `@fig-...`, `@tbl-...`, `@eq-...` が、いずれかのファイルに定義された対応ID（`#def-...` 等）に解決できること。
+   * 本文および `MASTER_INDEX.md` の他書参照 `[xref:書籍ID:項目ID]` は、`scripts/validate.py` で書式、登録済みの別書籍であること、索引の鮮度、項目の実在を検証する。索引だけに記載した出典は HTML のリンク件数に含めない。
 3. **ID の重複チェック**
    * リポジトリ全体で `#def-...`, `#thm-...`, `#fig-...` 等のラベルIDが重複していないこと。
 4. **Markdown / 数式 / Quarto Div 構文チェック**
@@ -82,10 +83,10 @@
 ---
 
 ### Step 3: Quarto HTML ビルド（および配布用自己完結型 HTML 生成）
-1. リポジトリルートで `quarto render` を実行する。
+1. 通常版だけを生成する場合は、リポジトリルートで `scripts/xref.lua` を適用する。PowerShell では `quarto render --lua-filter="$((Resolve-Path -LiteralPath 'scripts/xref.lua').Path)"` を実行する。他書参照があり `python` で Python 3.10 以上を起動できない場合は、事前に `$env:BOOK_PYTHON` に使用する Python の実行ファイルの絶対パスを設定する。フィルターを省くと他書参照の変換とポップアップの組み込みが行われない。
 2. 終了コードが `0` であり、`_book/index.html` が生成されていることを確認する。
 3. エラーが発生した場合は、Quarto の標準エラー出力から原因ファイルとエラー内容を特定する。
-4. 配布用の自己完結型 HTML 生成が依頼された場合（またはユーザーによる配布版生成時）は、セクション3の仕様に従い `scripts/standalone.py`（Windows からの一括実行は `scripts/standalone.cmd`）で全章の生成および検証を行う。
+4. 配布版または他書参照用索引の生成時は、セクション3に従い `.\scripts\standalone.cmd`（フォルダを開かない場合は `--no-open`）を実行する。手順1の通常ビルドも内部で行うため別途実行する必要はない。既存の配布版に対する他書参照の更新確認は `GUIDELINE.md` §7.2 の順序に従う。
 
 ---
 
@@ -117,15 +118,15 @@
 ## 3. 執筆中プレビューおよび自己完結型 HTML 配布の運用仕様
 
 ### 執筆中のプレビュー
-* `scripts/preview.cmd` をダブルクリックすることで Quarto Preview を起動できる。
+* `scripts/preview.cmd` をダブルクリックすると `scripts/xref.lua` を適用した Quarto Preview が起動する。
 
 ### 配布用 HTML の一括生成
 * `scripts/standalone.cmd` をダブルクリックすることで、以下の処理を一括実行できる。
   1. 実行環境の確認（Python 3.10 以上・Quarto CLI）
   2. 機械的整合性チェック（`scripts/validate.py`）
-  3. 通常の `quarto render`（`_book/` 出力）
+  3. `scripts/xref.lua` を適用した `quarto render`（`_book/` 出力）
   4. `_quarto.yml` に登録済みの全章の自己完結型 HTML 生成（`scripts/standalone.py` / `scripts/standalone_reader.html`）
-  5. 生成結果の検証
+  5. 生成結果の検証と配布版の更新。書籍ID登録済みの場合は他書参照用索引も更新
   6. エクスプローラーで配布先（`scripts/standalone_files/配布用/`）を開く
 
 ### 生成対象・ファイル名・章の追加
@@ -136,11 +137,12 @@
 ### 配布用ファイルとキャッシュの管理
 * `_book/` は通常の Quarto ビルド成果物とする。
 * `scripts/standalone_files/配布用/` を正式な配布先とし、**自動生成した HTML 以外のファイルを置かない**。
-* `scripts/standalone_cache/` は依存ファイル（MathJax 等）や直前の配布版などを保存するキャッシュとする。
+* `scripts/book-id.txt` は書籍ごとに `.\scripts\lookup.cmd --register <書籍ID>` で初回登録し、Git 管理対象とする。テンプレートには書籍IDを登録しない。
+* `scripts/standalone_cache/` は依存ファイル（MathJax 等）、直前の配布版、他書参照用索引（`book-index.json`）を保存するキャッシュとする。
 * 配布版の入れ替えは、全章の生成および検証がすべて成功した後にのみ行う。
 * 数式を含む章の初回生成時には MathJax 3.2.2 を取得し、以降は `scripts/standalone_cache/` のキャッシュを再利用する。閲覧者には Python や Quarto のインストールは不要である。
 
 ### 自己完結型 HTML の制約
 * 自己完結型 HTML は **1章1ファイル** とし、検索対象は章内に限定する。
-* 章をまたぐ相互参照については、参照先の章番号・章名や取得可能な見出し等を表示する。別章の本文を参照するには該当章の HTML も必要になる。
+* 他章・他書の定義、定理、命題、補題、系、例、式、図、表は、直接参照した項目の抜粋を埋め込んでポップアップ表示する。章をまたぐ見出し等へのリンクは章名や見出しを表示する。前後の本文全体を読むには参照先の HTML が必要になる。
 * 外部サービスに依存するコンテンツや特殊なウィジェットを追加する場合は、単体配布への対応可否を事前に確認する。

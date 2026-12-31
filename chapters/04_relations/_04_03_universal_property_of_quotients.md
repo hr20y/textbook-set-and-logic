@@ -51,9 +51,9 @@ $\pi_R$ が @def-03-01-map の写像条件（@eq-03-01-map-condition）を満た
 ::: {.proof}
 **(1)** 任意の $C \in X / R$ をとる。商集合の定義（@eq-04-02-quotient-set）より、ある $x \in X$ が存在して $C = [x]_R = \pi_R(x)$ を満たす。よって @def-03-03-injective-surjective-bijective の (2) より $\pi_R$ は全射である（$X = \emptyset$ のときは $X / R = \emptyset$ 上の全称命題として空虚な真となる）。
 
-**(2)** まず $R_{\pi_R} = R$ を示す。$R_{\pi_R}$ と $R$ はともに $X \times X$ の部分集合である。任意の $(x, y) \in X \times X$ に対し、核同値関係の定義（@eq-04-02-kernel-relation）、標準射影の定義（@eq-04-03-canonical-projection）、および同値類の基本定理（@thm-04-02-equivalence-class-properties の (2)）より、
+**(2)** まず $R_{\pi_R} = R$ を示す。$R_{\pi_R}$ と $R$ はともに $X \times X$ の部分集合である。任意の $(x, y) \in X \times X$ に対し、核同値関係の定義（@eq-04-02-kernel-relation）、標準射影の定義（@eq-04-03-canonical-projection）、および @thm-04-02-equivalence-class-properties の (2) より、
 $$(x, y) \in R_{\pi_R} \;\Longleftrightarrow\; \pi_R(x) = \pi_R(y) \;\Longleftrightarrow\; [x]_R = [y]_R \;\Longleftrightarrow\; x \mathrel{R} y \;\Longleftrightarrow\; (x, y) \in R$$
-が成り立つ。よって外延性の原理（@def-02-01-set-equality）より $R_{\pi_R} = R$ を得る。
+が成り立つ。よって @def-02-01-set-equality より $R_{\pi_R} = R$ を得る。
 
 次に、任意の $x \in X$ に対し、@cor-04-02-quotient-is-partition の (2)（@eq-04-02-kernel-fiber）を $\pi_R$ に適用し $R_{\pi_R} = R$ を用いると、
 $$\pi_R^{-1}\bigl(\{[x]_R\}\bigr) = \pi_R^{-1}\bigl(\{\pi_R(x)\}\bigr) = [x]_{R_{\pi_R}} = [x]_R$$
@@ -61,10 +61,10 @@ $$\pi_R^{-1}\bigl(\{[x]_R\}\bigr) = \pi_R^{-1}\bigl(\{\pi_R(x)\}\bigr) = [x]_{R_
 
 **(3)** (1) より $\pi_R$ はつねに全射であるから、「$\pi_R$ が単射」と「$\pi_R$ が全単射」は同値である。次に「$\pi_R$ が単射 $\Leftrightarrow R = \Delta_X$」を示す。
 
-* **（$\Rightarrow$）:** $\pi_R$ が単射であると仮定する。$R \in \operatorname{Eq}(X)$ ゆえ反射律（@prp-04-02-equivalence-basic-constructions の (1)）より $\Delta_X \subseteq R$ はつねに成り立つ。逆に任意の $(x, y) \in R$ をとると、(2) より $(x, y) \in R_{\pi_R}$ すなわち $\pi_R(x) = \pi_R(y)$ であるから、$\pi_R$ の単射性により $x = y$、よって $(x, y) \in \Delta_X$ を得る。したがって $R \subseteq \Delta_X$ であり、反対称律（@prp-02-01-inclusion-properties の (2)）より $R = \Delta_X$ である。
+* **（$\Rightarrow$）:** $\pi_R$ が単射であると仮定する。$R \in \operatorname{Eq}(X)$ ゆえ @prp-04-02-equivalence-basic-constructions の (1) より $\Delta_X \subseteq R$ はつねに成り立つ。逆に任意の $(x, y) \in R$ をとると、(2) より $(x, y) \in R_{\pi_R}$ すなわち $\pi_R(x) = \pi_R(y)$ であるから、$\pi_R$ の単射性により $x = y$、よって $(x, y) \in \Delta_X$ を得る。したがって $R \subseteq \Delta_X$ であり、@prp-02-01-inclusion-properties の (2) より $R = \Delta_X$ である。
 * **（$\Leftarrow$）:** $R = \Delta_X$ と仮定する。任意の $x, y \in X$ が $\pi_R(x) = \pi_R(y)$ を満たすとすると、(2) より $(x, y) \in R_{\pi_R} = R = \Delta_X$ であるから $x = y$ を得る。よって $\pi_R$ は単射である。
 
-**(4)** まず前半を示す。商集合の分割性（@cor-04-02-quotient-is-partition の (1)）と分割の定義（@def-04-02-partition）により、$\emptyset \notin X / R$ かつ $\bigcup (X / R) = X$ である。したがって、$X / R$ の選択関数とは写像 $s: X / R \to X$ であって $\forall C \in X / R,\; s(C) \in C$ を満たすものである（@def-03-04-choice-function の (1)）。ここで任意の写像 $s: X / R \to X$ に対し、(2) の $\pi_R^{-1}(\{C\}) = C$ を @prp-03-04-choice-function-and-sections の (3)（@eq-03-04-right-inverses-as-product）に適用すれば（あるいは各 $C \in X / R$ について $\pi_R(s(C)) = C \Leftrightarrow s(C) \in \pi_R^{-1}(\{C\}) = C$ を直接確認すれば）、
+**(4)** まず前半を示す。@cor-04-02-quotient-is-partition の (1) と @def-04-02-partition により、$\emptyset \notin X / R$ かつ $\bigcup (X / R) = X$ である。したがって、$X / R$ の選択関数とは写像 $s: X / R \to X$ であって $\forall C \in X / R,\; s(C) \in C$ を満たすものである（@def-03-04-choice-function の (1)）。ここで任意の写像 $s: X / R \to X$ に対し、(2) の $\pi_R^{-1}(\{C\}) = C$ を @prp-03-04-choice-function-and-sections の (3)（@eq-03-04-right-inverses-as-product）に適用すれば（あるいは各 $C \in X / R$ について $\pi_R(s(C)) = C \Leftrightarrow s(C) \in \pi_R^{-1}(\{C\}) = C$ を直接確認すれば）、
 $$\pi_R \circ s = \mathrm{id}_{X / R} \;\Longleftrightarrow\; \forall C \in X / R,\; \pi_R\bigl(s(C)\bigr) = C \;\Longleftrightarrow\; \forall C \in X / R,\; s(C) \in C$$
 が成り立つ。よって $s$ が $\pi_R$ の右逆写像であることと、$s$ が $X / R$ の選択関数であることは同値である。
 
@@ -116,9 +116,9 @@ $$\pi_R \circ s = \mathrm{id}_{X / R} \;\Longleftrightarrow\; \forall C \in X / 
 :::
 
 ::: {.proof}
-まず条件 (1) における $R \subseteq R_f$ との同値性を確認しておく。任意の $(x_1, x_2) \in X \times X$ に対し $(x_1, x_2) \in R_f \Leftrightarrow f(x_1) = f(x_2)$（@eq-04-02-kernel-relation）であるから、部分集合の定義（@def-02-01-subset）より $R \subseteq R_f$ は @eq-04-03-compatibility と完全に同値である。
+まず条件 (1) における $R \subseteq R_f$ との同値性を確認しておく。任意の $(x_1, x_2) \in X \times X$ に対し $(x_1, x_2) \in R_f \Leftrightarrow f(x_1) = f(x_2)$（@eq-04-02-kernel-relation）であるから、@def-02-01-subset より $R \subseteq R_f$ は @eq-04-03-compatibility と完全に同値である。
 
-**【(2) $\Rightarrow$ (1)】** $\bar{f} \circ \pi_R = f$ を満たす写像 $\bar{f}: X / R \to Y$ が存在すると仮定する。任意の $x_1, x_2 \in X$ に対し $x_1 \mathrel{R} x_2$ と仮定すると、同値類の基本定理（@thm-04-02-equivalence-class-properties の (2)）より $[x_1]_R = [x_2]_R$、すなわち $\pi_R(x_1) = \pi_R(x_2)$ である。写像 $\bar{f}$ の一価性（@def-03-01-map）と @eq-04-03-induced-map を用いれば、
+**【(2) $\Rightarrow$ (1)】** $\bar{f} \circ \pi_R = f$ を満たす写像 $\bar{f}: X / R \to Y$ が存在すると仮定する。任意の $x_1, x_2 \in X$ に対し $x_1 \mathrel{R} x_2$ と仮定すると、@thm-04-02-equivalence-class-properties の (2) より $[x_1]_R = [x_2]_R$、すなわち $\pi_R(x_1) = \pi_R(x_2)$ である。写像 $\bar{f}$ の一価性（@def-03-01-map）と @eq-04-03-induced-map を用いれば、
 $$f(x_1) = (\bar{f} \circ \pi_R)(x_1) = \bar{f}\bigl(\pi_R(x_1)\bigr) = \bar{f}\bigl(\pi_R(x_2)\bigr) = (\bar{f} \circ \pi_R)(x_2) = f(x_2)$$
 を得る。よって @eq-04-03-compatibility が成り立つ（$X = \emptyset$ のときは空虚な真として成り立つ）。
 
@@ -131,7 +131,7 @@ $$f(x_1) = (\bar{f} \circ \pi_R)(x_1) = \bar{f}\bigl(\pi_R(x_1)\bigr) = \bar{f}\
   * **一価性:** 任意の $C \in X / R$ と任意の $y_1, y_2 \in Y$ に対し、$(C, y_1) \in G$ かつ $(C, y_2) \in G$ と仮定する。$G$ の定義より、ある $x_1, x_2 \in X$ が存在して
     $$C = [x_1]_R \;\land\; y_1 = f(x_1), \qquad C = [x_2]_R \;\land\; y_2 = f(x_2)$$
     が成り立つ。すると $[x_1]_R = C = [x_2]_R$ であるから、@thm-04-02-equivalence-class-properties の (2) より $x_1 \mathrel{R} x_2$ を得る。したがって仮定 @eq-04-03-compatibility により $f(x_1) = f(x_2)$、すなわち $y_1 = y_2$ である。
-  以上より $\bar{f}: X / R \to Y$ は well-defined な写像である。さらに任意の $x \in X$ に対し、$([x]_R, f(x)) \in G$ であるから @eq-03-01-graph-value より $\bar{f}([x]_R) = f(x)$ であり、合成写像の値（@eq-03-03-composition-value）より $(\bar{f} \circ \pi_R)(x) = \bar{f}(\pi_R(x)) = \bar{f}([x]_R) = f(x)$ が成り立つ。$\bar{f} \circ \pi_R$ と $f$ はともに定義域が $X$・終域が $Y$ であるから、写像の相等条件（@prp-03-01-map-equality）により $\bar{f} \circ \pi_R = f$ を得る。
+  以上より $\bar{f}: X / R \to Y$ は well-defined な写像である。さらに任意の $x \in X$ に対し、$([x]_R, f(x)) \in G$ であるから @eq-03-01-graph-value より $\bar{f}([x]_R) = f(x)$ であり、合成写像の値（@eq-03-03-composition-value）より $(\bar{f} \circ \pi_R)(x) = \bar{f}(\pi_R(x)) = \bar{f}([x]_R) = f(x)$ が成り立つ。$\bar{f} \circ \pi_R$ と $f$ はともに定義域が $X$・終域が $Y$ であるから、@prp-03-01-map-equality により $\bar{f} \circ \pi_R = f$ を得る。
 * **一意性:** 写像 $\bar{f}_1, \bar{f}_2: X / R \to Y$ がともに $\bar{f}_1 \circ \pi_R = f$ および $\bar{f}_2 \circ \pi_R = f$ を満たすと仮定する。任意の $C \in X / R$ をとると、$\pi_R$ の全射性（@prp-04-03-canonical-projection-properties の (1)）よりある $x \in X$ が存在して $C = \pi_R(x)$ である。したがって
   $$\bar{f}_1(C) = \bar{f}_1\bigl(\pi_R(x)\bigr) = (\bar{f}_1 \circ \pi_R)(x) = f(x) = (\bar{f}_2 \circ \pi_R)(x) = \bar{f}_2\bigl(\pi_R(x)\bigr) = \bar{f}_2(C)$$
   が成り立つ。$C \in X / R$ は任意であり定義域・終域も一致するため、@prp-03-01-map-equality により $\bar{f}_1 = \bar{f}_2$ である。
@@ -146,9 +146,9 @@ y \in \operatorname{Im}(\bar{f})
 &\;\Longleftrightarrow\; \exists x \in X,\; y = f(x) \\
 &\;\Longleftrightarrow\; y \in \operatorname{Im}(f)
 \end{aligned}$$
-が成り立つ。よって外延性の原理（@def-02-01-set-equality）より $\operatorname{Im}(\bar{f}) = \operatorname{Im}(f)$ である（なお、@prp-03-03-composition-image-preimage の (1) と $\pi_R$ の全射性を用いて $\operatorname{Im}(f) = (\bar{f} \circ \pi_R)(X) = \bar{f}(\pi_R(X)) = \bar{f}(X / R) = \operatorname{Im}(\bar{f})$ と導くこともできる）。さらに、全射の値域による特徴づけ（@prp-03-03-fiber-characterization の (2)）より、$\bar{f}$ が全射 $\Leftrightarrow \operatorname{Im}(\bar{f}) = Y \Leftrightarrow \operatorname{Im}(f) = Y \Leftrightarrow f$ が全射である。
+が成り立つ。よって @def-02-01-set-equality より $\operatorname{Im}(\bar{f}) = \operatorname{Im}(f)$ である（なお、@prp-03-03-composition-image-preimage の (1) と $\pi_R$ の全射性を用いて $\operatorname{Im}(f) = (\bar{f} \circ \pi_R)(X) = \bar{f}(\pi_R(X)) = \bar{f}(X / R) = \operatorname{Im}(\bar{f})$ と導くこともできる）。さらに、@prp-03-03-fiber-characterization の (2) より、$\bar{f}$ が全射 $\Leftrightarrow \operatorname{Im}(\bar{f}) = Y \Leftrightarrow \operatorname{Im}(f) = Y \Leftrightarrow f$ が全射である。
 
-**(b)** まず、条件 (1) より既に $R \subseteq R_f$ が成り立っているため、包含関係の反対称律（@prp-02-01-inclusion-properties の (2)）により
+**(b)** まず、条件 (1) より既に $R \subseteq R_f$ が成り立っているため、@prp-02-01-inclusion-properties の (2) により
 $$R = R_f \;\Longleftrightarrow\; R_f \subseteq R \;\Longleftrightarrow\; \forall x_1, x_2 \in X,\; \bigl(f(x_1) = f(x_2) \Rightarrow x_1 \mathrel{R} x_2\bigr)$$
 が成り立つ。よって「$\bar{f}$ が単射 $\Leftrightarrow R_f \subseteq R$」を示せば十分である。
 
@@ -191,11 +191,11 @@ $$R = R_f \;\Longleftrightarrow\; R_f \subseteq R \;\Longleftrightarrow\; \foral
 :::
 
 ::: {.proof}
-**(1)** 任意の $g \in Y^{X / R}$ に対し、$f = g \circ \pi_R \in Y^X$ とおくと、@thm-04-03-universal-property-of-quotient の (2) $\Rightarrow$ (1) より $R \subseteq R_f$、すなわち $g \circ \pi_R \in \operatorname{Map}_R(X, Y)$ である。よって $\Phi: Y^{X / R} \to \operatorname{Map}_R(X, Y)$ は well-defined な写像である。ここで任意の $f \in \operatorname{Map}_R(X, Y)$ をとると $R \subseteq R_f$ であるから、@thm-04-03-universal-property-of-quotient により $\Phi(g) = g \circ \pi_R = f$ を満たす $g \in Y^{X / R}$ が**ただ一つ**存在する。したがって一意存在による全単射の特徴づけ（@prp-03-03-fiber-characterization の (3)）により、$\Phi$ は全単射である。
+**(1)** 任意の $g \in Y^{X / R}$ に対し、$f = g \circ \pi_R \in Y^X$ とおくと、@thm-04-03-universal-property-of-quotient の (2) $\Rightarrow$ (1) より $R \subseteq R_f$、すなわち $g \circ \pi_R \in \operatorname{Map}_R(X, Y)$ である。よって $\Phi: Y^{X / R} \to \operatorname{Map}_R(X, Y)$ は well-defined な写像である。ここで任意の $f \in \operatorname{Map}_R(X, Y)$ をとると $R \subseteq R_f$ であるから、@thm-04-03-universal-property-of-quotient により $\Phi(g) = g \circ \pi_R = f$ を満たす $g \in Y^{X / R}$ が**ただ一つ**存在する。したがって @prp-03-03-fiber-characterization の (3) により、$\Phi$ は全単射である。
 
 **(2)** 合成写像 $h = \pi_S \circ f: X \to Y / S$ を考える。任意の $(x_1, x_2) \in X \times X$ に対し、@eq-04-02-kernel-relation および @thm-04-02-equivalence-class-properties の (2) より、
 $$(x_1, x_2) \in R_h \;\Longleftrightarrow\; \pi_S\bigl(f(x_1)\bigr) = \pi_S\bigl(f(x_2)\bigr) \;\Longleftrightarrow\; \bigl[f(x_1)\bigr]_S = \bigl[f(x_2)\bigr]_S \;\Longleftrightarrow\; f(x_1) \mathrel{S} f(x_2) \;\Longleftrightarrow\; (x_1, x_2) \in f^*(S)$$
-であるから、$R_h = f^*(S)$ である。したがって、@thm-04-03-universal-property-of-quotient を写像 $h: X \to Y / S$ に適用すれば、条件 (a)（$R \subseteq f^*(S) = R_h$）と条件 (b)（$\bar{f} \circ \pi_R = h = \pi_S \circ f$ を満たす写像 $\bar{f}: X / R \to Y / S$ の存在）の同値性、および条件 (a) のもとでの $\bar{f}$ の一意存在が直ちに従う。さらに、@thm-04-03-universal-property-of-quotient の (b) より $\bar{f}$ が単射 $\Leftrightarrow R = R_h = f^*(S)$ である。また $f$ が全射であれば、$\pi_S$ も全射（@prp-04-03-canonical-projection-properties の (1)）であるから合成写像の全射性（@thm-03-03-composition-inj-surj の (2)）より $h = \pi_S \circ f$ は全射となり、@thm-04-03-universal-property-of-quotient の (a) により $\bar{f}$ も全射である。
+であるから、$R_h = f^*(S)$ である。したがって、@thm-04-03-universal-property-of-quotient を写像 $h: X \to Y / S$ に適用すれば、条件 (a)（$R \subseteq f^*(S) = R_h$）と条件 (b)（$\bar{f} \circ \pi_R = h = \pi_S \circ f$ を満たす写像 $\bar{f}: X / R \to Y / S$ の存在）の同値性、および条件 (a) のもとでの $\bar{f}$ の一意存在が直ちに従う。さらに、@thm-04-03-universal-property-of-quotient の (b) より $\bar{f}$ が単射 $\Leftrightarrow R = R_h = f^*(S)$ である。また $f$ が全射であれば、$\pi_S$ も全射（@prp-04-03-canonical-projection-properties の (1)）であるから @thm-03-03-composition-inj-surj の (2) より $h = \pi_S \circ f$ は全射となり、@thm-04-03-universal-property-of-quotient の (a) により $\bar{f}$ も全射である。
 
 **(3)** (2) において $Y = X,\; R = R_1,\; S = R_2,\; f = \mathrm{id}_X: X \to X$ とおく。このとき $\mathrm{id}_X^*(R_2) = R_2$ であり、仮定より $R_1 \subseteq R_2 = \mathrm{id}_X^*(R_2)$ が成り立つ。また恒等写像 $\mathrm{id}_X$ は全射であるから、(2) により $p \circ \pi_{R_1} = \pi_{R_2} \circ \mathrm{id}_X = \pi_{R_2}$ を満たす写像 $p: X / R_1 \to X / R_2$ がただ一つ存在し、$p$ は全射である。
 
@@ -205,11 +205,11 @@ $$h \circ \pi_R = q$$
 $$k \circ q = \pi_R$$
 を満たす写像 $k: Q \to X / R$ がただ一つ存在する。
 
-いま、合成写像 $k \circ h: X / R \to X / R$ に対して結合法則と単位律（@prp-03-03-composition-basic の (2)・(3)）を用いると、
+いま、合成写像 $k \circ h: X / R \to X / R$ に対して @prp-03-03-composition-basic の (2)・(3) を用いると、
 $$(k \circ h) \circ \pi_R = k \circ (h \circ \pi_R) = k \circ q = \pi_R = \mathrm{id}_{X / R} \circ \pi_R$$
 が成り立つ。すなわち $k \circ h$ と $\mathrm{id}_{X / R}$ はともに $X / R \to X / R$ の写像であって $\bar{g} \circ \pi_R = \pi_R$ を満たすから、@thm-04-03-universal-property-of-quotient の一意性により **$k \circ h = \mathrm{id}_{X / R}$** を得る。まったく同様に、合成写像 $h \circ k: Q \to Q$ に対しても
 $$(h \circ k) \circ q = h \circ (k \circ q) = h \circ \pi_R = q = \mathrm{id}_Q \circ q$$
-が成り立つから、$q$ のもつ条件 (ii) の一意性（$Z = Q,\; f = q$ に適用）により **$h \circ k = \mathrm{id}_Q$** を得る。したがって $k$ は $h$ の逆写像であり、逆写像の存在と一意性の定理（@thm-03-03-inverse-existence-uniqueness）により $h: X / R \to Q$ は全単射である。
+が成り立つから、$q$ のもつ条件 (ii) の一意性（$Z = Q,\; f = q$ に適用）により **$h \circ k = \mathrm{id}_Q$** を得る。したがって $k$ は $h$ の逆写像であり、@thm-03-03-inverse-existence-uniqueness により $h: X / R \to Q$ は全単射である。
 :::
 
 ::: {.callout-note}
@@ -307,14 +307,14 @@ $$\tilde{f}\bigl([x]_{R_f}\bigr) = f(x)$$ {#eq-04-03-canonical-bijection}
 * **$R_{f_0} = R_f$:** 任意の $x_1, x_2 \in X$ に対し、$f_0(x_1) = f_0(x_2) \Leftrightarrow f(x_1) = f(x_2)$ であるから $R_{f_0} = R_f$ である。
 * **$\iota \circ f_0 = f$:** $\iota \circ f_0$ と $f$ はともに定義域が $X$・終域が $Y$ であり、任意の $x \in X$ に対し $(\iota \circ f_0)(x) = \iota(f_0(x)) = f_0(x) = f(x)$ であるから、@prp-03-01-map-equality より $\iota \circ f_0 = f$ である。
 
-ここで、商集合の普遍性（@thm-04-03-universal-property-of-quotient）を同値関係 $R = R_f$ および写像 $f_0: X \to \operatorname{Im}(f)$ に適用する。$R_f = R_{f_0}$（特に $R_f \subseteq R_{f_0}$）であるから、
+ここで、@thm-04-03-universal-property-of-quotient を同値関係 $R = R_f$ および写像 $f_0: X \to \operatorname{Im}(f)$ に適用する。$R_f = R_{f_0}$（特に $R_f \subseteq R_{f_0}$）であるから、
 $$\tilde{f} \circ \pi_{R_f} = f_0 \qquad \bigl(\text{すなわち } \forall x \in X,\; \tilde{f}\bigl([x]_{R_f}\bigr) = f_0(x) = f(x)\bigr)$$
 を満たす写像 $\tilde{f}: X / R_f \to \operatorname{Im}(f)$ が**ただ一つ**存在する。さらに、各項目を確かめよう。
 
 1. **$\pi_{R_f}$ の全射性:** @prp-04-03-canonical-projection-properties の (1) より直ちに従う。
 2. **$\tilde{f}$ の全単射性:** $f_0$ は全射かつ $R_f = R_{f_0}$ であるから、@thm-04-03-universal-property-of-quotient の (c) より $\tilde{f}$ は全単射である。
-3. **$\iota$ の単射性:** 任意の $y_1, y_2 \in \operatorname{Im}(f)$ に対し $\iota(y_1) = \iota(y_2)$ と仮定すると、包含写像の定義（@def-03-01-basic-maps の (2)）より $y_1 = \iota(y_1) = \iota(y_2) = y_2$ を得る。よって $\iota$ は単射である。
-4. **合成の等式:** 合成写像の結合法則（@prp-03-03-composition-basic の (2)）と上で示した $\tilde{f} \circ \pi_{R_f} = f_0$ および $\iota \circ f_0 = f$ より、
+3. **$\iota$ の単射性:** 任意の $y_1, y_2 \in \operatorname{Im}(f)$ に対し $\iota(y_1) = \iota(y_2)$ と仮定すると、@def-03-01-basic-maps の (2) より $y_1 = \iota(y_1) = \iota(y_2) = y_2$ を得る。よって $\iota$ は単射である。
+4. **合成の等式:** @prp-03-03-composition-basic の (2) と上で示した $\tilde{f} \circ \pi_{R_f} = f_0$ および $\iota \circ f_0 = f$ より、
    $$\iota \circ \tilde{f} \circ \pi_{R_f} = \iota \circ (\tilde{f} \circ \pi_{R_f}) = \iota \circ f_0 = f$$
    を得る。
 :::
@@ -343,11 +343,11 @@ $$f = j \circ p$$
 $$(x_1, x_2) \in R_f \;\Longleftrightarrow\; f(x_1) = f(x_2) \;\Longleftrightarrow\; j\bigl(p(x_1)\bigr) = j\bigl(p(x_2)\bigr) \;\Longleftrightarrow\; p(x_1) = p(x_2) \;\Longleftrightarrow\; (x_1, x_2) \in R_p$$
 が成り立つ。よって外延性の原理より $R_p = R_f$ である。
 
-次に $\operatorname{Im}(j) = \operatorname{Im}(f)$ を示す。$p: X \to Z$ が全射であるから $p(X) = \operatorname{Im}(p) = Z$（@prp-03-02-basic-properties の (1)、@prp-03-03-fiber-characterization の (2)）であり、合成写像による像の性質（@prp-03-03-composition-image-preimage の (1)）を用いると、
+次に $\operatorname{Im}(j) = \operatorname{Im}(f)$ を示す。$p: X \to Z$ が全射であるから $p(X) = \operatorname{Im}(p) = Z$（@prp-03-02-basic-properties の (1)、@prp-03-03-fiber-characterization の (2)）であり、@prp-03-03-composition-image-preimage の (1) を用いると、
 $$\operatorname{Im}(f) = f(X) = (j \circ p)(X) = j\bigl(p(X)\bigr) = j(Z) = \operatorname{Im}(j)$$
 を得る。
 
-**(2)** (1) より $R_f = R_p$ かつ $p: X \to Z$ は全射であるから、商集合の普遍性（@thm-04-03-universal-property-of-quotient の (c)）を $R = R_f$ と $p: X \to Z$ に適用すると、
+**(2)** (1) より $R_f = R_p$ かつ $p: X \to Z$ は全射であるから、@thm-04-03-universal-property-of-quotient の (c) を $R = R_f$ と $p: X \to Z$ に適用すると、
 $$\phi \circ \pi_{R_f} = p$$
 を満たす写像 $\phi: X / R_f \to Z$ が**ただ一つ**存在し、しかも $\phi$ は**全単射**である。この $\phi$ が $j \circ \phi = \iota \circ \tilde{f}$ を満たすことを確認しよう。結合法則、$\phi \circ \pi_{R_f} = p$、仮定 $j \circ p = f$、および標準分解 @eq-04-03-canonical-decomposition より、
 $$(j \circ \phi) \circ \pi_{R_f} = j \circ (\phi \circ \pi_{R_f}) = j \circ p = f = \iota \circ \tilde{f} \circ \pi_{R_f} = (\iota \circ \tilde{f}) \circ \pi_{R_f}$$
@@ -450,7 +450,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。3つの射�
    * **（$\operatorname{Im}(f) \subseteq S^1$）:** 任意の $x \in \mathbb{R}$ に対し基本恒等式 $\cos^2 2\pi x + \sin^2 2\pi x = 1$ が成り立つから、$f(x) \in S^1$ である。
    * **（$S^1 \subseteq \operatorname{Im}(f)$）:** 任意の点 $(u, v) \in S^1$（$u^2 + v^2 = 1$）に対し、既知の三角関数の定義（単位円周上の点の偏角表示）よりある $\theta \in [0, 2\pi)$ が存在して $(u, v) = (\cos \theta, \sin \theta)$ と表される。そこで $x = \frac{\theta}{2\pi} \in \mathbb{R}$ とおけば $f(x) = (\cos \theta, \sin \theta) = (u, v)$ となり、$(u, v) \in \operatorname{Im}(f)$ である。
 
-   以上より $\operatorname{Im}(f) = S^1$ である。よって写像の標準分解定理（@thm-04-03-canonical-decomposition）により、
+   以上より $\operatorname{Im}(f) = S^1$ である。よって @thm-04-03-canonical-decomposition により、
    $$\tilde{f}: \mathbb{R} / \mathbb{Z} \to S^1, \qquad \tilde{f}([x]) = (\cos 2\pi x,\; \sin 2\pi x)$$
    は well-defined な**全単射**であり、$f$ は
    $$\mathbb{R} \xrightarrow{\;\pi\text{（全射）}\;} \mathbb{R} / \mathbb{Z} \xrightarrow{\;\tilde{f}\text{（全単射）}\;} S^1 \xrightarrow{\;\iota\text{（単射）}\;} \mathbb{R}^2$$
@@ -540,13 +540,13 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
    1. 写像 $F: X \times Y \to (X / {\sim_X}) \times (Y / {\sim_Y})$ を $F(x, y) = \bigl([x]_{\sim_X},\; [y]_{\sim_Y}\bigr)$ で定義し、@thm-04-03-universal-property-of-quotient の (c)（または @thm-04-03-canonical-decomposition）を適用して、
       $$\bar{F}: (X \times Y) / {\sim} \to (X / {\sim_X}) \times (Y / {\sim_Y}), \qquad \bar{F}\bigl([(x, y)]_\sim\bigr) = \bigl([x]_{\sim_X},\; [y]_{\sim_Y}\bigr)$$
       が well-defined な**全単射**であることを証明せよ。
-   2. (1) の全単射 $\bar{F}$ の逆写像 $\bar{F}^{-1}$ と商集合の普遍性（@thm-04-03-universal-property-of-quotient）を組み合わせることで、任意の集合 $Z$ と写像 $h: X \times Y \to Z$ が「$x_1 \sim_X x_2 \land y_1 \sim_Y y_2 \Rightarrow h(x_1, y_1) = h(x_2, y_2)$」を満たすとき、$\hat{h}([x]_{\sim_X}, [y]_{\sim_Y}) = h(x, y)$ を満たす写像 $\hat{h}: (X / {\sim_X}) \times (Y / {\sim_Y}) \to Z$ がただ一つ存在することを示せ。
+   2. (1) の全単射 $\bar{F}$ の逆写像 $\bar{F}^{-1}$ と @thm-04-03-universal-property-of-quotient を組み合わせることで、任意の集合 $Z$ と写像 $h: X \times Y \to Z$ が「$x_1 \sim_X x_2 \land y_1 \sim_Y y_2 \Rightarrow h(x_1, y_1) = h(x_2, y_2)$」を満たすとき、$\hat{h}([x]_{\sim_X}, [y]_{\sim_Y}) = h(x, y)$ を満たす写像 $\hat{h}: (X / {\sim_X}) \times (Y / {\sim_Y}) \to Z$ がただ一つ存在することを示せ。
 
 6. （商集合の商集合：第三同型定理の集合論版）集合 $X$ 上の2つの同値関係 $R_1, R_2 \in \operatorname{Eq}(X)$ が $R_1 \subseteq R_2$ を満たすとする。@cor-04-03-quotient-universal-applications の (3) により誘導される全射 $p: X / R_1 \to X / R_2,\; p([x]_{R_1}) = [x]_{R_2}$ の核同値関係 $R_p \in \operatorname{Eq}(X / R_1)$ を **$R_2 / R_1$** と表記する。
    1. 任意の $x, y \in X$ に対し、
       $$[x]_{R_1} \mathrel{(R_2 / R_1)} [y]_{R_1} \;\Longleftrightarrow\; x \mathrel{R_2} y$$
       が成り立つことを示せ。
-   2. 写像の標準分解定理（@thm-04-03-canonical-decomposition）を $p$ に適用することにより、
+   2. @thm-04-03-canonical-decomposition を $p$ に適用することにより、
       $$\tilde{p}: (X / R_1) / (R_2 / R_1) \to X / R_2, \qquad \tilde{p}\bigl(\bigl[[x]_{R_1}\bigr]_{R_2 / R_1}\bigr) = [x]_{R_2}$$
       が well-defined な**全単射**であることを証明せよ。
 
@@ -593,7 +593,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 **問5**
 
 * **(1)** 直積上の同値関係 $\sim$ を部分集合 $R \subseteq (X \times Y) \times (X \times Y)$ で表す。写像 $F: X \times Y \to (X / {\sim_X}) \times (Y / {\sim_Y}),\; F(x, y) = ([x]_{\sim_X}, [y]_{\sim_Y})$ について、
-  * **核同値関係 $R_F$:** 順序対の相等条件（@thm-02-03-ordered-pair-equality）および @thm-04-02-equivalence-class-properties の (2) より、
+  * **核同値関係 $R_F$:** @thm-02-03-ordered-pair-equality および @thm-04-02-equivalence-class-properties の (2) より、
     $$F(x_1, y_1) = F(x_2, y_2) \;\Leftrightarrow\; ([x_1]_{\sim_X} = [x_2]_{\sim_X} \land [y_1]_{\sim_Y} = [y_2]_{\sim_Y}) \;\Leftrightarrow\; (x_1 \sim_X x_2 \land y_1 \sim_Y y_2) \;\Leftrightarrow\; (x_1, y_1) \sim (x_2, y_2)$$
     ゆえ $R_F = R$ である。
   * **全射性:** 任意の $(C, D) \in (X / {\sim_X}) \times (Y / {\sim_Y})$ に対し、ある $x \in X,\; y \in Y$ で $C = [x]_{\sim_X},\; D = [y]_{\sim_Y}$ と書けるから $F(x, y) = (C, D)$。
@@ -605,7 +605,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 * **(1)** 核同値関係の定義（@eq-04-02-kernel-relation）、$p$ の定義（$p([x]_{R_1}) = [x]_{R_2}$）、および @thm-04-02-equivalence-class-properties の (2) を順に適用すると、任意の $x, y \in X$ に対し、
   $$[x]_{R_1} \mathrel{(R_2 / R_1)} [y]_{R_1} \;\Longleftrightarrow\; p\bigl([x]_{R_1}\bigr) = p\bigl([y]_{R_1}\bigr) \;\Longleftrightarrow\; [x]_{R_2} = [y]_{R_2} \;\Longleftrightarrow\; x \mathrel{R_2} y$$
   を得る。
-* **(2)** @cor-04-03-quotient-universal-applications の (3) より $p: X / R_1 \to X / R_2$ は全射であるから $\operatorname{Im}(p) = X / R_2$ である。したがって $p$ に写像の標準分解定理（@thm-04-03-canonical-decomposition）を適用すると、核同値関係 $R_p = R_2 / R_1$ による商集合 $(X / R_1) / (R_2 / R_1)$ から $\operatorname{Im}(p) = X / R_2$ への写像
+* **(2)** @cor-04-03-quotient-universal-applications の (3) より $p: X / R_1 \to X / R_2$ は全射であるから $\operatorname{Im}(p) = X / R_2$ である。したがって $p$ に @thm-04-03-canonical-decomposition を適用すると、核同値関係 $R_p = R_2 / R_1$ による商集合 $(X / R_1) / (R_2 / R_1)$ から $\operatorname{Im}(p) = X / R_2$ への写像
   $$\tilde{p}: (X / R_1) / (R_2 / R_1) \to X / R_2, \qquad \tilde{p}\bigl(\bigl[[x]_{R_1}\bigr]_{R_2 / R_1}\bigr) = p\bigl([x]_{R_1}\bigr) = [x]_{R_2}$$
   が well-defined な**全単射**であることが直ちに従う（なお、代数学では群や環の商構造に対してこれと同じ対応が「第三同型定理」として現れる）。
 :::

@@ -129,14 +129,14 @@ $$f = g \;\Leftrightarrow\; \forall x \in X,\; f(x) = g(x)$$ {#eq-03-01-map-equa
 ::: {.proof}
 @prp-01-01-biconditional-decomposition に従い、両方向の含意を示す。
 
-* **（$\Rightarrow$）:** $f = g$、すなわち順序 $3$ 組として $(X, Y, G_f) = (X', Y', G_g)$ と仮定する。順序 $n$ 組の相等条件（@prp-02-03-n-tuple-equality）により、
+* **（$\Rightarrow$）:** $f = g$、すなわち順序 $3$ 組として $(X, Y, G_f) = (X', Y', G_g)$ と仮定する。@prp-02-03-n-tuple-equality により、
   $$X = X', \qquad Y = Y', \qquad G_f = G_g$$
   が成り立つ。ここで任意の $x \in X$ をとる。@def-03-01-map より $(x, f(x)) \in G_f$ かつ $f(x) \in Y$ である。$G_f = G_g$ より $(x, f(x)) \in G_g$ であり、さらに $X = X'$ かつ $Y = Y'$ より $x \in X'$ かつ $f(x) \in Y'$ であるから、@eq-03-01-graph-value を $g$ に適用して $f(x) = g(x)$ を得る。$x \in X$ は任意であったから、$\forall x \in X,\; f(x) = g(x)$ が成り立つ。
 * **（$\Leftarrow$）:** $X = X'$、$Y = Y'$、かつ $\forall x \in X,\; f(x) = g(x)$ と仮定する。@prp-02-03-n-tuple-equality により、$(X, Y, G_f) = (X', Y', G_g)$ を示すには $G_f = G_g$ を示せば十分である。これを双方向包含（@prp-02-01-inclusion-properties の (2)）によって示す。
   * **($G_f \subseteq G_g$):** 任意の $p \in G_f$ をとる。$G_f \subseteq X \times Y$ であるから、@eq-02-03-cartesian-product よりある $x \in X$ と $y \in Y$ が存在して $p = (x, y)$ と書ける。@eq-03-01-graph-value より $y = f(x)$ であり、仮定 $\forall x \in X,\; f(x) = g(x)$ から $y = g(x)$ を得る。また $X = X'$、$Y = Y'$ より $x \in X'$、$y \in Y'$ であるから、@eq-03-01-graph-value を $g$ に適用して $p = (x, y) \in G_g$ を得る。よって $G_f \subseteq G_g$ である。
   * **($G_g \subseteq G_f$):** 仮定 $X = X'$ により $\forall x \in X',\; g(x) = f(x)$ も成り立つため、$f$ と $g$ の役割を入れ替えて上とまったく同様に $G_g \subseteq G_f$ を得る。
 
-  以上より反対称律（@prp-02-01-inclusion-properties の (2)）によって $G_f = G_g$ であり、@prp-02-03-n-tuple-equality から $f = (X, Y, G_f) = (X', Y', G_g) = g$ を得る。
+  以上より @prp-02-01-inclusion-properties の (2) によって $G_f = G_g$ であり、@prp-02-03-n-tuple-equality から $f = (X, Y, G_f) = (X', Y', G_g) = g$ を得る。
 :::
 
 @prp-03-01-map-equality は、同じ定義域 $X$ と同じ終域 $Y$ をもつ2つの写像 $f, g: X \to Y$ が等しいことを示すには、**すべての $x \in X$ で値 $f(x) = g(x)$ が一致することを確認すれば十分である**ことを保証する（外延性の原理の写像版である。なお $X = \emptyset$ のときは $\forall x \in \emptyset,\; f(x) = g(x)$ は @prp-02-01-vacuous-quantifiers の (1) により空虚な真となる）。
@@ -159,12 +159,12 @@ $$f = g \;\Leftrightarrow\; \forall x \in X,\; f(x) = g(x)$$ {#eq-03-01-map-equa
    G_{\pi_1} &= \bigl\{(p, z) \in (X \times Y) \times X \;\big|\; \exists y \in Y,\; p = (z, y)\bigr\}, \\
    G_{\pi_2} &= \bigl\{(p, w) \in (X \times Y) \times Y \;\big|\; \exists x \in X,\; p = (x, w)\bigr\}
    \end{aligned}$$
-   によって定義する（すなわち任意の $(x, y) \in X \times Y$ に対し $\pi_1(x, y) = x$、$\pi_2(x, y) = y$。正確には $\pi_1((x, y))$ であるが、慣例に従い二重の括弧を省略して $\pi_1(x, y)$ と書く）。実際、任意の $p \in X \times Y$ に対し、@eq-02-03-cartesian-product よりある $x \in X, y \in Y$ が存在して $p = (x, y)$ であり、さらに順序対の相等条件（@thm-02-03-ordered-pair-equality）によりこの $x \in X$ と $y \in Y$ はただ一つに定まるため、$G_{\pi_1}$ と $G_{\pi_2}$ はともに @eq-03-01-map-condition を満たす。
+   によって定義する（すなわち任意の $(x, y) \in X \times Y$ に対し $\pi_1(x, y) = x$、$\pi_2(x, y) = y$。正確には $\pi_1((x, y))$ であるが、慣例に従い二重の括弧を省略して $\pi_1(x, y)$ と書く）。実際、任意の $p \in X \times Y$ に対し、@eq-02-03-cartesian-product よりある $x \in X, y \in Y$ が存在して $p = (x, y)$ であり、さらに @thm-02-03-ordered-pair-equality によりこの $x \in X$ と $y \in Y$ はただ一つに定まるため、$G_{\pi_1}$ と $G_{\pi_2}$ はともに @eq-03-01-map-condition を満たす。
 5. **特性関数（characteristic function / 定義関数 indicator function）:** 集合 $X$ とその部分集合 $A \subseteq X$ に対し、写像 $\chi_A: X \to \{0, 1\}$ を、グラフ
    $$G_{\chi_A} = \bigl(A \times \{1\}\bigr) \cup \bigl((X \setminus A) \times \{0\}\bigr) \subseteq X \times \{0, 1\}$$
    によって定義する。すなわち、任意の $x \in X$ に対し
    $$\chi_A(x) = \begin{cases} 1 & (x \in A \text{ のとき}) \\ 0 & (x \notin A \text{ のとき}) \end{cases}$$ {#eq-03-01-characteristic-function}
-   である。実際、任意の $x \in X$ に対し排中律と無矛盾律（@thm-01-02-basic-laws の (7)）により「$x \in A$」と「$x \notin A$（すなわち $x \in X \setminus A$）」のちょうど一方のみが成り立つため、$x \in A$ のときは $(x, y) \in G_{\chi_A}$ を満たす $y \in \{0, 1\}$ が $y = 1$ のみ、$x \notin A$ のときは $y = 0$ のみとなり、@eq-03-01-map-condition が成り立つ。
+   である。実際、任意の $x \in X$ に対し @thm-01-02-basic-laws の (7) により「$x \in A$」と「$x \notin A$（すなわち $x \in X \setminus A$）」のちょうど一方のみが成り立つため、$x \in A$ のときは $(x, y) \in G_{\chi_A}$ を満たす $y \in \{0, 1\}$ が $y = 1$ のみ、$x \notin A$ のときは $y = 0$ のみとなり、@eq-03-01-map-condition が成り立つ。
 :::
 
 ::: {#exm-03-01-basic-maps}
@@ -204,12 +204,12 @@ $$f = g \;\Leftrightarrow\; \forall x \in X,\; f(x) = g(x)$$ {#eq-03-01-map-equa
 ::: {.proof}
 **(1)** $G' = G_f \cap (A \times Y)$ とおく。@prp-02-02-inclusion-and-operations の (1) より $G' \subseteq A \times Y$ であるから、$f|_A = (A, Y, G')$ は $A$ から $Y$ への対応である。これが写像の条件 @eq-03-01-map-condition を満たすことを2段階で確認する。
 
-* **存在性:** 任意の $x \in A$ をとる。仮定 $A \subseteq X$ と肯定前件（@thm-01-04-inference-laws の (1)）より $x \in X$ であるから、$f$ が写像であることより $y = f(x) \in Y$ に対して $(x, y) \in G_f$ が成り立つ。また $x \in A$ かつ $y \in Y$ であるから @eq-02-03-pair-membership より $(x, y) \in A \times Y$ である。よって $(x, y) \in G_f \cap (A \times Y) = G'$ となる $y \in Y$ が存在する。
+* **存在性:** 任意の $x \in A$ をとる。仮定 $A \subseteq X$ と @thm-01-04-inference-laws の (1) より $x \in X$ であるから、$f$ が写像であることより $y = f(x) \in Y$ に対して $(x, y) \in G_f$ が成り立つ。また $x \in A$ かつ $y \in Y$ であるから @eq-02-03-pair-membership より $(x, y) \in A \times Y$ である。よって $(x, y) \in G_f \cap (A \times Y) = G'$ となる $y \in Y$ が存在する。
 * **一意性:** 任意の $x \in A$ と $y_1, y_2 \in Y$ が $(x, y_1) \in G'$ かつ $(x, y_2) \in G'$ を満たすと仮定する。$G' = G_f \cap (A \times Y) \subseteq G_f$ より $(x, y_1) \in G_f$ かつ $(x, y_2) \in G_f$ であり、$x \in A \subseteq X$ であるから、$f$ の一意性（一価性）により $y_1 = y_2$ を得る。
 
-以上より $f|_A$ は $A$ から $Y$ への写像である。さらに存在性の議論から任意の $x \in A$ に対して $(x, f(x)) \in G' = G_{f|_A}$ が成り立つため、@eq-03-01-graph-value より $(f|_A)(x) = f(x)$ である。また、写像 $g: A \to Y$ が $\forall x \in A,\; g(x) = f(x)$ を満たすならば、すべての $x \in A$ で $g(x) = f(x) = (f|_A)(x)$ となり、定義域 $A$ と終域 $Y$ も一致するから、写像の相等条件（@prp-03-01-map-equality）により $g = f|_A$ である。
+以上より $f|_A$ は $A$ から $Y$ への写像である。さらに存在性の議論から任意の $x \in A$ に対して $(x, f(x)) \in G' = G_{f|_A}$ が成り立つため、@eq-03-01-graph-value より $(f|_A)(x) = f(x)$ である。また、写像 $g: A \to Y$ が $\forall x \in A,\; g(x) = f(x)$ を満たすならば、すべての $x \in A$ で $g(x) = f(x) = (f|_A)(x)$ となり、定義域 $A$ と終域 $Y$ も一致するから、@prp-03-01-map-equality により $g = f|_A$ である。
 
-**(2)** $G_f \subseteq X \times Y$ であるから、包含関係の同値な特徴づけ（@prp-02-02-subset-equivalences）より $G_f \cap (X \times Y) = G_f$ である。よって $f|_X = (X, Y, G_f \cap (X \times Y)) = (X, Y, G_f) = f$ を得る。
+**(2)** $G_f \subseteq X \times Y$ であるから、@prp-02-02-subset-equivalences より $G_f \cap (X \times Y) = G_f$ である。よって $f|_X = (X, Y, G_f \cap (X \times Y)) = (X, Y, G_f) = f$ を得る。
 
 **(3)** $B \subseteq A \subseteq X$ とする。$(f|_A)|_B$ と $f|_B$ はともに定義域が $B$、終域が $Y$ である。任意の $x \in B$ をとると、$B \subseteq A$ より $x \in A$ でもあるから、(1) を2回適用して
 $$\bigl((f|_A)|_B\bigr)(x) = (f|_A)(x) = f(x) = (f|_B)(x)$$
@@ -232,9 +232,9 @@ $$f|_A = g \qquad \text{かつ} \qquad f|_B = h$$
 
 一意存在命題を「存在」と「一意性」の2段階に分けて証明する。
 
-**【存在】** $G = G_g \cup G_h$ とおく。まず $A \subseteq X$、$B \subseteq X$ と直積の単調性（@prp-02-03-cartesian-product-empty-and-subset の (2)）および包含関係の推移律（@prp-02-01-inclusion-properties の (3)）より、$G_g \subseteq A \times Y \subseteq X \times Y$ かつ $G_h \subseteq B \times Y \subseteq X \times Y$ である。よって任意の $p \in G_g \cup G_h$ に対し、@def-02-02-union-intersection と場合分けの原理（@thm-01-04-inference-laws の (3)）から $p \in G_g$ のときも $p \in G_h$ のときも $p \in X \times Y$ となるため、$G = G_g \cup G_h \subseteq X \times Y$ であり、$f = (X, Y, G)$ は $X$ から $Y$ への対応である。これが写像の条件 @eq-03-01-map-condition を満たすことを示す。
+**【存在】** $G = G_g \cup G_h$ とおく。まず $A \subseteq X$、$B \subseteq X$ と @prp-02-03-cartesian-product-empty-and-subset の (2) および @prp-02-01-inclusion-properties の (3) より、$G_g \subseteq A \times Y \subseteq X \times Y$ かつ $G_h \subseteq B \times Y \subseteq X \times Y$ である。よって任意の $p \in G_g \cup G_h$ に対し、@def-02-02-union-intersection と @thm-01-04-inference-laws の (3) から $p \in G_g$ のときも $p \in G_h$ のときも $p \in X \times Y$ となるため、$G = G_g \cup G_h \subseteq X \times Y$ であり、$f = (X, Y, G)$ は $X$ から $Y$ への対応である。これが写像の条件 @eq-03-01-map-condition を満たすことを示す。
 
-* **存在性（全域性）:** 任意の $x \in X = A \cup B$ をとる。@def-02-02-union-intersection より $x \in A \lor x \in B$ であるから、場合分けの原理（@thm-01-04-inference-laws の (3)）を用いる。
+* **存在性（全域性）:** 任意の $x \in X = A \cup B$ をとる。@def-02-02-union-intersection より $x \in A \lor x \in B$ であるから、@thm-01-04-inference-laws の (3) を用いる。
   * $x \in A$ のとき：$y = g(x) \in Y$ とおくと $(x, y) \in G_g \subseteq G$ である。
   * $x \in B$ のとき：$y = h(x) \in Y$ とおくと $(x, y) \in G_h \subseteq G$ である。
   いずれの場合も $(x, y) \in G$ を満たす $y \in Y$ が存在する。
@@ -311,7 +311,7 @@ $$\{X\} \times \{Y\} \times \mathcal{P}(X \times Y)$$
 :::
 
 ::: {.proof}
-$f = (X, Y, G)$ を $X$ から $Y$ への任意の写像とする。@def-03-01-map より $G \subseteq X \times Y$ であるから、べき集合の定義（@def-02-03-power-set、@eq-02-03-power-set）により $G \in \mathcal{P}(X \times Y)$ である。また $X \in \{X\}$ かつ $Y \in \{Y\}$ であるから、@eq-02-03-pair-membership より $(X, Y) \in \{X\} \times \{Y\}$ を得る。したがって順序 $3$ 組および有限個の直積の定義（@def-02-03-finite-cartesian-product）と @eq-02-03-pair-membership により、
+$f = (X, Y, G)$ を $X$ から $Y$ への任意の写像とする。@def-03-01-map より $G \subseteq X \times Y$ であるから、@def-02-03-power-set（@eq-02-03-power-set）により $G \in \mathcal{P}(X \times Y)$ である。また $X \in \{X\}$ かつ $Y \in \{Y\}$ であるから、@eq-02-03-pair-membership より $(X, Y) \in \{X\} \times \{Y\}$ を得る。したがって @def-02-03-finite-cartesian-product と @eq-02-03-pair-membership により、
 $$f = (X, Y, G) = \bigl((X, Y), G\bigr) \in (\{X\} \times \{Y\}) \times \mathcal{P}(X \times Y) = \{X\} \times \{Y\} \times \mathcal{P}(X \times Y)$$
 が成り立つ。
 :::
@@ -349,13 +349,13 @@ $$f \in Y^X \;\Leftrightarrow\; f \text{ は } X \text{ から } Y \text{ への
 ::: {.proof}
 **(1)** $f_0 = (\emptyset, Y, \emptyset)$ とおき、$Y^\emptyset = \{f_0\}$ を示す。
 
-まず $f_0 \in Y^\emptyset$ を確かめる。@prp-02-03-cartesian-product-empty-and-subset の (1) より $\emptyset \times Y = \emptyset$ であるから、反射律（@prp-02-01-inclusion-properties の (1)）より $\emptyset \subseteq \emptyset \times Y$ であり、$f_0$ は $\emptyset$ から $Y$ への対応である。さらに、写像の条件 @eq-03-01-map-condition は
+まず $f_0 \in Y^\emptyset$ を確かめる。@prp-02-03-cartesian-product-empty-and-subset の (1) より $\emptyset \times Y = \emptyset$ であるから、@prp-02-01-inclusion-properties の (1) より $\emptyset \subseteq \emptyset \times Y$ であり、$f_0$ は $\emptyset$ から $Y$ への対応である。さらに、写像の条件 @eq-03-01-map-condition は
 $$\forall x \in \emptyset,\; \exists! y \in Y,\; (x, y) \in \emptyset$$
 であるが、これは空集合上の全称命題であるため @prp-02-01-vacuous-quantifiers の (1)（空虚な真）により真である。したがって $f_0$ は $\emptyset$ から $Y$ への写像であり、$f_0 \in Y^\emptyset$ を得る。
 
-逆に、任意の $f \in Y^\emptyset$ をとると、ある部分集合 $G \subseteq \emptyset \times Y$ を用いて $f = (\emptyset, Y, G)$ と書ける。いま $\emptyset \times Y = \emptyset$ より $G \subseteq \emptyset$ であり、一方 @prp-02-01-empty-set-properties の (1) より $\emptyset \subseteq G$ である。したがって反対称律（@prp-02-01-inclusion-properties の (2)）により $G = \emptyset$ となり、$f = (\emptyset, Y, \emptyset) = f_0$ を得る。以上より外延性の原理（@def-02-01-set-equality）から $Y^\emptyset = \{f_0\} = \{(\emptyset, Y, \emptyset)\}$ である。
+逆に、任意の $f \in Y^\emptyset$ をとると、ある部分集合 $G \subseteq \emptyset \times Y$ を用いて $f = (\emptyset, Y, G)$ と書ける。いま $\emptyset \times Y = \emptyset$ より $G \subseteq \emptyset$ であり、一方 @prp-02-01-empty-set-properties の (1) より $\emptyset \subseteq G$ である。したがって @prp-02-01-inclusion-properties の (2) により $G = \emptyset$ となり、$f = (\emptyset, Y, \emptyset) = f_0$ を得る。以上より @def-02-01-set-equality から $Y^\emptyset = \{f_0\} = \{(\emptyset, Y, \emptyset)\}$ である。
 
-**(2)** 背理法（@thm-01-04-inference-laws の (4)）を用いる。$\emptyset^X \neq \emptyset$ と仮定すると、空集合の定義（@def-02-01-empty-set）より、ある写像 $f = (X, \emptyset, G) \in \emptyset^X$ が存在する。一方、仮定 $X \neq \emptyset$ よりある元 $x_0 \in X$ が存在する。$f$ は写像であるから @def-03-01-map の存在性（全域性）により、ある $y_0 \in \emptyset$ が存在して $(x_0, y_0) \in G$ が成り立つ。しかし $y_0 \in \emptyset$ は @def-02-01-empty-set に矛盾する。したがって背理法により $\emptyset^X = \emptyset$ である。
+**(2)** 背理法（@thm-01-04-inference-laws の (4)）を用いる。$\emptyset^X \neq \emptyset$ と仮定すると、@def-02-01-empty-set より、ある写像 $f = (X, \emptyset, G) \in \emptyset^X$ が存在する。一方、仮定 $X \neq \emptyset$ よりある元 $x_0 \in X$ が存在する。$f$ は写像であるから @def-03-01-map の存在性（全域性）により、ある $y_0 \in \emptyset$ が存在して $(x_0, y_0) \in G$ が成り立つ。しかし $y_0 \in \emptyset$ は @def-02-01-empty-set に矛盾する。したがって背理法により $\emptyset^X = \emptyset$ である。
 
 **(3)** 定値写像 $c_b = (X, \{b\}, X \times \{b\})$ は @def-03-01-basic-maps の (3) により $X$ から $\{b\}$ への写像であるから、$c_b \in \{b\}^X$ である（なお $X = \emptyset$ のときは @prp-02-03-cartesian-product-empty-and-subset の (1) より $\emptyset \times \{b\} = \emptyset$ となり $c_b = (\emptyset, \{b\}, \emptyset)$ で空写像と一致する）。逆に任意の $f \in \{b\}^X$ をとる。任意の $x \in X$ に対し、$f(x) \in \{b\}$ より $f(x) = b = c_b(x)$ が成り立つ（$X = \emptyset$ のときは空虚な真）。$f$ と $c_b$ は定義域 $X$ と終域 $\{b\}$ も一致するため、@prp-03-01-map-equality により $f = c_b$ を得る。したがって $\{b\}^X = \{c_b\}$ である。
 :::
@@ -441,8 +441,8 @@ $$\forall x \in \emptyset,\; \exists! y \in Y,\; (x, y) \in \emptyset$$
 **問3**
 
 * まず「拡張 $f \in Y^X$ が存在する $\Leftrightarrow (X = \emptyset \lor Y \neq \emptyset)$」を示す。
-  * **（$\Rightarrow$）:** 対偶（@thm-01-02-contrapositive）を示す。ド・モルガンの法則（@thm-01-02-basic-laws の (10)）より後件の否定は $X \neq \emptyset \land Y = \emptyset$ である。このとき @prp-03-01-boundary-maps の (2) より $Y^X = \emptyset^X = \emptyset$ であるため、$X$ から $Y$ への写像自体が存在せず、特に $g$ の拡張も存在しない。
-  * **（$\Leftarrow$）:** $X = \emptyset \lor Y \neq \emptyset$ を仮定し、場合分けの原理（@thm-01-04-inference-laws の (3)）を用いる。
+  * **（$\Rightarrow$）:** 対偶（@thm-01-02-contrapositive）を示す。@thm-01-02-basic-laws の (10) より後件の否定は $X \neq \emptyset \land Y = \emptyset$ である。このとき @prp-03-01-boundary-maps の (2) より $Y^X = \emptyset^X = \emptyset$ であるため、$X$ から $Y$ への写像自体が存在せず、特に $g$ の拡張も存在しない。
+  * **（$\Leftarrow$）:** $X = \emptyset \lor Y \neq \emptyset$ を仮定し、@thm-01-04-inference-laws の (3) を用いる。
     * $X = \emptyset$ のとき：$A \subseteq X = \emptyset$ より $A = \emptyset = X$（@prp-02-01-empty-set-properties の (1) と反対称律）であるから、$f = g: X \to Y$ とおけば @prp-03-01-restriction-properties の (2) より $f|_A = g|_X = g$ となり拡張が存在する。
     * $Y \neq \emptyset$ のとき：元 $b \in Y$ を1つ選ぶ。$B = X \setminus A$ とおくと、$A, B \subseteq X$ かつ任意の $x \in X$ は排中律により $x \in A$ または $x \notin A$（すなわち $x \in B$）を満たすため $A \cup B = X$ であり、さらに $A \cap B = \emptyset$ である。$B$ 上の定値写像 $c_b: B \to Y$（@def-03-01-basic-maps の (3)）と $g: A \to Y$ は $A \cap B = \emptyset$ 上で空虚に一致するため、@prp-03-01-gluing-maps により $f|_A = g$（かつ $f|_B = c_b$）を満たす写像 $f: X \to Y$ が存在する。
 * 次に、前提「$g \in Y^A$ が存在する」のもとで $(X = \emptyset \lor Y \neq \emptyset) \Leftrightarrow (A = X \lor Y \neq \emptyset)$ を確認する。
@@ -451,7 +451,7 @@ $$\forall x \in \emptyset,\; \exists! y \in Y,\; (x, y) \in \emptyset$$
 
 **問4**
 
-* (1) **（$\Leftarrow$）:** $f = g$ ならば $G_f = G_g$ ゆえ反射律（@prp-02-01-inclusion-properties の (1)）より $G_f \subseteq G_g$。
+* (1) **（$\Leftarrow$）:** $f = g$ ならば $G_f = G_g$ ゆえ @prp-02-01-inclusion-properties の (1) より $G_f \subseteq G_g$。
   **（$\Rightarrow$）:** $G_f \subseteq G_g$ と仮定する。任意の $x \in X$ をとると $(x, f(x)) \in G_f \subseteq G_g$ であり、@eq-03-01-graph-value を $g$ に適用して $f(x) = g(x)$ を得る。定義域 $X$・終域 $Y$ も一致するため @prp-03-01-map-equality より $f = g$。
 * (2) **（$\Leftarrow$）:** $f = g$ ならば $G_f \cap G_g = G_f$（べき等律）であり、$h = f$ のグラフとなる。
   **（$\Rightarrow$）:** $G_f \cap G_g = G_h$ を満たす写像 $h: X \to Y$ が存在すると仮定する。@prp-02-02-inclusion-and-operations の (1) より $G_h = G_f \cap G_g \subseteq G_f$ かつ $G_h = G_f \cap G_g \subseteq G_g$ であるから、(1) を2回適用して $h = f$ かつ $h = g$、よって $f = g$ を得る。
@@ -465,7 +465,7 @@ $$\forall x \in \emptyset,\; \exists! y \in Y,\; (x, y) \in \emptyset$$
   * **$\chi_{A^c}(x) = 1 - \chi_A(x)$:** $x \in A$ のとき $x \notin A^c$ ゆえ左辺は $0$、右辺は $1 - 1 = 0$。$x \notin A$ のとき $x \in A^c$ ゆえ左辺は $1$、右辺は $1 - 0 = 1$。
   * **$\chi_{A \cup B}(x) = \chi_A(x) + \chi_B(x) - \chi_A(x)\chi_B(x)$:** 4通りを直接計算する（あるいはド・モルガンの法則 $(A \cup B)^c = A^c \cap B^c$ と前2式を用いて $\chi_{A \cup B}(x) = 1 - \chi_{(A \cup B)^c}(x) = 1 - (1 - \chi_A(x))(1 - \chi_B(x)) = \chi_A(x) + \chi_B(x) - \chi_A(x)\chi_B(x)$ としても簡潔に導ける）。
 * (2) **（$\Rightarrow$）:** $A = B$ ならば $\chi_A$ と $\chi_B$ は同じグラフ・同じ定義域 $X$・同じ終域 $\{0, 1\}$ をもつため $\chi_A = \chi_B$。
-  **（$\Leftarrow$）:** $\chi_A = \chi_B$ と仮定する。まず $A, B \subseteq X$ であるから、$x \notin X$ のときは $x \notin A$ かつ $x \notin B$ であり帰属の真偽が一致する。そこで任意の $x \in X$ をとると、@eq-03-01-characteristic-function および仮定 $\chi_A = \chi_B$（@prp-03-01-map-equality）より $x \in A \Leftrightarrow \chi_A(x) = 1 \Leftrightarrow \chi_B(x) = 1 \Leftrightarrow x \in B$ である。したがって任意の対象 $x$ に対し $x \in A \Leftrightarrow x \in B$ となり、外延性の原理（@def-02-01-set-equality）より $A = B$ を得る。
+  **（$\Leftarrow$）:** $\chi_A = \chi_B$ と仮定する。まず $A, B \subseteq X$ であるから、$x \notin X$ のときは $x \notin A$ かつ $x \notin B$ であり帰属の真偽が一致する。そこで任意の $x \in X$ をとると、@eq-03-01-characteristic-function および仮定 $\chi_A = \chi_B$（@prp-03-01-map-equality）より $x \in A \Leftrightarrow \chi_A(x) = 1 \Leftrightarrow \chi_B(x) = 1 \Leftrightarrow x \in B$ である。したがって任意の対象 $x$ に対し $x \in A \Leftrightarrow x \in B$ となり、@def-02-01-set-equality より $A = B$ を得る。
 * (3) **存在:** 任意の $\varphi \in \{0, 1\}^X$ に対し、$A = \{x \in X \mid \varphi(x) = 1\} \in \mathcal{P}(X)$ とおく。任意の $x \in X$ に対し、$\varphi(x) \in \{0, 1\}$ であるから、$x \in A$ のときは $\varphi(x) = 1 = \chi_A(x)$、$x \notin A$ のときは $\varphi(x) \neq 1$ ゆえ $\varphi(x) = 0 = \chi_A(x)$ である。よって @prp-03-01-map-equality より $\varphi = \chi_A$ である。
   **一意性:** $A, B \in \mathcal{P}(X)$ がともに $\chi_A = \varphi$、$\chi_B = \varphi$ を満たすならば $\chi_A = \chi_B$ であり、(2) により $A = B$ を得る。
 

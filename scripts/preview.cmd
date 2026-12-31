@@ -23,9 +23,11 @@ if not errorlevel 1 set "portOpt=--port 4200"
 set "browserOpt="
 if /i "%~1"=="--no-browser" set "browserOpt=--no-browser"
 
+rem Python is needed only for chapters containing cross-book references.
+call "%~dp0find-python.cmd"
 echo Starting Quarto Preview. Close this window to stop.
 echo.
-"%cli%" preview --host 127.0.0.1 %portOpt% --render html %browserOpt%
+"%cli%" preview --host 127.0.0.1 %portOpt% --render html %browserOpt% --lua-filter="%~dp0xref.lua"
 if errorlevel 1 goto :failed
 popd
 exit /b 0

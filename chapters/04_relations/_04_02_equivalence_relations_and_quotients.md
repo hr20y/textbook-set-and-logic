@@ -69,7 +69,7 @@ $$\Delta_X \subseteq R, \qquad R^{-1} = R, \qquad R \circ R \subseteq R$$ {#eq-0
 :::
 
 ::: {.proof}
-**(1)** @prp-04-01-relation-operation-properties の (1)・(2) より、$\Delta_X$ については $\Delta_X \subseteq \Delta_X$、$\Delta_X^{-1} = \Delta_X$、$\Delta_X \circ \Delta_X = \Delta_X \subseteq \Delta_X$ が成り立つ。また $X \times X$ については $\Delta_X \subseteq X \times X$、$(X \times X)^{-1} = X \times X$、および定義より $(X \times X) \circ (X \times X) \subseteq X \times X$ が成り立つ。よって @eq-04-02-eq-char（@thm-04-01-set-theoretic-characterization）により $\Delta_X, X \times X \in \operatorname{Eq}(X)$ である。さらに任意の $R \in \operatorname{Eq}(X)$ に対し、反射律より $\Delta_X \subseteq R$（@thm-04-01-set-theoretic-characterization の (1)）、二項関係の定義（@def-04-01-binary-relation）より $R \subseteq X \times X$ である。
+**(1)** @prp-04-01-relation-operation-properties の (1)・(2) より、$\Delta_X$ については $\Delta_X \subseteq \Delta_X$、$\Delta_X^{-1} = \Delta_X$、$\Delta_X \circ \Delta_X = \Delta_X \subseteq \Delta_X$ が成り立つ。また $X \times X$ については $\Delta_X \subseteq X \times X$、$(X \times X)^{-1} = X \times X$、および定義より $(X \times X) \circ (X \times X) \subseteq X \times X$ が成り立つ。よって @eq-04-02-eq-char（@thm-04-01-set-theoretic-characterization）により $\Delta_X, X \times X \in \operatorname{Eq}(X)$ である。さらに任意の $R \in \operatorname{Eq}(X)$ に対し、反射律より $\Delta_X \subseteq R$（@thm-04-01-set-theoretic-characterization の (1)）、@def-04-01-binary-relation より $R \subseteq X \times X$ である。
 
 **(2)** @prp-04-01-preservation-of-properties の (2)・(3) を反射律・対称律・推移律の3性質に適用することで直ちに従う。
 
@@ -83,9 +83,9 @@ $$\Delta_X \subseteq R, \qquad R^{-1} = R, \qquad R \circ R \subseteq R$$ {#eq-0
 
 **(4)** $\mathcal{E}_R = \{E \in \operatorname{Eq}(X) \mid R \subseteq E\} \subseteq \operatorname{Eq}(X)$ とおく。まず (1) より $X \times X \in \operatorname{Eq}(X)$ かつ $R \subseteq X \times X$ であるから、$X \times X \in \mathcal{E}_R$ であり、したがって集合族 $\mathcal{E}_R$ は**空でない**（$\mathcal{E}_R \neq \emptyset$）。よって $\Lambda = \mathcal{E}_R$、$R_E = E$ として (2) を適用すると、$\overline{R} = \bigcap \mathcal{E}_R \in \operatorname{Eq}(X)$ を得る。
 
-次に最小性を示す。すべての $E \in \mathcal{E}_R$ に対して $R \subseteq E$ が成り立つから、一般の共通部分の最大性（@prp-02-04-basic-properties の (3)）により $R \subseteq \bigcap \mathcal{E}_R = \overline{R}$ である。逆に、$R \subseteq E$ を満たす任意の $E \in \operatorname{Eq}(X)$ をとると定義より $E \in \mathcal{E}_R$ であるから、一般の共通部分の包含性質（@prp-02-04-basic-properties の (1)）により $\overline{R} = \bigcap \mathcal{E}_R \subseteq E$ が成り立つ。
+次に最小性を示す。すべての $E \in \mathcal{E}_R$ に対して $R \subseteq E$ が成り立つから、@prp-02-04-basic-properties の (3) により $R \subseteq \bigcap \mathcal{E}_R = \overline{R}$ である。逆に、$R \subseteq E$ を満たす任意の $E \in \operatorname{Eq}(X)$ をとると定義より $E \in \mathcal{E}_R$ であるから、@prp-02-04-basic-properties の (1) により $\overline{R} = \bigcap \mathcal{E}_R \subseteq E$ が成り立つ。
 
-最後に一意性を示す。$E_1, E_2 \in \operatorname{Eq}(X)$ がともに同じ条件を満たすとすると、$R \subseteq E_2$ と $E_1$ の最小性から $E_1 \subseteq E_2$ が成り立ち、同様に $R \subseteq E_1$ と $E_2$ の最小性から $E_2 \subseteq E_1$ が成り立つ。よって包含関係の反対称律（@prp-02-01-inclusion-properties の (2)）により $E_1 = E_2$ である。
+最後に一意性を示す。$E_1, E_2 \in \operatorname{Eq}(X)$ がともに同じ条件を満たすとすると、$R \subseteq E_2$ と $E_1$ の最小性から $E_1 \subseteq E_2$ が成り立ち、同様に $R \subseteq E_1$ と $E_2$ の最小性から $E_2 \subseteq E_1$ が成り立つ。よって @prp-02-01-inclusion-properties の (2) により $E_1 = E_2$ である。
 :::
 
 ::: {.callout-note}
@@ -123,14 +123,14 @@ $$[x]_R = \bigl\{y \in X \;\big|\; x \mathrel{R} y\bigr\} \subseteq X$$ {#eq-04-
 :::
 
 ::: {.proof}
-**(1)** 任意の $x \in X$ をとる。$R$ の反射律より $x \mathrel{R} x$ が成り立つから、同値類の定義（@eq-04-02-equivalence-class）より $x \in [x]_R$ である。したがって空集合の定義（@def-02-01-empty-set）より $[x]_R \neq \emptyset$ である。
+**(1)** 任意の $x \in X$ をとる。$R$ の反射律より $x \mathrel{R} x$ が成り立つから、同値類の定義（@eq-04-02-equivalence-class）より $x \in [x]_R$ である。したがって @def-02-01-empty-set より $[x]_R \neq \emptyset$ である。
 
 **(2)** 任意の $x, y \in X$ をとり、4条件をそれぞれ (a) $x \mathrel{R} y$、(b) $y \in [x]_R$、(c) $x \in [y]_R$、(d) $[x]_R = [y]_R$ とおく。
 
 * **(a) $\Leftrightarrow$ (b):** @eq-04-02-equivalence-class の定義そのものである。
 * **(a) $\Leftrightarrow$ (c):** $R$ の対称律より $x \mathrel{R} y \Leftrightarrow y \mathrel{R} x$ であり、@eq-04-02-equivalence-class より $y \mathrel{R} x \Leftrightarrow x \in [y]_R$ である。
 * **(d) $\Rightarrow$ (c):** $[x]_R = [y]_R$ と仮定する。(1) より $x \in [x]_R$ であるから $x \in [y]_R$ を得る。
-* **(a) $\Rightarrow$ (d):** $x \mathrel{R} y$ と仮定し、包含関係の反対称律（@prp-02-01-inclusion-properties の (2)）により双方向包含を示す。
+* **(a) $\Rightarrow$ (d):** $x \mathrel{R} y$ と仮定し、@prp-02-01-inclusion-properties の (2) により双方向包含を示す。
   * **$[x]_R \subseteq [y]_R$:** 任意の $z \in [x]_R$ をとると、定義より $x \mathrel{R} z$ である。仮定 $x \mathrel{R} y$ に対称律を適用すると $y \mathrel{R} x$ を得る。よって $y \mathrel{R} x \land x \mathrel{R} z$ に推移律を適用すると $y \mathrel{R} z$、すなわち $z \in [y]_R$ である。
   * **$[y]_R \subseteq [x]_R$:** 任意の $z \in [y]_R$ をとると、定義より $y \mathrel{R} z$ である。仮定 $x \mathrel{R} y$ と $y \mathrel{R} z$ に推移律を適用すると $x \mathrel{R} z$、すなわち $z \in [x]_R$ である。
 
@@ -139,13 +139,13 @@ $$[x]_R = \bigl\{y \in X \;\big|\; x \mathrel{R} y\bigr\} \subseteq X$$ {#eq-04-
 **(3)** 任意の $x, y \in X$ をとる。
 
 * **（$\Leftarrow$）:** $[x]_R = [y]_R$ と仮定すると、(1) より $x \in [x]_R$ かつ $x \in [y]_R$ であるから $x \in [x]_R \cap [y]_R$、よって $[x]_R \cap [y]_R \neq \emptyset$ である。
-* **（$\Rightarrow$）:** $[x]_R \cap [y]_R \neq \emptyset$ と仮定する。ある $z \in [x]_R \cap [y]_R$ が存在し、共通部分の定義（@def-02-02-union-intersection）と @eq-04-02-equivalence-class より $x \mathrel{R} z$ かつ $y \mathrel{R} z$ が成り立つ。$y \mathrel{R} z$ に対称律を適用して $z \mathrel{R} y$ を得、$x \mathrel{R} z \land z \mathrel{R} y$ に推移律を適用すると $x \mathrel{R} y$ を得る。したがって (2) より $[x]_R = [y]_R$ である。
+* **（$\Rightarrow$）:** $[x]_R \cap [y]_R \neq \emptyset$ と仮定する。ある $z \in [x]_R \cap [y]_R$ が存在し、@def-02-02-union-intersection と @eq-04-02-equivalence-class より $x \mathrel{R} z$ かつ $y \mathrel{R} z$ が成り立つ。$y \mathrel{R} z$ に対称律を適用して $z \mathrel{R} y$ を得、$x \mathrel{R} z \land z \mathrel{R} y$ に推移律を適用すると $x \mathrel{R} y$ を得る。したがって (2) より $[x]_R = [y]_R$ である。
 
 後半の主張は「$[x]_R \cap [y]_R \neq \emptyset \Rightarrow [x]_R = [y]_R$」の対偶（@thm-01-02-contrapositive）そのものである。
 
-**(4)** 各 $x \in X$ に対し $[x]_R \subseteq X$ であるから、一般の和集合の最小性（@prp-02-04-basic-properties の (2)、$X = \emptyset$ のときは @prp-02-04-empty-index の (1) より $\bigcup_{x \in \emptyset} [x]_R = \emptyset \subseteq \emptyset$）によって
+**(4)** 各 $x \in X$ に対し $[x]_R \subseteq X$ であるから、@prp-02-04-basic-properties の (2)（$X = \emptyset$ のときは @prp-02-04-empty-index の (1) より $\bigcup_{x \in \emptyset} [x]_R = \emptyset \subseteq \emptyset$）によって
 $$\bigcup_{x \in X} [x]_R \subseteq X$$
-が成り立つ。逆に、任意の $z \in X$ をとると (1) より $z \in [z]_R$ であるから、$\exists x \in X,\; z \in [x]_R$（$x = z$ を選べばよい）が成り立ち、一般の和集合の定義（@def-02-04-general-union-intersection）より $z \in \bigcup_{x \in X} [x]_R$ を得る。ゆえに $X \subseteq \bigcup_{x \in X} [x]_R$ であり、双方向包含によって $\bigcup_{x \in X} [x]_R = X$ を得る。
+が成り立つ。逆に、任意の $z \in X$ をとると (1) より $z \in [z]_R$ であるから、$\exists x \in X,\; z \in [x]_R$（$x = z$ を選べばよい）が成り立ち、@def-02-04-general-union-intersection より $z \in \bigcup_{x \in X} [x]_R$ を得る。ゆえに $X \subseteq \bigcup_{x \in X} [x]_R$ であり、双方向包含によって $\bigcup_{x \in X} [x]_R = X$ を得る。
 :::
 
 ::: {.callout-note}
@@ -348,11 +348,11 @@ $$\operatorname{Part}(X) = \bigl\{\mathcal{D} \in \mathcal{P}(\mathcal{P}(X)) \;
 
 以上より $X / R \in \operatorname{Part}(X)$ である。
 
-**(2)** 任意の $x \in X$ および任意の $x' \in X$ に対し、@eq-04-02-equivalence-class、@eq-04-02-kernel-relation、およびファイバーの定義（@def-03-02-image-and-preimage）より
+**(2)** 任意の $x \in X$ および任意の $x' \in X$ に対し、@eq-04-02-equivalence-class、@eq-04-02-kernel-relation、および @def-03-02-image-and-preimage より
 $$x' \in [x]_{R_f} \;\Longleftrightarrow\; x \mathrel{R_f} x' \;\Longleftrightarrow\; f(x) = f(x') \;\Longleftrightarrow\; f(x') \in \{f(x)\} \;\Longleftrightarrow\; x' \in f^{-1}\bigl(\{f(x)\}\bigr)$$
-が成り立つ。よって外延性の原理（@def-02-01-set-equality）により @eq-04-02-kernel-fiber を得る。
+が成り立つ。よって @def-02-01-set-equality により @eq-04-02-kernel-fiber を得る。
 
-さらに、任意の $B \in \mathcal{P}(X)$ に対し、値域の定義（@def-03-01-map：$\operatorname{Im}(f) = \{f(x) \mid x \in X\}$）と @eq-04-02-kernel-fiber を用いると、
+さらに、任意の $B \in \mathcal{P}(X)$ に対し、@def-03-01-map（$\operatorname{Im}(f) = \{f(x) \mid x \in X\}$）と @eq-04-02-kernel-fiber を用いると、
 $$\begin{aligned}
 B \in X / R_f
 &\;\Longleftrightarrow\; \exists x \in X,\; B = [x]_{R_f} \\
@@ -379,7 +379,7 @@ $$R_{\mathcal{D}} = \bigl\{(x, y) \in X \times X \;\big|\; \exists B \in \mathca
 **(1)** $R_{\mathcal{D}}$ が反射律・対称律・推移律を満たすことを直接確かめる（なお $X = \emptyset$ のときは $\mathcal{D} = \emptyset$ かつ $R_{\mathcal{D}} = \emptyset \in \operatorname{Eq}(\emptyset)$ として成り立つ）。
 
 * **反射律:** 任意の $x \in X$ をとる。被覆性 @eq-04-02-part-cover より、ある $B \in \mathcal{D}$ が存在して $x \in B$ である。よって $x \in B \land x \in B$ となり $(x, x) \in R_{\mathcal{D}}$ である。
-* **対称律:** 任意の $x, y \in X$ に対し $(x, y) \in R_{\mathcal{D}}$ と仮定すると、ある $B \in \mathcal{D}$ が存在して $x \in B \land y \in B$ である。連言の交換法則（@thm-01-02-basic-laws の (3)）より $y \in B \land x \in B$ であるから $(y, x) \in R_{\mathcal{D}}$ を得る。
+* **対称律:** 任意の $x, y \in X$ に対し $(x, y) \in R_{\mathcal{D}}$ と仮定すると、ある $B \in \mathcal{D}$ が存在して $x \in B \land y \in B$ である。@thm-01-02-basic-laws の (3) より $y \in B \land x \in B$ であるから $(y, x) \in R_{\mathcal{D}}$ を得る。
 * **推移律:** 任意の $x, y, z \in X$ に対し $(x, y) \in R_{\mathcal{D}}$ かつ $(y, z) \in R_{\mathcal{D}}$ と仮定する。定義 @eq-04-02-relation-from-partition より、ある $B_1, B_2 \in \mathcal{D}$ が存在して
   $$(x \in B_1 \land y \in B_1) \;\land\; (y \in B_2 \land z \in B_2)$$
   が成り立つ。すると $y \in B_1 \cap B_2$ より $B_1 \cap B_2 \neq \emptyset$ であるから、対ごとに互いに素の条件 @eq-04-02-part-disjoint の対偶によって $B_1 = B_2$ を得る。したがって $x \in B_1$ かつ $z \in B_2 = B_1$ が成り立ち、$(x, z) \in R_{\mathcal{D}}$ である。
@@ -417,7 +417,7 @@ $$\Psi \circ \Phi = \mathrm{id}_{\operatorname{Eq}(X)}, \qquad \Phi \circ \Psi =
 ::: {.proof}
 まず $\Phi$ と $\Psi$ がそれぞれ写像として well-defined であることを確認する。任意の $R \in \operatorname{Eq}(X)$ に対し、商集合 $X / R$ は集合 $R$ から一意に定まり、@cor-04-02-quotient-is-partition の (1) より $X / R \in \operatorname{Part}(X)$ であるから、$\Phi$ は写像 $\operatorname{Eq}(X) \to \operatorname{Part}(X)$ を定める。同様に、任意の $\mathcal{D} \in \operatorname{Part}(X)$ に対し、$R_{\mathcal{D}}$ は $\mathcal{D}$ から一意に定まり、@prp-04-02-relation-from-partition の (1) より $R_{\mathcal{D}} \in \operatorname{Eq}(X)$ であるから、$\Psi$ は写像 $\operatorname{Part}(X) \to \operatorname{Eq}(X)$ を定める。
 
-次に合成写像の等式 @eq-04-02-phi-psi-inverses を、写像の相等条件（@prp-03-01-map-equality）により各元での値の一致で確認する。
+次に合成写像の等式 @eq-04-02-phi-psi-inverses を、@prp-03-01-map-equality により各元での値の一致で確認する。
 
 1. **$\Phi \circ \Psi = \mathrm{id}_{\operatorname{Part}(X)}$:** 任意の $\mathcal{D} \in \operatorname{Part}(X)$ に対し、@prp-04-02-relation-from-partition の (3) より
    $$(\Phi \circ \Psi)(\mathcal{D}) = \Phi(\Psi(\mathcal{D})) = X / R_{\mathcal{D}} = \mathcal{D} = \mathrm{id}_{\operatorname{Part}(X)}(\mathcal{D})$$
@@ -428,7 +428,7 @@ $$\Psi \circ \Phi = \mathrm{id}_{\operatorname{Eq}(X)}, \qquad \Phi \circ \Psi =
 
    以上より $R_{X / R} = R$ であり、任意の $R \in \operatorname{Eq}(X)$ で $(\Psi \circ \Phi)(R) = R = \mathrm{id}_{\operatorname{Eq}(X)}(R)$ となるから $\Psi \circ \Phi = \mathrm{id}_{\operatorname{Eq}(X)}$ を得る。
 
-最後に、@eq-04-02-phi-psi-inverses と逆写像の存在と一意性の定理（@thm-03-03-inverse-existence-uniqueness）により、$\Phi$ は全単射であり、その唯一の逆写像は $\Phi^{-1} = \Psi$ である。
+最後に、@eq-04-02-phi-psi-inverses と @thm-03-03-inverse-existence-uniqueness により、$\Phi$ は全単射であり、その唯一の逆写像は $\Phi^{-1} = \Psi$ である。
 :::
 
 @thm-04-02-equivalence-partition-bijection は、「集合 $X$ 上に同値関係を与えること」と「集合 $X$ を分割すること」が**数学的に完全に等価な情報をもつ**ことを保証している。
@@ -454,7 +454,7 @@ $$B_2 = \bigcup \bigl\{B_1 \in X / R_1 \;\big|\; B_1 \subseteq B_2\bigr\}$$ {#eq
 
 **(3) $\Rightarrow$ (1):** (3) を仮定し、任意の $(x, y) \in R_1$ をとる。$B_1 = [x]_{R_1} \in X / R_1$ とおくと、@thm-04-02-equivalence-class-properties の (1) および @eq-04-02-equivalence-class より $x \in B_1$ かつ $y \in B_1$ である。仮定 (3) より、ある $B_2 \in X / R_2$ が存在して $B_1 \subseteq B_2$ が成り立つから、$x \in B_2$ かつ $y \in B_2$ である。ここで $B_2 \in X / R_2$ より、ある $z \in X$ で $B_2 = [z]_{R_2}$ と書けるから、$z \mathrel{R_2} x$ かつ $z \mathrel{R_2} y$ である。$R_2$ の対称律より $x \mathrel{R_2} z$、推移律より $x \mathrel{R_2} y$、すなわち $(x, y) \in R_2$ を得る。よって $R_1 \subseteq R_2$ である。
 
-最後に、等式 @eq-04-02-refinement-union を双方向包含によって示す。任意の $B_2 \in X / R_2$ に対し、集合族 $\mathcal{F} = \{B_1 \in X / R_1 \mid B_1 \subseteq B_2\}$ とおく。すべての $B_1 \in \mathcal{F}$ について $B_1 \subseteq B_2$ が成り立つから、一般の和集合の最小性（@prp-02-04-basic-properties の (2)）により $\bigcup \mathcal{F} \subseteq B_2$ である。逆に、任意の $x \in B_2$ をとる。$B_2 \in X / R_2$ はある $z \in X$ について $B_2 = [z]_{R_2}$ と書け、$x \in [z]_{R_2}$ であるから @thm-04-02-equivalence-class-properties の (2) より $B_2 = [x]_{R_2}$ である。すると (2) より $[x]_{R_1} \subseteq [x]_{R_2} = B_2$ となるから、$[x]_{R_1} \in \mathcal{F}$ である。さらに @thm-04-02-equivalence-class-properties の (1) より $x \in [x]_{R_1}$ であるから、$x \in \bigcup \mathcal{F}$ を得る。よって $B_2 \subseteq \bigcup \mathcal{F}$ であり、双方向包含によって @eq-04-02-refinement-union が成り立つ。
+最後に、等式 @eq-04-02-refinement-union を双方向包含によって示す。任意の $B_2 \in X / R_2$ に対し、集合族 $\mathcal{F} = \{B_1 \in X / R_1 \mid B_1 \subseteq B_2\}$ とおく。すべての $B_1 \in \mathcal{F}$ について $B_1 \subseteq B_2$ が成り立つから、@prp-02-04-basic-properties の (2) により $\bigcup \mathcal{F} \subseteq B_2$ である。逆に、任意の $x \in B_2$ をとる。$B_2 \in X / R_2$ はある $z \in X$ について $B_2 = [z]_{R_2}$ と書け、$x \in [z]_{R_2}$ であるから @thm-04-02-equivalence-class-properties の (2) より $B_2 = [x]_{R_2}$ である。すると (2) より $[x]_{R_1} \subseteq [x]_{R_2} = B_2$ となるから、$[x]_{R_1} \in \mathcal{F}$ である。さらに @thm-04-02-equivalence-class-properties の (1) より $x \in [x]_{R_1}$ であるから、$x \in \bigcup \mathcal{F}$ を得る。よって $B_2 \subseteq \bigcup \mathcal{F}$ であり、双方向包含によって @eq-04-02-refinement-union が成り立つ。
 :::
 
 ---
@@ -613,9 +613,9 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
   （@eq-02-03-pair-membership）より $[(x, y)]_\sim = [x]_{\sim_X} \times [y]_{\sim_Y}$ を得る。
 * **(2)** $X = \{1, 2, 3\}$ 上で $R_1 = \Delta_X \cup \{(1, 2), (2, 1)\}$、$R_2 = \Delta_X \cup \{(2, 3), (3, 2)\}$ とおく（@exm-04-02-partition-and-counterexamples の (1) よりともに同値関係）。このとき $(1, 2) \in R_1 \cup R_2$ かつ $(2, 3) \in R_1 \cup R_2$ であるが $(1, 3) \notin R_1 \cup R_2$ ゆえ、$R_1 \cup R_2$ は推移的でなく同値関係ではない。
 * **(3)** $R_1, R_2 \in \operatorname{Eq}(X)$ より $\Delta_X \subseteq R_i,\; R_i^{-1} = R_i,\; R_i \circ R_i \subseteq R_i$（$i = 1, 2$、@eq-04-02-eq-char）。
-  * **（$\Rightarrow$）:** $R_2 \circ R_1 \in \operatorname{Eq}(X)$ ならば特に対称的であるから、反準同型律（@prp-04-01-relation-operation-properties の (3)）より $R_2 \circ R_1 = (R_2 \circ R_1)^{-1} = R_1^{-1} \circ R_2^{-1} = R_1 \circ R_2$ を得る。
+  * **（$\Rightarrow$）:** $R_2 \circ R_1 \in \operatorname{Eq}(X)$ ならば特に対称的であるから、@prp-04-01-relation-operation-properties の (3) より $R_2 \circ R_1 = (R_2 \circ R_1)^{-1} = R_1^{-1} \circ R_2^{-1} = R_1 \circ R_2$ を得る。
   * **（$\Leftarrow$）:** $R_2 \circ R_1 = R_1 \circ R_2$ と仮定し、@eq-04-02-eq-char の3式を確かめる。
-    * **反射律:** 単調性と単位律（@prp-04-01-relation-operation-properties の (2)・(4)）より $\Delta_X = \Delta_X \circ \Delta_X \subseteq R_2 \circ R_1$。
+    * **反射律:** @prp-04-01-relation-operation-properties の (2)・(4) より $\Delta_X = \Delta_X \circ \Delta_X \subseteq R_2 \circ R_1$。
     * **対称律:** $(R_2 \circ R_1)^{-1} = R_1^{-1} \circ R_2^{-1} = R_1 \circ R_2 = R_2 \circ R_1$。
     * **推移律:** 結合法則（@eq-04-01-rel-associativity）、仮定 $R_1 \circ R_2 = R_2 \circ R_1$、および単調性より
       $$(R_2 \circ R_1) \circ (R_2 \circ R_1) = R_2 \circ (R_1 \circ R_2) \circ R_1 = R_2 \circ (R_2 \circ R_1) \circ R_1 = (R_2 \circ R_2) \circ (R_1 \circ R_1) \subseteq R_2 \circ R_1$$

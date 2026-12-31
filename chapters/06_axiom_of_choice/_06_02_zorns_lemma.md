@@ -51,16 +51,16 @@ $(\mathbb{N}, \le)$ や $((0, 1), \le)$ に極大元がない理由を振り返�
 :::
 
 ::: {.proof}
-**(1)** 4.4 節の補足で確認したとおり、空集合 $\emptyset \subseteq X$ はつねに $(X, \le)$ の鎖である。さらに 4.4 節の @prp-04-04-sup-inf-properties の (4) より $\operatorname{UB}_X(\emptyset) = X$ が成り立つから、
+**(1)** 4.4 節の補足で確認したとおり、空集合 $\emptyset \subseteq X$ はつねに $(X, \le)$ の鎖である。さらに @prp-04-04-sup-inf-properties の (4) より $\operatorname{UB}_X(\emptyset) = X$ が成り立つから、
 $$\operatorname{UB}_X(\emptyset) \neq \emptyset \;\Longleftrightarrow\; X \neq \emptyset$$
 である。
 
 * **($\Rightarrow$):** $(X, \le)$ が帰納的順序集合であると仮定する。空な鎖 $C = \emptyset$ に @eq-06-02-inductive-poset を適用すれば $\operatorname{UB}_X(\emptyset) \neq \emptyset$ すなわち $X \neq \emptyset$ を得（条件 (i)）、また任意の空でない鎖 $C \subseteq X$ に @eq-06-02-inductive-poset を適用すれば $\operatorname{UB}_X(C) \neq \emptyset$ を得る（条件 (ii)）。
-* **($\Leftarrow$):** 条件 (i)・(ii) を仮定し、任意の鎖 $C \subseteq X$ をとる。場合分けの原理（@thm-01-04-inference-laws の (3)）により $C = \emptyset$ か $C \neq \emptyset$ かで分ける。$C = \emptyset$ のときは条件 (i) より $\operatorname{UB}_X(\emptyset) = X \neq \emptyset$ であり、$C \neq \emptyset$ のときは条件 (ii) より $\operatorname{UB}_X(C) \neq \emptyset$ である。よって $(X, \le)$ は帰納的順序集合である。
+* **($\Leftarrow$):** 条件 (i)・(ii) を仮定し、任意の鎖 $C \subseteq X$ をとる。@thm-01-04-inference-laws の (3) により $C = \emptyset$ か $C \neq \emptyset$ かで分ける。$C = \emptyset$ のときは条件 (i) より $\operatorname{UB}_X(\emptyset) = X \neq \emptyset$ であり、$C \neq \emptyset$ のときは条件 (ii) より $\operatorname{UB}_X(C) \neq \emptyset$ である。よって $(X, \le)$ は帰納的順序集合である。
 
 **(2)** $\mathcal{C}(X) \subseteq \mathcal{P}(X)$ への誘導順序 $\subseteq$ が半順序であることは @prp-04-04-induced-dual-product-orders の (1) より直ちに従う。また空集合 $\emptyset$ は空虚な真（@prp-02-01-vacuous-quantifiers の (1)）により $(X, \le)$ の鎖であるから $\emptyset \in \mathcal{C}(X)$、よって $\mathcal{C}(X) \neq \emptyset$ である。
 
-次に、$\mathcal{K} \subseteq \mathcal{C}(X)$ を $(\mathcal{C}(X), \subseteq)$ の任意の鎖とし、$U = \bigcup \mathcal{K} \subseteq X$ とおく（$\mathcal{K} = \emptyset$ のときは @prp-02-04-empty-index の (1) より $U = \emptyset \in \mathcal{C}(X)$）。任意の2元 $x, y \in U$ をとる。一般の和集合の定義（@def-02-04-general-union-intersection の (1)）より、ある $C_1, C_2 \in \mathcal{K}$ が存在して $x \in C_1$ かつ $y \in C_2$ が成り立つ。ここで $\mathcal{K}$ は $(\mathcal{C}(X), \subseteq)$ の鎖であるから、比較可能性 @eq-04-04-chain より
+次に、$\mathcal{K} \subseteq \mathcal{C}(X)$ を $(\mathcal{C}(X), \subseteq)$ の任意の鎖とし、$U = \bigcup \mathcal{K} \subseteq X$ とおく（$\mathcal{K} = \emptyset$ のときは @prp-02-04-empty-index の (1) より $U = \emptyset \in \mathcal{C}(X)$）。任意の2元 $x, y \in U$ をとる。@def-02-04-general-union-intersection の (1) より、ある $C_1, C_2 \in \mathcal{K}$ が存在して $x \in C_1$ かつ $y \in C_2$ が成り立つ。ここで $\mathcal{K}$ は $(\mathcal{C}(X), \subseteq)$ の鎖であるから、比較可能性 @eq-04-04-chain より
 $$C_1 \subseteq C_2 \;\lor\; C_2 \subseteq C_1$$
 が成り立つ。場合分けの原理を用いる。
 
@@ -69,7 +69,7 @@ $$C_1 \subseteq C_2 \;\lor\; C_2 \subseteq C_1$$
 
 いずれの場合も $x \le y \lor y \le x$ が成り立つから、$U = \bigcup \mathcal{K}$ は $(X, \le)$ の鎖、すなわち $U \in \mathcal{C}(X)$ である。
 
-最後に @eq-06-02-chain-of-chains-sup を検証する。一般の和集合の包含と最小性（@prp-02-04-basic-properties の (1)・(2)）より、任意の $C \in \mathcal{K}$ に対して $C \subseteq U$ であり（すなわち $U \in \operatorname{UB}_{\mathcal{C}(X)}(\mathcal{K})$）、さらに任意の $B \in \operatorname{UB}_{\mathcal{C}(X)}(\mathcal{K})$（すなわち $B \in \mathcal{C}(X)$ かつ $\forall C \in \mathcal{K},\; C \subseteq B$）に対して $U = \bigcup \mathcal{K} \subseteq B$ が成り立つ。したがって上限の定義（@def-04-04-bounds-and-sup-inf の (3)）より $\sup_{\mathcal{C}(X)} \mathcal{K} = U = \bigcup \mathcal{K}$ である。とくに任意の鎖 $\mathcal{K} \subseteq \mathcal{C}(X)$ が上界 $U \in \mathcal{C}(X)$ をもつため、$(\mathcal{C}(X), \subseteq)$ は帰納的順序集合である。
+最後に @eq-06-02-chain-of-chains-sup を検証する。@prp-02-04-basic-properties の (1)・(2) より、任意の $C \in \mathcal{K}$ に対して $C \subseteq U$ であり（すなわち $U \in \operatorname{UB}_{\mathcal{C}(X)}(\mathcal{K})$）、さらに任意の $B \in \operatorname{UB}_{\mathcal{C}(X)}(\mathcal{K})$（すなわち $B \in \mathcal{C}(X)$ かつ $\forall C \in \mathcal{K},\; C \subseteq B$）に対して $U = \bigcup \mathcal{K} \subseteq B$ が成り立つ。したがって @def-04-04-bounds-and-sup-inf の (3) より $\sup_{\mathcal{C}(X)} \mathcal{K} = U = \bigcup \mathcal{K}$ である。とくに任意の鎖 $\mathcal{K} \subseteq \mathcal{C}(X)$ が上界 $U \in \mathcal{C}(X)$ をもつため、$(\mathcal{C}(X), \subseteq)$ は帰納的順序集合である。
 :::
 
 @prp-06-02-inductive-characterization-and-chains の (1) により、**空集合 $(\emptyset, \emptyset)$ は帰納的順序集合ではない**ことが明確になる（空集合には極大元が存在しないため、もし「空でない鎖はすべて上界をもつ」とだけ定義して $X \neq \emptyset$ という非空性の条件を省いてしまうと、$(\emptyset, \emptyset)$ がツォルンの補題の反例になってしまう）。以上の準備のもと、**ツォルンの補題**を正式に定式化しよう。
@@ -190,13 +190,13 @@ $$M_c = \bigl\{x \in M \;\big|\; x \le c \;\lor\; F(c) \le x\bigr\} \subseteq M$
 が許容部分集合であることを示す。
 
 * **(A1):** $a \in M$ であり、ステップ 1 より $a \le c$ であるから $a \in M_c$。
-* **(A2):** 任意の $x \in M_c$ をとる。$x \in M$ かつ $M \in \mathcal{A}$ より $F(x) \in M$ である。定義より $x \le c \lor F(c) \le x$ であり、$x \le c \Leftrightarrow (x < c \lor x = c)$ であるから、場合分けの原理（@thm-01-04-inference-laws の (3)）により3つの場合に分ける。
+* **(A2):** 任意の $x \in M_c$ をとる。$x \in M$ かつ $M \in \mathcal{A}$ より $F(x) \in M$ である。定義より $x \le c \lor F(c) \le x$ であり、$x \le c \Leftrightarrow (x < c \lor x = c)$ であるから、@thm-01-04-inference-laws の (3) により3つの場合に分ける。
   * $x < c$ のとき：$c \in E$ の定義 @eq-06-02-extreme-element より $F(x) \le c$ を得、よって $F(x) \in M_c$。
   * $x = c$ のとき：$F(x) = F(c)$ であり、反射律より $F(c) \le F(x)$ を得、よって $F(x) \in M_c$。
   * $F(c) \le x$ のとき：膨張性 $x \le F(x)$ と推移律より $F(c) \le F(x)$ を得、よって $F(x) \in M_c$。
   いずれの場合も $F(x) \in M_c$ である。
-* **(A3):** $C \subseteq M_c$ を空でない鎖とし、$s = \sup_P C$ とおく。$C \subseteq M_c \subseteq M$ かつ $M \in \mathcal{A}$ より $s \in M$ である。排中律（@thm-01-02-basic-laws の (7)）と量化子の否定法則（@thm-01-03-quantifier-negation）により2つの場合に分ける。
-  * **場合 1（$\forall y \in C,\; y \le c$ のとき）:** $c \in \operatorname{UB}_P(C)$ であるから、上限の最小性（@def-04-04-bounds-and-sup-inf の (3)-(ii)）より $s = \sup_P C \le c$ を得、よって $s \in M_c$。
+* **(A3):** $C \subseteq M_c$ を空でない鎖とし、$s = \sup_P C$ とおく。$C \subseteq M_c \subseteq M$ かつ $M \in \mathcal{A}$ より $s \in M$ である。@thm-01-02-basic-laws の (7) と @thm-01-03-quantifier-negation により2つの場合に分ける。
+  * **場合 1（$\forall y \in C,\; y \le c$ のとき）:** $c \in \operatorname{UB}_P(C)$ であるから、@def-04-04-bounds-and-sup-inf の (3)-(ii) より $s = \sup_P C \le c$ を得、よって $s \in M_c$。
   * **場合 2（$\exists y_0 \in C,\; y_0 \not\le c$ のとき）:** $y_0 \in C \subseteq M_c$ かつ $y_0 \not\le c$ であるから、$M_c$ の定義より $F(c) \le y_0$ が成り立つ。また $y_0 \in C$ より $y_0 \le \sup_P C = s$ であるから、推移律より $F(c) \le s$ を得、よって $s \in M_c$。
 
 したがって $M_c \in \mathcal{A}$ であり、$M$ の最小性より **$M_c = M$** を得る。すなわち、任意の極端元 $c \in E$ と任意の $x \in M$ に対して
@@ -212,7 +212,7 @@ $E \subseteq M$ 自身が許容部分集合であることを示す。
   * $x = c$ のとき：$F(x) = F(c)$ であり、反射律より $F(x) \le F(c)$ を得る。
   いずれにせよ $F(x) \le F(c)$ が成り立つから、$F(c) \in E$ である。
 * **(A3):** $C \subseteq E$ を空でない鎖とし、$s = \sup_P C$ とおく。$C \subseteq E \subseteq M$ かつ $M \in \mathcal{A}$ より $s \in M$ である。$s \in E$ を示すため、任意の $x \in M$ に対し $x < s$ と仮定する。
-  まず、もしすべての $c \in C$ に対して $c \le x$ であると仮定すると、$x \in \operatorname{UB}_P(C)$ となるから上限の最小性より $s = \sup_P C \le x$ を得、仮定 $x < s$ と反対称律から矛盾が生じる。したがって背理法と量化子の否定法則（@thm-01-03-quantifier-negation）より、ある元 $c_0 \in C$ が存在して $c_0 \not\le x$ が成り立つ。
+  まず、もしすべての $c \in C$ に対して $c \le x$ であると仮定すると、$x \in \operatorname{UB}_P(C)$ となるから上限の最小性より $s = \sup_P C \le x$ を得、仮定 $x < s$ と反対称律から矛盾が生じる。したがって背理法と @thm-01-03-quantifier-negation より、ある元 $c_0 \in C$ が存在して $c_0 \not\le x$ が成り立つ。
   いま $c_0 \in C \subseteq E$ であるから、ステップ 2 の @eq-06-02-extreme-dichotomy を $c_0$ に適用すると $x \le c_0 \lor F(c_0) \le x$ を得る。ここで、もし $F(c_0) \le x$ ならば膨張性 $c_0 \le F(c_0)$ と推移律より $c_0 \le x$ となり $c_0 \not\le x$ に矛盾する。よって $x \le c_0$ である。さらに、もし $x = c_0$ ならば反射律より $c_0 \le x$ となり再び $c_0 \not\le x$ に矛盾するから、$x \neq c_0$ すなわち **$x < c_0$** を得る。
   すると $c_0 \in E$ の定義 @eq-06-02-extreme-element より $F(x) \le c_0$ が従い、さらに $c_0 \in C$ より $c_0 \le \sup_P C = s$ であるから、推移律により **$F(x) \le s$** を得る。以上より $s \in E$ である。
 
@@ -268,9 +268,9 @@ $$F(C) = C \cup \bigl\{g\bigl(S(C)\bigr)\bigr\} \subseteq X$$ {#eq-06-02-chain-s
    * $x = v$ かつ $y = v$ のとき：反射律より $x \le y$。
    よって $F(C) = C \cup \{v\}$ は $(X, \le)$ の鎖、すなわち $F(C) \in \mathcal{C}(X)$ である。
 2. **$F$ は $(\mathcal{C}(X), \subseteq)$ 上の膨張写像である:** 任意の $C \in \mathcal{C}(X)$ に対し $C \subseteq C \cup \{g(S(C))\} = F(C)$ である（@prp-02-02-inclusion-and-operations の (1)）。
-3. **$F$ は不動点をもたない:** 任意の $C \in \mathcal{C}(X)$ に対し $v = g(S(C)) \in S(C)$ とおく。もし $v \in C$ であると仮定すると、真上界集合の定義 @eq-06-02-strict-upper-bounds を $c = v \in C$ に適用して $v < v$ を得るが、これは狭義半順序の非反射律（@prp-04-04-weak-strict-correspondence）に矛盾する。したがって $v \notin C$ である一方 $v \in C \cup \{v\} = F(C)$ であるから、外延性の原理（@def-02-01-set-equality）より $F(C) \neq C$（すなわち $C \subsetneq F(C)$）である。ゆえに $F$ には不動点が1つも存在しない。
+3. **$F$ は不動点をもたない:** 任意の $C \in \mathcal{C}(X)$ に対し $v = g(S(C)) \in S(C)$ とおく。もし $v \in C$ であると仮定すると、真上界集合の定義 @eq-06-02-strict-upper-bounds を $c = v \in C$ に適用して $v < v$ を得るが、これは狭義半順序の非反射律（@prp-04-04-weak-strict-correspondence）に矛盾する。したがって $v \notin C$ である一方 $v \in C \cup \{v\} = F(C)$ であるから、@def-02-01-set-equality より $F(C) \neq C$（すなわち $C \subsetneq F(C)$）である。ゆえに $F$ には不動点が1つも存在しない。
 
-ところが、@prp-06-02-inductive-characterization-and-chains の (2) により、$(\mathcal{C}(X), \subseteq)$ は空でない半順序集合（$\emptyset \in \mathcal{C}(X)$）であり、かつ任意の空でない鎖 $\mathcal{K} \subseteq \mathcal{C}(X)$ が上限 $\sup_{\mathcal{C}(X)} \mathcal{K} = \bigcup \mathcal{K} \in \mathcal{C}(X)$ をもつ。したがって**ブルバキ＝ヴィットの不動点定理**（@thm-06-02-bourbaki-witt、基準元 $a = \emptyset \in \mathcal{C}(X)$）により、膨張写像 $F: \mathcal{C}(X) \to \mathcal{C}(X)$ は少なくとも1つの不動点 $F(C^*) = C^*$ をもたなければならず、上の (3) と矛盾する。
+ところが、@prp-06-02-inductive-characterization-and-chains の (2) により、$(\mathcal{C}(X), \subseteq)$ は空でない半順序集合（$\emptyset \in \mathcal{C}(X)$）であり、かつ任意の空でない鎖 $\mathcal{K} \subseteq \mathcal{C}(X)$ が上限 $\sup_{\mathcal{C}(X)} \mathcal{K} = \bigcup \mathcal{K} \in \mathcal{C}(X)$ をもつ。したがって @thm-06-02-bourbaki-witt（基準元 $a = \emptyset \in \mathcal{C}(X)$）により、膨張写像 $F: \mathcal{C}(X) \to \mathcal{C}(X)$ は少なくとも1つの不動点 $F(C^*) = C^*$ をもたなければならず、上の (3) と矛盾する。
 
 よって背理法により、帰納的順序集合 $(X, \le)$ は少なくとも1つの極大元をもつ。
 :::
@@ -363,7 +363,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 :::
 
 ::: {.proof}
-**【$\mathrm{ZL} \Rightarrow$ ハウスドルフの極大原理】** $(X, \le)$ を任意の半順序集合、$C_0 \in \mathcal{C}(X)$ を任意の鎖とする。@prp-06-02-inductive-characterization-and-chains の (2) により、鎖全体の半順序集合 $(\mathcal{C}(X), \subseteq)$ は帰納的順序集合である。したがって、上集合版ツォルンの補題（@cor-06-02-zorn-above-element）を $(\mathcal{C}(X), \subseteq)$ と $C_0 \in \mathcal{C}(X)$ に適用すれば、$C_0 \subseteq M$ を満たす $(\mathcal{C}(X), \subseteq)$ の極大元 $M \in \mathcal{C}(X)$ が直ちに得られる。
+**【$\mathrm{ZL} \Rightarrow$ ハウスドルフの極大原理】** $(X, \le)$ を任意の半順序集合、$C_0 \in \mathcal{C}(X)$ を任意の鎖とする。@prp-06-02-inductive-characterization-and-chains の (2) により、鎖全体の半順序集合 $(\mathcal{C}(X), \subseteq)$ は帰納的順序集合である。したがって、@cor-06-02-zorn-above-element を $(\mathcal{C}(X), \subseteq)$ と $C_0 \in \mathcal{C}(X)$ に適用すれば、$C_0 \subseteq M$ を満たす $(\mathcal{C}(X), \subseteq)$ の極大元 $M \in \mathcal{C}(X)$ が直ちに得られる。
 
 **【ハウスドルフの極大原理 $\Rightarrow \mathrm{ZL}$】** $(X, \le)$ を任意の帰納的順序集合とする。空集合 $C_0 = \emptyset$ は $(X, \le)$ の鎖であるから、ハウスドルフの極大原理により包含関係に関して極大な鎖 $M \in \mathcal{C}(X)$ が存在する。
 
@@ -526,7 +526,7 @@ $$T' = T \cup W, \qquad W = \bigl\{(x, y) \in X \times X \;\big|\; (x, a) \in T 
 
 **問2**
 
-* **(1)** 半順序集合 $(X, \le)$ の任意の鎖 $C \subseteq X$ が下界をもつとする。逆順序集合 $(X, \ge)$（@prp-04-04-induced-dual-product-orders の (2)）では、鎖の定義 @eq-04-04-chain は対称であるため $(X, \ge)$ の鎖は $(X, \le)$ の鎖と完全に一致する。また 4.4 節 @prp-04-04-sup-inf-properties の (1) より $(X, \le)$ における $C$ の下界は $(X, \ge)$ における $C$ の上界に一致するから、$(X, \ge)$ は帰納的順序集合である。よってツォルンの補題（および @cor-06-02-zorn-above-element）を $(X, \ge)$ に適用すると、極大元 $m$（指定元 $x_0$ に対しては $x_0 \ge m$ なる極大元 $m$）が存在する。@thm-04-04-max-and-maximal-properties の (1) の双対原理より、この $m$ は $(X, \le)$ の極小元（かつ $m \le x_0$）である。
+* **(1)** 半順序集合 $(X, \le)$ の任意の鎖 $C \subseteq X$ が下界をもつとする。逆順序集合 $(X, \ge)$（@prp-04-04-induced-dual-product-orders の (2)）では、鎖の定義 @eq-04-04-chain は対称であるため $(X, \ge)$ の鎖は $(X, \le)$ の鎖と完全に一致する。また @prp-04-04-sup-inf-properties の (1) より $(X, \le)$ における $C$ の下界は $(X, \ge)$ における $C$ の上界に一致するから、$(X, \ge)$ は帰納的順序集合である。よってツォルンの補題（および @cor-06-02-zorn-above-element）を $(X, \ge)$ に適用すると、極大元 $m$（指定元 $x_0$ に対しては $x_0 \ge m$ なる極大元 $m$）が存在する。@thm-04-04-max-and-maximal-properties の (1) の双対原理より、この $m$ は $(X, \le)$ の極小元（かつ $m \le x_0$）である。
 * **(2)** **成り立たない。** たとえば $(\mathbb{N}, \le)$ は $\mathbb{N} \neq \emptyset$ であり、任意の空でない有限な鎖 $C = \{n_1, \dots, n_k\} \subseteq \mathbb{N}$ は最大元 $\max C \in \mathbb{N}$（@thm-04-04-max-and-maximal-properties の (5)）を上界にもつ（空な鎖も $1 \in \mathbb{N}$ を上界にもつ）。しかし $(\mathbb{N}, \le)$ に極大元は存在しない。（同様に $(\mathcal{P}_{\mathrm{fin}}(\mathbb{N}), \subseteq)$ も、任意の空でない有限鎖 $\{F_1, \dots, F_k\}$ は最大元 $\max \{F_1, \dots, F_k\} = \bigcup_{i=1}^k F_i \in \mathcal{P}_{\mathrm{fin}}(\mathbb{N})$ を上界にもち、空な鎖 $\emptyset$ も $\emptyset \in \mathcal{P}_{\mathrm{fin}}(\mathbb{N})$ を上界にもつが、極大元をもたない。）
 
 **問3**
@@ -554,9 +554,9 @@ $$T' = T \cup W, \qquad W = \bigl\{(x, y) \in X \times X \;\big|\; (x, a) \in T 
 
 * **(1)** $(a, b) \notin R$ かつ $(b, a) \notin R$ とする。@thm-06-02-szpilrajn-extension のステップ 4 とまったく同じ構成により、
   $$R' = R \cup \bigl\{(x, y) \in X \times X \;\big|\; (x, a) \in R \land (b, y) \in R\bigr\}$$
-  は $R \subseteq R'$ かつ $(a, b) \in R'$ を満たす $X$ 上の半順序（$R' \in \operatorname{PO}(X)$）である。この半順序 $R'$ にシュピルラインの定理（@thm-06-02-szpilrajn-extension）を適用すると、$R' \subseteq T_1$ を満たす全順序 $T_1 \in \operatorname{TO}(X)$ が存在する。このとき $R \subseteq R' \subseteq T_1$ かつ $(a, b) \in R' \subseteq T_1$ である。$a$ と $b$ の役割を入れ替えて同じ議論を行えば、$R \subseteq T_2$ かつ $(b, a) \in T_2$ を満たす全順序 $T_2 \in \operatorname{TO}(X)$ も得られる。
+  は $R \subseteq R'$ かつ $(a, b) \in R'$ を満たす $X$ 上の半順序（$R' \in \operatorname{PO}(X)$）である。この半順序 $R'$ に @thm-06-02-szpilrajn-extension を適用すると、$R' \subseteq T_1$ を満たす全順序 $T_1 \in \operatorname{TO}(X)$ が存在する。このとき $R \subseteq R' \subseteq T_1$ かつ $(a, b) \in R' \subseteq T_1$ である。$a$ と $b$ の役割を入れ替えて同じ議論を行えば、$R \subseteq T_2$ かつ $(b, a) \in T_2$ を満たす全順序 $T_2 \in \operatorname{TO}(X)$ も得られる。
 * **(2)** $\mathcal{T}_R = \{T \in \operatorname{TO}(X) \mid R \subseteq T\}$ とおく。シュピルラインの定理より $\mathcal{T}_R \neq \emptyset$ であり、共通部分 $I = \bigcap \mathcal{T}_R$ が定義される。
-  * **($R \subseteq I$):** すべての $T \in \mathcal{T}_R$ で $R \subseteq T$ であるから、共通部分の最大性（@prp-02-04-basic-properties の (3)）より $R \subseteq \bigcap \mathcal{T}_R = I$ である。
+  * **($R \subseteq I$):** すべての $T \in \mathcal{T}_R$ で $R \subseteq T$ であるから、@prp-02-04-basic-properties の (3) より $R \subseteq \bigcap \mathcal{T}_R = I$ である。
   * **($I \subseteq R$):** 対偶（@thm-01-02-contrapositive）で示すため、任意の $(a, b) \in (X \times X) \setminus R$（すなわち $(a, b) \notin R$）をとる。場合分けする。
     * $(b, a) \in R$ のとき：任意の $T \in \mathcal{T}_R$（$\mathcal{T}_R \neq \emptyset$ より1つ存在する）について $(b, a) \in R \subseteq T$ である。また $(a, b) \notin R$ かつ $R$ は反射的ゆえ $a \neq b$ であるから、$T$ の反対称律より $(a, b) \notin T$ となり、したがって $(a, b) \notin I$ である。
     * $(b, a) \notin R$ のとき：$a$ と $b$ は $R$ に関して比較不能（とくに $a \neq b$）であるから、(1) より $R \subseteq T_2$ かつ $(b, a) \in T_2$ を満たす全順序 $T_2 \in \mathcal{T}_R$ が存在する。$T_2$ の反対称律と $a \neq b$ より $(a, b) \notin T_2$ であり、したがって $(a, b) \notin I$ である。

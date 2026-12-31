@@ -42,12 +42,12 @@ $$\Upsilon(u) = u^{-1}(\{1\}) = \{a \in A \mid u(a) = 1\} \qquad \bigl(u \in \{0
 
 1. **$\Upsilon \circ \Xi = \mathrm{id}_{\mathcal{P}(A)}$ の確認:** 任意の $S \in \mathcal{P}(A)$ をとる。任意の $a \in A$ に対し、特性関数の定義より
    $$a \in (\Upsilon \circ \Xi)(S) \;\Longleftrightarrow\; a \in \chi_S^{-1}(\{1\}) \;\Longleftrightarrow\; \chi_S(a) = 1 \;\Longleftrightarrow\; a \in S$$
-   が成り立つ（$A = \emptyset$ のときは両辺とも $\emptyset$ として一致する）。したがって集合の相等（@def-02-01-set-equality）より $(\Upsilon \circ \Xi)(S) = S$ である。
+   が成り立つ（$A = \emptyset$ のときは両辺とも $\emptyset$ として一致する）。したがって @def-02-01-set-equality より $(\Upsilon \circ \Xi)(S) = S$ である。
 2. **$\Xi \circ \Upsilon = \mathrm{id}_{\{0, 1\}^A}$ の確認:** 任意の $u \in \{0, 1\}^A$ をとり、$S = \Upsilon(u) = u^{-1}(\{1\}) \subseteq A$ とおく。写像 $(\Xi \circ \Upsilon)(u) = \chi_S$ と $u$ はともに定義域が $A$、終域が $\{0, 1\}$ である。任意の $a \in A$ に対し、$u(a) \in \{0, 1\}$ であるから、
    * $u(a) = 1$ のとき：$a \in u^{-1}(\{1\}) = S$ ゆえ $\chi_S(a) = 1 = u(a)$。
    * $u(a) = 0$ のとき：$u(a) \neq 1$ より $a \notin u^{-1}(\{1\}) = S$、すなわち $a \in A \setminus S$ ゆえ $\chi_S(a) = 0 = u(a)$。
 
-   （$A = \emptyset$ のときは全称条件が空虚な真 @prp-02-01-vacuous-quantifiers の (1) として成り立つ。）したがって写像の相等条件（@prp-03-01-map-equality）より $(\Xi \circ \Upsilon)(u) = \chi_S = u$ である。
+   （$A = \emptyset$ のときは全称条件が空虚な真 @prp-02-01-vacuous-quantifiers の (1) として成り立つ。）したがって @prp-03-01-map-equality より $(\Xi \circ \Upsilon)(u) = \chi_S = u$ である。
 
 よって @prp-03-01-map-equality より $\Upsilon \circ \Xi = \mathrm{id}_{\mathcal{P}(A)}$ かつ $\Xi \circ \Upsilon = \mathrm{id}_{\{0, 1\}^A}$ が成り立ち、@thm-03-03-inverse-existence-uniqueness により $\Xi$ は全単射である。ゆえに $\mathcal{P}(A) \approx \{0, 1\}^A$ を得る。
 :::
@@ -71,11 +71,11 @@ $$u(n) = 1 - \bigl(f(n)\bigr)(n) = \begin{cases} 1 & \bigl((f(n))(n) = 0\bigr) \
 
 ここで任意の $n \in \mathbb{N}$ をとる。定義式 @eq-05-02-binary-diagonal より、$(f(n))(n) = 0$ ならば $u(n) = 1 \neq 0 = (f(n))(n)$、$(f(n))(n) = 1$ ならば $u(n) = 0 \neq 1 = (f(n))(n)$ であるから、いずれにせよ
 $$u(n) \neq \bigl(f(n)\bigr)(n)$$
-が成り立つ。したがって写像の相等条件（@prp-03-01-map-equality）の対偶により、すべての $n \in \mathbb{N}$ に対して $u \neq f(n)$ である。すなわち $u \notin \operatorname{Im}(f)$ であり、$\operatorname{Im}(f) \neq \{0, 1\}^{\mathbb{N}}$ を得る。よって @prp-03-03-fiber-characterization の (2) により $f$ は全射ではない。
+が成り立つ。したがって @prp-03-01-map-equality の対偶により、すべての $n \in \mathbb{N}$ に対して $u \neq f(n)$ である。すなわち $u \notin \operatorname{Im}(f)$ であり、$\operatorname{Im}(f) \neq \{0, 1\}^{\mathbb{N}}$ を得る。よって @prp-03-03-fiber-characterization の (2) により $f$ は全射ではない。
 
-**(2)** まず、定値写像 $c_0: \mathbb{N} \to \{0, 1\},\; n \mapsto 0$（@def-03-01-basic-maps の (3)）は $\{0, 1\}^{\mathbb{N}}$ の元であるから $\{0, 1\}^{\mathbb{N}} \neq \emptyset$ である。背理法（@thm-01-04-inference-laws）のため、$\{0, 1\}^{\mathbb{N}}$ が可算集合であると仮定しよう。すると $\{0, 1\}^{\mathbb{N}} \neq \emptyset$ より、可算集合の全射による特徴づけ（@thm-05-01-countable-characterizations の (2)）によって全射 $f: \mathbb{N} \to \{0, 1\}^{\mathbb{N}}$ が存在することになるが、これは (1) に矛盾する。したがって $\{0, 1\}^{\mathbb{N}}$ は**非可算集合**である（@def-05-01-countable-set の (3)）。
+**(2)** まず、定値写像 $c_0: \mathbb{N} \to \{0, 1\},\; n \mapsto 0$（@def-03-01-basic-maps の (3)）は $\{0, 1\}^{\mathbb{N}}$ の元であるから $\{0, 1\}^{\mathbb{N}} \neq \emptyset$ である。背理法（@thm-01-04-inference-laws）のため、$\{0, 1\}^{\mathbb{N}}$ が可算集合であると仮定しよう。すると $\{0, 1\}^{\mathbb{N}} \neq \emptyset$ より、@thm-05-01-countable-characterizations の (2) によって全射 $f: \mathbb{N} \to \{0, 1\}^{\mathbb{N}}$ が存在することになるが、これは (1) に矛盾する。したがって $\{0, 1\}^{\mathbb{N}}$ は**非可算集合**である（@def-05-01-countable-set の (3)）。
 
-次に $\mathcal{P}(\mathbb{N})$ について考える。@prp-05-02-powerset-and-binary-maps より $\mathcal{P}(\mathbb{N}) \approx \{0, 1\}^{\mathbb{N}}$ であるから、全単射（特に全射）$\Xi: \mathcal{P}(\mathbb{N}) \to \{0, 1\}^{\mathbb{N}}$ が存在する。もし $\mathcal{P}(\mathbb{N})$ が可算集合であると仮定すると、全射像の継承性（@thm-05-01-countable-characterizations の (3)-(ii)）により $\{0, 1\}^{\mathbb{N}}$ も可算集合となって矛盾する。よって $\mathcal{P}(\mathbb{N})$ も**非可算集合**である。非可算集合は定義より可算無限集合ではないから、特に $\mathbb{N} \not\approx \{0, 1\}^{\mathbb{N}}$ かつ $\mathbb{N} \not\approx \mathcal{P}(\mathbb{N})$ である。
+次に $\mathcal{P}(\mathbb{N})$ について考える。@prp-05-02-powerset-and-binary-maps より $\mathcal{P}(\mathbb{N}) \approx \{0, 1\}^{\mathbb{N}}$ であるから、全単射（特に全射）$\Xi: \mathcal{P}(\mathbb{N}) \to \{0, 1\}^{\mathbb{N}}$ が存在する。もし $\mathcal{P}(\mathbb{N})$ が可算集合であると仮定すると、@thm-05-01-countable-characterizations の (3)-(ii) により $\{0, 1\}^{\mathbb{N}}$ も可算集合となって矛盾する。よって $\mathcal{P}(\mathbb{N})$ も**非可算集合**である。非可算集合は定義より可算無限集合ではないから、特に $\mathbb{N} \not\approx \{0, 1\}^{\mathbb{N}}$ かつ $\mathbb{N} \not\approx \mathcal{P}(\mathbb{N})$ である。
 :::
 
 上の証明の美しさは、写像 $f$ の表を横に並べてみると一目で理解できる。第 $n$ 行に列 $f(n) = \bigl((f(n))(1), (f(n))(2), (f(n))(3), \dots\bigr)$ を書き並べた無限の表を思い浮かべたとき、@eq-05-02-binary-diagonal は表の**主対角線上の成分 $(f(1))(1), (f(2))(2), (f(3))(3), \dots$ をすべて反転させて新しい列 $u$ を作る操作**にほかならない（@fig-05-02-diagonal-argument の (a)）。こうして作られた列 $u$ は、第 $1$ 行とは $1$ 列目で、第 $2$ 行とは $2$ 列目で、一般に第 $n$ 行とは $n$ 列目で必ず食い違うため、リストのどこにも現れ得ない。これが**カントールの対角線論法**の原型である。
@@ -118,7 +118,7 @@ $$\frac{4}{9}\left(1 - \frac{1}{10^N}\right) = \sum_{k = 1}^{N} \frac{4}{10^k} \
 $$0 < \frac{4}{9} \le \Phi(u) \le \frac{5}{9} < 1$$
 すなわち $\Phi(u) \in (0, 1)$ を得る。ゆえに写像 $\Phi: \{0, 1\}^{\mathbb{N}} \to (0, 1)$ は well-defined である。
 
-次に $\Phi$ の単射性を対偶（@thm-01-02-contrapositive）で証明する。任意の $u, v \in \{0, 1\}^{\mathbb{N}}$ に対し $u \neq v$ と仮定する。写像の相等条件（@prp-03-01-map-equality）の対偶により、2つの列の値が異なる添字の集合
+次に $\Phi$ の単射性を対偶（@thm-01-02-contrapositive）で証明する。任意の $u, v \in \{0, 1\}^{\mathbb{N}}$ に対し $u \neq v$ と仮定する。@prp-03-01-map-equality の対偶により、2つの列の値が異なる添字の集合
 $$D = \{k \in \mathbb{N} \mid u(k) \neq v(k)\} \subseteq \mathbb{N}$$
 は空でない。$(\mathbb{N}, \le)$ の整列性（@thm-04-04-natural-numbers-well-ordering）により、$D$ は最小元 $m = \min D \in \mathbb{N}$ をもつ。$u(m), v(m) \in \{0, 1\}$ かつ $u(m) \neq v(m)$ であるから、$u$ と $v$ の対称性より一般性を失わず **$u(m) = 1$ かつ $v(m) = 0$** と仮定してよい（すなわち $u(m) - v(m) = 1$）。
 
@@ -153,15 +153,15 @@ $$\Phi(u) - \Phi(v) = \lim_{N \to \infty} \bigl(S_N(u) - S_N(v)\bigr) \ge \frac{
 :::
 
 ::: {.proof}
-**(1)** 背理法（@thm-01-04-inference-laws）により、開区間 $(0, 1)$ が可算集合であると仮定する。すると可算集合の単射による特徴づけ（@thm-05-01-countable-characterizations の (1)）により、単射 $h: (0, 1) \to \mathbb{N}$ が存在する。@lem-05-02-binary-to-interval-injection の単射 $\Phi: \{0, 1\}^{\mathbb{N}} \to (0, 1)$ と合成すると、$h \circ \Phi: \{0, 1\}^{\mathbb{N}} \to \mathbb{N}$ は単射の合成ゆえ単射である（@thm-03-03-composition-inj-surj の (1)）。よって再び @thm-05-01-countable-characterizations の (1) により $\{0, 1\}^{\mathbb{N}}$ が可算集合となるが、これは @thm-05-02-binary-sequences-uncountable の (2) に矛盾する。したがって $(0, 1)$ は非可算集合である。
+**(1)** 背理法（@thm-01-04-inference-laws）により、開区間 $(0, 1)$ が可算集合であると仮定する。すると @thm-05-01-countable-characterizations の (1) により、単射 $h: (0, 1) \to \mathbb{N}$ が存在する。@lem-05-02-binary-to-interval-injection の単射 $\Phi: \{0, 1\}^{\mathbb{N}} \to (0, 1)$ と合成すると、$h \circ \Phi: \{0, 1\}^{\mathbb{N}} \to \mathbb{N}$ は単射の合成ゆえ単射である（@thm-03-03-composition-inj-surj の (1)）。よって再び @thm-05-01-countable-characterizations の (1) により $\{0, 1\}^{\mathbb{N}}$ が可算集合となるが、これは @thm-05-02-binary-sequences-uncountable の (2) に矛盾する。したがって $(0, 1)$ は非可算集合である。
 
-**(2)** まず、5.1 節の @exm-05-01-cardinality-examples の (2) で証明したとおり、$f(x) = \ln\frac{x}{1 - x}$ により $(0, 1) \approx \mathbb{R}$ である。もし $\mathbb{R}$ が可算集合であると仮定すると、全単射（特に全射）$f^{-1}: \mathbb{R} \to (0, 1)$ が存在するため、全射像の継承性（@thm-05-01-countable-characterizations の (3)-(ii)）により $(0, 1)$ も可算集合となって (1) に矛盾する（あるいは $(0, 1) \subseteq \mathbb{R}$ より部分集合の継承性 @thm-05-01-countable-characterizations の (3)-(i) の対偶からも直ちに従う）。よって $\mathbb{R}$ は非可算集合である。
+**(2)** まず、5.1 節の @exm-05-01-cardinality-examples の (2) で証明したとおり、$f(x) = \ln\frac{x}{1 - x}$ により $(0, 1) \approx \mathbb{R}$ である。もし $\mathbb{R}$ が可算集合であると仮定すると、全単射（特に全射）$f^{-1}: \mathbb{R} \to (0, 1)$ が存在するため、@thm-05-01-countable-characterizations の (3)-(ii) により $(0, 1)$ も可算集合となって (1) に矛盾する（あるいは $(0, 1) \subseteq \mathbb{R}$ より @thm-05-01-countable-characterizations の (3)-(i) の対偶からも直ちに従う）。よって $\mathbb{R}$ は非可算集合である。
 
 次に、任意の実数 $a < b$ に対する開区間 $(a, b)$ について、写像
 $$\ell: (0, 1) \to (a, b), \quad \ell(x) = a + (b - a)x, \qquad \ell^{-1}: (a, b) \to (0, 1), \quad \ell^{-1}(y) = \frac{y - a}{b - a}$$
 を考える。$b - a > 0$ より $0 < x < 1 \Leftrightarrow a < a + (b - a)x < b$ であり、$\ell^{-1} \circ \ell = \mathrm{id}_{(0, 1)}$ かつ $\ell \circ \ell^{-1} = \mathrm{id}_{(a, b)}$ が成り立つため @thm-03-03-inverse-existence-uniqueness により $\ell$ は全単射、すなわち $(0, 1) \approx (a, b)$ である。したがってもし $(a, b)$ が可算集合ならば、全射 $\ell^{-1}: (a, b) \to (0, 1)$ により $(0, 1)$ も可算集合となって (1) に矛盾する。よって $(a, b)$ も非可算集合である。
 
-**(3)** $\mathbb{Q} \subseteq \mathbb{R}$ であるから $\mathbb{R} = \mathbb{Q} \cup (\mathbb{R} \setminus \mathbb{Q})$ が成り立つ。背理法のため無理数集合 $\mathbb{R} \setminus \mathbb{Q}$ が可算集合であると仮定すると、有理数集合 $\mathbb{Q}$ も可算集合である（@thm-05-01-finite-ops-and-Q の (3)）から、2つの可算集合の和集合の可算性（@thm-05-01-finite-ops-and-Q の (2)）により $\mathbb{R} = \mathbb{Q} \cup (\mathbb{R} \setminus \mathbb{Q})$ が可算集合となり、(2) に矛盾する。よって無理数全体の集合 $\mathbb{R} \setminus \mathbb{Q}$ は非可算集合である。
+**(3)** $\mathbb{Q} \subseteq \mathbb{R}$ であるから $\mathbb{R} = \mathbb{Q} \cup (\mathbb{R} \setminus \mathbb{Q})$ が成り立つ。背理法のため無理数集合 $\mathbb{R} \setminus \mathbb{Q}$ が可算集合であると仮定すると、有理数集合 $\mathbb{Q}$ も可算集合である（@thm-05-01-finite-ops-and-Q の (3)）から、@thm-05-01-finite-ops-and-Q の (2) により $\mathbb{R} = \mathbb{Q} \cup (\mathbb{R} \setminus \mathbb{Q})$ が可算集合となり、(2) に矛盾する。よって無理数全体の集合 $\mathbb{R} \setminus \mathbb{Q}$ は非可算集合である。
 :::
 
 ::: {.callout-note}
@@ -257,11 +257,11 @@ $$f(a_0) = D$$
 $$a_0 \in D \;\Longleftrightarrow\; a_0 \notin f(a_0)$$
 が成り立つ。ここで仮定 $f(a_0) = D$ を右辺に代入すると、
 $$a_0 \in D \;\Longleftrightarrow\; a_0 \notin D$$ {#eq-05-02-cantor-contradiction}
-を得る。しかし排中律および無矛盾律（@thm-01-02-basic-laws の (7)）により、命題「$a_0 \in D$」とその否定「$a_0 \notin D$」は必ず一方が真で他方が偽であるから、@eq-05-02-cantor-contradiction は矛盾である（実際、$a_0 \in D$ なら $a_0 \notin D$ となり矛盾し、$a_0 \notin D$ なら $a_0 \in D$ となって矛盾する）。
+を得る。しかし @thm-01-02-basic-laws の (7) により、命題「$a_0 \in D$」とその否定「$a_0 \notin D$」は必ず一方が真で他方が偽であるから、@eq-05-02-cantor-contradiction は矛盾である（実際、$a_0 \in D$ なら $a_0 \notin D$ となり矛盾し、$a_0 \notin D$ なら $a_0 \in D$ となって矛盾する）。
 
 よって $D \notin \operatorname{Im}(f)$ である。$D \in \mathcal{P}(A)$ より $\operatorname{Im}(f) \neq \mathcal{P}(A)$ であるから、@prp-03-03-fiber-characterization の (2) により $f$ は全射ではない。
 
-**(3)** もし $A \approx \mathcal{P}(A)$ ならば、全単射（特に全射）$f: A \to \mathcal{P}(A)$ が存在することになり (2) に矛盾する。よって $A \not\approx \mathcal{P}(A)$ である。さらに @prp-05-02-powerset-and-binary-maps より $\mathcal{P}(A) \approx \{0, 1\}^A$ であるから、もし $A \approx \{0, 1\}^A$ ならば対等の対称律・推移律（@prp-05-01-equinumerosity-properties の (1)）により $A \approx \mathcal{P}(A)$ となって矛盾する。よって $A \not\approx \{0, 1\}^A$ も成り立つ。
+**(3)** もし $A \approx \mathcal{P}(A)$ ならば、全単射（特に全射）$f: A \to \mathcal{P}(A)$ が存在することになり (2) に矛盾する。よって $A \not\approx \mathcal{P}(A)$ である。さらに @prp-05-02-powerset-and-binary-maps より $\mathcal{P}(A) \approx \{0, 1\}^A$ であるから、もし $A \approx \{0, 1\}^A$ ならば @prp-05-01-equinumerosity-properties の (1) により $A \approx \mathcal{P}(A)$ となって矛盾する。よって $A \not\approx \{0, 1\}^A$ も成り立つ。
 :::
 
 有限集合 $A$ に対しては、$|A| = n$ のとき $|\mathcal{P}(A)| = 2^n$ であり、すべての $n \in \mathbb{N}_0$ で $n < 2^n$ が成り立つため、@thm-05-02-cantors-theorem は自明に見えるかもしれない。しかしカントールの定理の真価は、**$A$ がどのような無限集合であっても**、べき集合 $\mathcal{P}(A)$ をとる操作によって必ず「$A$ から単射はあるが全射（したがって全単射）は決して存在しない」真に大きな集合が生まれることを保証する点にある。
@@ -287,7 +287,7 @@ $$a_0 \in D \;\Longleftrightarrow\; a_0 \notin D$$ {#eq-05-02-cantor-contradicti
 **(1)** 単射 $i: A \to B$ が存在すると仮定する。$A = \emptyset$ の場合と $A \neq \emptyset$ の場合に分ける。
 
 * **$A = \emptyset$ のとき:** 任意の写像 $f: \emptyset \to \mathcal{P}(B)$ は値域が $\operatorname{Im}(f) = \emptyset$ である。一方 $\emptyset \in \mathcal{P}(B)$ より $\mathcal{P}(B) \neq \emptyset$ であるから $\operatorname{Im}(f) \neq \mathcal{P}(B)$ であり、$f$ は全射ではない。
-* **$A \neq \emptyset$ のとき:** @prp-03-03-one-sided-inverses の (1) により、単射 $i: A \to B$ は左逆写像 $r: B \to A$（$r \circ i = \mathrm{id}_A$）をもつ。この関係は「$i$ が $r$ の右逆写像である」ことを意味するから、@prp-03-03-one-sided-inverses の (2) により $r: B \to A$ は**全射**である。ここで背理法のため、全射 $f: A \to \mathcal{P}(B)$ が存在すると仮定すると、合成写像 $f \circ r: B \to \mathcal{P}(B)$ は全射の合成ゆえ全射となる（@thm-03-03-composition-inj-surj の (2)）。しかしこれはカントールの定理（@thm-05-02-cantors-theorem の (2)）に矛盾する。
+* **$A \neq \emptyset$ のとき:** @prp-03-03-one-sided-inverses の (1) により、単射 $i: A \to B$ は左逆写像 $r: B \to A$（$r \circ i = \mathrm{id}_A$）をもつ。この関係は「$i$ が $r$ の右逆写像である」ことを意味するから、@prp-03-03-one-sided-inverses の (2) により $r: B \to A$ は**全射**である。ここで背理法のため、全射 $f: A \to \mathcal{P}(B)$ が存在すると仮定すると、合成写像 $f \circ r: B \to \mathcal{P}(B)$ は全射の合成ゆえ全射となる（@thm-03-03-composition-inj-surj の (2)）。しかしこれは @thm-05-02-cantors-theorem の (2) に矛盾する。
 
 したがっていずれの場合も $A$ から $\mathcal{P}(B)$ への全射は存在せず、特に全単射も存在しないから $A \not\approx \mathcal{P}(B)$ である。
 
@@ -298,11 +298,11 @@ $$a_0 \in D \;\Longleftrightarrow\; a_0 \notin D$$ {#eq-05-02-cantor-contradicti
 
 よってすべての $m, k \in \mathbb{N}_0$ について単射 $A_m \to A_{m + k}$ が存在する。
 
-いま $m < n$ と仮定すると、$n - 1 \ge m$ であるから $k = (n - 1) - m \in \mathbb{N}_0$ とおくことで単射 $A_m \to A_{n - 1}$ が存在する。したがって (1) を $A = A_m,\; B = A_{n - 1}$ に適用すると、$A_m$ から $\mathcal{P}(A_{n - 1}) = A_n$ への全射は存在せず、特に $A_m \not\approx A_n$ である。また $m > n$ のときは $n < m$ より $A_n \not\approx A_m$ であり、対等の対称律（@prp-05-01-equinumerosity-properties の (1)）の対偶から $A_m \not\approx A_n$ を得る。よって $m \neq n \Rightarrow A_m \not\approx A_n$ である。
+いま $m < n$ と仮定すると、$n - 1 \ge m$ であるから $k = (n - 1) - m \in \mathbb{N}_0$ とおくことで単射 $A_m \to A_{n - 1}$ が存在する。したがって (1) を $A = A_m,\; B = A_{n - 1}$ に適用すると、$A_m$ から $\mathcal{P}(A_{n - 1}) = A_n$ への全射は存在せず、特に $A_m \not\approx A_n$ である。また $m > n$ のときは $n < m$ より $A_n \not\approx A_m$ であり、@prp-05-01-equinumerosity-properties の (1) の対偶から $A_m \not\approx A_n$ を得る。よって $m \neq n \Rightarrow A_m \not\approx A_n$ である。
 
 **(3)** 背理法のため、すべての集合を元として含む集合 $V$ が存在すると仮定する。任意の $S \in \mathcal{P}(V)$ は $V$ の部分集合（特に1つの集合）であるから、仮定より $S \in V$ である。よって $\mathcal{P}(V) \subseteq V$ が成り立つ。
 
-すると包含写像 $\iota: \mathcal{P}(V) \to V,\; S \mapsto S$（@def-03-01-basic-maps の (2)）は単射である。さらに $\emptyset \in \mathcal{P}(V)$ ゆえ $\mathcal{P}(V) \neq \emptyset$ であるから、@prp-03-03-one-sided-inverses の (1) および (2) により、$\iota$ の左逆写像 $r: V \to \mathcal{P}(V)$ が存在して $r$ は**全射**となる（実際、$r(x) = x$（$x \in \mathcal{P}(V)$）、$r(x) = \emptyset$（$x \in V \setminus \mathcal{P}(V)$）と明示的に定義すれば、任意の $S \in \mathcal{P}(V)$ で $r(S) = S$ より全射である）。しかし $V$ から $\mathcal{P}(V)$ への全射 $r$ の存在は、カントールの定理（@thm-05-02-cantors-theorem の (2)）に矛盾する。したがって、すべての集合を元として含む集合 $V$ は存在しない。
+すると包含写像 $\iota: \mathcal{P}(V) \to V,\; S \mapsto S$（@def-03-01-basic-maps の (2)）は単射である。さらに $\emptyset \in \mathcal{P}(V)$ ゆえ $\mathcal{P}(V) \neq \emptyset$ であるから、@prp-03-03-one-sided-inverses の (1) および (2) により、$\iota$ の左逆写像 $r: V \to \mathcal{P}(V)$ が存在して $r$ は**全射**となる（実際、$r(x) = x$（$x \in \mathcal{P}(V)$）、$r(x) = \emptyset$（$x \in V \setminus \mathcal{P}(V)$）と明示的に定義すれば、任意の $S \in \mathcal{P}(V)$ で $r(S) = S$ より全射である）。しかし $V$ から $\mathcal{P}(V)$ への全射 $r$ の存在は、@thm-05-02-cantors-theorem の (2) に矛盾する。したがって、すべての集合を元として含む集合 $V$ は存在しない。
 :::
 
 ::: {.callout-note}
@@ -370,7 +370,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 
 3. **数列空間と実数値関数空間 $\mathbb{R}^{\mathbb{R}}$:**
    * 自然数列全体の集合 $\mathbb{N}^{\mathbb{N}}$ や実数列全体の集合 $\mathbb{R}^{\mathbb{N}}$ は、単射 $\{0, 1\}^{\mathbb{N}} \to \mathbb{N}^{\mathbb{N}},\; u \mapsto (n \mapsto u(n) + 1)$ および終域を $\mathbb{R}$ へ拡張する単射 $\mathbb{N}^{\mathbb{N}} \to \mathbb{R}^{\mathbb{N}},\; u \mapsto \iota_{\mathbb{N}, \mathbb{R}} \circ u$（ここで $\iota_{\mathbb{N}, \mathbb{R}}: \mathbb{N} \to \mathbb{R}$ は包含写像。三つ組定義のもとでは終域が異なるため $\mathbb{N}^{\mathbb{N}} \subseteq \mathbb{R}^{\mathbb{N}}$ ではなく合成による単射で接続する）をもつため、いずれも**非可算集合**である。
-   * 実数上の実数値関数全体 $\mathbb{R}^{\mathbb{R}}$ については、写像 $\Gamma: \{0, 1\}^{\mathbb{R}} \to \mathbb{R}^{\mathbb{R}}$ を「$u: \mathbb{R} \to \{0, 1\}$ に対し、包含写像 $\iota: \{0, 1\} \to \mathbb{R}$ との合成 $\iota \circ u \in \mathbb{R}^{\mathbb{R}}$ を対応させる規則」として定めると、$\Gamma$ は単射である（$\iota \circ u_1 = \iota \circ u_2 \Rightarrow \forall x \in \mathbb{R},\; u_1(x) = u_2(x) \Rightarrow u_1 = u_2$）。したがって @prp-05-02-powerset-and-binary-maps との合成により単射 $\mathcal{P}(\mathbb{R}) \to \mathbb{R}^{\mathbb{R}}$ が存在する。もし $\mathbb{R} \approx \mathbb{R}^{\mathbb{R}}$（あるいは全射 $\mathbb{R} \to \mathbb{R}^{\mathbb{R}}$）が存在すれば、単射 $\mathcal{P}(\mathbb{R}) \to \mathbb{R}^{\mathbb{R}}$ の左逆写像（全射）$r: \mathbb{R}^{\mathbb{R}} \to \mathcal{P}(\mathbb{R})$（@prp-03-03-one-sided-inverses の (1)・(2)、$\mathcal{P}(\mathbb{R}) \neq \emptyset$）との合成により全射 $\mathbb{R} \to \mathcal{P}(\mathbb{R})$ が生じてカントールの定理（@thm-05-02-cantors-theorem の (2)）に矛盾する。よって **$\mathbb{R} \not\approx \mathbb{R}^{\mathbb{R}}$** であり、実数値関数全体の集合は実数直線 $\mathbb{R}$ よりもさらに真に大きな無限をなす。
+   * 実数上の実数値関数全体 $\mathbb{R}^{\mathbb{R}}$ については、写像 $\Gamma: \{0, 1\}^{\mathbb{R}} \to \mathbb{R}^{\mathbb{R}}$ を「$u: \mathbb{R} \to \{0, 1\}$ に対し、包含写像 $\iota: \{0, 1\} \to \mathbb{R}$ との合成 $\iota \circ u \in \mathbb{R}^{\mathbb{R}}$ を対応させる規則」として定めると、$\Gamma$ は単射である（$\iota \circ u_1 = \iota \circ u_2 \Rightarrow \forall x \in \mathbb{R},\; u_1(x) = u_2(x) \Rightarrow u_1 = u_2$）。したがって @prp-05-02-powerset-and-binary-maps との合成により単射 $\mathcal{P}(\mathbb{R}) \to \mathbb{R}^{\mathbb{R}}$ が存在する。もし $\mathbb{R} \approx \mathbb{R}^{\mathbb{R}}$（あるいは全射 $\mathbb{R} \to \mathbb{R}^{\mathbb{R}}$）が存在すれば、単射 $\mathcal{P}(\mathbb{R}) \to \mathbb{R}^{\mathbb{R}}$ の左逆写像（全射）$r: \mathbb{R}^{\mathbb{R}} \to \mathcal{P}(\mathbb{R})$（@prp-03-03-one-sided-inverses の (1)・(2)、$\mathcal{P}(\mathbb{R}) \neq \emptyset$）との合成により全射 $\mathbb{R} \to \mathcal{P}(\mathbb{R})$ が生じて @thm-05-02-cantors-theorem の (2) に矛盾する。よって **$\mathbb{R} \not\approx \mathbb{R}^{\mathbb{R}}$** であり、実数値関数全体の集合は実数直線 $\mathbb{R}$ よりもさらに真に大きな無限をなす。
 
 4. **反例（注意すべき落とし穴）：素朴な十進対角線論法の破綻:**
    $(0, 1)$ の各元に末尾 $9$ 連続を含まない一意な十進展開 $g(n) = 0.d_{n, 1} d_{n, 2} d_{n, 3} \dots$ を割り当てたうえで、$4$ と $5$ に制限する代わりに「各桁を1つ減らす」素朴な規則
@@ -416,7 +416,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 6. （配置集合の指数法則と $\mathcal{P}(\mathbb{N}) \approx \mathcal{P}(\mathbb{N}) \times \mathcal{P}(\mathbb{N})$）以下を証明せよ。
    1. 任意の集合 $A, B, C$ に対し、$A \cap B = \emptyset$ ならば
       $$C^{A \cup B} \approx C^A \times C^B$$
-      が成り立つ。（ヒント：制限写像の対 $h \mapsto (h|_A, h|_B)$ を考え、3.1 節の写像の貼り合わせ @prp-03-01-gluing-maps を用いて逆写像を構成せよ。）
+      が成り立つ。（ヒント：制限写像の対 $h \mapsto (h|_A, h|_B)$ を考え、@prp-03-01-gluing-maps を用いて逆写像を構成せよ。）
    2. (1) および $\mathbb{N} = 2\mathbb{N} \cup (2\mathbb{N} - 1)$ を用いて、$\{0, 1\}^{\mathbb{N}} \approx \{0, 1\}^{\mathbb{N}} \times \{0, 1\}^{\mathbb{N}}$ および **$\mathcal{P}(\mathbb{N}) \approx \mathcal{P}(\mathbb{N}) \times \mathcal{P}(\mathbb{N})$** が成り立つことを証明せよ。さらに数学的帰納法により、任意の $n \in \mathbb{N}$ に対し $\mathcal{P}(\mathbb{N})^n \approx \mathcal{P}(\mathbb{N})$ を導け。
 
 ::: {.callout-tip collapse="true"}
@@ -424,7 +424,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 
 **問1**
 
-* **(1)** 開区間 $(a, b)$ は $[a, b)$ および $[a, b]$ の部分集合であるから、もし $[a, b)$ または $[a, b]$ が可算集合であると仮定すると、部分集合の継承性（@thm-05-01-countable-characterizations の (3)-(i)）より $(a, b)$ も可算集合となり @thm-05-02-reals-uncountable の (2) に矛盾する。よって $[a, b)$ および $[a, b]$ は非可算集合である。$\mathbb{R} \setminus \mathbb{Z}$ についても、開区間 $(0, 1) \subseteq \mathbb{R} \setminus \mathbb{Z}$ が含まれる（あるいは (2) を $A = \mathbb{R},\; C = \mathbb{Z}$ に適用する）ことから直ちに非可算集合である。
+* **(1)** 開区間 $(a, b)$ は $[a, b)$ および $[a, b]$ の部分集合であるから、もし $[a, b)$ または $[a, b]$ が可算集合であると仮定すると、@thm-05-01-countable-characterizations の (3)-(i) より $(a, b)$ も可算集合となり @thm-05-02-reals-uncountable の (2) に矛盾する。よって $[a, b)$ および $[a, b]$ は非可算集合である。$\mathbb{R} \setminus \mathbb{Z}$ についても、開区間 $(0, 1) \subseteq \mathbb{R} \setminus \mathbb{Z}$ が含まれる（あるいは (2) を $A = \mathbb{R},\; C = \mathbb{Z}$ に適用する）ことから直ちに非可算集合である。
 * **(2)** $C \subseteq A$ であるから $A = C \cup (A \setminus C)$ が成り立つ。背理法のため $A \setminus C$ が可算集合であると仮定すると、$C$ も可算集合であるから @thm-05-01-finite-ops-and-Q の (2) により $A = C \cup (A \setminus C)$ が可算集合となり、$A$ が非可算集合である仮定に矛盾する。よって $A \setminus C$ は非可算集合である。
 
 **問2**
@@ -464,13 +464,13 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
   各 $p \in \Lambda$ に対し実数根の集合 $R_p = \{\alpha \in \mathbb{R} \mid p(\alpha) = 0\}$ を考える。$p$ が $0$ 次の非零定数多項式なら $R_p = \emptyset$（有限集合）、次数 $d = \deg(p) \ge 1$ なら前提の事実より $R_p$ は高々 $d$ 個の元からなる有限集合である。よって任意の $p \in \Lambda$ と任意の $\alpha \in R_p$ に対し、部分集合 $R_{p, \le \alpha} = \{\beta \in R_p \mid \beta \le \alpha\} \subseteq R_p$ は $\alpha$ 自身を含む空でない有限集合（@thm-05-01-finite-set-properties の (2)）であり、$|R_{p, \le \alpha}| \in \mathbb{N}$ がただ一つ定まる。そこで各 $p \in \Lambda$ に対し写像
   $$f_p: R_p \to \mathbb{N}, \qquad f_p(\alpha) = |R_{p, \le \alpha}| = \bigl|\{\beta \in R_p \mid \beta \le \alpha\}\bigr|$$
   を定める（$R_p = \emptyset$ のときは空写像）。任意の $\alpha_1, \alpha_2 \in R_p$ に対し $\alpha_1 < \alpha_2$ ならば $R_{p, \le \alpha_1} \subsetneq R_{p, \le \alpha_2}$（$\alpha_2$ が右辺のみに属する）であるから、@thm-05-01-finite-set-properties の (2)（@eq-05-01-proper-subset-size）より $f_p(\alpha_1) < f_p(\alpha_2)$ である。よって $(\mathbb{R}, \le)$ の全順序性より各 $f_p: R_p \to \mathbb{N}$ は単射である。
-  こうして（選択公理を一切使わずに）明示的な単射族 $(f_p)_{p \in \Lambda}$ が得られたため、可算和の可算性（@thm-05-01-countable-union の (1)）により $\mathbb{A}_{\mathbb{R}} = \bigcup_{p \in \Lambda} R_p$ は可算集合である。さらに任意の $n \in \mathbb{N}$ は $p(x) = x - n \in \Lambda$ の根ゆえ $\mathbb{N} \subseteq \mathbb{A}_{\mathbb{R}}$ であるから、@thm-05-01-countable-characterizations の (3)-(iii) により $\mathbb{A}_{\mathbb{R}}$ は可算無限集合である。
+  こうして（選択公理を一切使わずに）明示的な単射族 $(f_p)_{p \in \Lambda}$ が得られたため、@thm-05-01-countable-union の (1) により $\mathbb{A}_{\mathbb{R}} = \bigcup_{p \in \Lambda} R_p$ は可算集合である。さらに任意の $n \in \mathbb{N}$ は $p(x) = x - n \in \Lambda$ の根ゆえ $\mathbb{N} \subseteq \mathbb{A}_{\mathbb{R}}$ であるから、@thm-05-01-countable-characterizations の (3)-(iii) により $\mathbb{A}_{\mathbb{R}}$ は可算無限集合である。
 * **(2)** $\mathbb{R}$ は非可算集合（@thm-05-02-reals-uncountable の (2)）であり、$\mathbb{A}_{\mathbb{R}} \subseteq \mathbb{R}$ は (1) より可算集合であるから、問1 の (2) により差集合 $\mathbb{R} \setminus \mathbb{A}_{\mathbb{R}}$ は非可算集合である。非可算集合は空集合（有限集合）ではないから、特に超越数が存在することが（具体的な超越数 $e$ や $\pi$ を1つも構成することなく！）直ちに証明された。
 
 **問6**
 
-* **(1)** 写像 $\Phi: C^{A \cup B} \to C^A \times C^B$ を制限写像（@def-03-01-restriction-and-extension）によって $\Phi(h) = (h|_A, h|_B)$ と定める（well-defined）。一方、任意の $(u, v) \in C^A \times C^B$ に対し、仮定 $A \cap B = \emptyset$ より共通部分上での一致条件は空虚な真（@prp-02-01-vacuous-quantifiers の (1)）として満たされるから、写像の貼り合わせ（@prp-03-01-gluing-maps）により $h|_A = u$ かつ $h|_B = v$ を満たす写像 $h \in C^{A \cup B}$ が**ただ一つ**存在する。この唯一の $h$ を $\Psi(u, v)$ と定める。すると定義より任意の $(u, v) \in C^A \times C^B$ に対し $(\Phi \circ \Psi)(u, v) = (\Psi(u, v)|_A, \Psi(u, v)|_B) = (u, v)$ である。また任意の $h \in C^{A \cup B}$ に対し、$h$ 自身が $(h|_A, h|_B)$ の共通拡張であるから一意性により $\Psi(\Phi(h)) = \Psi(h|_A, h|_B) = h$ である。よって @thm-03-03-inverse-existence-uniqueness により $\Phi$ は全単射であり、$C^{A \cup B} \approx C^A \times C^B$ を得る。
-* **(2)** 正の偶数全体 $E = 2\mathbb{N} = \{2k \mid k \in \mathbb{N}\}$ と正の奇数全体 $O = 2\mathbb{N} - 1 = \{2k - 1 \mid k \in \mathbb{N}\}$ は $E \cap O = \emptyset$ かつ $E \cup O = \mathbb{N}$ を満たし、全単射 $k \mapsto 2k$ および $k \mapsto 2k - 1$ により $E \approx \mathbb{N}$ かつ $O \approx \mathbb{N}$ である。よって (1) および対等と配置集合・直積集合の整合性（@prp-05-01-equinumerosity-properties の (3)-(ii)・(iii)）と推移律から、
+* **(1)** 写像 $\Phi: C^{A \cup B} \to C^A \times C^B$ を制限写像（@def-03-01-restriction-and-extension）によって $\Phi(h) = (h|_A, h|_B)$ と定める（well-defined）。一方、任意の $(u, v) \in C^A \times C^B$ に対し、仮定 $A \cap B = \emptyset$ より共通部分上での一致条件は空虚な真（@prp-02-01-vacuous-quantifiers の (1)）として満たされるから、@prp-03-01-gluing-maps により $h|_A = u$ かつ $h|_B = v$ を満たす写像 $h \in C^{A \cup B}$ が**ただ一つ**存在する。この唯一の $h$ を $\Psi(u, v)$ と定める。すると定義より任意の $(u, v) \in C^A \times C^B$ に対し $(\Phi \circ \Psi)(u, v) = (\Psi(u, v)|_A, \Psi(u, v)|_B) = (u, v)$ である。また任意の $h \in C^{A \cup B}$ に対し、$h$ 自身が $(h|_A, h|_B)$ の共通拡張であるから一意性により $\Psi(\Phi(h)) = \Psi(h|_A, h|_B) = h$ である。よって @thm-03-03-inverse-existence-uniqueness により $\Phi$ は全単射であり、$C^{A \cup B} \approx C^A \times C^B$ を得る。
+* **(2)** 正の偶数全体 $E = 2\mathbb{N} = \{2k \mid k \in \mathbb{N}\}$ と正の奇数全体 $O = 2\mathbb{N} - 1 = \{2k - 1 \mid k \in \mathbb{N}\}$ は $E \cap O = \emptyset$ かつ $E \cup O = \mathbb{N}$ を満たし、全単射 $k \mapsto 2k$ および $k \mapsto 2k - 1$ により $E \approx \mathbb{N}$ かつ $O \approx \mathbb{N}$ である。よって (1) および @prp-05-01-equinumerosity-properties の (3)-(ii)・(iii) と推移律から、
   $$\{0, 1\}^{\mathbb{N}} = \{0, 1\}^{E \cup O} \approx \{0, 1\}^E \times \{0, 1\}^O \approx \{0, 1\}^{\mathbb{N}} \times \{0, 1\}^{\mathbb{N}}$$
   を得る。さらに @prp-05-02-powerset-and-binary-maps より $\mathcal{P}(\mathbb{N}) \approx \{0, 1\}^{\mathbb{N}}$ であるから、@prp-05-01-equinumerosity-properties の (3)-(ii) と推移律より
   $$\mathcal{P}(\mathbb{N}) \approx \{0, 1\}^{\mathbb{N}} \approx \{0, 1\}^{\mathbb{N}} \times \{0, 1\}^{\mathbb{N}} \approx \mathcal{P}(\mathbb{N}) \times \mathcal{P}(\mathbb{N})$$

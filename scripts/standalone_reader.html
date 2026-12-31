@@ -3,9 +3,6 @@
 body { font-family: "Noto Sans JP","Yu Gothic Medium","Hiragino Sans",Meiryo,system-ui,sans-serif; }
 main pre, main .sourceCode { max-width: 100%; overflow-x: auto; }
 main table:not(figure table) { display:block; max-width:100%; overflow-x:auto; }
-main .offline-notes { margin-top: 3rem; border-top: 1px solid var(--bs-border-color); padding-top: 1rem; }
-main .offline-notes p { scroll-margin-top: 5rem; overflow-wrap: anywhere; }
-main .offline-notes p:target { border-left: .25rem solid var(--bs-link-color); padding-left: .6rem; }
 main p, main li { line-height: 1.8; }
 button.quarto-search-button { display: inline-flex !important; align-items: center; justify-content: center; }
 #chapter-menu { margin: 1.4rem 0; padding: 0; }
@@ -168,7 +165,7 @@ main math { flex:none; min-width:max-content; margin:auto; }
     if (e.target===dialog && !dialog.matches(':hover')) dialog.close();
   });
   document.addEventListener('keydown', e => {
-    if (dialog.open || e.altKey || e.ctrlKey || e.metaKey || e.isComposing) return;
+    if (document.querySelector('dialog[open]') || e.altKey || e.ctrlKey || e.metaKey || e.isComposing) return;
     if (e.key==='Escape') clearMatch();
     if (['/','f','s'].includes(e.key) && !e.target.closest('input,textarea,[contenteditable]')) {
       e.preventDefault(); window.quartoOpenSearch();

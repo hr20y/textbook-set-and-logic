@@ -201,7 +201,7 @@ $$(x, y) \in (R^{-1})^{-1} \;\Leftrightarrow\; (y, x) \in R^{-1} \;\Leftrightarr
 $$(x, z) \in \Delta_X \circ R \;\Leftrightarrow\; \exists y \in X,\; \bigl((x, y) \in R \land y = z\bigr)$$
 である。もし $(x, y) \in R \land y = z$ なる $y \in X$ が存在すれば $(x, z) = (x, y) \in R$ であり、逆に $(x, z) \in R$ ならば $y = z \in X$ を選ぶことで $(x, y) \in R \land y = z$ が成り立つ。よって $\Delta_X \circ R = R$ である。まったく同様に、$(x, z) \in R \circ \Delta_X \Leftrightarrow \exists y \in X,\; (x = y \land (y, z) \in R) \Leftrightarrow (x, z) \in R$ より $R \circ \Delta_X = R$ を得る。空関係については、任意の $(x, z), (y, z)$ に対し $(y, z) \in \emptyset$ は偽（@def-02-01-empty-set）ゆえ、$\exists y \in X,\; ((x, y) \in R \land (y, z) \in \emptyset)$ はつねに偽となり $\emptyset \circ R = \emptyset$ である。$R \circ \emptyset = \emptyset$ も同様である。
 
-**(3)** 任意の $(z, x) \in X \times X$ に対し、@eq-04-01-inverse-relation、@eq-04-01-composition-relation、および連言の交換法則（@thm-01-02-basic-laws の (3)）を用いると、
+**(3)** 任意の $(z, x) \in X \times X$ に対し、@eq-04-01-inverse-relation、@eq-04-01-composition-relation、および @thm-01-02-basic-laws の (3) を用いると、
 $$\begin{aligned}
 (z, x) \in (S \circ R)^{-1}
 &\;\Leftrightarrow\; (x, z) \in S \circ R \\
@@ -219,11 +219,11 @@ $$\begin{aligned}
   $$(x, y) \in (R \cup S)^{-1} \Leftrightarrow (y, x) \in R \cup S \Leftrightarrow (y, x) \in R \lor (y, x) \in S \Leftrightarrow (x, y) \in R^{-1} \lor (x, y) \in S^{-1} \Leftrightarrow (x, y) \in R^{-1} \cup S^{-1}$$
   より $(R \cup S)^{-1} = R^{-1} \cup S^{-1}$。$\cap$ も $\lor$ を $\land$ に置き換えて同様である。補関係については、$(x, y) \in (R^c)^{-1} \Leftrightarrow (y, x) \in R^c \Leftrightarrow (y, x) \notin R \Leftrightarrow (x, y) \notin R^{-1} \Leftrightarrow (x, y) \in (R^{-1})^c$ より $(R^c)^{-1} = (R^{-1})^c$ である。
 
-**(5)** $R \subseteq X \times X$ より $R\vert_X = R \cap (X \times X) = R$（@prp-02-02-subset-equivalences）。$B \subseteq A$ より $B \times B \subseteq A \times A$（@prp-02-03-cartesian-product-empty-and-subset の (2)）であるから、共通部分の結合法則（@thm-02-02-basic-laws の (3)）と @prp-02-02-subset-equivalences より
+**(5)** $R \subseteq X \times X$ より $R\vert_X = R \cap (X \times X) = R$（@prp-02-02-subset-equivalences）。$B \subseteq A$ より $B \times B \subseteq A \times A$（@prp-02-03-cartesian-product-empty-and-subset の (2)）であるから、@thm-02-02-basic-laws の (3) と @prp-02-02-subset-equivalences より
 $$(R\vert_A)\vert_B = \bigl(R \cap (A \times A)\bigr) \cap (B \times B) = R \cap \bigl((A \times A) \cap (B \times B)\bigr) = R \cap (B \times B) = R\vert_B$$
 を得る。また $(R\vert_A)^{-1}$ と $(R^{-1})\vert_A$ はともに $A \times A$ の部分集合であり、任意の $(x, y) \in A \times A$ に対して $(y, x) \in A \times A$ も成り立つから、$(x, y) \in (R\vert_A)^{-1} \Leftrightarrow (y, x) \in R\vert_A \Leftrightarrow (y, x) \in R \land (y, x) \in A \times A \Leftrightarrow (x, y) \in R^{-1} \land (x, y) \in A \times A \Leftrightarrow (x, y) \in (R^{-1})\vert_A$ となり、$(R\vert_A)^{-1} = (R^{-1})\vert_A$ である。さらに任意の $(x, y) \in A \times A$ に対し、$(x, y) \in \Delta_X\vert_A \Leftrightarrow (x, y) \in \Delta_X \land (x, y) \in A \times A \Leftrightarrow x = y \land x, y \in A \Leftrightarrow (x, y) \in \Delta_A$ ゆえ $\Delta_X\vert_A = \Delta_A$ である。
 
-**(6)** $G_{\mathrm{id}_X} = \Delta_X$ は @def-03-01-basic-maps の (1) と @eq-04-01-diagonal の定義そのものである。次に $f, g: X \to X$ に対し、任意の $(x, z) \in X \times X$ をとる。合成写像の定義と値（@def-03-03-composition, @prp-03-03-composition-basic の (1), @eq-03-03-composition-value）、@eq-03-01-graph-value、および @eq-04-01-composition-relation より、
+**(6)** $G_{\mathrm{id}_X} = \Delta_X$ は @def-03-01-basic-maps の (1) と @eq-04-01-diagonal の定義そのものである。次に $f, g: X \to X$ に対し、任意の $(x, z) \in X \times X$ をとる。@def-03-03-composition、@prp-03-03-composition-basic の (1)（@eq-03-03-composition-value）、@eq-03-01-graph-value、および @eq-04-01-composition-relation より、
 $$\begin{aligned}
 (x, z) \in G_{g \circ f}
 &\;\Leftrightarrow\; z = g(f(x)) \\
@@ -231,7 +231,7 @@ $$\begin{aligned}
 &\;\Leftrightarrow\; \exists y \in X,\; \bigl((x, y) \in G_f \land (y, z) \in G_g\bigr) \\
 &\;\Leftrightarrow\; (x, z) \in G_g \circ G_f
 \end{aligned}$$
-が成り立つ（2行目の $\Rightarrow$ は $y = f(x) \in X$ を選ぶことで成り立つ）。よって $G_{g \circ f} = G_g \circ G_f$ である。最後に $f: X \to X$ が全単射のとき、逆写像のグラフ反転（@thm-03-03-inverse-existence-uniqueness, @eq-03-03-inverse-graph）より、任意の $(y, x) \in X \times X$ に対し $(y, x) \in G_{f^{-1}} \Leftrightarrow (x, y) \in G_f \Leftrightarrow (y, x) \in (G_f)^{-1}$ であるから $G_{f^{-1}} = (G_f)^{-1}$ を得る。
+が成り立つ（2行目の $\Rightarrow$ は $y = f(x) \in X$ を選ぶことで成り立つ）。よって $G_{g \circ f} = G_g \circ G_f$ である。最後に $f: X \to X$ が全単射のとき、@thm-03-03-inverse-existence-uniqueness（@eq-03-03-inverse-graph）より、任意の $(y, x) \in X \times X$ に対し $(y, x) \in G_{f^{-1}} \Leftrightarrow (x, y) \in G_f \Leftrightarrow (y, x) \in (G_f)^{-1}$ であるから $G_{f^{-1}} = (G_f)^{-1}$ を得る。
 :::
 
 ---
@@ -267,7 +267,7 @@ $$\begin{aligned}
    この条件を満たすとき、$R$ は**非対称的**（asymmetric）であるという。
 :::
 
-ある具体的な二項関係がこれらの性質を**満たさない**ことを証明するには、各定義の**否定**（反例の存在条件）を正確に書き下せることが不可欠である。1.3 節の量化子の否定法則（@thm-01-03-quantifier-negation）および含意を含む全称命題の否定（@cor-01-03-universal-implication-negation, @eq-01-03-neg-universal-implication）を適用すると、各性質の否定は次のようになる。
+ある具体的な二項関係がこれらの性質を**満たさない**ことを証明するには、各定義の**否定**（反例の存在条件）を正確に書き下せることが不可欠である。@thm-01-03-quantifier-negation および @cor-01-03-universal-implication-negation（@eq-01-03-neg-universal-implication）を適用すると、各性質の否定は次のようになる。
 
 | 性質 | 成立条件 | 否定条件（成り立たないことの証明に挙げる反例） |
 |---|---|---|
@@ -342,7 +342,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。成立する
 :::
 
 ::: {.proof}
-各項目で集合の包含関係（@def-02-01-subset）、外延性の原理（@def-02-01-set-equality）、および直積集合の元の表現（@eq-02-03-pair-membership）を用いる。
+各項目で @def-02-01-subset、@def-02-01-set-equality、および @eq-02-03-pair-membership を用いる。
 
 **(1)** （$\Rightarrow$）$R$ が反射的であると仮定し、任意の $p \in \Delta_X$ をとる。@eq-04-01-diagonal よりある $x \in X$ が存在して $p = (x, x)$ と書ける。反射律（@eq-04-01-reflexive）より $(x, x) \in R$ であるから $p \in R$。よって $\Delta_X \subseteq R$ である。
 （$\Leftarrow$）$\Delta_X \subseteq R$ と仮定し、任意の $x \in X$ をとる。@eq-04-01-diagonal より $(x, x) \in \Delta_X$ であるから、仮定より $(x, x) \in R$、すなわち $x \mathrel{R} x$ である。よって $R$ は反射的である。
@@ -350,22 +350,22 @@ style_notes: "白背景、クリーンな学術図表スタイル。成立する
 **(2)** 「(a) $R$ が対称的」「(b) $R^{-1} \subseteq R$」「(c) $R^{-1} = R$」の3条件が互いに同値であることを、(a) $\Rightarrow$ (b) $\Rightarrow$ (c) $\Rightarrow$ (a) の循環で示す。
 
 * **(a) $\Rightarrow$ (b):** $R$ が対称的であると仮定し、任意の $p \in R^{-1}$ をとる。$R^{-1} \subseteq X \times X$ よりある $x, y \in X$ で $p = (x, y)$ と書け、@eq-04-01-inverse-relation より $(y, x) \in R$、すなわち $y \mathrel{R} x$ である。対称律（@eq-04-01-symmetric）を $(y, x)$ に適用すると $x \mathrel{R} y$、すなわち $p = (x, y) \in R$ を得る。よって $R^{-1} \subseteq R$。
-* **(b) $\Rightarrow$ (c):** $R^{-1} \subseteq R$ と仮定する。逆関係の単調性および対合律（@prp-04-01-relation-operation-properties の (4)・(1)）より、
+* **(b) $\Rightarrow$ (c):** $R^{-1} \subseteq R$ と仮定する。@prp-04-01-relation-operation-properties の (4)・(1) より、
   $$R = (R^{-1})^{-1} \subseteq R^{-1}$$
-  も成り立つ。よって包含関係の反対称律（@prp-02-01-inclusion-properties の (2)）により $R^{-1} = R$ である。
+  も成り立つ。よって @prp-02-01-inclusion-properties の (2) により $R^{-1} = R$ である。
 * **(c) $\Rightarrow$ (a):** $R^{-1} = R$ と仮定し、任意の $x, y \in X$ に対し $x \mathrel{R} y$（すなわち $(x, y) \in R$）と仮定する。@eq-04-01-inverse-relation より $(y, x) \in R^{-1} = R$ であるから $y \mathrel{R} x$ を得る。よって $R$ は対称的である。
 
-**(3)** （$\Rightarrow$）$R$ が反対称的であると仮定し、任意の $p \in R \cap R^{-1}$ をとる。ある $x, y \in X$ で $p = (x, y)$ と書け、共通部分の定義（@def-02-02-union-intersection）と @eq-04-01-inverse-relation より $(x, y) \in R$ かつ $(y, x) \in R$（すなわち $x \mathrel{R} y \land y \mathrel{R} x$）である。反対称律（@eq-04-01-antisymmetric）より $x = y$ を得るから、$p = (x, x) \in \Delta_X$ である。よって $R \cap R^{-1} \subseteq \Delta_X$。
+**(3)** （$\Rightarrow$）$R$ が反対称的であると仮定し、任意の $p \in R \cap R^{-1}$ をとる。ある $x, y \in X$ で $p = (x, y)$ と書け、@def-02-02-union-intersection と @eq-04-01-inverse-relation より $(x, y) \in R$ かつ $(y, x) \in R$（すなわち $x \mathrel{R} y \land y \mathrel{R} x$）である。反対称律（@eq-04-01-antisymmetric）より $x = y$ を得るから、$p = (x, x) \in \Delta_X$ である。よって $R \cap R^{-1} \subseteq \Delta_X$。
 （$\Leftarrow$）$R \cap R^{-1} \subseteq \Delta_X$ と仮定する。任意の $x, y \in X$ に対し $x \mathrel{R} y \land y \mathrel{R} x$ と仮定すると、$(x, y) \in R$ かつ $(x, y) \in R^{-1}$ より $(x, y) \in R \cap R^{-1}$ である。仮定より $(x, y) \in \Delta_X$ となるから、@eq-04-01-diagonal より $x = y$ を得る。よって $R$ は反対称的である。
 
 **(4)** （$\Rightarrow$）$R$ が推移的であると仮定し、任意の $p \in R \circ R$ をとる。ある $x, z \in X$ で $p = (x, z)$ と書け、@eq-04-01-composition-relation よりある $y \in X$ が存在して $(x, y) \in R \land (y, z) \in R$（すなわち $x \mathrel{R} y \land y \mathrel{R} z$）を満たす。推移律（@eq-04-01-transitive）より $x \mathrel{R} z$、すなわち $p = (x, z) \in R$ を得る。よって $R \circ R \subseteq R$。
 （$\Leftarrow$）$R \circ R \subseteq R$ と仮定する。任意の $x, y, z \in X$ に対し $x \mathrel{R} y \land y \mathrel{R} z$ と仮定すると、$(x, y) \in R \land (y, z) \in R$ となる $y \in X$ が存在するから、@eq-04-01-composition-relation より $(x, z) \in R \circ R$ である。仮定より $(x, z) \in R$、すなわち $x \mathrel{R} z$ を得る。よって $R$ は推移的である。
 
-**(5)** 任意の $p \in X \times X$ に対し $p \in R \cap \Delta_X \Leftrightarrow \exists x \in X,\; (p = (x, x) \land (x, x) \in R)$ であるから、空集合の定義（@def-02-01-empty-set）および量化子の否定法則（@thm-01-03-quantifier-negation）より
+**(5)** 任意の $p \in X \times X$ に対し $p \in R \cap \Delta_X \Leftrightarrow \exists x \in X,\; (p = (x, x) \land (x, x) \in R)$ であるから、@def-02-01-empty-set および @thm-01-03-quantifier-negation より
 $$R \cap \Delta_X = \emptyset \;\Leftrightarrow\; \neg\bigl(\exists x \in X,\; (x, x) \in R\bigr) \;\Leftrightarrow\; \forall x \in X,\; (x, x) \notin R$$
 が成り立つ。右辺は非反射律 @eq-04-01-irreflexive そのものである。
 
-**(6)** まず1つ目の同値「$R$ が非対称的 $\Leftrightarrow R \cap R^{-1} = \emptyset$」を示す。任意の $x, y \in X$ に対し、含意の否定（@thm-01-02-implication-laws の (2)）と @thm-01-03-quantifier-negation を用いると、
+**(6)** まず1つ目の同値「$R$ が非対称的 $\Leftrightarrow R \cap R^{-1} = \emptyset$」を示す。任意の $x, y \in X$ に対し、@thm-01-02-implication-laws の (2) と @thm-01-03-quantifier-negation を用いると、
 $$\begin{aligned}
 R \cap R^{-1} = \emptyset
 &\;\Leftrightarrow\; \neg\bigl(\exists x, y \in X,\; ((x, y) \in R \land (x, y) \in R^{-1})\bigr) \\
@@ -376,8 +376,8 @@ R \cap R^{-1} = \emptyset
 
 次に2つ目の同値「$R \cap R^{-1} = \emptyset \Leftrightarrow (R \text{ は非反射的かつ反対称的})$」を示す。(3) と (5) により右辺は「$R \cap \Delta_X = \emptyset \land R \cap R^{-1} \subseteq \Delta_X$」と同値であるから、この2条件との同値を示せばよい。
 
-* **（$\Rightarrow$）:** $R \cap R^{-1} = \emptyset$ と仮定する。まず空集合の性質（@prp-02-01-empty-set-properties の (1)）より $R \cap R^{-1} = \emptyset \subseteq \Delta_X$ である。また、もし $p \in R \cap \Delta_X$ が存在すると仮定すると、$p = (x, x) \in R$ なる $x \in X$ がとれ、@eq-04-01-inverse-relation より $p = (x, x) \in R^{-1}$ も成り立つから $p \in R \cap R^{-1} = \emptyset$ となり矛盾する。よって背理法（@thm-01-04-inference-laws の (4)）により $R \cap \Delta_X = \emptyset$ である。
-* **（$\Leftarrow$）:** $R \cap \Delta_X = \emptyset$ かつ $R \cap R^{-1} \subseteq \Delta_X$ と仮定する。@prp-02-02-subset-equivalences より $R \cap R^{-1} = (R \cap R^{-1}) \cap \Delta_X$ であり、共通部分の交換法則・結合法則・支配律（@thm-02-02-basic-laws の (2)・(3)・(7)）より
+* **（$\Rightarrow$）:** $R \cap R^{-1} = \emptyset$ と仮定する。まず @prp-02-01-empty-set-properties の (1) より $R \cap R^{-1} = \emptyset \subseteq \Delta_X$ である。また、もし $p \in R \cap \Delta_X$ が存在すると仮定すると、$p = (x, x) \in R$ なる $x \in X$ がとれ、@eq-04-01-inverse-relation より $p = (x, x) \in R^{-1}$ も成り立つから $p \in R \cap R^{-1} = \emptyset$ となり矛盾する。よって背理法（@thm-01-04-inference-laws の (4)）により $R \cap \Delta_X = \emptyset$ である。
+* **（$\Leftarrow$）:** $R \cap \Delta_X = \emptyset$ かつ $R \cap R^{-1} \subseteq \Delta_X$ と仮定する。@prp-02-02-subset-equivalences より $R \cap R^{-1} = (R \cap R^{-1}) \cap \Delta_X$ であり、@thm-02-02-basic-laws の (2)・(3)・(7) より
   $$R \cap R^{-1} = (R \cap \Delta_X) \cap R^{-1} = \emptyset \cap R^{-1} = \emptyset$$
   を得る。
 :::
@@ -396,14 +396,14 @@ R \cap R^{-1} = \emptyset
 ::: {.proof}
 **(1)** @thm-04-01-set-theoretic-characterization の (2)・(3) を用いる。
 
-* **（$\Rightarrow$）:** $R$ が対称的かつ反対称的であると仮定すると、$R^{-1} = R$ かつ $R \cap R^{-1} \subseteq \Delta_X$ が成り立つ。したがって、べき等律（@thm-02-02-basic-laws の (1)）より $R = R \cap R = R \cap R^{-1} \subseteq \Delta_X$ を得る。
-* **（$\Leftarrow$）:** $R \subseteq \Delta_X$ と仮定する。任意の $(x, y) \in R$ をとると $(x, y) \in \Delta_X$ ゆえ $x = y$ であり、したがって $(y, x) = (x, x) = (x, y) \in R$ が成り立つ。よって $R$ は対称的である。また、@prp-02-02-inclusion-and-operations の (1) および包含関係の推移律（@prp-02-01-inclusion-properties の (3)）より $R \cap R^{-1} \subseteq R \subseteq \Delta_X$ であるから、@thm-04-01-set-theoretic-characterization の (3) により $R$ は反対称的でもある。
+* **（$\Rightarrow$）:** $R$ が対称的かつ反対称的であると仮定すると、$R^{-1} = R$ かつ $R \cap R^{-1} \subseteq \Delta_X$ が成り立つ。したがって、@thm-02-02-basic-laws の (1) より $R = R \cap R = R \cap R^{-1} \subseteq \Delta_X$ を得る。
+* **（$\Leftarrow$）:** $R \subseteq \Delta_X$ と仮定する。任意の $(x, y) \in R$ をとると $(x, y) \in \Delta_X$ ゆえ $x = y$ であり、したがって $(y, x) = (x, x) = (x, y) \in R$ が成り立つ。よって $R$ は対称的である。また、@prp-02-02-inclusion-and-operations の (1) および @prp-02-01-inclusion-properties の (3) より $R \cap R^{-1} \subseteq R \subseteq \Delta_X$ であるから、@thm-04-01-set-theoretic-characterization の (3) により $R$ は反対称的でもある。
 
-**(2)** $R$ が対称的かつ反対称的であると仮定すると、(1) より $R \subseteq \Delta_X$ である。関係の合成の単調性と単位律（@prp-04-01-relation-operation-properties の (4)・(2)）より
+**(2)** $R$ が対称的かつ反対称的であると仮定すると、(1) より $R \subseteq \Delta_X$ である。@prp-04-01-relation-operation-properties の (4)・(2) より
 $$R \circ R \subseteq \Delta_X \circ R = R$$
 が成り立つから、@thm-04-01-set-theoretic-characterization の (4) により $R$ は推移的である（元で直接確かめても、$x \mathrel{R} y \land y \mathrel{R} z$ ならば $R \subseteq \Delta_X$ より $x = y = z$ ゆえ $(x, z) = (x, y) \in R$ となる）。
 
-**(3)** @thm-04-01-set-theoretic-characterization の (1)（反射律 $\Leftrightarrow \Delta_X \subseteq R$）、(1)（対称律かつ反対称律 $\Leftrightarrow R \subseteq \Delta_X$）、および包含関係の反対称律（@prp-02-01-inclusion-properties の (2)）より、
+**(3)** @thm-04-01-set-theoretic-characterization の (1)（反射律 $\Leftrightarrow \Delta_X \subseteq R$）、(1)（対称律かつ反対称律 $\Leftrightarrow R \subseteq \Delta_X$）、および @prp-02-01-inclusion-properties の (2) より、
 $$\bigl(R \text{ が反射的・対称的・反対称的}\bigr) \;\Leftrightarrow\; \bigl(\Delta_X \subseteq R \land R \subseteq \Delta_X\bigr) \;\Leftrightarrow\; R = \Delta_X$$
 を得る。
 :::
@@ -426,7 +426,7 @@ $$\bigl(R \text{ が反射的・対称的・反対称的}\bigr) \;\Leftrightarro
 
 * **反射律:** $\Delta_X \subseteq R$ と仮定すると、@prp-04-01-relation-operation-properties の (1)・(4) より $\Delta_X = \Delta_X^{-1} \subseteq R^{-1}$ である。
 * **対称律:** $R^{-1} = R$ ならば $(R^{-1})^{-1} = R = R^{-1}$ である。
-* **反対称律:** $R \cap R^{-1} \subseteq \Delta_X$ と仮定すると、対合律（@prp-04-01-relation-operation-properties の (1)）と共通部分の交換法則より $R^{-1} \cap (R^{-1})^{-1} = R^{-1} \cap R = R \cap R^{-1} \subseteq \Delta_X$ である。
+* **反対称律:** $R \cap R^{-1} \subseteq \Delta_X$ と仮定すると、@prp-04-01-relation-operation-properties の (1) と共通部分の交換法則より $R^{-1} \cap (R^{-1})^{-1} = R^{-1} \cap R = R \cap R^{-1} \subseteq \Delta_X$ である。
 * **推移律:** $R \circ R \subseteq R$ と仮定すると、@prp-04-01-relation-operation-properties の (3)・(4) より
   $$R^{-1} \circ R^{-1} = (R \circ R)^{-1} \subseteq R^{-1}$$
   を得る。
@@ -523,7 +523,7 @@ $$x \mathrel{R} y \;\Leftrightarrow\; \forall \lambda \in \Lambda,\; x \mathrel{
 
 2. **境界ケース（空集合 $X = \emptyset$・空関係 $R = \emptyset$）と台集合依存性:**
    * **$X = \emptyset$ のとき:** $X \times X = \emptyset$ ゆえ唯一の二項関係は $R = \emptyset$ である。@def-04-01-fundamental-properties の4つの条件はいずれも空集合上の全称命題であるため、@prp-02-01-vacuous-quantifiers の (1) により**反射律・対称律・反対称律・推移律のすべてが空虚な真として成り立つ**（さらに非反射律・非対称律も空虚な真として成り立つ）。
-   * **$X \neq \emptyset$ のとき空関係 $R = \emptyset$:** $X \neq \emptyset$ よりある $x_0 \in X$ が存在し $(x_0, x_0) \notin \emptyset$ であるから、**反射律は成り立たない**。一方、**非反射律**は空集合の定義（@def-02-01-empty-set）により任意の $x \in X$ で $(x, x) \notin \emptyset$ が直接成り立つため真である。また、**対称律・反対称律・推移律・非対称律**は、いずれも含意の前件（$x \mathrel{\emptyset} y$ 等）がすべての元で偽であるため、@def-01-01-implication により**空虚な真として成り立つ**。
+   * **$X \neq \emptyset$ のとき空関係 $R = \emptyset$:** $X \neq \emptyset$ よりある $x_0 \in X$ が存在し $(x_0, x_0) \notin \emptyset$ であるから、**反射律は成り立たない**。一方、**非反射律**は @def-02-01-empty-set により任意の $x \in X$ で $(x, x) \notin \emptyset$ が直接成り立つため真である。また、**対称律・反対称律・推移律・非対称律**は、いずれも含意の前件（$x \mathrel{\emptyset} y$ 等）がすべての元で偽であるため、@def-01-01-implication により**空虚な真として成り立つ**。
    * **同じグラフ $R$ でも台集合 $X$ で反射律が変わる:** $R = \{(1, 1)\}$ を考える。台集合を $X_1 = \{1\}$ とすれば $R = \Delta_{X_1}$ ゆえ反射的であるが、台集合を $X_2 = \{1, 2\}$ とすると $(2, 2) \notin R$ ゆえ反射的ではない。反射律の判定には必ず台集合 $X$ の確認が不可欠である。
 
 3. **古典的誤証明「対称律かつ推移律 $\Rightarrow$ 反射律」の解体:**
@@ -676,7 +676,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 * **(1)** **反射律の保存:** $\Delta_X \subseteq R$（および $\Delta_X \subseteq S$）より $\Delta_X \subseteq R \subseteq R \cup S$ ゆえ、@thm-04-01-set-theoretic-characterization の (1) より $R \cup S$ は反射的（実は一方だけでも反射的なら和集合も反射的）。
   **対称律の保存:** $R^{-1} = R$ かつ $S^{-1} = S$ と仮定すると、@prp-04-01-relation-operation-properties の (4) より $(R \cup S)^{-1} = R^{-1} \cup S^{-1} = R \cup S$ ゆえ、@thm-04-01-set-theoretic-characterization の (2) より $R \cup S$ は対称的である。
   **反対称律・推移律の不保存の反例:** $X = \{1, 2\}$ 上で $R = \{(1, 2)\}$、$S = \{(2, 1)\}$ とおく。$R, S$ はいずれも $R \cap R^{-1} = \emptyset \subseteq \Delta_X$、$R \circ R = \emptyset \subseteq R$（$S$ も同様）より反対称的かつ推移的である。しかし $R \cup S = \{(1, 2), (2, 1)\}$ は $(1, 2), (2, 1) \in R \cup S$（$1 \neq 2$）ゆえ反対称的でなく、また $(1, 2), (2, 1) \in R \cup S$ なのに $(1, 1) \notin R \cup S$ ゆえ推移的でもない。
-* **(2)** $R, S$ がともに対称的、すなわち $R^{-1} = R$ かつ $S^{-1} = S$（@thm-04-01-set-theoretic-characterization の (2)）と仮定する。反準同型律（@prp-04-01-relation-operation-properties の (3)）より、
+* **(2)** $R, S$ がともに対称的、すなわち $R^{-1} = R$ かつ $S^{-1} = S$（@thm-04-01-set-theoretic-characterization の (2)）と仮定する。@prp-04-01-relation-operation-properties の (3) より、
   $$(S \circ R)^{-1} = R^{-1} \circ S^{-1} = R \circ S$$
   が成り立つ。したがって @thm-04-01-set-theoretic-characterization の (2) を $S \circ R$ に適用すると、
   $$S \circ R \text{ が対称的} \;\Leftrightarrow\; (S \circ R)^{-1} = S \circ R \;\Leftrightarrow\; R \circ S = S \circ R$$
@@ -684,10 +684,10 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 
 **問5**
 
-* **(1)** @thm-04-01-set-theoretic-characterization の (1)・(5) と、全体集合 $X \times X$ における包含の特徴づけ（@prp-02-02-subset-equivalences および @prp-02-02-inclusion-and-operations の (4)：$A \setminus B = A \cap B^c$）を用いると、
+* **(1)** @thm-04-01-set-theoretic-characterization の (1)・(5) と、全体集合 $X \times X$ における @prp-02-02-subset-equivalences および @prp-02-02-inclusion-and-operations の (4)（$A \setminus B = A \cap B^c$）を用いると、
   $$\Delta_X \subseteq R \;\Leftrightarrow\; \Delta_X \setminus R = \emptyset \;\Leftrightarrow\; \Delta_X \cap R^c = \emptyset \;\Leftrightarrow\; R^c \cap \Delta_X = \emptyset$$
   となる。よって「$R$ が反射的 $\Leftrightarrow R^c$ が非反射的」である。
-* **(2)** @prp-04-01-relation-operation-properties の (4) より $(R^c)^{-1} = (R^{-1})^c$ である。全体集合 $X \times X$ における補集合の二重補集合法則（@thm-02-02-basic-laws の (9)）より、任意の $A, B \subseteq X \times X$ に対し $A = B \Leftrightarrow A^c = B^c$ が成り立つから、
+* **(2)** @prp-04-01-relation-operation-properties の (4) より $(R^c)^{-1} = (R^{-1})^c$ である。全体集合 $X \times X$ における @thm-02-02-basic-laws の (9) より、任意の $A, B \subseteq X \times X$ に対し $A = B \Leftrightarrow A^c = B^c$ が成り立つから、
   $$R^{-1} = R \;\Leftrightarrow\; (R^{-1})^c = R^c \;\Leftrightarrow\; (R^c)^{-1} = R^c$$
   を得る。よって @thm-04-01-set-theoretic-characterization の (2) より「$R$ が対称的 $\Leftrightarrow R^c$ が対称的」である。
 * **(3)**

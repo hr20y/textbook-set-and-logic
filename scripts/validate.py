@@ -5,6 +5,8 @@ import re
 from pathlib import Path
 from xml.etree import ElementTree
 
+import lookup
+
 ROOT = Path(__file__).resolve().parents[1]
 SPEC = re.compile(r"<!--\s*FIGURE_SPEC\b(.*?)-->", re.S)
 IMAGE = re.compile(r"!\[([^\]]*)\]\(([^)]+)\)(?:\{#([\w-]+)\})?")
@@ -48,8 +50,17 @@ def book_chapters():
                 yield number, entry[1]
 
 
-def check(entries=None):
+def external_keys(line, loc, errors):
+    if "[xref:" not in line:
+        return []
+    if "[xref:" in lookup.TOKEN.sub("", line):
+        errors.append(f"{loc}: invalid [xref:book:id]")
+    return lookup.TOKEN.findall(line)
+
+
+def check(entries=None, book_refs=None):
     errors, warnings, refs = [], [], []
+    external = {}
     ids, figures = {}, {}
     counts = Counter()
     registered, included = set(), {}
@@ -119,6 +130,10 @@ def check(entries=None):
                 fence = (start[1], loc)
                 continue
             line = re.sub(r"`[^`]*`", "", line)
+            for key in external_keys(line, loc, errors):
+                external.setdefault(key, set()).add(loc)
+                if book_refs is not None and path != index:
+                    book_refs[key] += 1
             if parent:
                 for include in INCLUDE.finditer(line):
                     section = (path.parent / include[1]).resolve()
@@ -176,10 +191,18 @@ def check(entries=None):
     indexed = set()
     # Symbol rows use basenames, whereas definition and figure rows use full paths.
     basenames = {path.name for path in files}
-    for number, line in enumerate(read(ROOT / "MASTER_INDEX.md").splitlines(), 1):
-        if re.match(r"^\|\s*（例）", line):  # Sample rows in a freshly copied template.
+    master = re.sub(r"<!--.*?-->", lambda m: "\n" * m[0].count("\n"),
+                    read(ROOT / "MASTER_INDEX.md"), flags=re.S)
+    for number, line in enumerate(master.splitlines(), 1):
+        if re.match(r"^\s*\|\s*（例）", line):  # Sample rows in a freshly copied template.
             continue
         loc = f"MASTER_INDEX.md:{number}"
+        # Index cells use backticks for real IDs. The introductory syntax example
+        # is not a dependency. Index-only entries never count as rendered links.
+        if "|" not in line:
+            line = line.replace("[xref:書籍ID:項目ID]", "")
+        for key in external_keys(line, loc, errors):
+            external.setdefault(key, set()).add(loc)
         for source in re.findall(r"`([^`]+\.md)`", line):
             if source not in basenames and not (ROOT / source).is_file():
                 errors.append(f"{loc}: missing source {source}")
@@ -192,12 +215,25 @@ def check(entries=None):
             indexed.add(label)
             if ids[label].rsplit(":", 1)[0] not in line or (label in figures and figures[label] not in line):
                 errors.append(f"{loc}: file path mismatch for #{label}")
+    try:
+        code = lookup.registration(ROOT)
+        library = lookup.Library() if external or code else None
+        if code and library.roots.get(code) != ROOT:
+            errors.append(f"書籍ID {code} の登録場所が不正です")
+        for key, locations in external.items():
+            try:
+                library.resolve(key)
+            except (ValueError, OSError) as exc:
+                errors.append(f"{', '.join(sorted(locations))}: {exc}")
+    except (ValueError, OSError) as exc:
+        errors.append(str(exc))
     for label in ids.keys() - indexed:
         if label.startswith(("def-", "thm-", "prp-", "lem-", "cor-", "fig-")):
             errors.append(f"{ids[label]}: #{label} missing from MASTER_INDEX.md")
 
     print(f"{len(files)} sources ({len(registered)} registered, {len(included)} included), "
-          f"{len(ids)} IDs, {len(refs)} references, {len(figures)} specs, {dict(counts)}")
+          f"{len(ids)} IDs, {len(refs)} references, {len(external)} external targets, "
+          f"{len(figures)} specs, {dict(counts)}")
     for warning in warnings:
         print("WARN", warning)
     for error in errors:

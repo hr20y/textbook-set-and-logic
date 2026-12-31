@@ -11,21 +11,14 @@ if not defined cli (
     echo Quarto not found. Install Quarto from https://quarto.org/docs/get-started/
     goto :failed
 )
-set "PYTHONUTF8=1"
-set "runner="
-for %%P in ("py -3" "python" "python3") do (
-    if not defined runner (
-        %%~P -c "import sys, ssl, tarfile; sys.exit(sys.version_info < (3,10))" >nul 2>&1
-        if not errorlevel 1 set "runner=%%~P"
-    )
-)
-if not defined runner (
+call "%~dp0find-python.cmd"
+if not defined BOOK_PYTHON (
     echo Python 3.10 or newer is required. Install from https://www.python.org/downloads/ and enable PATH.
     goto :failed
 )
 set "opt=--open"
 if /i "%~1"=="--no-open" set "opt="
-%runner% -u "scripts\standalone.py" --quarto "%cli%" %opt%
+"%BOOK_PYTHON%" -u "scripts\standalone.py" --quarto "%cli%" %opt%
 if errorlevel 1 goto :failed
 popd
 exit /b 0

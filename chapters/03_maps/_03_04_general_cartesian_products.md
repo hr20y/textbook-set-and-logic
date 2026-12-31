@@ -66,24 +66,24 @@ $$\prod_{\lambda \in \Lambda} A_\lambda = \left\{x \in \left(\bigcup_{\lambda \i
 ::: {.proof}
 $U = \bigcup_{\lambda \in \Lambda} A_\lambda$ とおく。
 
-**(1)** 任意の $x, y \in \prod_{\lambda \in \Lambda} A_\lambda$ は、定義 @eq-03-04-general-product よりいずれも $U^\Lambda$ の元、すなわち定義域がともに $\Lambda$、終域がともに $U$ の写像である。したがって写像の相等条件（@prp-03-01-map-equality）をそのまま適用することで、$x = y \Leftrightarrow \forall \lambda \in \Lambda,\; x(\lambda) = y(\lambda)$ を得る。
+**(1)** 任意の $x, y \in \prod_{\lambda \in \Lambda} A_\lambda$ は、定義 @eq-03-04-general-product よりいずれも $U^\Lambda$ の元、すなわち定義域がともに $\Lambda$、終域がともに $U$ の写像である。したがって @prp-03-01-map-equality をそのまま適用することで、$x = y \Leftrightarrow \forall \lambda \in \Lambda,\; x(\lambda) = y(\lambda)$ を得る。
 
-**(2)** $\Lambda = \emptyset$ のとき、空な添字集合の和集合（@prp-02-04-empty-index の (1)）より $U = \bigcup_{\lambda \in \emptyset} A_\lambda = \emptyset$ である。したがって空写像の存在と一意性（@prp-03-01-boundary-maps の (1)）より
+**(2)** $\Lambda = \emptyset$ のとき、@prp-02-04-empty-index の (1) より $U = \bigcup_{\lambda \in \emptyset} A_\lambda = \emptyset$ である。したがって @prp-03-01-boundary-maps の (1) より
 $$U^\Lambda = \emptyset^\emptyset = \bigl\{(\emptyset, \emptyset, \emptyset)\bigr\}$$
 となる。ここで唯一の元 $x_0 = (\emptyset, \emptyset, \emptyset) \in \emptyset^\emptyset$ に対し、条件 $\forall \lambda \in \emptyset,\; x_0(\lambda) \in A_\lambda$ は空集合上の全称命題であるため空虚な真（@prp-02-01-vacuous-quantifiers の (1)）として成り立つ。ゆえに @eq-03-04-general-product より $\prod_{\lambda \in \emptyset} A_\lambda = \{(\emptyset, \emptyset, \emptyset)\}$ である。
 
-**(3)** ある $\lambda_0 \in \Lambda$ に対し $A_{\lambda_0} = \emptyset$ と仮定する。背理法（@thm-01-04-inference-laws の (4)）のため $\prod_{\lambda \in \Lambda} A_\lambda \neq \emptyset$ と仮定すると、空集合の定義（@def-02-01-empty-set）よりある元 $x \in \prod_{\lambda \in \Lambda} A_\lambda$ が存在する。すると @eq-03-04-general-product より $\forall \lambda \in \Lambda,\; x(\lambda) \in A_\lambda$ であるから、特に $\lambda = \lambda_0$ に対して $x(\lambda_0) \in A_{\lambda_0} = \emptyset$ を得る。これは @def-02-01-empty-set に矛盾する。したがって背理法により $\prod_{\lambda \in \Lambda} A_\lambda = \emptyset$ である。後半の主張は、対偶の同値性（@thm-01-02-contrapositive）および量化子の否定法則（@thm-01-03-quantifier-negation）により前半と同値である。
+**(3)** ある $\lambda_0 \in \Lambda$ に対し $A_{\lambda_0} = \emptyset$ と仮定する。背理法（@thm-01-04-inference-laws の (4)）のため $\prod_{\lambda \in \Lambda} A_\lambda \neq \emptyset$ と仮定すると、@def-02-01-empty-set よりある元 $x \in \prod_{\lambda \in \Lambda} A_\lambda$ が存在する。すると @eq-03-04-general-product より $\forall \lambda \in \Lambda,\; x(\lambda) \in A_\lambda$ であるから、特に $\lambda = \lambda_0$ に対して $x(\lambda_0) \in A_{\lambda_0} = \emptyset$ を得る。これは @def-02-01-empty-set に矛盾する。したがって背理法により $\prod_{\lambda \in \Lambda} A_\lambda = \emptyset$ である。後半の主張は、@thm-01-02-contrapositive および @thm-01-03-quantifier-negation により前半と同値である。
 
 **(4)** すべての $\lambda \in \Lambda$ で $A_\lambda = Y$ とする。
 
-* **$\Lambda \neq \emptyset$ のとき:** 空集合の定義よりある添字 $\lambda_0 \in \Lambda$ が存在する。まず和集合 $U = \bigcup_{\lambda \in \Lambda} A_\lambda = Y$ を確認する。任意の対象 $y$ に対し、@def-02-04-general-union-intersection より $y \in U \Leftrightarrow \exists \lambda \in \Lambda,\; y \in A_\lambda \Leftrightarrow \exists \lambda \in \Lambda,\; y \in Y$ である。もし $y \in U$ なら $y \in Y$ であり、逆に $y \in Y$ なら $\lambda = \lambda_0 \in \Lambda$ を選べば $y \in A_{\lambda_0}$ ゆえ $y \in U$ である。よって外延性の原理（@def-02-01-set-equality）より $U = Y$ である。すると任意の $x \in U^\Lambda = Y^\Lambda$ は終域が $Y$ の写像であるため、@def-03-01-map より自動的に $\forall \lambda \in \Lambda,\; x(\lambda) \in Y = A_\lambda$ を満たす。したがって @eq-03-04-general-product より $\prod_{\lambda \in \Lambda} A_\lambda = \{x \in Y^\Lambda \mid \forall \lambda \in \Lambda,\; x(\lambda) \in Y\} = Y^\Lambda$ である。
+* **$\Lambda \neq \emptyset$ のとき:** 空集合の定義よりある添字 $\lambda_0 \in \Lambda$ が存在する。まず和集合 $U = \bigcup_{\lambda \in \Lambda} A_\lambda = Y$ を確認する。任意の対象 $y$ に対し、@def-02-04-general-union-intersection より $y \in U \Leftrightarrow \exists \lambda \in \Lambda,\; y \in A_\lambda \Leftrightarrow \exists \lambda \in \Lambda,\; y \in Y$ である。もし $y \in U$ なら $y \in Y$ であり、逆に $y \in Y$ なら $\lambda = \lambda_0 \in \Lambda$ を選べば $y \in A_{\lambda_0}$ ゆえ $y \in U$ である。よって @def-02-01-set-equality より $U = Y$ である。すると任意の $x \in U^\Lambda = Y^\Lambda$ は終域が $Y$ の写像であるため、@def-03-01-map より自動的に $\forall \lambda \in \Lambda,\; x(\lambda) \in Y = A_\lambda$ を満たす。したがって @eq-03-04-general-product より $\prod_{\lambda \in \Lambda} A_\lambda = \{x \in Y^\Lambda \mid \forall \lambda \in \Lambda,\; x(\lambda) \in Y\} = Y^\Lambda$ である。
 * **$\Lambda = \emptyset$ のとき:** (2) より $\prod_{\lambda \in \emptyset} A_\lambda = \{(\emptyset, \emptyset, \emptyset)\}$ であり、@prp-03-01-boundary-maps の (1) より $Y^\emptyset = \{(\emptyset, Y, \emptyset)\}$ である。いずれも単元集合であるから、$(\emptyset, \emptyset, \emptyset) \mapsto (\emptyset, Y, \emptyset)$ で定まる写像が両者の間の唯一の全単射である（$Y = \emptyset$ のときは両辺ともに $\{(\emptyset, \emptyset, \emptyset)\}$ で集合として一致する）。
 
 **(5)** $\Lambda = \{1, \dots, n\}$、$U = \bigcup_{i \in \Lambda} A_i$、$P = \prod_{i \in \Lambda} A_i$、$Q = A_1 \times \dots \times A_n$ とおく。
 
 まず写像 $\Phi: P \to Q$ の正当性を確認する。任意の $x \in P$ に対し、定義 @eq-03-04-general-product よりすべての $i \in \{1, \dots, n\}$ で $x(i) \in A_i$ がただ一つ定まるため、順序 $n$ 組 $(x(1), \dots, x(n)) \in Q$（@def-02-03-finite-cartesian-product）がただ一つ定まる。よってグラフ $G_\Phi = \{(x, q) \in P \times Q \mid q = (x(1), \dots, x(n))\}$ により $\Phi: P \to Q$ は well-defined な写像を定める。
 
-次に逆写像の候補 $\Psi: Q \to P$ を構成する。任意の $a \in Q = A_1 \times \dots \times A_n$ をとると、@def-02-03-finite-cartesian-product よりある $a_1 \in A_1, \dots, a_n \in A_n$ が存在して $a = (a_1, \dots, a_n)$ と表され、さらに順序 $n$ 組の相等条件（@prp-02-03-n-tuple-equality）により各成分 $a_1, \dots, a_n$ は $a$ に対してただ一つに定まる。この各 $i \in \Lambda$ に対し $a_i \in A_i \subseteq U$（@prp-02-04-basic-properties の (1)）であるから、部分集合
+次に逆写像の候補 $\Psi: Q \to P$ を構成する。任意の $a \in Q = A_1 \times \dots \times A_n$ をとると、@def-02-03-finite-cartesian-product よりある $a_1 \in A_1, \dots, a_n \in A_n$ が存在して $a = (a_1, \dots, a_n)$ と表され、さらに @prp-02-03-n-tuple-equality により各成分 $a_1, \dots, a_n$ は $a$ に対してただ一つに定まる。この各 $i \in \Lambda$ に対し $a_i \in A_i \subseteq U$（@prp-02-04-basic-properties の (1)）であるから、部分集合
 $$G_a = \bigl\{(i, y) \in \Lambda \times U \;\big|\; y = a_i\bigr\} \subseteq \Lambda \times U$$
 をグラフにもつ対応 $x_a = (\Lambda, U, G_a)$ を考える。任意の $i \in \Lambda$ に対し $(i, y) \in G_a$ を満たす $y \in U$ は $y = a_i$ のただ一つであるから、@def-03-01-map より $x_a \in U^\Lambda$ かつ $\forall i \in \Lambda,\; x_a(i) = a_i \in A_i$ である。よって $x_a \in P$ が $a \in Q$ に対してただ一つ定まり、$\Psi(a) = x_a$ によって写像 $\Psi: Q \to P$ が well-defined に定まる。
 
@@ -92,7 +92,7 @@ $$G_a = \bigl\{(i, y) \in \Lambda \times U \;\big|\; y = a_i\bigr\} \subseteq \L
 * **$\Psi \circ \Phi = \mathrm{id}_P$:** 任意の $x \in P$ をとり、$a = \Phi(x) = (x(1), \dots, x(n)) \in Q$ とおく。すると $(\Psi \circ \Phi)(x) = \Psi(a) = x_a \in P$ であり、任意の $i \in \Lambda$ に対し $x_a(i) = x(i)$ が成り立つ。よって (1)（@eq-03-04-product-equality）より $(\Psi \circ \Phi)(x) = x = \mathrm{id}_P(x)$ である。したがって @prp-03-01-map-equality により $\Psi \circ \Phi = \mathrm{id}_P$ を得る。
 * **$\Phi \circ \Psi = \mathrm{id}_Q$:** 任意の $a = (a_1, \dots, a_n) \in Q$ をとると、$(\Phi \circ \Psi)(a) = \Phi(x_a) = (x_a(1), \dots, x_a(n)) = (a_1, \dots, a_n) = a = \mathrm{id}_Q(a)$ である。したがって @prp-03-01-map-equality により $\Phi \circ \Psi = \mathrm{id}_Q$ を得る。
 
-以上より $\Psi$ は $\Phi$ の逆写像であるから、逆写像の存在と一意性の定理（@thm-03-03-inverse-existence-uniqueness）により $\Phi$ は全単射である（かつ $\Phi^{-1} = \Psi$）。
+以上より $\Psi$ は $\Phi$ の逆写像であるから、@thm-03-03-inverse-existence-uniqueness により $\Phi$ は全単射である（かつ $\Phi^{-1} = \Psi$）。
 :::
 
 @prp-03-04-basic-properties の (3) と、2.3 節の有限個の直積の空集合条件（@cor-02-03-finite-product-empty）との決定的な違いに注目しておこう。2.3 節では有限個の直積に対して**同値** $A_1 \times \dots \times A_n = \emptyset \Leftrightarrow \exists i \in \{1, \dots, n\},\; A_i = \emptyset$ を証明した。これに対し、一般の直積集合に関する @prp-03-04-basic-properties の (3) では**一方向の含意**「$\exists \lambda_0 \in \Lambda,\; A_{\lambda_0} = \emptyset \Rightarrow \prod_{\lambda \in \Lambda} A_\lambda = \emptyset$」しか述べていない。逆向きの含意（対偶で言えば「$\forall \lambda \in \Lambda,\; A_\lambda \neq \emptyset \Rightarrow \prod_{\lambda \in \Lambda} A_\lambda \neq \emptyset$」）が無限個の添字集合に対してなぜここで証明できないのかは、本節の後半（選択関数）で詳しく扱う。
@@ -186,15 +186,15 @@ $$(p_1 \circ \Phi)(x) = p_1\bigl(x(1), x(2)\bigr) = x(1) = \pi_1(x), \qquad (p_2
 ::: {.proof}
 $U = \bigcup_{\lambda \in \Lambda} A_\lambda$ とおく。
 
-**(1)** $P \neq \emptyset$ と仮定する（なお $\Lambda = \emptyset$ のときは全称命題「すべての $\mu \in \emptyset$ に対し $\pi_\mu$ は全射」は @prp-02-01-vacuous-quantifiers の (1) により空虚な真となる）。空集合の定義（@def-02-01-empty-set）より、元 $x_0 \in P$ を1つ固定する（$x_0: \Lambda \to U$ であり、$\forall \lambda \in \Lambda,\; x_0(\lambda) \in A_\lambda$ を満たす）。
+**(1)** $P \neq \emptyset$ と仮定する（なお $\Lambda = \emptyset$ のときは全称命題「すべての $\mu \in \emptyset$ に対し $\pi_\mu$ は全射」は @prp-02-01-vacuous-quantifiers の (1) により空虚な真となる）。@def-02-01-empty-set より、元 $x_0 \in P$ を1つ固定する（$x_0: \Lambda \to U$ であり、$\forall \lambda \in \Lambda,\; x_0(\lambda) \in A_\lambda$ を満たす）。
 
 任意の $\mu \in \Lambda$ と任意の $a \in A_\mu$ をとる。$\pi_\mu(x) = a$ を満たす $x \in P$ を構成するため、$\Lambda$ を互いに素な2つの部分集合
 $$\Lambda_1 = \{\mu\}, \qquad \Lambda_2 = \Lambda \setminus \{\mu\}$$
-に分割する。全体集合 $\Lambda$ における補元法則（@thm-02-02-basic-laws の (8)）より、$\Lambda = \Lambda_1 \cup \Lambda_2$ かつ $\Lambda_1 \cap \Lambda_2 = \emptyset$ である。いま $a \in A_\mu \subseteq U$（@prp-02-04-basic-properties の (1)）であるから、$\Lambda_1$ 上の定値写像 $c_a: \Lambda_1 \to U$（@def-03-01-basic-maps の (3)）と、$x_0$ の $\Lambda_2$ への制限 $x_0|_{\Lambda_2}: \Lambda_2 \to U$（@def-03-01-restriction-and-extension）をとることができる。$\Lambda_1 \cap \Lambda_2 = \emptyset$ であるため、写像の貼り合わせ（@prp-03-01-gluing-maps）により、
+に分割する。全体集合 $\Lambda$ における @thm-02-02-basic-laws の (8) より、$\Lambda = \Lambda_1 \cup \Lambda_2$ かつ $\Lambda_1 \cap \Lambda_2 = \emptyset$ である。いま $a \in A_\mu \subseteq U$（@prp-02-04-basic-properties の (1)）であるから、$\Lambda_1$ 上の定値写像 $c_a: \Lambda_1 \to U$（@def-03-01-basic-maps の (3)）と、$x_0$ の $\Lambda_2$ への制限 $x_0|_{\Lambda_2}: \Lambda_2 \to U$（@def-03-01-restriction-and-extension）をとることができる。$\Lambda_1 \cap \Lambda_2 = \emptyset$ であるため、@prp-03-01-gluing-maps により、
 $$x|_{\Lambda_1} = c_a \qquad \text{かつ} \qquad x|_{\Lambda_2} = x_0|_{\Lambda_2}$$
 を満たす写像 $x: \Lambda \to U$（すなわち $x \in U^\Lambda$）がただ一つ存在する。
 
-この $x$ が $P$ に属することを確認する。任意の $\lambda \in \Lambda$ をとり、排中律（@thm-01-02-basic-laws の (7)）と場合分けの原理（@thm-01-04-inference-laws の (3)）を用いる。
+この $x$ が $P$ に属することを確認する。任意の $\lambda \in \Lambda$ をとり、@thm-01-02-basic-laws の (7) と @thm-01-04-inference-laws の (3) を用いる。
 
 * $\lambda = \mu$ のとき：$\lambda \in \Lambda_1$ であるから、@prp-03-01-restriction-properties の (1) より $x(\mu) = (x|_{\Lambda_1})(\mu) = c_a(\mu) = a \in A_\mu$ である。
 * $\lambda \neq \mu$ のとき：$\lambda \in \Lambda \setminus \{\mu\} = \Lambda_2$ であるから、@prp-03-01-restriction-properties の (1) より $x(\lambda) = (x|_{\Lambda_2})(\lambda) = (x_0|_{\Lambda_2})(\lambda) = x_0(\lambda) \in A_\lambda$ である。
@@ -226,11 +226,11 @@ $$G_w = \bigl\{(\lambda, y) \in \Lambda \times U \;\big|\; y = f_\lambda(w)\bigr
 
 ここで任意の $\lambda \in \Lambda$ をとる。$\pi_\lambda \circ f$ と $f_\lambda$ はいずれも定義域が $W$、終域が $A_\lambda$ の写像である。任意の $w \in W$ に対し、合成写像の値（@eq-03-03-composition-value）、射影の定義（@eq-03-04-projection）、および $x_w$ の構成より、
 $$(\pi_\lambda \circ f)(w) = \pi_\lambda\bigl(f(w)\bigr) = \pi_\lambda(x_w) = x_w(\lambda) = f_\lambda(w)$$
-が成り立つ（なお $W = \emptyset$ のときは空虚な真として成り立つ）。したがって写像の相等条件（@prp-03-01-map-equality）により $\pi_\lambda \circ f = f_\lambda$ を得る（$\Lambda = \emptyset$ のときは全称命題 @eq-03-04-universal-property 自体が空虚な真であり、$P = \{(\emptyset, \emptyset, \emptyset)\}$ への唯一の定値写像 $f$ が条件を満たす）。
+が成り立つ（なお $W = \emptyset$ のときは空虚な真として成り立つ）。したがって @prp-03-01-map-equality により $\pi_\lambda \circ f = f_\lambda$ を得る（$\Lambda = \emptyset$ のときは全称命題 @eq-03-04-universal-property 自体が空虚な真であり、$P = \{(\emptyset, \emptyset, \emptyset)\}$ への唯一の定値写像 $f$ が条件を満たす）。
 
 **【一意性】** 写像 $\tilde{f}: W \to P$ もまた $\forall \lambda \in \Lambda,\; \pi_\lambda \circ \tilde{f} = f_\lambda$ を満たすと仮定する。任意の $w \in W$ をとると、$\tilde{f}(w)$ と $f(w)$ はともに $P$ の元であり、任意の $\lambda \in \Lambda$ に対し @eq-03-03-composition-value および @eq-03-04-projection より、
 $$\bigl(\tilde{f}(w)\bigr)(\lambda) = \pi_\lambda\bigl(\tilde{f}(w)\bigr) = (\pi_\lambda \circ \tilde{f})(w) = f_\lambda(w) = (\pi_\lambda \circ f)(w) = \pi_\lambda\bigl(f(w)\bigr) = \bigl(f(w)\bigr)(\lambda)$$
-が成り立つ。したがって直積の元の相等条件（@prp-03-04-basic-properties の (1)）により $\tilde{f}(w) = f(w)$ を得る。$w \in W$ は任意であり、$\tilde{f}$ と $f$ は定義域 $W$・終域 $P$ も一致するため、@prp-03-01-map-equality により $\tilde{f} = f$ である。
+が成り立つ。したがって @prp-03-04-basic-properties の (1) により $\tilde{f}(w) = f(w)$ を得る。$w \in W$ は任意であり、$\tilde{f}$ と $f$ は定義域 $W$・終域 $P$ も一致するため、@prp-03-01-map-equality により $\tilde{f} = f$ である。
 :::
 
 @thm-03-04-universal-property から、直積集合に関する2つの重要な応用——**写像空間の分解**と**写像族の直積**——がただちに系として導かれる。特に (2) の (a) は、写像の三つ組定義のもとでの「一般の直積の単調性」を厳密な形で与えるものである。
@@ -254,19 +254,19 @@ $$\bigl(\tilde{f}(w)\bigr)(\lambda) = \pi_\lambda\bigl(\tilde{f}(w)\bigr) = (\pi
 ::: {.proof}
 **(1)** $V = \bigcup_{\lambda \in \Lambda} A_\lambda^W$ とおく。任意の $f \in P^W$ と任意の $\lambda \in \Lambda$ に対し、合成写像 $\pi_\lambda \circ f: W \to A_\lambda$ は $A_\lambda^W \subseteq V$ の元としてただ一つ定まるため、$\lambda \mapsto \pi_\lambda \circ f$ は $\prod_{\lambda \in \Lambda} A_\lambda^W$ のただ一つの元 $\Psi(f)$ を定める。よって $\Psi: P^W \to \prod_{\lambda \in \Lambda} A_\lambda^W$ は well-defined な写像である。
 
-ここで任意の $\varphi \in \prod_{\lambda \in \Lambda} A_\lambda^W$ をとる。各 $\lambda \in \Lambda$ に対し $f_\lambda = \varphi(\lambda) \in A_\lambda^W$ は $W$ から $A_\lambda$ への写像である。任意の $f \in P^W$ に対し、直積の元の相等条件（@prp-03-04-basic-properties の (1)）より、
+ここで任意の $\varphi \in \prod_{\lambda \in \Lambda} A_\lambda^W$ をとる。各 $\lambda \in \Lambda$ に対し $f_\lambda = \varphi(\lambda) \in A_\lambda^W$ は $W$ から $A_\lambda$ への写像である。任意の $f \in P^W$ に対し、@prp-03-04-basic-properties の (1) より、
 $$\Psi(f) = \varphi \;\Leftrightarrow\; \forall \lambda \in \Lambda,\; \bigl(\Psi(f)\bigr)(\lambda) = \varphi(\lambda) \;\Leftrightarrow\; \forall \lambda \in \Lambda,\; \pi_\lambda \circ f = f_\lambda$$
-が成り立つ。普遍性（@thm-03-04-universal-property）により右辺を満たす $f \in P^W$ はただ一つ存在するから、
+が成り立つ。@thm-03-04-universal-property により右辺を満たす $f \in P^W$ はただ一つ存在するから、
 $$\forall \varphi \in \prod_{\lambda \in \Lambda} A_\lambda^W,\; \exists! f \in P^W,\; \Psi(f) = \varphi$$
-を得る。したがって一意存在による全単射の特徴づけ（@prp-03-03-fiber-characterization の (3)）により、$\Psi$ は全単射である。
+を得る。したがって @prp-03-03-fiber-characterization の (3) により、$\Psi$ は全単射である。
 
-**(2)** まず一意存在を示す。普遍性（@thm-03-04-universal-property）を、$W = P_A$、終域側の集合族 $(B_\lambda)_{\lambda \in \Lambda}$、および写像の族 $(g_\lambda \circ \pi_\lambda^A: P_A \to B_\lambda)_{\lambda \in \Lambda}$ に適用すれば、すべての $\lambda \in \Lambda$ で $\pi_\lambda^B \circ g = g_\lambda \circ \pi_\lambda^A$ を満たす写像 $g: P_A \to P_B$ がただ一つ存在することが直ちに従う（また任意の $x \in P_A$ と $\lambda \in \Lambda$ に対し $(g(x))(\lambda) = (\pi_\lambda^B \circ g)(x) = (g_\lambda \circ \pi_\lambda^A)(x) = g_\lambda(x(\lambda))$ である）。
+**(2)** まず一意存在を示す。@thm-03-04-universal-property を、$W = P_A$、終域側の集合族 $(B_\lambda)_{\lambda \in \Lambda}$、および写像の族 $(g_\lambda \circ \pi_\lambda^A: P_A \to B_\lambda)_{\lambda \in \Lambda}$ に適用すれば、すべての $\lambda \in \Lambda$ で $\pi_\lambda^B \circ g = g_\lambda \circ \pi_\lambda^A$ を満たす写像 $g: P_A \to P_B$ がただ一つ存在することが直ちに従う（また任意の $x \in P_A$ と $\lambda \in \Lambda$ に対し $(g(x))(\lambda) = (\pi_\lambda^B \circ g)(x) = (g_\lambda \circ \pi_\lambda^A)(x) = g_\lambda(x(\lambda))$ である）。
 
 * **(a) の証明:** すべての $\lambda \in \Lambda$ で $g_\lambda$ が単射であると仮定し、$g = \prod_{\lambda \in \Lambda} g_\lambda$ とおく。任意の $x, y \in P_A$ が $g(x) = g(y)$ を満たすと仮定する。すると任意の $\lambda \in \Lambda$ に対し、@eq-03-04-product-map より
   $$g_\lambda\bigl(x(\lambda)\bigr) = \bigl(g(x)\bigr)(\lambda) = \bigl(g(y)\bigr)(\lambda) = g_\lambda\bigl(y(\lambda)\bigr)$$
   であるから、$g_\lambda$ の単射性（@eq-03-03-injective）により $x(\lambda) = y(\lambda)$ を得る。これがすべての $\lambda \in \Lambda$ で成り立つため、@prp-03-04-basic-properties の (1) により $x = y$ である。よって $g$ は単射である。
   特に $\forall \lambda \in \Lambda,\; A_\lambda \subseteq B_\lambda$ のとき、各包含写像 $\iota_\lambda: A_\lambda \to B_\lambda$（@def-03-01-basic-maps の (2)）は任意の $a_1, a_2 \in A_\lambda$ に対し $\iota_\lambda(a_1) = \iota_\lambda(a_2) \Rightarrow a_1 = a_2$ を満たすため単射であり、したがって $\prod_{\lambda \in \Lambda} \iota_\lambda: P_A \to P_B$ は単射である。さらに $U_A = \bigcup_{\lambda \in \Lambda} A_\lambda = \bigcup_{\lambda \in \Lambda} B_\lambda = U_B$ であれば、任意の $x \in P_A$ は $x \in U_A^\Lambda = U_B^\Lambda$ かつ $\forall \lambda \in \Lambda,\; x(\lambda) \in A_\lambda \subseteq B_\lambda$ を満たすから $x \in P_B$ となり、集合としての包含 $P_A \subseteq P_B$ が成り立つ。
-* **(b) の証明:** すべての $\lambda \in \Lambda$ で $g_\lambda: A_\lambda \to B_\lambda$ が全単射であると仮定する。@thm-03-03-inverse-existence-uniqueness により各 $\lambda \in \Lambda$ に唯一の逆写像 $g_\lambda^{-1}: B_\lambda \to A_\lambda$ が存在するから、$g = \prod_{\lambda \in \Lambda} g_\lambda: P_A \to P_B$ および $h = \prod_{\lambda \in \Lambda} g_\lambda^{-1}: P_B \to P_A$ を考える。任意の $\lambda \in \Lambda$ に対し、合成写像の結合法則と単位律（@prp-03-03-composition-basic の (2)・(3)）、@eq-03-04-product-map、および逆写像の条件（@eq-03-03-inverse-condition）を用いると、
+* **(b) の証明:** すべての $\lambda \in \Lambda$ で $g_\lambda: A_\lambda \to B_\lambda$ が全単射であると仮定する。@thm-03-03-inverse-existence-uniqueness により各 $\lambda \in \Lambda$ に唯一の逆写像 $g_\lambda^{-1}: B_\lambda \to A_\lambda$ が存在するから、$g = \prod_{\lambda \in \Lambda} g_\lambda: P_A \to P_B$ および $h = \prod_{\lambda \in \Lambda} g_\lambda^{-1}: P_B \to P_A$ を考える。任意の $\lambda \in \Lambda$ に対し、@prp-03-03-composition-basic の (2)・(3)、@eq-03-04-product-map、および逆写像の条件（@eq-03-03-inverse-condition）を用いると、
   $$\begin{aligned}
   \pi_\lambda^A \circ (h \circ g)
   &= (\pi_\lambda^A \circ h) \circ g
@@ -278,7 +278,7 @@ $$\forall \varphi \in \prod_{\lambda \in \Lambda} A_\lambda^W,\; \exists! f \in 
   = \pi_\lambda^A
   = \pi_\lambda^A \circ \mathrm{id}_{P_A}
   \end{aligned}$$
-  が成り立つ。すなわち $h \circ g$ と $\mathrm{id}_{P_A}$ はともに $P_A \to P_A$ の写像であって、すべての $\lambda \in \Lambda$ に対し $\pi_\lambda^A \circ k = \pi_\lambda^A$ を満たす。よって普遍性（@thm-03-04-universal-property）の一意性により $h \circ g = \mathrm{id}_{P_A}$ を得る。まったく同様に、任意の $\lambda \in \Lambda$ に対し
+  が成り立つ。すなわち $h \circ g$ と $\mathrm{id}_{P_A}$ はともに $P_A \to P_A$ の写像であって、すべての $\lambda \in \Lambda$ に対し $\pi_\lambda^A \circ k = \pi_\lambda^A$ を満たす。よって @thm-03-04-universal-property の一意性により $h \circ g = \mathrm{id}_{P_A}$ を得る。まったく同様に、任意の $\lambda \in \Lambda$ に対し
   $$\pi_\lambda^B \circ (g \circ h) = (g_\lambda \circ g_\lambda^{-1}) \circ \pi_\lambda^B = \mathrm{id}_{B_\lambda} \circ \pi_\lambda^B = \pi_\lambda^B = \pi_\lambda^B \circ \mathrm{id}_{P_B}$$
   となるから、普遍性の一意性により $g \circ h = \mathrm{id}_{P_B}$ を得る。したがって $h$ は $g$ の逆写像であり、@thm-03-03-inverse-existence-uniqueness により $g = \prod_{\lambda \in \Lambda} g_\lambda$ は全単射かつ $g^{-1} = h = \prod_{\lambda \in \Lambda} g_\lambda^{-1}$ である。
 :::
@@ -363,18 +363,18 @@ $$\prod_{A \in \mathcal{F}} A = \left\{c \in \left(\bigcup \mathcal{F}\right)^{\
 
 次に後半を示す。$(A_\lambda)_{\lambda \in \Lambda}$ を空でない集合からなる添字付き集合族とし、$\mathcal{F} = \{A_\lambda \mid \lambda \in \Lambda\}$ とおく。まず $\bigcup \mathcal{F} = \bigcup_{\lambda \in \Lambda} A_\lambda$ を確認する。任意の対象 $u$ に対し、@def-02-04-general-union-intersection より
 $$u \in \bigcup \mathcal{F} \;\Leftrightarrow\; \exists A \in \mathcal{F},\; u \in A \;\Leftrightarrow\; \exists \lambda \in \Lambda,\; u \in A_\lambda \;\Leftrightarrow\; u \in \bigcup_{\lambda \in \Lambda} A_\lambda$$
-であるから、外延性の原理（@def-02-01-set-equality）より $U = \bigcup \mathcal{F} = \bigcup_{\lambda \in \Lambda} A_\lambda$ を得る。いま $\mathcal{F}$ の選択関数 $c: \mathcal{F} \to U$ が存在すると仮定し、添字付き集合族を定める写像 $\alpha: \Lambda \to \mathcal{F},\; \lambda \mapsto A_\lambda$（3.1 節コラム）との合成写像 $x = c \circ \alpha: \Lambda \to U$（すなわち $\forall \lambda \in \Lambda,\; x(\lambda) = c(A_\lambda)$）を考える。任意の $\lambda \in \Lambda$ に対し $A_\lambda \in \mathcal{F}$ であるから、選択関数の条件 @eq-03-04-choice-function-family より $x(\lambda) = c(A_\lambda) \in A_\lambda$ である。したがって $x \in \prod_{\lambda \in \Lambda} A_\lambda$ であり、$\prod_{\lambda \in \Lambda} A_\lambda \neq \emptyset$ を得る。
+であるから、@def-02-01-set-equality より $U = \bigcup \mathcal{F} = \bigcup_{\lambda \in \Lambda} A_\lambda$ を得る。いま $\mathcal{F}$ の選択関数 $c: \mathcal{F} \to U$ が存在すると仮定し、添字付き集合族を定める写像 $\alpha: \Lambda \to \mathcal{F},\; \lambda \mapsto A_\lambda$（3.1 節コラム）との合成写像 $x = c \circ \alpha: \Lambda \to U$（すなわち $\forall \lambda \in \Lambda,\; x(\lambda) = c(A_\lambda)$）を考える。任意の $\lambda \in \Lambda$ に対し $A_\lambda \in \mathcal{F}$ であるから、選択関数の条件 @eq-03-04-choice-function-family より $x(\lambda) = c(A_\lambda) \in A_\lambda$ である。したがって $x \in \prod_{\lambda \in \Lambda} A_\lambda$ であり、$\prod_{\lambda \in \Lambda} A_\lambda \neq \emptyset$ を得る。
 
-**(2)** すべての $i \in \{1, \dots, n\}$ で $A_i \neq \emptyset$ であるから、有限個の直積の空集合条件（@cor-02-03-finite-product-empty）の対偶により $A_1 \times \dots \times A_n \neq \emptyset$ である。また @prp-03-04-basic-properties の (5) により全単射 $\Phi: \prod_{i \in \{1, \dots, n\}} A_i \to A_1 \times \dots \times A_n$ が存在する。ここで背理法のため $\prod_{i \in \{1, \dots, n\}} A_i = \emptyset$ と仮定すると、$\Phi$ は空写像となり $\operatorname{Im}(\Phi) = \Phi(\emptyset) = \emptyset \neq A_1 \times \dots \times A_n$ となって $\Phi$ の全射性（@prp-03-03-fiber-characterization の (2)）に矛盾する。したがって背理法（@thm-01-04-inference-laws の (4)）により $\prod_{i \in \{1, \dots, n\}} A_i \neq \emptyset$ である。
+**(2)** すべての $i \in \{1, \dots, n\}$ で $A_i \neq \emptyset$ であるから、@cor-02-03-finite-product-empty の対偶により $A_1 \times \dots \times A_n \neq \emptyset$ である。また @prp-03-04-basic-properties の (5) により全単射 $\Phi: \prod_{i \in \{1, \dots, n\}} A_i \to A_1 \times \dots \times A_n$ が存在する。ここで背理法のため $\prod_{i \in \{1, \dots, n\}} A_i = \emptyset$ と仮定すると、$\Phi$ は空写像となり $\operatorname{Im}(\Phi) = \Phi(\emptyset) = \emptyset \neq A_1 \times \dots \times A_n$ となって $\Phi$ の全射性（@prp-03-03-fiber-characterization の (2)）に矛盾する。したがって背理法（@thm-01-04-inference-laws の (4)）により $\prod_{i \in \{1, \dots, n\}} A_i \neq \emptyset$ である。
 
 **(3)** まず、ファイバー族の和集合 $U_f = \bigcup_{y \in Y} f^{-1}(\{y\})$ が $X$ に一致することを双方向包含（@prp-02-01-inclusion-properties の (2)）で示す。
 
-* **($U_f \subseteq X$):** すべての $y \in Y$ に対し $f^{-1}(\{y\}) \subseteq X$（@def-03-02-image-and-preimage の (3)）であるから、一般の和集合の最小性（@prp-02-04-basic-properties の (2)）により $U_f \subseteq X$ である（$Y = \emptyset$ のときも @prp-02-04-empty-index の (1) と @prp-02-01-empty-set-properties の (1) より $U_f = \emptyset \subseteq X$）。
+* **($U_f \subseteq X$):** すべての $y \in Y$ に対し $f^{-1}(\{y\}) \subseteq X$（@def-03-02-image-and-preimage の (3)）であるから、@prp-02-04-basic-properties の (2) により $U_f \subseteq X$ である（$Y = \emptyset$ のときも @prp-02-04-empty-index の (1) と @prp-02-01-empty-set-properties の (1) より $U_f = \emptyset \subseteq X$）。
 * **($X \subseteq U_f$):** 任意の $x \in X$ をとり、$y = f(x) \in Y$ とおく。すると @eq-03-02-fiber より $x \in f^{-1}(\{y\})$ であり、@prp-02-04-basic-properties の (1) より $f^{-1}(\{y\}) \subseteq U_f$ であるから $x \in U_f$ を得る（$X = \emptyset$ のときは空虚に成り立つ）。
 
 以上より $U_f = X$ である。したがって定義 @eq-03-04-general-product により
 $$\prod_{y \in Y} f^{-1}(\{y\}) = \left\{h \in X^Y \;\middle|\; \forall y \in Y,\; h(y) \in f^{-1}(\{y\})\right\}$$
-となる。ここで両辺はいずれも $X^Y$ の部分集合であるから、任意の $h \in X^Y$ をとる。ファイバーの定義（@eq-03-02-fiber）、合成写像の値（@eq-03-03-composition-value）、恒等写像の定義（@def-03-01-basic-maps の (1)）、および写像の相等条件（@prp-03-01-map-equality）を順に用いると、
+となる。ここで両辺はいずれも $X^Y$ の部分集合であるから、任意の $h \in X^Y$ をとる。ファイバーの定義（@eq-03-02-fiber）、合成写像の値（@eq-03-03-composition-value）、@def-03-01-basic-maps の (1)、および @prp-03-01-map-equality を順に用いると、
 $$\begin{aligned}
 h \in \prod_{y \in Y} f^{-1}(\{y\})
 &\;\Leftrightarrow\; \forall y \in Y,\; h(y) \in f^{-1}(\{y\}) \\
@@ -382,7 +382,7 @@ h \in \prod_{y \in Y} f^{-1}(\{y\})
 &\;\Leftrightarrow\; \forall y \in Y,\; (f \circ h)(y) = \mathrm{id}_Y(y) \\
 &\;\Leftrightarrow\; f \circ h = \mathrm{id}_Y
 \end{aligned}$$
-が成り立つ。よって外延性の原理（@def-02-01-set-equality）により @eq-03-04-right-inverses-as-product を得る。後半の必要十分条件は、右逆写像の定義（@def-03-03-inverses の (2)）と @eq-03-04-right-inverses-as-product から直ちに従う。
+が成り立つ。よって @def-02-01-set-equality により @eq-03-04-right-inverses-as-product を得る。後半の必要十分条件は、@def-03-03-inverses の (2) と @eq-03-04-right-inverses-as-product から直ちに従う。
 :::
 
 @prp-03-04-choice-function-and-sections の (3) において、もし $f: X \to Y$ が全射でないならばある $y_0 \in Y$ で $f^{-1}(\{y_0\}) = \emptyset$ となるため、@prp-03-04-basic-properties の (3) より $\prod_{y \in Y} f^{-1}(\{y\}) = \emptyset$、すなわち $f$ には右逆写像が存在しないことが直ちに再現される（3.3 節 @prp-03-03-one-sided-inverses の (2) の別証にもなっている）。一方、$f$ が全射のときはすべての $y \in Y$ で $f^{-1}(\{y\}) \neq \emptyset$ となるから、「$f$ が右逆写像をもつこと」は「空でない集合からなるファイバー族 $(f^{-1}(\{y\}))_{y \in Y}$ に選択関数が存在すること」と完全に同値である。
@@ -511,13 +511,13 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
   が成り立つ（$\Lambda = \emptyset$ なら全単射ゆえ $M = \emptyset$ となり $U_1 = \emptyset = U_2$）。よって $U_1 = U_2 = U$ である。
 * **$\Theta$ の正当性:** 任意の $x \in \prod_{\lambda \in \Lambda} A_\lambda \subseteq U^\Lambda$ に対し、合成写像 $x \circ \sigma: M \to U$ は $U^M$ の元であり、任意の $\mu \in M$ に対し $(x \circ \sigma)(\mu) = x(\sigma(\mu)) \in A_{\sigma(\mu)}$ を満たす。よって $x \circ \sigma \in \prod_{\mu \in M} A_{\sigma(\mu)}$ であり、$\Theta$ は well-defined な写像である。
 * **逆写像の構成:** $\sigma$ は全単射ゆえ逆写像 $\sigma^{-1}: \Lambda \to M$ が存在する（@thm-03-03-inverse-existence-uniqueness）。同様に $\Xi: \prod_{\mu \in M} A_{\sigma(\mu)} \to \prod_{\lambda \in \Lambda} A_\lambda$ を $\Xi(y) = y \circ \sigma^{-1}$ で定めると、任意の $\lambda \in \Lambda$ で $(y \circ \sigma^{-1})(\lambda) = y(\sigma^{-1}(\lambda)) \in A_{\sigma(\sigma^{-1}(\lambda))} = A_\lambda$ ゆえ well-defined である。
-* 結合法則と単位律（@prp-03-03-composition-basic の (2)・(3)）より、任意の $x \in \prod_{\lambda \in \Lambda} A_\lambda$ で $(\Xi \circ \Theta)(x) = (x \circ \sigma) \circ \sigma^{-1} = x \circ (\sigma \circ \sigma^{-1}) = x \circ \mathrm{id}_\Lambda = x$、同様に任意の $y \in \prod_{\mu \in M} A_{\sigma(\mu)}$ で $(\Theta \circ \Xi)(y) = (y \circ \sigma^{-1}) \circ \sigma = y \circ \mathrm{id}_M = y$ を得る。よって @thm-03-03-inverse-existence-uniqueness により $\Theta$ は全単射であり $\Theta^{-1} = \Xi$ である。
+* @prp-03-03-composition-basic の (2)・(3) より、任意の $x \in \prod_{\lambda \in \Lambda} A_\lambda$ で $(\Xi \circ \Theta)(x) = (x \circ \sigma) \circ \sigma^{-1} = x \circ (\sigma \circ \sigma^{-1}) = x \circ \mathrm{id}_\Lambda = x$、同様に任意の $y \in \prod_{\mu \in M} A_{\sigma(\mu)}$ で $(\Theta \circ \Xi)(y) = (y \circ \sigma^{-1}) \circ \sigma = y \circ \mathrm{id}_M = y$ を得る。よって @thm-03-03-inverse-existence-uniqueness により $\Theta$ は全単射であり $\Theta^{-1} = \Xi$ である。
 
 **問3**
 
 * $U = \bigcup_{\lambda \in \Lambda} A_\lambda$、$U_1 = \bigcup_{\lambda \in \Lambda_1} A_\lambda$、$U_2 = \bigcup_{\lambda \in \Lambda_2} A_\lambda$ とおき、$P = \prod_{\lambda \in \Lambda} A_\lambda$、$P_1 = \prod_{\lambda \in \Lambda_1} A_\lambda$、$P_2 = \prod_{\lambda \in \Lambda_2} A_\lambda$ とする。なお $U_1 \subseteq U$、$U_2 \subseteq U$ であるから、終域の変換に注意して写像を構成する（包含写像を $\iota_1: U_1 \to U$、$\iota_2: U_2 \to U$ とおく）。
 * **写像 $\Phi: P \to P_1 \times P_2$ の構成:** 任意の $x \in P$ に対し、制限 $x|_{\Lambda_1}: \Lambda_1 \to U$ のすべての値は $U_1$ に属するため、終域を $U_1$ に狭めた写像 $x_1 = (\Lambda_1, U_1, G_{x|_{\Lambda_1}}) \in P_1$ がただ一つ定まる（3.3 節演習問題 4 の (3) と同様に well-defined）。同様に $x_2 = (\Lambda_2, U_2, G_{x|_{\Lambda_2}}) \in P_2$ もただ一つ定まる。そこで $\Phi(x) = (x_1, x_2)$ と定める（なお $\Lambda_1 = \emptyset$ のときは $U_1 = \emptyset$、$x_1 = (\emptyset, \emptyset, \emptyset) \in P_1$ となる）。
-* **逆写像 $\Psi: P_1 \times P_2 \to P$ の構成:** 任意の $(y_1, y_2) \in P_1 \times P_2$ に対し、包含写像と合成した $\iota_1 \circ y_1: \Lambda_1 \to U$ と $\iota_2 \circ y_2: \Lambda_2 \to U$ を考える。$\Lambda = \Lambda_1 \cup \Lambda_2$ かつ $\Lambda_1 \cap \Lambda_2 = \emptyset$ であるから、写像の貼り合わせ（@prp-03-01-gluing-maps）により $x|_{\Lambda_1} = \iota_1 \circ y_1$ かつ $x|_{\Lambda_2} = \iota_2 \circ y_2$ を満たす写像 $x: \Lambda \to U$ がただ一つ存在する。任意の $\lambda \in \Lambda$ に対し、$\lambda \in \Lambda_1$ なら $x(\lambda) = y_1(\lambda) \in A_\lambda$、$\lambda \in \Lambda_2$ なら $x(\lambda) = y_2(\lambda) \in A_\lambda$ ゆえ $x \in P$ である。そこで $\Psi(y_1, y_2) = x$ と定める。
+* **逆写像 $\Psi: P_1 \times P_2 \to P$ の構成:** 任意の $(y_1, y_2) \in P_1 \times P_2$ に対し、包含写像と合成した $\iota_1 \circ y_1: \Lambda_1 \to U$ と $\iota_2 \circ y_2: \Lambda_2 \to U$ を考える。$\Lambda = \Lambda_1 \cup \Lambda_2$ かつ $\Lambda_1 \cap \Lambda_2 = \emptyset$ であるから、@prp-03-01-gluing-maps により $x|_{\Lambda_1} = \iota_1 \circ y_1$ かつ $x|_{\Lambda_2} = \iota_2 \circ y_2$ を満たす写像 $x: \Lambda \to U$ がただ一つ存在する。任意の $\lambda \in \Lambda$ に対し、$\lambda \in \Lambda_1$ なら $x(\lambda) = y_1(\lambda) \in A_\lambda$、$\lambda \in \Lambda_2$ なら $x(\lambda) = y_2(\lambda) \in A_\lambda$ ゆえ $x \in P$ である。そこで $\Psi(y_1, y_2) = x$ と定める。
 * **$\Psi \circ \Phi = \mathrm{id}_P$ と $\Phi \circ \Psi = \mathrm{id}_{P_1 \times P_2}$ の確認:**
   * 任意の $x \in P$ に対し $x' = \Psi(\Phi(x))$ とおくと、$\lambda \in \Lambda_1$ なら $x'(\lambda) = x_1(\lambda) = x(\lambda)$、$\lambda \in \Lambda_2$ なら $x'(\lambda) = x_2(\lambda) = x(\lambda)$ ゆえ、@prp-03-04-basic-properties の (1) より $x' = x$。
   * 任意の $(y_1, y_2) \in P_1 \times P_2$ に対し $x = \Psi(y_1, y_2)$、$(z_1, z_2) = \Phi(x)$ とおくと、任意の $\lambda \in \Lambda_1$ で $z_1(\lambda) = x(\lambda) = y_1(\lambda)$ ゆえ $z_1 = y_1$、同様に $z_2 = y_2$、よって @thm-02-03-ordered-pair-equality より $(z_1, z_2) = (y_1, y_2)$。
@@ -539,14 +539,14 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 **問5**
 
 * (1) $\forall \lambda \in \Lambda,\; A_\lambda \subseteq B_\lambda$ と仮定する。任意の $x \in \widetilde{\prod}_{\lambda \in \Lambda} A_\lambda$ をとると $x \in U^\Lambda$ かつ $\forall \lambda \in \Lambda,\; x(\lambda) \in A_\lambda$ である。仮定より各 $\lambda \in \Lambda$ で $x(\lambda) \in B_\lambda$ を得るから $x \in \widetilde{\prod}_{\lambda \in \Lambda} B_\lambda$ である。
-* (2) 両辺とも $U^\Lambda$ の部分集合であるから、任意の $x \in U^\Lambda$ に対し全称量化子と連言の分配法則（@thm-01-03-quantifier-distribution の (1)、なお $\Lambda = \emptyset$ のときは両辺の全称命題がいずれも @prp-02-01-vacuous-quantifiers の (1) により空虚な真となって同値）を用いると、
+* (2) 両辺とも $U^\Lambda$ の部分集合であるから、任意の $x \in U^\Lambda$ に対し @thm-01-03-quantifier-distribution の (1)（なお $\Lambda = \emptyset$ のときは両辺の全称命題がいずれも @prp-02-01-vacuous-quantifiers の (1) により空虚な真となって同値）を用いると、
   $$\begin{aligned}
   x \in \widetilde{\prod_{\lambda \in \Lambda}} (A_\lambda \cap B_\lambda)
   &\;\Leftrightarrow\; \forall \lambda \in \Lambda,\; \bigl(x(\lambda) \in A_\lambda \land x(\lambda) \in B_\lambda\bigr) \\
   &\;\Leftrightarrow\; \bigl(\forall \lambda \in \Lambda,\; x(\lambda) \in A_\lambda\bigr) \land \bigl(\forall \lambda \in \Lambda,\; x(\lambda) \in B_\lambda\bigr) \\
   &\;\Leftrightarrow\; x \in \left(\widetilde{\prod_{\lambda \in \Lambda}} A_\lambda\right) \cap \left(\widetilde{\prod_{\lambda \in \Lambda}} B_\lambda\right)
   \end{aligned}$$
-  が成り立つ。よって外延性の原理（@def-02-01-set-equality）より等号が成り立つ。
+  が成り立つ。よって @def-02-01-set-equality より等号が成り立つ。
 * (3) **包含の証明:** すべての $\lambda \in \Lambda$ で $A_\lambda \subseteq A_\lambda \cup B_\lambda$ かつ $B_\lambda \subseteq A_\lambda \cup B_\lambda$ であるから、(1) より $\widetilde{\prod}_{\lambda \in \Lambda} A_\lambda \subseteq \widetilde{\prod}_{\lambda \in \Lambda} (A_\lambda \cup B_\lambda)$ かつ $\widetilde{\prod}_{\lambda \in \Lambda} B_\lambda \subseteq \widetilde{\prod}_{\lambda \in \Lambda} (A_\lambda \cup B_\lambda)$ であり、和集合の最小性から所望の包含を得る。
   **逆の包含の反例:** $U = \{1, 2\}$、$\Lambda = \{1, 2\}$、$A_1 = \{1\},\; A_2 = \{1\},\; B_1 = \{2\},\; B_2 = \{2\}$ とする（2.3 節 @exm-02-03-cartesian-product-counterexamples の (2) の一般化）。このとき $A_1 \cup B_1 = \{1, 2\}$、$A_2 \cup B_2 = \{1, 2\}$ であるから、$x(1) = 1,\; x(2) = 2$ で定まる写像 $x \in U^\Lambda$ は $\widetilde{\prod}_{i \in \{1, 2\}} (A_i \cup B_i)$ に属するが、$x(2) = 2 \notin A_2$ より $x \notin \widetilde{\prod} A_i$ であり、$x(1) = 1 \notin B_1$ より $x \notin \widetilde{\prod} B_i$ である。よって $x$ は左辺に属さない。
 
@@ -554,7 +554,7 @@ style_notes: "白背景、クリーンな学術図表スタイル。左パネル
 
 * (1) 任意の $A \in \mathcal{F} = \mathcal{P}(\mathbb{Z}) \setminus \{\emptyset\}$ をとる。絶対値写像 $|\cdot|: \mathbb{Z} \to \mathbb{N}_0$ による $A$ の像 $M_A = \{|n| \mid n \in A\} \subseteq \mathbb{N}_0$ は、$A \neq \emptyset$ より空でない（@prp-03-02-basic-properties の (4)）。したがって既知とした $\mathbb{N}_0$ の最小元の存在により、$m_A = \min M_A \in \mathbb{N}_0$ がただ一つ定まる。そこで $c: \mathcal{F} \to \mathbb{Z}$ を
   $$c(A) = \begin{cases} m_A & (m_A \in A \text{ のとき}) \\ -m_A & (m_A \notin A \text{ のとき}) \end{cases}$$
-  と定める。各 $A \in \mathcal{F}$ に対し $m_A$ はただ一つ定まり、排中律と無矛盾律（@thm-01-02-basic-laws の (7)）により「$m_A \in A$」と「$m_A \notin A$」のちょうど一方のみが成り立つため、$c(A) \in \mathbb{Z}$ はただ一つ定まり well-defined である。さらに $m_A \in M_A$ であるからある $n_0 \in A$ が存在して $|n_0| = m_A$、すなわち $n_0 = m_A$ または $n_0 = -m_A$ である。よって $m_A \in A$ ならば $c(A) = m_A \in A$ であり、$m_A \notin A$ ならば $n_0 \neq m_A$ ゆえ $n_0 = -m_A \in A$ となり $c(A) = -m_A \in A$ である。したがってすべての $A \in \mathcal{F}$ で $c(A) \in A$ が成り立ち、$c$ は $\mathcal{F}$ の選択関数である。
+  と定める。各 $A \in \mathcal{F}$ に対し $m_A$ はただ一つ定まり、@thm-01-02-basic-laws の (7) により「$m_A \in A$」と「$m_A \notin A$」のちょうど一方のみが成り立つため、$c(A) \in \mathbb{Z}$ はただ一つ定まり well-defined である。さらに $m_A \in M_A$ であるからある $n_0 \in A$ が存在して $|n_0| = m_A$、すなわち $n_0 = m_A$ または $n_0 = -m_A$ である。よって $m_A \in A$ ならば $c(A) = m_A \in A$ であり、$m_A \notin A$ ならば $n_0 \neq m_A$ ゆえ $n_0 = -m_A \in A$ となり $c(A) = -m_A \in A$ である。したがってすべての $A \in \mathcal{F}$ で $c(A) \in A$ が成り立ち、$c$ は $\mathcal{F}$ の選択関数である。
 * (2) $U = \bigcup_{\lambda \in \Lambda} (a_\lambda, b_\lambda) \subseteq \mathbb{R}$ とおき、写像 $x: \Lambda \to U$ を各 $\lambda \in \Lambda$ に対し中点
   $$x(\lambda) = \frac{a_\lambda + b_\lambda}{2}$$
   で定める。任意の $\lambda \in \Lambda$ に対し仮定 $a_\lambda < b_\lambda$ より $2a_\lambda < a_\lambda + b_\lambda < 2b_\lambda$、すなわち $a_\lambda < \frac{a_\lambda + b_\lambda}{2} < b_\lambda$ が成り立つため、$x(\lambda) \in (a_\lambda, b_\lambda) \subseteq U$ がただ一つ定まる。よって $x$ は well-defined であり、すべての $\lambda \in \Lambda$ で $x(\lambda) \in (a_\lambda, b_\lambda)$ を満たす選択関数（$\prod_{\lambda \in \Lambda} (a_\lambda, b_\lambda)$ の元）である。
