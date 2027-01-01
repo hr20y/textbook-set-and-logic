@@ -119,7 +119,7 @@ $$\lambda \neq \mu \;\Rightarrow\; A_\lambda \cap A_\mu = \emptyset$$ {#eq-02-04
 :::
 
 ::: {.proof}
-**(1)** $\Lambda$ に属する相異なる2つの元 $\lambda_1, \lambda_2 \in \Lambda$（$\lambda_1 \neq \lambda_2$）を1組選ぶ（特に $\Lambda \neq \emptyset$ であるため $\bigcap_{\lambda \in \Lambda} A_\lambda$ が定義される）。条件（P）を仮定すると、$\lambda_1 \neq \lambda_2$ と @eq-02-04-pairwise-disjoint より $A_{\lambda_1} \cap A_{\lambda_2} = \emptyset$ である。ここで任意の対象 $x$ をとり、[背理法](@thm-01-04-inference-laws)のため $x \in \bigcap_{\lambda \in \Lambda} A_\lambda$ と仮定する。@eq-02-04-general-intersection よりすべての $\lambda \in \Lambda$ に対して $x \in A_\lambda$、特に $x \in A_{\lambda_1}$ かつ $x \in A_{\lambda_2}$ であるから $x \in A_{\lambda_1} \cap A_{\lambda_2} = \emptyset$ となり、[空集合の定義](@def-02-01-empty-set)に[矛盾](@def-01-02-tautology-contradiction)する。したがって[背理法]([背理法の原理](@eq-01-04-reductio))により $x \notin \bigcap_{\lambda \in \Lambda} A_\lambda$ である。$x$ は任意であったから、[空集合の定義](@def-02-01-empty-set)および[空集合の一意性](@prp-02-01-empty-set-properties)より $\bigcap_{\lambda \in \Lambda} A_\lambda = \emptyset$ を得る。
+**(1)** $\Lambda$ に属する相異なる2つの元 $\lambda_1, \lambda_2 \in \Lambda$（$\lambda_1 \neq \lambda_2$）を1組選ぶ（特に $\Lambda \neq \emptyset$ であるため $\bigcap_{\lambda \in \Lambda} A_\lambda$ が定義される）。条件（P）を仮定すると、$\lambda_1 \neq \lambda_2$ と @eq-02-04-pairwise-disjoint より $A_{\lambda_1} \cap A_{\lambda_2} = \emptyset$ である。ここで任意の対象 $x$ をとり、[背理法](@thm-01-04-inference-laws)のため $x \in \bigcap_{\lambda \in \Lambda} A_\lambda$ と仮定する。@eq-02-04-general-intersection よりすべての $\lambda \in \Lambda$ に対して $x \in A_\lambda$、特に $x \in A_{\lambda_1}$ かつ $x \in A_{\lambda_2}$ であるから $x \in A_{\lambda_1} \cap A_{\lambda_2} = \emptyset$ となり、[空集合の定義](@def-02-01-empty-set)に[矛盾](@def-01-02-tautology-contradiction)する。したがって[背理法](@eq-01-04-reductio)により $x \notin \bigcap_{\lambda \in \Lambda} A_\lambda$ である。$x$ は任意であったから、[空集合の定義](@def-02-01-empty-set)および[空集合の一意性](@prp-02-01-empty-set-properties)より $\bigcap_{\lambda \in \Lambda} A_\lambda = \emptyset$ を得る。
 
 **(2)** $\Lambda = \{\lambda_1, \lambda_2\}$（$\lambda_1 \neq \lambda_2$）とする。このとき（Q）は $\bigcap_{\lambda \in \{\lambda_1, \lambda_2\}} A_\lambda = A_{\lambda_1} \cap A_{\lambda_2} = \emptyset$ である。一方、（P）の条件 $\forall \lambda, \mu \in \Lambda,\; (\lambda \neq \mu \Rightarrow A_\lambda \cap A_\mu = \emptyset)$ において前件 $\lambda \neq \mu$ が真となる組 $(\lambda, \mu)$ は $(\lambda_1, \lambda_2)$ と $(\lambda_2, \lambda_1)$ の2通りのみであり、[集合演算の交換法則](@thm-02-02-basic-laws)により $A_{\lambda_1} \cap A_{\lambda_2} = A_{\lambda_2} \cap A_{\lambda_1}$ であるから、（P）もまた $A_{\lambda_1} \cap A_{\lambda_2} = \emptyset$ と[同値](@def-01-01-biconditional)である。よって（P）$\Leftrightarrow$（Q）が成り立つ。
 :::
@@ -395,7 +395,7 @@ $$x \in \bigcap_{\lambda \in \Lambda} \left(\bigcap_{\mu \in M} (A_\lambda \cup 
 :::
 
 ::: {.proof}
-**(1)** 任意の対象 $x$ に対し、@eq-02-04-general-union、[和集合・共通部分の定義](@def-02-02-union-intersection)、および[$\Lambda = \emptyset$ のときは両辺とも偽で一致、[空集合上の存在命題の偽](@prp-02-01-vacuous-quantifiers)](@thm-01-03-quantifier-distribution)により、
+**(1)** 任意の対象 $x$ に対し、@eq-02-04-general-union、[和集合・共通部分の定義](@def-02-02-union-intersection)、および[存在量化子と選言の分配法則](@thm-01-03-quantifier-distribution)（$\Lambda = \emptyset$ のときは[空集合上の存在命題の偽](@prp-02-01-vacuous-quantifiers)により両辺とも偽で一致）により、
 $$\begin{aligned}
 x \in \bigcup_{\lambda \in \Lambda} (A_\lambda \cup B_\lambda)
 &\Leftrightarrow \exists \lambda \in \Lambda,\; (x \in A_\lambda \lor x \in B_\lambda) \\

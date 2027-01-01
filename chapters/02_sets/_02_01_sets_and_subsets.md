@@ -413,5 +413,5 @@ $X$ の元は $\emptyset$、$\{\emptyset\}$、$\{1, 2\}$ の3つである。
 * 内包的記法の定義（@eq-02-01-set-builder）に $a = R$ を適用すると、
   $$R \in R \;\Leftrightarrow\; (R \in U \land R \notin R)$$
   となる。ここで $R \in U$ は真（$T$）であるから、[交換法則](@thm-01-02-basic-laws)・[同一律](@thm-01-02-basic-laws)により右辺は $R \notin R$ と[同値](@def-01-01-biconditional)であり、$R \in R \Leftrightarrow R \notin R$ を得る。
-* これは[矛盾](@def-01-02-tautology-contradiction) $\bot$ である（[否定の定義](@def-01-01-negation)・[同値の定義](@def-01-01-biconditional)）。よって[背理法]([背理法の原理](@eq-01-04-reductio))により、すべての[集合](@def-02-01-set-and-membership)を元として含む[集合](@def-02-01-set-and-membership) $U$ は存在しない。
+* これは[矛盾](@def-01-02-tautology-contradiction) $\bot$ である（[否定の定義](@def-01-01-negation)・[同値の定義](@def-01-01-biconditional)）。よって[背理法](@eq-01-04-reductio)により、すべての[集合](@def-02-01-set-and-membership)を元として含む[集合](@def-02-01-set-and-membership) $U$ は存在しない。
 :::

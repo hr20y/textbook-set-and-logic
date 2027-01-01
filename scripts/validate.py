@@ -65,6 +65,15 @@ def references(line, loc, errors, refs, phrases=None):
     keys = []
     def phrase(match):
         text, target, close = match.groups()
+        # Pandoc treats [outer]([inner](@id)) as a file link, not a phrase.
+        if match.string[:match.start()].rstrip().endswith("]("):
+            errors.append(f"{loc}: 語句リンク {match[0]} がリンク先に入れ子になっています。"
+                          f"外側のリンク先には {target} だけを指定してください。")
+            return ""
+        if re.search(r"(?<!\\)\[[^\[\]]*\]\(", text) or lookup.TOKEN.search(text):
+            errors.append(f"{loc}: 語句リンクの表示語句に別のリンクが含まれています。"
+                          "リンクを入れ子にせず、個別に記述してください。")
+            return ""
         if text.strip() and close:
             if target.startswith("@") and re.fullmatch(LABEL, target[1:]):
                 refs.append((loc, target[1:]))
