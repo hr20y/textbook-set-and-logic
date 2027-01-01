@@ -22,7 +22,9 @@ def specifications(path, text):
         yield block.start(), fields
 
 
-LABEL = r"(?:def|thm|prp|lem|cor|exm|fig|tbl|eq)-[A-Za-z0-9_-]+"
+LABEL = lookup.LABEL
+PHRASE_START = re.compile(r"\]\(\s*(?:@|(?i:xref)\s*:)")
+PHRASE = re.compile(r"(?<![!\\])\[((?:\\.|[^\[\]\\]|\[[^\[\]]*\])*)\]\((\s*(?:@|(?i:xref)\s*:)[^)]*)(\)|$)")
 ENTRY = re.compile(r"""^\s*-\s+['"]?([^'"#\s]+\.md)['"]?\s*(?:#.*)?$""")
 INCLUDE = re.compile(r"""\{\{<\s*include\s+['"]?([^'"\s>]+)['"]?\s*>\}\}""")
 
@@ -58,7 +60,34 @@ def external_keys(line, loc, errors):
     return lookup.TOKEN.findall(line)
 
 
-def check(entries=None, book_refs=None):
+def references(line, loc, errors, refs, phrases=None):
+    """Validate reserved link destinations separately from bare @refs and #IDs."""
+    keys = []
+    def phrase(match):
+        text, target, close = match.groups()
+        if text.strip() and close:
+            if target.startswith("@") and re.fullmatch(LABEL, target[1:]):
+                refs.append((loc, target[1:]))
+                if phrases is not None:
+                    phrases[target[1:]] += 1
+                return ""
+            if target.startswith("xref:") and re.fullmatch(lookup.KEY, target[5:]):
+                keys.append(target[5:])
+                if phrases is not None:
+                    phrases[target[5:]] += 1
+                return ""
+        errors.append(f"{loc}: invalid phrase link {match[0]}")
+        return ""
+
+    if PHRASE_START.search(line):
+        line = PHRASE.sub(phrase, line)
+        if PHRASE_START.search(line):
+            errors.append(f"{loc}: invalid phrase link")
+    keys.extend(external_keys(line, loc, errors))
+    return line, keys
+
+
+def check(entries=None, book_refs=None, phrase_refs=None):
     errors, warnings, refs = [], [], []
     external = {}
     ids, figures = {}, {}
@@ -130,10 +159,6 @@ def check(entries=None, book_refs=None):
                 fence = (start[1], loc)
                 continue
             line = re.sub(r"`[^`]*`", "", line)
-            for key in external_keys(line, loc, errors):
-                external.setdefault(key, set()).add(loc)
-                if book_refs is not None and path != index:
-                    book_refs[key] += 1
             if parent:
                 for include in INCLUDE.finditer(line):
                     section = (path.parent / include[1]).resolve()
@@ -151,14 +176,22 @@ def check(entries=None, book_refs=None):
                     divs.pop()
                 else:
                     errors.append(f"{loc}: unexpected Div close")
-            for token in re.findall(r"(?<!\\)\${1,2}", line):
+            # Preserve a nonempty placeholder for math inside a phrase label.
+            prose = []
+            pos = 0
+            for delimiter in re.finditer(r"(?<!\\)\${1,2}", line):
+                token = delimiter[0]
                 if not math:
+                    prose.append(line[pos:delimiter.start()] + "$")
                     math = (token, loc)
                 elif math[0] == token:
+                    pos = delimiter.end()
                     counts["display" if token == "$$" else "inline"] += 1
                     math = None
                 else:
                     errors.append(f"{loc}: {token} inside {math[0]} from {math[1]}")
+            if not math:
+                prose.append(line[pos:])
             if math and not line.strip():
                 errors.append(f"{math[1]}: unclosed {math[0]} before paragraph break")
                 math = None
@@ -167,6 +200,12 @@ def check(entries=None, book_refs=None):
                 counts["images"] += 1
                 if not target.is_file() or not target.stat().st_size:
                     errors.append(f"{loc}: missing/empty {image[2]}")
+            line, keys = references("".join(prose), loc, errors, refs,
+                                    phrase_refs if path != index else None)
+            for key in keys:
+                external.setdefault(key, set()).add(loc)
+                if book_refs is not None and path != index:
+                    book_refs[key] += 1
             for prefix, label in re.findall(rf"([#@])({LABEL})", line):
                 if prefix == "@":
                     refs.append((loc, label))
@@ -185,9 +224,6 @@ def check(entries=None, book_refs=None):
         if path != index and path not in registered and path not in included:
             warnings.append(f"{path.relative_to(ROOT).as_posix()}: orphan Markdown file "
                             "(neither registered nor included)")
-    for loc, label in refs:
-        if label not in ids:
-            errors.append(f"{loc}: unresolved @{label}")
     indexed = set()
     # Symbol rows use basenames, whereas definition and figure rows use full paths.
     basenames = {path.name for path in files}
@@ -201,7 +237,8 @@ def check(entries=None, book_refs=None):
         # is not a dependency. Index-only entries never count as rendered links.
         if "|" not in line:
             line = line.replace("[xref:書籍ID:項目ID]", "")
-        for key in external_keys(line, loc, errors):
+        line, keys = references(line, loc, errors, refs)
+        for key in keys:
             external.setdefault(key, set()).add(loc)
         for source in re.findall(r"`([^`]+\.md)`", line):
             if source not in basenames and not (ROOT / source).is_file():
@@ -215,6 +252,9 @@ def check(entries=None, book_refs=None):
             indexed.add(label)
             if ids[label].rsplit(":", 1)[0] not in line or (label in figures and figures[label] not in line):
                 errors.append(f"{loc}: file path mismatch for #{label}")
+    for loc, label in refs:
+        if label not in ids:
+            errors.append(f"{loc}: unresolved @{label}")
     try:
         code = lookup.registration(ROOT)
         library = lookup.Library() if external or code else None

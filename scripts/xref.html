@@ -1,5 +1,28 @@
 <!-- Shared by Quarto preview and the single-chapter offline reader. -->
 <style>
+main a.book-phrase {
+  color: inherit; text-decoration: none; cursor: text;
+}
+main a.book-phrase[href] {
+  cursor: pointer; text-decoration: underline dotted;
+  text-decoration-color: color-mix(in srgb, currentColor 58%, transparent);
+  text-decoration-thickness: 1px; text-underline-offset: .21em;
+}
+main a.book-phrase[href]:is(:hover,:focus-visible) {
+  text-decoration-color: color-mix(in srgb, currentColor 90%, transparent);
+}
+#book-phrase-control {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .25rem .5rem;
+  margin: .65rem 0; color: var(--bs-secondary-color); font-size: .84rem;
+}
+#book-phrase-control select {
+  flex: 1; min-width: 0; max-width: 100%; padding: .35rem .2rem;
+  border: 1px solid var(--bs-border-color); border-radius: .4rem;
+  color: var(--bs-body-color); background-color: var(--bs-body-bg); font: inherit;
+}
+@media (max-width: 991px) {
+  #book-phrase-control select { min-height: 44px; font-size: 1rem; }
+}
 #book-xref {
   color: var(--bs-body-color); background: var(--bs-body-bg);
   width: min(43rem, 94vw); max-width: 94vw; padding: 0;
@@ -72,9 +95,61 @@ html:has(#book-xref[open]) { overflow: hidden; }
   jump.textContent = '本文へ移動';
   dialog.querySelector('button').textContent = '閉じる';
   hint.textContent = '長い数式や表は横にスクロールできます';
-  const selector = 'main a:is(.quarto-xref,[data-offline-ref],[data-book-ref])';
+  const selector = 'main a:is(.quarto-xref,.book-phrase,[data-offline-ref],[data-book-ref])';
   const supported = /^#(?:def|thm|prp|lem|cor|exm|eq|fig|tbl)-/;
   let current, pending, entries, external;
+
+  // Remove inert Quarto numbers before the chapter reader indexes textContent.
+  const types = {def:'定義', thm:'定理', prp:'命題', lem:'補題', cor:'系',
+                 exm:'例', eq:'式', fig:'図', tbl:'表'};
+  for (const number of document.querySelectorAll('a.book-phrase > script[data-ref-number]')) {
+    const a = number.parentElement;
+    const key = a.dataset.offlineRef || a.hash.slice(1);
+    a.dataset.refLabel = types[key.split('-')[0]] + ' ' + number.textContent.trim();
+    number.remove();
+  }
+
+  function phraseControl() {
+    const links = Array.from(document.querySelectorAll('main a.book-phrase[aria-controls]'),
+                             a => [a, a.getAttribute('href')]);
+    if (!links.length) return;
+    const control = document.createElement('label');
+    control.id = 'book-phrase-control';
+    const select = document.createElement('select');
+    for (const [value, text] of [['all','すべて表示'], ['local','この本のみ'], ['none','隠す']])
+      select.add(new Option(text, value));
+    control.append('語句リンク', select);
+    const sidebar = document.querySelector('#quarto-sidebar .sidebar-menu-container');
+    if (sidebar) sidebar.before(control);
+    else document.querySelector('main').before(control);
+
+    const storageKey = 'book-phrase-mode';
+    function apply() {
+      for (const [a, href] of links) {
+        const active = select.value === 'all' || (select.value === 'local' && !a.dataset.bookRef);
+        if (active) {
+          a.setAttribute('href', href);
+          a.setAttribute('aria-haspopup', 'dialog');
+          a.setAttribute('aria-controls', dialog.id);
+        } else {
+          for (const attr of ['href','aria-haspopup','aria-controls']) a.removeAttribute(attr);
+        }
+      }
+    }
+    function restore() {
+      try {
+        const mode = localStorage.getItem(storageKey);
+        if (['all','local','none'].includes(mode)) select.value = mode;
+      } catch { /* Some file viewers block storage. */ }
+      apply();
+    }
+    select.onchange = () => {
+      apply();
+      try { localStorage.setItem(storageKey, select.value); } catch { /* Use page state. */ }
+    };
+    restore();
+    window.addEventListener('pageshow', e => { if (e.persisted) restore(); });
+  }
 
   function checkWidth() {
     const rows = body.querySelectorAll('.math, figure > div');
@@ -94,6 +169,7 @@ html:has(#book-xref[open]) { overflow: hidden; }
       a.setAttribute('aria-haspopup', 'dialog');
       a.setAttribute('aria-controls', dialog.id);
     }
+    phraseControl();
     // Quarto initializes Tippy in another DOMContentLoaded listener.
     setTimeout(() => {
       for (const a of document.querySelectorAll(selector + '[aria-controls="book-xref"]'))
@@ -115,10 +191,11 @@ html:has(#book-xref[open]) { overflow: hidden; }
   async function open(a) {
     const offlineRef = a.dataset.offlineRef;
     const key = offlineRef || a.hash.slice(1);
-    const name = a.textContent.trim();
+    const name = external[a.dataset.bookRef]?.label || a.dataset.refLabel || a.textContent.trim();
     const embedded = a.dataset.bookRef ? external[a.dataset.bookRef] :
       ((location.protocol === 'file:' || offlineRef) && Object.hasOwn(entries, key) ? entries[key] : null);
-    const local = a.getAttribute('href').startsWith('#') && !embedded;
+    // Preview may expand even a same-chapter fragment to an absolute URL.
+    const local = !embedded && a.origin === location.origin && a.pathname === location.pathname;
     const job = current = new AbortController();
     label.textContent = name;
     jump.hidden = !!(offlineRef || a.dataset.bookRef);

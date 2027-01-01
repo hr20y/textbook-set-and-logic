@@ -77,3 +77,55 @@ class BookReferenceTests(unittest.TestCase):
         _, report = self.check_book(f"| 依存 | {token} |", token, valid=False)
         self.assertIn("MASTER_INDEX.md:1", report)
         self.assertIn("chapters/test.md:1", report)
+
+    def test_phrase_counts_and_math(self):
+        other = "[写像 $f$ の逆像](xref:set:thm-ok)"
+        body = (f"$$ x $$ {{#eq-test}}\n[式 $f([x])$](@eq-test)と @eq-test。"
+                f"{other}{other}[xref:set:thm-ok] `{other}`\n"
+                f"<!-- {other} -->\n~~~\n{other}\n~~~\n$[語句](@eq-missing)$")
+        counts, report = self.check_book(f"| 出典 | `{other}` | [式](@eq-test) |", body)
+        self.assertEqual(counts, {"set:thm-ok": 3})
+        self.assertIn("1 IDs, 3 references", report)
+
+    def test_invalid_phrases(self):
+        for target, reason in (("@thm-missing", "unresolved @thm-missing"),
+                               ("@def-", "invalid phrase"),
+                               ("@thm-a!", "invalid phrase"),
+                               ("@sec-test", "invalid phrase"),
+                               ("xref:set:thm-missing", "参照先がありません"),
+                               ("xref:la:thm-ok", "同じ教科書"),
+                               ("xref:nope:thm-ok", "未登録の書籍ID"),
+                               ("xref:set:sec-test", "invalid phrase"),
+                               ("xref:set:#thm-ok", "invalid phrase"),
+                               ("xref:Bad:thm-ok", "invalid phrase")):
+            with self.subTest(target=target):
+                token = f"[語句]({target})"
+                _, report = self.check_book(f"| {token} |", token, valid=False)
+                self.assertIn(reason, report)
+                self.assertIn("MASTER_INDEX.md:1", report)
+                self.assertIn("chapters/test.md:1", report)
+        for token in ("[ ](@thm-x)", "[](xref:set:thm-ok)", "[語句](xref:set:thm-ok"):
+            with self.subTest(token=token):
+                _, report = self.check_book("", token, valid=False)
+                self.assertIn("invalid phrase", report)
+
+    def test_phrase_stale_index(self):
+        (self.source / "index.md").write_text("# 新版\n", encoding="utf-8")
+        _, report = self.check_book("", "[語句](xref:set:thm-ok)", valid=False)
+        self.assertIn("索引が未生成または古い状態", report)
+
+    def test_phrase_only_export_update(self):
+        dest = self.root / "scripts/standalone_files/配布用"
+        dest.mkdir(parents=True)
+        key = "set:thm-ok"
+        with patch.object(lookup, "ROOT", self.root), redirect_stdout(StringIO()):
+            saved = json.dumps({key: lookup.Library().resolve(key)})
+            (dest / "test.html").write_text(
+                f'<a class="book-phrase" data-book-ref="{key}">語句</a>'
+                f'<script id="book-external-data">{saved}</script>', encoding="utf-8")
+            self.assertEqual(lookup.check_exports(lookup.Library()), 0)
+            index = self.source / lookup.INDEX
+            data = json.loads(index.read_text(encoding="utf-8"))
+            data["items"]["thm-ok"]["html"] = "<p>改訂後</p>"
+            index.write_text(json.dumps(data), encoding="utf-8")
+            self.assertEqual(lookup.check_exports(lookup.Library()), 1)

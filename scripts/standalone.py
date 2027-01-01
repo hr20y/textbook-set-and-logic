@@ -122,6 +122,7 @@ def math_markup(page, quarto):
 
 
 POPUP_ID = re.compile(r"^(?:def|thm|prp|lem|cor|exm|eq|fig|tbl)-")
+REF_NUMBER = re.compile(r'<script\b[^>]*\bdata-ref-number\b[^>]*>(.*?)</script>', re.S)
 
 
 class Excerpts(HTMLParser):
@@ -156,7 +157,8 @@ class Excerpts(HTMLParser):
         _, key, start = self.stack.pop()
         if POPUP_ID.match(key):
             end = self.source.index(">", self.position()) + 1
-            self.items[key] = {"section": self.section, "html": self.source[start:end]}
+            # A nested phrase is plain prose in a read-only excerpt or book index.
+            self.items[key] = {"section": self.section, "html": REF_NUMBER.sub("", self.source[start:end])}
 
 
 @dataclass
@@ -203,9 +205,10 @@ def chapters(quarto):
     locations = [(next((i for i, line in enumerate(lines, 1) if name in line), "?"), name)
                  for name in entries]
     expected_refs = Counter()
-    if not validate.check(locations, expected_refs):
+    expected_phrases = Counter()
+    if not validate.check(locations, expected_refs, expected_phrases):
         raise ValueError("機械的整合性チェックに失敗しました。上記の ERROR を確認してください。")
-    return title, [BOOK / Path(name).with_suffix(".html") for name in entries], expected_refs
+    return title, [BOOK / Path(name).with_suffix(".html") for name in entries], expected_refs, expected_phrases
 
 
 def metadata(path, title):
@@ -291,7 +294,16 @@ def javascript(match, base, has_math):
     js = validate.read(path)
     if path.name == "quarto.js":
         def module_url(dep):
-            return uri("text/javascript", local(dep[1], path.parent).read_bytes())
+            source = local(dep[1], path.parent).read_bytes()
+            if dep[1] == "./tabsets/tabsets.js":
+                # Quarto reads tab settings on every pageshow, even without tabs.
+                # Scope this guard to the bundled module, never replace window.localStorage.
+                source = b"""const localStorage = {
+  getItem(key) { try { return window.localStorage.getItem(key); } catch { return null; } },
+  setItem(key, value) { try { window.localStorage.setItem(key, value); } catch {} }
+};
+""" + source
+            return uri("text/javascript", source)
         js = re.sub(r'(?m)(?<=from ")(\./[^"]+\.js)(?=";)', module_url, js)
     return match[0].replace(src, uri("text/javascript", js.encode()))
 
@@ -380,6 +392,7 @@ class Audit(HTMLParser):
         self.links = set()
         self.popup_keys = set()
         self.external_keys = Counter()
+        self.phrases = Counter()
         self.math = self.fallback = self.images = self.tables = self.refs = 0
 
     def handle_starttag(self, tag, attrs):
@@ -393,6 +406,9 @@ class Audit(HTMLParser):
         self.images += tag == "img"
         self.tables += tag == "table"
         self.refs += tag == "a" and "quarto-xref" in classes
+        if tag == "a" and "book-phrase" in classes:
+            key = a.get("data-book-ref") or a.get("data-offline-ref") or a["href"].removeprefix("#")
+            self.phrases[key] += 1
         if tag == "a" and a.get("href") == "#book-xref":
             if "data-book-ref" in a:
                 self.external_keys[a["data-book-ref"]] += 1
@@ -457,6 +473,11 @@ def package(chapter, catalog, dest, quarto, library):
         raise ValueError(f"{chapter.label} 未解決のリンク {sorted(audit.links - audit.ids)}")
     if audit.popup_keys != excerpts.keys():
         raise ValueError(f"{chapter.label} 他章参照とポップアップの内容が一致しません")
+    local_phrases = {key: count for key, count in audit.phrases.items() if ":" not in key}
+    missing = local_phrases.keys() - chapter.excerpts.keys() - excerpts.keys()
+    numbers = REF_NUMBER.findall(page)
+    if missing or len(numbers) != sum(local_phrases.values()) or any(not re.search(r"\d", n) for n in numbers):
+        raise ValueError(f"{chapter.label} 語句リンクの参照先または番号が未解決です {sorted(missing)}")
     if embedded != {key: library.resolve(key) for key in audit.external_keys}:
         raise ValueError(f"{chapter.label} 他書参照と索引の内容が一致しません")
     if (not {"chapter-find", "quarto-document-content", "chapter-menu", "book-xref",
@@ -477,7 +498,7 @@ def package(chapter, catalog, dest, quarto, library):
     indexed = {key: item for key, item in excerpts.items() if "id" in item}
     if indexed:
         chapter.path.write_bytes(embed_excerpts(source, indexed).encode("utf-8"))
-    return audit.external_keys
+    return audit.external_keys, audit.phrases
 
 
 def publish(stage):
@@ -509,7 +530,7 @@ def build(quarto):
     if not READER.is_file():
         raise FileNotFoundError(READER)
     print("[2/4] 章一覧の取得・機械的整合性チェック")
-    title, paths, expected_refs = chapters(quarto)
+    title, paths, expected_refs, expected_phrases = chapters(quarto)
     code = lookup.registration(ROOT)
     revision = lookup.fingerprint(ROOT) if code else None
     print("[3/4] quarto render")
@@ -526,12 +547,18 @@ def build(quarto):
         stage.mkdir()
         library = lookup.Library()
         rendered_refs = Counter()
+        rendered_phrases = Counter()
         for chapter in catalog.values():
             if not chapter.filename:
                 continue
             if (stage / chapter.filename).exists():
                 raise ValueError(f"出力名が重複しています {chapter.filename}")
-            rendered_refs.update(package(chapter, catalog, stage, quarto, library))
+            external, phrases = package(chapter, catalog, stage, quarto, library)
+            rendered_refs.update(external)
+            rendered_phrases.update(phrases)
+        if rendered_phrases != expected_phrases:
+            raise ValueError(f"語句リンクの件数が原稿と一致しません。欠落 {expected_phrases - rendered_phrases} "
+                             f"追加 {rendered_phrases - expected_phrases}")
         if rendered_refs != expected_refs:
             raise ValueError(f"他書参照の件数が原稿と一致しません。欠落 {expected_refs - rendered_refs} "
                              f"追加 {rendered_refs - expected_refs}")

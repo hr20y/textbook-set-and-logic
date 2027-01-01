@@ -8,7 +8,8 @@ r"""教科書間の参照用索引。Python 3.10 以上、外部ライブラリ�
 
 原稿には検索結果の [xref:書籍ID:項目ID] をそのまま貼ります。
 例　[xref:set:thm-01-03-quantifier-negation]より、…
-自書内には従来どおり @thm-... を使います。例示する記法はコードで囲みます。
+自書内の番号参照は @thm-... を使います。例示する記法はコードで囲みます。
+語句リンクは自書内なら [表示語句](@項目ID)、他書なら [表示語句](xref:書籍ID:項目ID) です。
 他書参照の直後に半角の丸括弧を続けるときは空白を入れます。
 
 新しい教科書を他書から参照できるようにする場合は、数学/ または IT/ の
@@ -30,7 +31,8 @@ ROOT = Path(__file__).resolve().parents[1]
 REGISTRATION = Path("scripts/book-id.txt")
 INDEX = Path("scripts/standalone_cache/book-index.json")
 BOOK = r"[a-z][a-z0-9-]*"
-KEY = rf"{BOOK}:(?:def|thm|prp|lem|cor|exm|eq|fig|tbl)-[a-zA-Z0-9_-]+"
+LABEL = r"(?:def|thm|prp|lem|cor|exm|eq|fig|tbl)-[a-zA-Z0-9_-]+"
+KEY = rf"{BOOK}:{LABEL}"
 TOKEN = re.compile(rf"\[xref:({KEY})\]")
 DATA = re.compile(r'<script [^>]*id="book-external-data"[^>]*>(.*?)</script>', re.S)
 
@@ -145,7 +147,7 @@ class Library:
             raise ValueError(f"教科書間参照の書式が不正です [xref:{key}]")
         code, label = key.split(":")
         if self.roots.get(code) == ROOT:
-            raise ValueError(f"同じ教科書の参照には @{label} を使用してください")
+            raise ValueError(f"同じ教科書の参照には @{label} または [表示語句](@{label}) を使用してください")
         data = self.load(code)
         if label not in data["items"]:
             raise ValueError(f"参照先がありません [xref:{key}]")
@@ -212,7 +214,7 @@ def main():
     missing = False
     skipped = set()
     for term in args.terms:
-        token = TOKEN.fullmatch(term)
+        token = TOKEN.fullmatch(term) or re.fullmatch(rf"\[.+\]\(xref:({KEY})\)", term)
         query = (token[1] if token else term).casefold()
         matches = []
         for code in ([args.book] if args.book else lib.roots):
